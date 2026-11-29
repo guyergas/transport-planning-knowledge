@@ -1,12 +1,12 @@
 {
  "url": "https://data.gov.il/dataset/944e53ea-5fb0-40c6-9427-d9d7ba1407a2/resource/495c7e27-4660-4f20-a4ad-c1acf10e0f63/download/vol4meta.pdf",
- "checked": "2026-11-22T08:05:10Z",
+ "checked": "2026-11-29T08:52:42Z",
  "status": 200,
  "final_url": "https://data.gov.il/dataset/944e53ea-5fb0-40c6-9427-d9d7ba1407a2/resource/495c7e27-4660-4f20-a4ad-c1acf10e0f63/download/vol4meta.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 232309,
- "secs": 1.137866,
+ "secs": 1.591874,
  "server": "",
  "tries": [
   200
