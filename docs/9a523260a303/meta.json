@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/202409_direct_vision_standard/he/publications_202409_direct_vision_standard.pdf",
- "checked": "2026-11-22T08:07:25Z",
+ "checked": "2026-11-29T08:53:41Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/202409_direct_vision_standard/he/publications_202409_direct_vision_standard.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 681317,
- "secs": 2.226268,
+ "secs": 1.766436,
  "server": "cloudflare",
  "tries": [
   200

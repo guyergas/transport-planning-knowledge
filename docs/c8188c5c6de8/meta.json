@@ -1,12 +1,12 @@
 {
  "url": "https://www.nevo.co.il/law_html/Law01/044_102.htm",
- "checked": "2026-11-22T08:04:50Z",
+ "checked": "2026-11-29T08:51:16Z",
  "status": 200,
  "final_url": "https://www.nevo.co.il/law_html/law00/74651.htm",
  "content_type": "text/html; charset=utf-8",
  "redirects": 1,
  "bytes": 66892,
- "secs": 1.867443,
+ "secs": 1.168117,
  "server": "microsoft-iis/8.5",
  "tries": [
   200

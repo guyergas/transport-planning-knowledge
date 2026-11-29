@@ -1,12 +1,12 @@
 {
  "url": "https://apps.land.gov.il/IturTabotData/tma/%D7%AA%D7%9E%D7%90%2023/%D7%AA%D7%9E%D7%90%2023%20%D7%A9%D7%99%D7%A0%D7%95%D7%99%209.pdf",
- "checked": "2026-11-22T08:04:53Z",
+ "checked": "2026-11-29T08:51:19Z",
  "status": 200,
  "final_url": "https://apps.land.gov.il/IturTabotData/tma/%D7%AA%D7%9E%D7%90%2023/%D7%AA%D7%9E%D7%90%2023%20%D7%A9%D7%99%D7%A0%D7%95%D7%99%209.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 319217,
- "secs": 3.450625,
+ "secs": 2.670519,
  "server": "",
  "tries": [
   200
