@@ -1,15 +1,17 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/determination_traffic_arrangements_local_permission_authority/he/18%20(%D7%91).pdf",
- "checked": "2026-11-22T08:06:14Z",
+ "checked": "2026-11-29T08:58:58Z",
  "status": 200,
  "final_url": "http://web.archive.org/web/20230810225131id_/https://www.gov.il/BlobFolder/policy/determination_traffic_arrangements_local_permission_authority/he/18%20(%D7%91).pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 1298422,
- "secs": 0.190178,
+ "secs": 0.284159,
  "body_head": "<!DOCTYPE html> <html dir=\"rtl\" lang=\"he-IL\" class=\"no-js\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width\" /> <meta name=\"viewport\" content=\"initial-scale=1, maximum-scale=1, user-scalable=no\" /> <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin> <link href=\"https://fonts.googleapis.com/",
  "server": "cloudflare",
  "tries": [
+  0,
+  0,
   404
  ],
  "id": "17bfe9eab7d5",
