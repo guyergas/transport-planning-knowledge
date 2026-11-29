@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_for_new_parking_regulations_2016/he/guidelines_for_new_parking_regulations_2016.pdf",
- "checked": "2026-11-22T08:05:45Z",
+ "checked": "2026-11-29T08:51:45Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_for_new_parking_regulations_2016/he/guidelines_for_new_parking_regulations_2016.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 729686,
- "secs": 2.143653,
+ "secs": 4.374552,
  "server": "cloudflare",
  "tries": [
   200

@@ -1,12 +1,12 @@
 {
  "url": "https://eshed-mtl.co.il/uploads/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA/hanhayot%20letaskirey%20betihut%207%2026.pdf",
- "checked": "2026-11-22T08:05:47Z",
+ "checked": "2026-11-29T08:53:49Z",
  "status": 200,
  "final_url": "https://eshed-mtl.co.il/uploads/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA/hanhayot%20letaskirey%20betihut%207%2026.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2214853,
- "secs": 4.651515,
+ "secs": 3.027329,
  "server": "microsoft-iis/10.0",
  "tries": [
   200
@@ -34,8 +34,5 @@
  "table_ocr_pages": 1,
  "ocr_conf_mean": 91,
  "lowconf_pages": [],
- "change": "unchanged",
- "aliases": [
-  "https://www.eshed-mtl.co.il/uploads/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA/hanhayot%20letaskirey%20betihut%207%2026.pdf"
- ]
+ "change": "unchanged"
 }

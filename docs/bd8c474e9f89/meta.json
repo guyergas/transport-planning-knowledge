@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/ar/the-headlight-system-3.2.pdf",
- "checked": "2026-11-22T08:10:03Z",
+ "checked": "2026-11-29T08:58:17Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/ar/the-headlight-system-3.2.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 987882,
- "secs": 1.404729,
+ "secs": 3.337002,
  "server": "cloudflare",
  "tries": [
   200
@@ -25,17 +25,14 @@
  "fonts_uni_no": 7,
  "sha256": "11227ef1a1b8535a8052269a4c4e96c2b6fe50190c7a01925d48f17edf167ee8",
  "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/src-www-gov-il/bd8c474e9f89.pdf",
- "fix_log": [
-  "words=1716 unknown=91 fixed=6"
- ],
+ "text_pages": 30,
+ "ocr_pages": 1,
+ "layer": "mixed",
  "image_pages": 6,
  "table_pages": 0,
  "figure_ocr_pages": 5,
  "table_ocr_pages": 0,
  "ocr_conf_mean": 85,
  "lowconf_pages": [],
- "text_pages": 30,
- "ocr_pages": 1,
- "layer": "mixed",
- "change": "reprocessed"
+ "change": "unchanged"
 }
