@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/roads_closure/he/roads.pdf",
- "checked": "2026-11-22T08:06:12Z",
+ "checked": "2026-11-29T08:52:36Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/roads_closure/he/roads.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 817669,
- "secs": 1.884655,
+ "secs": 2.037006,
  "server": "cloudflare",
  "tries": [
   200
