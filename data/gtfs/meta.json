@@ -4,11 +4,12 @@
  "page": "https://gtfs.mot.gov.il/gtfsfiles/",
  "url": "https://gtfs.mot.gov.il/gtfsfiles/israel-public-transportation.zip",
  "refresh_days": 7,
- "checked": "2026-11-17T04:57:57Z",
+ "checked": "2026-11-30T12:20:20Z",
  "file": "israel-public-transportation.zip",
  "status": 200,
- "bytes": 135178879,
- "sha256": "674b00fc58dca5c24e1bee9800c168cc53331cca5d6e0a30f6133d1eb73c97b0",
+ "via": "https://gtfs.mot.gov.il/gtfsfiles/israel-public-transportation.zip",
+ "bytes": 169467167,
+ "sha256": "45ce7a58eec11cebfcad5dd08a7ca02fdfc531cc0aa8326a9ebabe786c0843a0",
  "files": [
   {
    "name": "agency.txt",
@@ -16,7 +17,7 @@
   },
   {
    "name": "calendar.txt",
-   "bytes": 1138853
+   "bytes": 1806260
   },
   {
    "name": "fare_attributes.txt",
@@ -24,31 +25,31 @@
   },
   {
    "name": "fare_rules.txt",
-   "bytes": 18010531
+   "bytes": 18028750
   },
   {
    "name": "routes.txt",
-   "bytes": 959568
+   "bytes": 970888
   },
   {
    "name": "shapes.txt",
-   "bytes": 223393223
+   "bytes": 227293567
   },
   {
    "name": "stop_times.txt",
-   "bytes": 491909336
+   "bytes": 860832994
   },
   {
    "name": "stops.txt",
-   "bytes": 5031725
+   "bytes": 5036135
   },
   {
    "name": "translations.txt",
-   "bytes": 6216230
+   "bytes": 6216008
   },
   {
    "name": "trips.txt",
-   "bytes": 16802809
+   "bytes": 29777303
   }
  ],
  "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-gtfs/israel-public-transportation.zip"
