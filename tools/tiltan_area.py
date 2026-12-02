@@ -38,6 +38,9 @@ with sync_playwright() as p:
     # markers are found on the screen and every marker is asked for its station info (name, location, counts and files)
     from PIL import Image
     pg.set_viewport_size({'width': 1600, 'height': 1000}); time.sleep(10)
+    try: pg.wait_for_function("typeof ClassesObjArr!=='undefined' && ClassesObjArr.length>0 && typeof leafletUtil!=='undefined'", timeout=90000)
+    except Exception as e: print('apps not ready', e)
+    res['scan'] = []
     app = pg.evaluate("""() => { for (const [ci,c] of (ClassesObjArr||[]).entries()) for (const [ai,a] of (c.AppsObjArr||[]).entries())
         for (const [gi,g] of (a.GroupsObjArr||[]).entries()) for (const [li,bs] of (g.targetButtons||[]).entries())
         for (const [bi,b] of (bs||[]).entries()) if (b && b.countstable) return [ci,ai,gi,li,bi]; return null; }""")
@@ -73,8 +76,8 @@ with sync_playwright() as p:
                     if not (R['xmin'] <= X <= R['xmax'] and R['ymin'] <= Y <= R['ymax']): continue
                     stations[r.get('UserId')] = {'station_id': r.get('UserId'), 'name': r['StationName'].strip(), 'x': round(X), 'y': round(Y),
                         'counts': [{'count_id': c[0], 'date': c[2], 'from': c[3], 'to': c[4], 'vehicles': c[8], 'file': (c[9] or '').split('\\')[-1]} for c in (r.get('Counts') or [])]}
-                print('cell', cx0, cy0, 'markers', len(seen), 'stations', len(stations))
-    res['count_stations'] = list(stations.values())
+                print('cell', cx0, cy0, 'markers', len(seen), 'stations', len(stations)); res['scan'].append([cx0, cy0, len(seen), len(stations)])
+    res['count_stations'] = list(stations.values()); res['counts_app'] = app
     # methodology of the validations data (Tiltan library), kept with the pull as the source document
     try:
         r = pg.request.get('https://tiltan.ayalonhw.co.il/TiltanFiles/Library/Public/' + urllib.parse.quote('דוחות/מתודולוגיה/התפלגות תיקופים לפי תחנה ותקופה - מסמך מתודולוגיה.pdf'))
