@@ -1,5 +1,5 @@
 login: ok
-app: {"ci": 0, "ai": 0, "gi": 0, "cls": null, "app": null, "group": null, "targetLayer": ["רכבת כבדה - מסילות", "מסילות רכבת קלה", "רכבת כבדה - תחנות", "רכבת כבדה - נפח מצב קיים", "כניסות-יציאות לתחנות", "תחנות רכבת קלה", "תשתית הליכה ירושלים", "רשות תמרור - כבישים"]}
+app: {"ci": 0, "ai": 0, "gi": 0, "cls": null, "app": null, "group": null, "targetLayer": ["מסילות רכבת קלה", "כניסות-יציאות לתחנות", "רכבת כבדה - תחנות", "רכבת כבדה - מסילות", "רכבת כבדה - נפח מצב קיים", "רשות תמרור - כבישים", "תשתית הליכה ירושלים", "תחנות רכבת קלה"]}
 app: {"ci": 1, "ai": 0, "gi": 0, "cls": null, "app": "מצב קיים", "group": "קווים", "targetLayer": ["קווים"]}
 app: {"ci": 1, "ai": 0, "gi": 1, "cls": null, "app": "מצב קיים", "group": "תחנות", "targetLayer": ["תחנות אוטובוס"]}
 app: {"ci": 1, "ai": 0, "gi": 2, "cls": null, "app": "מצב קיים", "group": "תשתיות", "targetLayer": ["נת\"צים קיימים", "נת\"צים מתוכננים", "מתקני תח\"צ קיימים", "מתקני תח\"צ מתוכננים-שטח", "חניונים משרתי תח\"צ"]}
@@ -23,9 +23,7 @@ app: {"ci": 5, "ai": 0, "gi": 0, "cls": null, "app": null, "group": "תיק יי
 app: {"ci": 5, "ai": 0, "gi": 1, "cls": null, "app": null, "group": "דיור 2040", "targetLayer": ["מתחמי דיור", "תעסוקה מצב קיים", "תכנון תעסוקה"]}
 app: {"ci": 5, "ai": 0, "gi": 2, "cls": null, "app": null, "group": "ייעודי קרקע", "targetLayer": ["ייעודי קרקע"]}
 count buttons: [[null, "ספירות", "תחנות ספירה", 0, 1]]
-q: {"p": [34.98334553574171, 32.096666035136984], "r": {"Error": 1, "SessionTimeStamp": "11:27:12 PM", "Message": "StationCountsClass.GetStationInfo() returned no response", "MapServerGuestName": null, "Handler": "MapService.Run", "StoredResponse": false, "Layers": null, "MapServerUrl": "18083", "GISDK Macro": "StationCountsClass.GetStationInfo", "MapServerUserName": "100_tiltan", "MapServerSessionID": "xkzpojpcyv4tstv5jzyoifzn"}}
-q: {"p": [34.983326176706115, 32.10470322483467], "r": {"Error": 1, "SessionTimeStamp": "11:27:15 PM", "Message": "StationCountsClass.GetStationInfo() returned no response", "MapServerGuestName": null, "Handler": "MapService.Run", "StoredResponse": false, "Layers": null, "MapServerUrl": "18083", "GISDK Macro": "StationCountsClass.GetStationInfo", "MapServerUserName": "100_tiltan", "MapServerSessionID": "xkzpojpcyv4tstv5jzyoifzn"}}
-q: {"p": [34.9833068099335, 32.112740404309235], "r": {"Error": 1, "SessionTimeStamp": "11:27:19 PM", "Message": "StationCountsClass.GetStationInfo() returned no response", "MapServerGuestName": null, "Handler": "MapService.Run", "StoredResponse": false, "Layers": null, "MapServerUrl": "18083", "GISDK Macro": "StationCountsClass.GetStationInfo", "MapServerUserName": "100_tiltan", "MapServerSessionID": "xkzpojpcyv4tstv5jzyoifzn"}}
+q: {"p": [34.98334553574171, 32.096666035136984], "r": {"Error": 1, "SessionTimeStamp": "11:32:06 PM", "Message": "StationCountsClass.GetStationInfo() returned no response", "MapServerGuestName": null, "Handler": "MapService.Run", "StoredResponse": false, "Layers": null, "MapServerUrl": "18083", "GISDK Macro": "StationCountsClass.GetStationInfo", "MapServerUserName": "100_tiltan", "MapServerSessionID": "n0s4y4tsuyblmo4wwtqco4l3"}}
 shot תחנות ספירה area ok
 shot תחנות ספירה jlm ok
 shot ייעודי קרקע area ok
