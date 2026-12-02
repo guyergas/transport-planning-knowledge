@@ -49,13 +49,13 @@ jobs:
             r=$(curl -s -o /tmp/page -w '%{http_code} %{url_effective}' --max-time 30 -L -A 'Mozilla/5.0' "$u" || echo "FAIL")
             echo "$u -> $r ($(wc -c < /tmp/page 2>/dev/null || echo 0) bytes, title: $(grep -o -i '<title>[^<]*' /tmp/page 2>/dev/null | head -1 | sed 's/<title>//I'))" >> $out
           done
-          # probe list: one URL per line in il-access/probe.txt -> body saved (≤300KB) to il-access/out/NN.txt
+          # probe list: one URL per line in il-access/probe.txt -> body saved (≤3MB) to il-access/out/NN.txt
           rm -rf il-access/out; mkdir -p il-access/out; n=0
           if [ -f il-access/probe.txt ]; then grep -v '^#' il-access/probe.txt | while read -r u; do
             [ -z "$u" ] && continue; n=$((n+1)); f=il-access/out/$(printf %02d $n).txt
             r=$(curl -s -o /tmp/b -w '%{http_code} %{content_type}' --max-time 40 -L -A 'Mozilla/5.0' "$u" || echo FAIL)
             echo "probe $n: $u -> $r ($(wc -c < /tmp/b 2>/dev/null || echo 0) bytes)" >> $out
-            { echo "URL: $u"; echo "RESULT: $r"; head -c 300000 /tmp/b; } > $f
+            { echo "URL: $u"; echo "RESULT: $r"; head -c 3000000 /tmp/b; } > $f
           done; fi
           cat $out
       - name: Save result

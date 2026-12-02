@@ -1,5 +1,2 @@
-# Hatzav: layer catalog + auth
+# Hatzav full layer catalog
 https://geo.mot.gov.il/DataNew.js
-https://geo.mot.gov.il/LayersInformationNew.js
-https://geo.mot.gov.il/files/firebaseauth.js
-https://geo.mot.gov.il/mainfunctionalities.js
