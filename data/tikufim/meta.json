@@ -1,0 +1,103 @@
+{
+ "name": "tikufim",
+ "title": "תיקופים בתחבורה ציבורית – נתוני המסלקה (הרשות הארצית לתחבורה ציבורית, data.gov.il; הנתונים שמאחורי תלתן)",
+ "page": "https://data.gov.il/dataset/tikufim-2021",
+ "ckan": "tikufim-2021",
+ "search": "תיקופים",
+ "refresh_days": 30,
+ "checked": "2026-12-02T20:44:17Z",
+ "metadata_modified": "2026-12-02T12:01:10.888060",
+ "resources": [
+  {
+   "name": "גילוי נאות לגבי רמת הדיוק של נתוני הרב קו",
+   "url": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/24a821a1-4497-4edb-9575-784a6a6a62f1/download/tikufim_2021_gilui-naot.pdf",
+   "file": "24a821a1_גילוי_נאות_לגבי_רמת_הדיוק_של_נתוני_הרב_קו.pdf",
+   "status": 200,
+   "via": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/24a821a1-4497-4edb-9575-784a6a6a62f1/download/tikufim_2021_gilui-naot.pdf",
+   "bytes": 434820,
+   "sha256": "98d063dec69fb3e68033be62ccc88c72e44056ed143d4bac358056e2130ea46c",
+   "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-tikufim/24a821a1_גילוי_נאות_לגבי_רמת_הדיוק_של_נתוני_הרב_קו.pdf"
+  },
+  {
+   "name": "מאגר תיקופי מסלקה בתחבורה ציבורית 2026",
+   "url": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/ef42a264-9da2-41ad-9120-822064fb5433/download/ef42a264-9da2-41ad-9120-822064fb5433.csv",
+   "file": "ef42a264_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2026.csv",
+   "status": 200,
+   "via": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/ef42a264-9da2-41ad-9120-822064fb5433/download/ef42a264-9da2-41ad-9120-822064fb5433.csv",
+   "bytes": 160088546,
+   "sha256": "865de4b97d33fe23962755dfd1dd0faf249d22916c7c14bac06311a9a15955f2",
+   "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-tikufim/ef42a264_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2026.csv"
+  },
+  {
+   "name": "מאגר תיקופי מסלקה בתחבורה ציבורית 2025",
+   "url": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/e72b10f3-4458-42c1-ba34-9b232feb8bc7/download/e72b10f3-4458-42c1-ba34-9b232feb8bc7.csv",
+   "file": "e72b10f3_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2025.csv",
+   "status": 200,
+   "via": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/e72b10f3-4458-42c1-ba34-9b232feb8bc7/download/e72b10f3-4458-42c1-ba34-9b232feb8bc7.csv",
+   "bytes": 195457256,
+   "sha256": "f5d23f8ef1ed867f2b128d8340f18ecbe2c7832c417acfb82ca6f356f873889c",
+   "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-tikufim/e72b10f3_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2025.csv"
+  },
+  {
+   "name": "מאגר תיקופי מסלקה בתחבורה ציבורית 2024",
+   "url": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/a948204a-2b04-4698-916e-80cdda430e7c/download/a948204a-2b04-4698-916e-80cdda430e7c.csv",
+   "file": "a948204a_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2024.csv",
+   "status": 200,
+   "via": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/a948204a-2b04-4698-916e-80cdda430e7c/download/a948204a-2b04-4698-916e-80cdda430e7c.csv",
+   "bytes": 203660512,
+   "sha256": "c1b789027530ca737cf6ee8134140a225960d8f8c79fd8dfa0a72161eeaf8b62",
+   "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-tikufim/a948204a_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2024.csv"
+  },
+  {
+   "name": "מאגר תיקופי מסלקה בתחבורה ציבורית 2023",
+   "url": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/5e12f212-bf32-4ea6-bcec-aa15adb9d12d/download/5e12f212-bf32-4ea6-bcec-aa15adb9d12d.csv",
+   "file": "5e12f212_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2023.csv",
+   "status": 200,
+   "via": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/5e12f212-bf32-4ea6-bcec-aa15adb9d12d/download/5e12f212-bf32-4ea6-bcec-aa15adb9d12d.csv",
+   "bytes": 186251189,
+   "sha256": "5a66628f2cbe2fa187222fb493612468675b8736970a713a444dcb10cdc19c82",
+   "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-tikufim/5e12f212_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2023.csv"
+  },
+  {
+   "name": "מאגר תיקופי מסלקה בתחבורה ציבורית 2022",
+   "url": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/bfd22231-7a8b-4fc0-91bd-342397860ab5/download/bfd22231-7a8b-4fc0-91bd-342397860ab5.csv",
+   "file": "bfd22231_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2022.csv",
+   "status": 200,
+   "via": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/bfd22231-7a8b-4fc0-91bd-342397860ab5/download/bfd22231-7a8b-4fc0-91bd-342397860ab5.csv",
+   "bytes": 187034619,
+   "sha256": "fae1859d94a441c2dd37ed3e271cdbc9ab29528d1e0c3d4d570a960f1cdf57f3",
+   "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-tikufim/bfd22231_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2022.csv"
+  },
+  {
+   "name": "מאגר תיקופי מסלקה בתחבורה ציבורית 2021",
+   "url": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/09de377b-6462-48d5-8470-177c17016f6e/download/09de377b-6462-48d5-8470-177c17016f6e.csv",
+   "file": "09de377b_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2021.csv",
+   "status": 200,
+   "via": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/09de377b-6462-48d5-8470-177c17016f6e/download/09de377b-6462-48d5-8470-177c17016f6e.csv",
+   "bytes": 192093844,
+   "sha256": "bf8f6f5167f43f4cf80bd01e7825b36eff22eb9c3c0020ab63d6b013026d12c4",
+   "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-tikufim/09de377b_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2021.csv"
+  },
+  {
+   "name": "מאגר תיקופי מסלקה בתחבורה ציבורית 2020",
+   "url": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/6042d958-d86f-40bc-803b-2c5620d90394/download/6042d958-d86f-40bc-803b-2c5620d90394.csv",
+   "file": "6042d958_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2020.csv",
+   "status": 200,
+   "via": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/6042d958-d86f-40bc-803b-2c5620d90394/download/6042d958-d86f-40bc-803b-2c5620d90394.csv",
+   "bytes": 178577840,
+   "sha256": "a94742fbe23cf03e6d5627ab14e13239eee6ca34b2406697b5e386b8edb7e661",
+   "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-tikufim/6042d958_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2020.csv"
+  },
+  {
+   "name": "מאגר תיקופי מסלקה בתחבורה ציבורית 2019",
+   "url": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/5ed3ac9d-0709-46fb-aa42-1156682f3b85/download/5ed3ac9d-0709-46fb-aa42-1156682f3b85.csv",
+   "file": "5ed3ac9d_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2019.csv",
+   "status": 200,
+   "via": "https://e.data.gov.il/dataset/ab746a13-c7e9-442d-a524-e4ffd1a041b0/resource/5ed3ac9d-0709-46fb-aa42-1156682f3b85/download/5ed3ac9d-0709-46fb-aa42-1156682f3b85.csv",
+   "bytes": 191298267,
+   "sha256": "33b3e14a58a15e2949b309a8791f7aab54056db8598bc6427c39a660c87cbc44",
+   "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-tikufim/5ed3ac9d_מאגר_תיקופי_מסלקה_בתחבורה_ציבורית_2019.csv"
+  }
+ ],
+ "status": 200
+}
