@@ -45,8 +45,23 @@ try:
                 for j in range(5):
                     x = R['xmin'] + (R['xmax'] - R['xmin']) * i / 6; y = R['ymin'] + (R['ymax'] - R['ymin']) * j / 4
                     pts.append(list(tr.transform(x, y)))
-            res = pg.evaluate(JS_QUERY, [a['ci'], a['ai'], a['gi'], li, bi, pts])
+            res = pg.evaluate(JS_QUERY, [a['ci'], a['ai'], a['gi'], li, bi, pts[:3]])
             for r in res: log('q: ' + json.dumps(r, ensure_ascii=False)[:1500])
+        # visual check: count stations and land-use layers over the area and over Jerusalem (control)
+        os.makedirs('tiltan/shots', exist_ok=True)
+        tr = Transformer.from_crs(2039, 4326, always_xy=True)
+        cx, cy = tr.transform((R['xmin'] + R['xmax']) / 2, (R['ymin'] + R['ymax']) / 2)
+        for lyr in ['תחנות ספירה', 'ייעודי קרקע', 'תשתית רכיבה קיימת', 'מגרשי חניה']:
+            for tag, (lo, la, z) in {'area': (cx, cy, 14), 'jlm': (35.2137, 31.7683, 13)}.items():
+                try:
+                    pg.evaluate("""([l,lo,la,z])=>{ try{toolkit.pgl_map.show_layer([l],"On");}catch(e){}; leafletUtil.map.setView([la,lo],z,{animate:false}); }""", [lyr, lo, la, z])
+                    time.sleep(12)
+                    h = pg.evaluate_handle('() => leafletUtil.map.getContainer()')
+                    h.as_element().screenshot(path=f'tiltan/shots/{lyr.replace(" ", "_")}_{tag}.png')
+                    log(f'shot {lyr} {tag} ok')
+                except Exception as e: log(f'shot {lyr} {tag}: {str(e)[:200]}')
+                try: pg.evaluate("(l)=>{try{toolkit.pgl_map.show_layer([l],'Off');}catch(e){}}", lyr)
+                except Exception: pass
         b.close()
 except Exception:
     log('ERROR: ' + traceback.format_exc()[-1500:])
