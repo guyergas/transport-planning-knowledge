@@ -1,4 +1,90 @@
-ERROR: playwright/_impl/channel_owner.py", line 387, in finish
+login: ok
+url: https://tiltan.ayalonhw.co.il/App.aspx  title: מערכת תלתן - GIS
+frame: https://tiltan.ayalonhw.co.il/App.aspx
+frame: about:blank
+frame: about:blank
+item: יישומים -> 
+item: שכבות -> 
+item: דוחות -> setLibrary(); $(this).addClass('selected-tool-button-header').removeClass('hover-button-header'); $(this).parent().css({
+item: סטטוס -> ToggleMapStatusWindow($(this)); return false;
+item: עזרה -> window.open('/helpcenter/main.html?30112026'); return false;
+item: צאט AI -> window.open('https://chatgpt.com/g/g-69724c4592948191a6d27a5e028f6670-m-rkt-tltn'); return false;
+item: שיתוף -> openMapURLMenu(); return false;
+item: חיפוש -> openStreetSearchingMenu(); return false;
+item: פתח ב.. -> openSharingMenu(); return false;
+item: שמירה -> openMapCropMenu(); return false;
+item: דני -> openProfileMenu(); return false;
+item: איפוס -> newRefershLayerTree();
+item: תח"צ -> 
+item: תנועה -> 
+item: סטטוטוריקה -> 
+item: סקרים -> 
+item: אזורים -> 
+item: רישוי -> 
+item: רישוי -> #
+item: מדדי תפקוד -> 
+item: מדדי תפקוד -> #
+item: תשתיות -> 
+item: תשתיות -> #
+item: תכניות תח"צ -> 
+item: תכניות תח"צ -> #
+item: רכבת כבדה -> 
+item: רכבת כבדה -> #
+item: רק"ל מצב קיים -> 
+item: רק"ל מצב קיים -> #
+item: מתע"ן מצב מתוכנן -> 
+item: מתע"ן מצב מתוכנן -> #
+item: אחר -> 
+item: אחר -> #
+item: תפקוד -> 
+item: תפקוד -> #
+item: אופניים -> 
+item: אופניים -> #
+item: הליכתיות -> 
+item: הליכתיות -> #
+item: שימושי קרקע -> 
+item: שימושי קרקע -> #
+item: פרצלציה -> 
+item: פרצלציה -> #
+item: מבנים -> 
+item: מבנים -> #
+item: סקר סלולרי -> 
+item: סקר סלולרי -> #
+item: סקר חניה ירושלים -> 
+item: סקר חניה ירושלים -> #
+item: למ"ס -> 
+item: למ"ס -> #
+item: רמה ארצית -> 
+item: רמה ארצית -> #
+item: מטרופולין תל אביב -> 
+item: מטרופולין תל אביב -> #
+item: מטרופולין ירושלים -> 
+item: מטרופולין ירושלים -> #
+item: מטרופולין חיפה -> 
+item: מטרופולין חיפה -> #
+item: נקה תחום נוכחי -> unselectingtAppsClass();
+item: איפוס כל התחומים -> showUnselectAppsWindow($(this));
+item: פרויקטים -> 
+item: נתוני רקע -> 
+item: קווים -> 
+item: תחנות -> 
+item: מתודולוגיה -> https://ayalonhw.co.il/
+item: קבצי מקור -> #
+item: כאן -> https://ayalonhw.co.il/
+item: התמקד -> leafletUtil.map.setZoom($(this).data('step'));
+ERROR: /python3.14/site-packages/playwright/sync_api/_generated.py", line 6001, in inner_text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.inner_text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/_sync_base.py", line 124, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/element_handle.py", line 144, in inner_text
+    return (await self._element_channel.innerText(timeout=NO_TIMEOUT))["value"]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 398, in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 387, in finish
     raise e from None
   File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/channel_owner.py", line 352, in finish
     result = await zone.run_async(lambda: awaitable)
@@ -6,20 +92,8 @@ ERROR: playwright/_impl/channel_owner.py", line 387, in finish
   File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
     return await func()
            ^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/frame.py", line 338, in wait_for_load_state
-    await waiter.wait_for_event(self._event_emitter, "loadstate", predicate)
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/waiter.py", line 201, in wait_for_promise
-    raise rewrite_error_message(
-        e, str(e) + format_log_recording(self._logs)
-    ) from None
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/waiter.py", line 184, in wait_for_promise
-    result = await race([promise, *self._failures])
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/.local/lib/python3.14/site-packages/playwright/_impl/utils/tasks.py", line 131, in race
-    return winner.result()
-           ~~~~~~~~~~~~~^^
-playwright._impl._errors.TimeoutError: Page.wait_for_load_state: Timeout 60000ms exceeded.
-=========================== logs ===========================
-  "domcontentloaded" event fired
-============================================================
+playwright._impl._errors.Error: ElementHandle.inner_text: Error: Node is not an HTMLElement
+Call log:
+  - waiting for locator(":scope")
+
 
