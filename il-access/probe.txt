@@ -1,0 +1,6 @@
+# Hatzav / geo.mot.gov.il exploration
+https://geo.mot.gov.il/
+https://geo.mot.gov.il/arcgis/rest/services?f=json
+https://geo.mot.gov.il/server/rest/services?f=json
+https://geo.mot.gov.il/portal/sharing/rest?f=json
+https://geo.mot.gov.il/arcgis/sharing/rest/portals/self?f=json
