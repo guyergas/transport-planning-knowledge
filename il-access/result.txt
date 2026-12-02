@@ -1,3 +1,7 @@
-run: 2026-12-02T17:15:28Z
+run: 2026-12-02T17:17:53Z
 country before VPN: US
-missing secrets
+vpn: FAILED
+2026-12-02 17:17:53 AUTH: Received control message: AUTH_FAILED
+country after VPN: US
+https://geo.mot.gov.il/ -> 000 https://geo.mot.gov.il/FAIL (0 bytes, title: )
+https://tiltan.ayalonhw.co.il/tiltan -> 403 https://tiltan.ayalonhw.co.il/tiltan (334 bytes, title: 403 Forbidden)
