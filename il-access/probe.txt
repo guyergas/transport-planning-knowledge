@@ -1,2 +1,3 @@
-# Hatzav full layer catalog
-https://geo.mot.gov.il/DataNew.js
+# Hatzav code
+https://geo.mot.gov.il/mainfunctionalities.js
+https://geo.mot.gov.il/
