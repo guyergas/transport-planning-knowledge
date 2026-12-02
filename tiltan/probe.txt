@@ -61,9 +61,9 @@ js: leaflet_leaflet.ScaleFactor-master_leaflet.scalefactor.js 1876
 inline js: 2532085
 ctl: INPUT __EVENTTARGET | | | 
 ctl: INPUT __EVENTARGUMENT | | | 
-ctl: INPUT __VIEWSTATE | | /wEPDwULLTEwNTExMDI1NDBkZJtq5nPCsCcHkP1a | 
+ctl: INPUT __VIEWSTATE | | /wEPDwULLTEwNTExMDI1NDBkZK+Q2Gprlgfk6qAr | 
 ctl: INPUT __VIEWSTATEGENERATOR | | 7E16A3A6 | 
-ctl: INPUT __EVENTVALIDATION | | /wEdAALh5PkK8I17Tqms6ACJ35hz/YhwaAURalWP | 
+ctl: INPUT __EVENTVALIDATION | | /wEdAAJ6S318lTQQevML71PqgTiR/YhwaAURalWP | 
 ctl: BUTTON apps_button | | | 
 ctl: BUTTON library_button | | | setLibrary(); $(this).addClass('selected-tool-button-header').removeClass('hover-button-header'); $(this).parent().css({
 ctl: BUTTON status_button | | | ToggleMapStatusWindow($(this)); return false;
@@ -84,7 +84,7 @@ ctl: BUTTON class_apps2 | | |
 ctl: BUTTON class_apps3 | | | 
 ctl: BUTTON class_apps4 | | | 
 ctl: BUTTON class_apps5 | | | 
-ctl: SELECT list_of_apps | | | 
+ctl: SELECT list_of_apps | | -1 | 
 ctl: INPUT helpApps | | | 
 ctl: SELECT list_of_layers | | | 
 ctl: INPUT library_container_search | | | 
@@ -179,8 +179,8 @@ ctl: INPUT radius_value | | |
 ctl: SELECT area_geoSelect_layer_list | | | 
 ctl: INPUT switch_selc_button | | | 
 ctl: SELECT FSL_תחנות_ספירה | | -1 | 
-ctl: INPUT dp1796247049252 | | | 
-ctl: INPUT dp1796247049253 | | | 
+ctl: INPUT dp1796247412339 | | | 
+ctl: INPUT dp1796247412340 | | | 
 ctl: INPUT filterZoom_checkbox | | on | if (this.checked) filterSelectControl.is_filter_zoom = true; else filterSelectControl.is_filter_zoom = false;
 ctl: INPUT yyyy | | עדכן | setFilterSelection();
 ctl: INPUT pppp | | נקה | cleanFilterSelection();
@@ -293,14 +293,45 @@ ctl: BUTTON no_choice | | | jQuery('#choice_window').hide(); return false;
 ctl: SELECT excelSelect | | | 
 ctl: INPUT CreateReport | | בצע | 
 ctl: INPUT closer | | סגור | 
+ctl: INPUT newsletterCheckbox | | on | if (this.checked) {localStorage.setItem('newsletter', false);} else {localStorage.setItem('newsletter', true);}
+ctl: INPUT read_news_button | | סגור | $.unblockUI();
+ctl: INPUT newsletterCheckbox | | on | if (this.checked) {localStorage.setItem('newsletter', false);} else {localStorage.setItem('newsletter', true);}
+ctl: INPUT read_news_button | | סגור | $.unblockUI();
 xhr: GET https://tiltan.ayalonhw.co.il/application/AppConfig.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/apps/FilterSetConfig.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/mrkrs.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/TreeDataConfig.json
 xhr: GET https://tiltan.ayalonhw.co.il/data/lib/libDict.json
 xhr: GET https://tiltan.ayalonhw.co.il/DataMapHandler.ashx
+xhr: GET https://tiltan.ayalonhw.co.il/data/layers/PHStopsRishuy%20WGS84.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/LayerStatusConfig.json
+xhr: GET https://mp.map.co.il/arcgs/rest/services/basemaps/Gisrael_GreyHeb_MapiScales/MapServer/
 xhr: GET https://tiltan.ayalonhw.co.il/application/LayerDataConfig.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/download.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/main.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Routes.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Stations.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Infras.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Roads.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Areas.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/TransitPlan.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Traffic/Counts.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Traffic/GoogleSpeeds.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Traffic/Accidents_Web.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Traffic/Bicycle_Exist.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Projects/Priority.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Projects/Buses.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Projects/Bicycle.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Projects/Matan.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Surveys/Celular.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Surveys/Parking.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Surveys/Stones.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Surveys/Stations.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Surveys/Handicap.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/General/CityReport.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/General/Strategic2040.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/General/LandUse.json
+xhr: POST https://tiltan.ayalonhw.co.il/MapServer.aspx
 xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1526.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1527.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1528.json
@@ -309,3 +340,4 @@ xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1530.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1531.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1803.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr329.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/SearchStreet.json
