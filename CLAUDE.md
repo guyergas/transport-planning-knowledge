@@ -126,7 +126,7 @@ Secrets (environment "Env") set by Guy on github.com only: `EXPRESSVPN_OVPN`, `E
 ## Hatzav area pull (hatzav-area)
 Workflow `hatzav-area` (VPN Israel, environment Env): push `hatzav/requests/<name>.json` {"xmin","ymin","xmax","ymax"} in ITM
 [, "layers": [...]] → `tools/hatzav_area.py` opens geo.mot.gov.il in Chromium, zooms to the area and, per portal layer,
-saves a map image (jpg) and the features inside the area (json) → Release `hatzav-area`, asset `<name>.zip`.
+saves a map image (jpg) and the features inside the area (json); `tools/hatzav_counts.py` adds the full traffic-count files in the area (`counts/`, from geo.mot.gov.il/downloadFiles, list from `hatzav_sfirot`) → Release `hatzav-area`, asset `<name>.zip`.
 The request file is deleted after the run (no project data stays here). The session copies the zip content to the project's
 Drive folder and deletes the asset. Downloadable layers also exist as national datasets `hatzav_<layer>` (above).
 

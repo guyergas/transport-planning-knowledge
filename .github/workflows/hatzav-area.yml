@@ -22,7 +22,7 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq openvpn zip
-          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+          pip install -q playwright pyshp && python -m playwright install --with-deps chromium >/dev/null
       - name: VPN (Israel)
         env:
           OVPN: ${{ secrets.EXPRESSVPN_OVPN }}
@@ -43,6 +43,7 @@ jobs:
           for f in hatzav/requests/*.json; do
             [ -f "$f" ] || continue; n=$(basename "$f" .json)
             python tools/hatzav_area.py "$f" || true
+            python tools/hatzav_counts.py "$f" || true
             (cd out && zip -qr "../$n.zip" "$n")
             gh release upload hatzav-area "$n.zip" --clobber
             git rm -q "$f"
