@@ -30,9 +30,23 @@ with sync_playwright() as p:
         try:
             pg.evaluate("([on,off])=>govmap.setVisibleLayers(on,off)", [[k], prev]); prev = [k]
             time.sleep(5)
-            res = pg.evaluate("""async ([g,k])=>{try{const f=(typeof identifyFields!=='undefined'&&identifyFields[k])||undefined;
-                const r=await govmap.intersectFeatures({geometry:g,layerName:k,fields:f,getShapes:false});
-                return {n:(r&&r.data)?r.data.length:0,data:(r&&r.data)||[]}}catch(e){return {error:String(e)}}}""", [poly, k])
+            def q(bx):
+                g = f'POLYGON(({bx[0]} {bx[1]},{bx[2]} {bx[1]},{bx[2]} {bx[3]},{bx[0]} {bx[3]},{bx[0]} {bx[1]}))'
+                return pg.evaluate("""async ([g,k])=>{try{const f=(typeof identifyFields!=='undefined'&&identifyFields[k])||undefined;
+                    const r=await govmap.intersectFeatures({geometry:g,layerName:k,fields:f,getShapes:false});
+                    const meta={}; for(const kk of Object.keys(r||{})) if(kk!=='data') meta[kk]=r[kk];
+                    return {n:(r&&r.data)?r.data.length:0,data:(r&&r.data)||[],meta,fields:f||null}}catch(e){return {error:String(e)}}}""", [g, k])
+            # a reply of 500 features is the service cap: split the area into quarters (up to 3 levels) and merge by ObjectId
+            def pull(bx, depth=0):
+                r = q(bx)
+                if r.get('error') or r.get('n', 0) < 500 or depth >= 3: return r
+                mx, my = (bx[0] + bx[2]) / 2, (bx[1] + bx[3]) / 2; acc = {}
+                for sb in ((bx[0], bx[1], mx, my), (mx, bx[1], bx[2], my), (bx[0], my, mx, bx[3]), (mx, my, bx[2], bx[3])):
+                    rr = pull(sb, depth + 1)
+                    for d in rr.get('data', []): acc[d.get('ObjectId')] = d
+                return {**r, 'n': len(acc), 'data': list(acc.values()), 'split': True}
+            res = pull((x0, y0, x1, y1))
+            if res.get('n'): rec['fields'] = res.get('fields'); rec['meta'] = res.get('meta')
             rec.update(n=res.get('n', 0), error=res.get('error'))
             if res.get('n'):
                 json.dump(res['data'], open(f'{out}/{k}.json', 'w'), ensure_ascii=False)
