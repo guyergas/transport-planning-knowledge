@@ -118,6 +118,11 @@ curl (browser UA) → on 403/challenge: headless Chromium (Playwright) → PDF: 
 (reversed / junk / dropped final letters / empty → OCR) → tesseract tessdata_best heb+eng psm4 150dpi + refine.py → heb_ocr_fix.py (hunspell he_IL).
 Same method as the hebrew-pdf-read skill.
 
+## Israel-only access test (il-access, in trial)
+Workflow `il-access` connects through ExpressVPN (Israel exit) and checks geo.mot.gov.il (Hatzav) and Tiltan.
+Secrets set by Guy on github.com only: `EXPRESSVPN_OVPN`, `EXPRESSVPN_USER`, `EXPRESSVPN_PASS`. Run: push a new line to
+`il-access/run.txt`. Result: `il-access/result.txt` (no credentials). Not in the spec until the test passes.
+
 ## Known limits
 - www.iroads.co.il: Imperva blocks GitHub IPs, even with Chromium (403).
 - gov.il HTML pages need the Chromium fallback (Cloudflare 403 to curl); gov.il BlobFolder files download directly.

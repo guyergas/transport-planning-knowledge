@@ -1,0 +1,53 @@
+name: il-access
+# Access test for Israel-only sites (geo.mot.gov.il "Hatzav", Tiltan) through ExpressVPN (Israel exit).
+# Run: push a new line to il-access/run.txt (or Actions > il-access > Run workflow).
+# Secrets (set by Guy on github.com, never in chat or files):
+#   EXPRESSVPN_OVPN  full text of the Israel .ovpn file (Manual Configuration > OpenVPN)
+#   EXPRESSVPN_USER  manual-configuration username
+#   EXPRESSVPN_PASS  manual-configuration password
+# Result: il-access/result.txt (exit country before/after, HTTP code per site). No credentials are written.
+on:
+  workflow_dispatch:
+  push:
+    paths: ['il-access/run.txt']
+permissions:
+  contents: write
+concurrency: il-access
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install OpenVPN
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq openvpn curl
+      - name: Test
+        env:
+          OVPN: ${{ secrets.EXPRESSVPN_OVPN }}
+          U: ${{ secrets.EXPRESSVPN_USER }}
+          P: ${{ secrets.EXPRESSVPN_PASS }}
+        run: |
+          out=il-access/result.txt; mkdir -p il-access
+          echo "run: $(date -u +%FT%TZ)" > $out
+          echo "country before VPN: $(curl -s --max-time 15 https://ipinfo.io/country)" >> $out
+          if [ -z "$OVPN" ] || [ -z "$U" ] || [ -z "$P" ]; then echo "missing secrets" >> $out; exit 0; fi
+          umask 077
+          # Windows-only / removed options in the vendor file; replaced for OpenVPN 2.6 on Linux
+          printf '%s\n' "$OVPN" | sed -e '/^route-method/d' -e '/^route-delay/d' -e 's/^ns-cert-type server/remote-cert-tls server/' > /tmp/vpn.ovpn
+          printf '%s\n%s\n' "$U" "$P" > /tmp/auth.txt
+          sudo openvpn --config /tmp/vpn.ovpn --auth-user-pass /tmp/auth.txt --daemon --log /tmp/vpn.log
+          for i in $(seq 1 30); do sudo grep -q "Initialization Sequence Completed" /tmp/vpn.log && break; sleep 2; done
+          rm -f /tmp/auth.txt /tmp/vpn.ovpn
+          if sudo grep -q "Initialization Sequence Completed" /tmp/vpn.log; then echo "vpn: connected" >> $out
+          else echo "vpn: FAILED" >> $out; sudo grep -E "ERROR|AUTH_FAILED|Options error|TLS Error" /tmp/vpn.log | tail -5 >> $out; fi
+          echo "country after VPN: $(curl -s --max-time 15 https://ipinfo.io/country)" >> $out
+          for u in https://geo.mot.gov.il/ https://tiltan.ayalonhw.co.il/tiltan; do
+            r=$(curl -s -o /tmp/page -w '%{http_code} %{url_effective}' --max-time 30 -L -A 'Mozilla/5.0' "$u" || echo "FAIL")
+            echo "$u -> $r ($(wc -c < /tmp/page 2>/dev/null || echo 0) bytes, title: $(grep -o -i '<title>[^<]*' /tmp/page 2>/dev/null | head -1 | sed 's/<title>//I'))" >> $out
+          done
+          cat $out
+      - name: Save result
+        if: always()
+        run: |
+          git config user.name "fetch-bot"; git config user.email "fetch-bot@users.noreply.github.com"
+          git add il-access/result.txt && git commit -qm "il-access result" && (git pull -q --rebase && git push -q) || true
