@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_hov_2024",
+ "title": "חצב (geo.mot.gov.il) – HOV - נתיבים רבי תפוסה",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/hov_2024/resource/e4740ee8-e2f6-48fe-bf4e-b4b7993fc5d0/download/hov_2024.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/hov_2024/resource/432e48d2-efb2-48f5-8751-24febe51f93e/download/hov_2024.csv",
+ "checked": "2026-12-02T19:16:13Z",
+ "file": "hov_2024.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/hov_2024/resource/e4740ee8-e2f6-48fe-bf4e-b4b7993fc5d0/download/hov_2024.zip",
+ "bytes": 125035,
+ "sha256": "702ccda03cd1b945641e406eea1c27a61dedde8b89a02e0c780b70e6e12be467",
+ "files": [
+  {
+   "name": "HOV_2024.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "HOV_2024.dbf",
+   "bytes": 52364
+  },
+  {
+   "name": "HOV_2024.lyr",
+   "bytes": 20480
+  },
+  {
+   "name": "HOV_2024.prj",
+   "bytes": 428
+  },
+  {
+   "name": "HOV_2024.sbn",
+   "bytes": 1548
+  },
+  {
+   "name": "HOV_2024.sbx",
+   "bytes": 204
+  },
+  {
+   "name": "HOV_2024.shp",
+   "bytes": 167368
+  },
+  {
+   "name": "HOV_2024.shx",
+   "bytes": 1196
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_hov_2024/hov_2024.zip"
+}

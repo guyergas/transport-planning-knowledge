@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_accid_muni",
+ "title": "חצב (geo.mot.gov.il) – תאונות לפי אזור מוניציפלי",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/accidents_municipal/resource/42097396-d215-44eb-b979-509f29873865/download/accid_muni.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/accidents_municipal/resource/b17b1634-c001-4d37-96c6-a661b2ecd98c/download/accid_muni.csv",
+ "checked": "2026-12-02T19:16:50Z",
+ "file": "accid_muni.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/accidents_municipal/resource/42097396-d215-44eb-b979-509f29873865/download/accid_muni.zip",
+ "bytes": 14384780,
+ "sha256": "2819de87a4eec62e8ba4d0626a5938d07130ec490dcb3e0459ce1ea67d0bb62b",
+ "files": [
+  {
+   "name": "ACCID_MUNI.lyr",
+   "bytes": 11776
+  },
+  {
+   "name": "ACCID_MUNI.prj",
+   "bytes": 428
+  },
+  {
+   "name": "ACCID_MUNI.sbn",
+   "bytes": 12140
+  },
+  {
+   "name": "ACCID_MUNI.sbx",
+   "bytes": 788
+  },
+  {
+   "name": "ACCID_MUNI.shp",
+   "bytes": 28252908
+  },
+  {
+   "name": "ACCID_MUNI.shx",
+   "bytes": 9492
+  },
+  {
+   "name": "ACCID_MUNI.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "ACCID_MUNI.dbf",
+   "bytes": 1805368
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_accid_muni/accid_muni.zip"
+}

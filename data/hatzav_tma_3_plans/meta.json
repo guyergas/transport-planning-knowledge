@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_tma_3_plans",
+ "title": "חצב (geo.mot.gov.il) – תמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/4c83a990-2e99-425b-86c5-0cb929cbbc83/resource/6e423957-8cf9-439d-a27d-f5caade5f4c2/download/tma_3_plans.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/4c83a990-2e99-425b-86c5-0cb929cbbc83/resource/fc05dee5-d30a-4915-bfba-b828f91b7f63/download/tma_3_plans.csv",
+ "checked": "2026-12-02T19:16:46Z",
+ "file": "tma_3_plans.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/4c83a990-2e99-425b-86c5-0cb929cbbc83/resource/6e423957-8cf9-439d-a27d-f5caade5f4c2/download/tma_3_plans.zip",
+ "bytes": 2504772,
+ "sha256": "cd4c93a47d4410d85ab8740559bb446a31b3ce6e1da275ede8aaee6e39122c52",
+ "files": [
+  {
+   "name": "TMA_3_PLANS.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TMA_3_PLANS.dbf",
+   "bytes": 6785440
+  },
+  {
+   "name": "TMA_3_PLANS.prj",
+   "bytes": 428
+  },
+  {
+   "name": "TMA_3_PLANS.sbn",
+   "bytes": 32308
+  },
+  {
+   "name": "TMA_3_PLANS.sbx",
+   "bytes": 1100
+  },
+  {
+   "name": "TMA_3_PLANS.shp",
+   "bytes": 3940364
+  },
+  {
+   "name": "TMA_3_PLANS.shp.xml",
+   "bytes": 21259
+  },
+  {
+   "name": "TMA_3_PLANS.shx",
+   "bytes": 27252
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_tma_3_plans/tma_3_plans.zip"
+}

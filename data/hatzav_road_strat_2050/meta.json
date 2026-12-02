@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_road_strat_2050",
+ "title": "חצב (geo.mot.gov.il) – אסטרטגית לדרכים 2050",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/road_strat_2050/resource/56900daf-3a17-4420-bc5e-7e020d0ab52d/download/road_strat_2050.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/road_strat_2050/resource/ebe1e138-6288-40ee-8afc-b41c09018c56/download/road_strat_2050.csv",
+ "checked": "2026-12-02T19:16:42Z",
+ "file": "road_strat_2050.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/road_strat_2050/resource/56900daf-3a17-4420-bc5e-7e020d0ab52d/download/road_strat_2050.zip",
+ "bytes": 252444,
+ "sha256": "78771e63f613461b6c9d29c889953324124d5b90c1b4a1d3b9e0df148ee3e429",
+ "files": [
+  {
+   "name": "ROAD_STRAT_2050.dbf",
+   "bytes": 707649
+  },
+  {
+   "name": "ROAD_STRAT_2050.lyr",
+   "bytes": 10240
+  },
+  {
+   "name": "ROAD_STRAT_2050.prj",
+   "bytes": 428
+  },
+  {
+   "name": "ROAD_STRAT_2050.sbn",
+   "bytes": 23948
+  },
+  {
+   "name": "ROAD_STRAT_2050.sbx",
+   "bytes": 1492
+  },
+  {
+   "name": "ROAD_STRAT_2050.shp",
+   "bytes": 352508
+  },
+  {
+   "name": "ROAD_STRAT_2050.shx",
+   "bytes": 18652
+  },
+  {
+   "name": "ROAD_STRAT_2050.cpg",
+   "bytes": 5
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_road_strat_2050/road_strat_2050.zip"
+}

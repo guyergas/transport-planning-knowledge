@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_ashdod_metro_bus",
+ "title": "חצב (geo.mot.gov.il) – BRT - אשדוד מטרו בס",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/ashdod_metro_bus/resource/0cf31903-92a5-4904-8ea4-d126e7dd9d00/download/ashdod_metro_bus.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/ashdod_metro_bus/resource/dadb68b2-ed9f-45e6-b41b-80b23f72ec20/download/ashdod_metro_bus.csv",
+ "checked": "2026-12-02T19:30:20Z",
+ "file": "ashdod_metro_bus.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/ashdod_metro_bus/resource/0cf31903-92a5-4904-8ea4-d126e7dd9d00/download/ashdod_metro_bus.zip",
+ "bytes": 10915,
+ "sha256": "810ca67863e79b54abff9ab6b4c9cecbd75b638fa1871d7cc3c307a11717f1ac",
+ "files": [
+  {
+   "name": "ASHDOD_METRO_BUS.lyr",
+   "bytes": 8704
+  },
+  {
+   "name": "ASHDOD_METRO_BUS.prj",
+   "bytes": 428
+  },
+  {
+   "name": "ASHDOD_METRO_BUS.sbn",
+   "bytes": 140
+  },
+  {
+   "name": "ASHDOD_METRO_BUS.sbx",
+   "bytes": 116
+  },
+  {
+   "name": "ASHDOD_METRO_BUS.shp",
+   "bytes": 8436
+  },
+  {
+   "name": "ASHDOD_METRO_BUS.shx",
+   "bytes": 116
+  },
+  {
+   "name": "ASHDOD_METRO_BUS.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "ASHDOD_METRO_BUS.dbf",
+   "bytes": 516
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_ashdod_metro_bus/ashdod_metro_bus.zip"
+}

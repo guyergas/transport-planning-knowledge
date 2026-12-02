@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_rail_stat",
+ "title": "חצב (geo.mot.gov.il) – רכבת כבדה - תחנות נוסעים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/rail_stat/resource/280a55f6-7bfa-43f4-ba18-3c945ff09f59/download/rail_stat.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/rail_stat/resource/b6685ecf-2f87-4602-823e-af9790fd6aba/download/rail_stat.csv",
+ "checked": "2026-12-02T19:15:34Z",
+ "file": "rail_stat.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/rail_stat/resource/280a55f6-7bfa-43f4-ba18-3c945ff09f59/download/rail_stat.zip",
+ "bytes": 9260,
+ "sha256": "dda6193f32cbc14f9fa1ceb0e516242d5de17727b387a6ce11a69517fd27953e",
+ "files": [
+  {
+   "name": "RAIL_STAT.lyr",
+   "bytes": 9728
+  },
+  {
+   "name": "RAIL_STAT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "RAIL_STAT.sbn",
+   "bytes": 916
+  },
+  {
+   "name": "RAIL_STAT.sbx",
+   "bytes": 172
+  },
+  {
+   "name": "RAIL_STAT.shp",
+   "bytes": 2284
+  },
+  {
+   "name": "RAIL_STAT.shx",
+   "bytes": 724
+  },
+  {
+   "name": "RAIL_STAT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "RAIL_STAT.dbf",
+   "bytes": 47572
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_rail_stat/rail_stat.zip"
+}

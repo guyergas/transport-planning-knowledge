@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_miutim_risk",
+ "title": "חצב (geo.mot.gov.il) – מוקדי סיכון בישובי החברה הערבית",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/miutim_risk/resource/0bb2641c-3ba0-4076-ac18-c26cabcf9a61/download/miutim_risk.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/miutim_risk/resource/f2aa6490-c051-4888-a245-f9730e4430cb/download/miutim_risk.csv",
+ "checked": "2026-12-02T19:16:07Z",
+ "file": "miutim_risk.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/miutim_risk/resource/0bb2641c-3ba0-4076-ac18-c26cabcf9a61/download/miutim_risk.zip",
+ "bytes": 100166,
+ "sha256": "20cd826054fa61c73b19ee797249d4e13921819733d4261881c09d0e1742bf3b",
+ "files": [
+  {
+   "name": "MIUTIM_RISK.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MIUTIM_RISK.dbf",
+   "bytes": 352035
+  },
+  {
+   "name": "MIUTIM_RISK.lyr",
+   "bytes": 12800
+  },
+  {
+   "name": "MIUTIM_RISK.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MIUTIM_RISK.sbn",
+   "bytes": 25116
+  },
+  {
+   "name": "MIUTIM_RISK.sbx",
+   "bytes": 812
+  },
+  {
+   "name": "MIUTIM_RISK.shp",
+   "bytes": 70968
+  },
+  {
+   "name": "MIUTIM_RISK.shx",
+   "bytes": 20348
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_miutim_risk/miutim_risk.zip"
+}

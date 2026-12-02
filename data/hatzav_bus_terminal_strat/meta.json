@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_bus_terminal_strat",
+ "title": "חצב (geo.mot.gov.il) – מסופים ומתקני תשתית מצב מתוכנן",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/bus_terminal_strat/resource/0cb6a87b-697f-41a2-8a91-58692bcb269d/download/bus_terminal_strat.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/bus_terminal_strat/resource/dd629faf-aad2-4778-9111-45545cea6f44/download/bus_terminal_strat.csv",
+ "checked": "2026-12-02T19:30:09Z",
+ "file": "bus_terminal_strat.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/bus_terminal_strat/resource/0cb6a87b-697f-41a2-8a91-58692bcb269d/download/bus_terminal_strat.zip",
+ "bytes": 285056,
+ "sha256": "0d5f69a4d47d4cdc9155979845ec2dfe72a9e1fedc64b736e91627312b19492b",
+ "files": [
+  {
+   "name": "BUS_TERMINAL_STRAT.lyr",
+   "bytes": 11776
+  },
+  {
+   "name": "BUS_TERMINAL_STRAT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "BUS_TERMINAL_STRAT.sbn",
+   "bytes": 6964
+  },
+  {
+   "name": "BUS_TERMINAL_STRAT.sbx",
+   "bytes": 484
+  },
+  {
+   "name": "BUS_TERMINAL_STRAT.shp",
+   "bytes": 228728
+  },
+  {
+   "name": "BUS_TERMINAL_STRAT.shx",
+   "bytes": 5620
+  },
+  {
+   "name": "BUS_TERMINAL_STRAT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "BUS_TERMINAL_STRAT.dbf",
+   "bytes": 4002368
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_bus_terminal_strat/bus_terminal_strat.zip"
+}

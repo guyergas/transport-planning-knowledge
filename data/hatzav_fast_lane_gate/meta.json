@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_fast_lane_gate",
+ "title": "חצב (geo.mot.gov.il) – נתיבים מהירים - שערים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/fast_lane_gate/resource/824932e4-ce36-403d-9e77-44e2bd51b500/download/fast_lane_gate.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/fast_lane_gate/resource/54707a2b-6e5c-41b5-8f5b-81c7d1c94f4d/download/fast_lane_gate.csv",
+ "checked": "2026-12-02T19:15:37Z",
+ "file": "fast_lane_gate.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/fast_lane_gate/resource/824932e4-ce36-403d-9e77-44e2bd51b500/download/fast_lane_gate.zip",
+ "bytes": 10060,
+ "sha256": "88782ab17d11b983650486312b17d941d25795b041a07d2b9fa6c251c59b9d86",
+ "files": [
+  {
+   "name": "FAST_LANE_GATE.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "FAST_LANE_GATE.dbf",
+   "bytes": 18726
+  },
+  {
+   "name": "FAST_LANE_GATE.lyr",
+   "bytes": 8704
+  },
+  {
+   "name": "FAST_LANE_GATE.prj",
+   "bytes": 428
+  },
+  {
+   "name": "FAST_LANE_GATE.sbn",
+   "bytes": 412
+  },
+  {
+   "name": "FAST_LANE_GATE.sbx",
+   "bytes": 132
+  },
+  {
+   "name": "FAST_LANE_GATE.shp",
+   "bytes": 5492
+  },
+  {
+   "name": "FAST_LANE_GATE.shx",
+   "bytes": 324
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_fast_lane_gate/fast_lane_gate.zip"
+}

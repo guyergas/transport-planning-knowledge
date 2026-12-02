@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_mataan_tlv",
+ "title": "חצב (geo.mot.gov.il) – אסטרטגית למתע",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/mataan_tlv/resource/d3c3bf16-317c-4d8b-9188-16a65d895607/download/mataan_tlv.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/mataan_tlv/resource/bd11e899-65c0-43aa-8264-c07434da22aa/download/mataan_tlv.csv",
+ "checked": "2026-12-02T19:28:31Z",
+ "file": "mataan_tlv.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/mataan_tlv/resource/d3c3bf16-317c-4d8b-9188-16a65d895607/download/mataan_tlv.zip",
+ "bytes": 53835,
+ "sha256": "d076b8e01560b709367a0cd49f0d3c2299d0de25e7cc048dce53270656d4d8a6",
+ "files": [
+  {
+   "name": "MATAAN_TLV.lyr",
+   "bytes": 16896
+  },
+  {
+   "name": "MATAAN_TLV.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MATAAN_TLV.sbn",
+   "bytes": 348
+  },
+  {
+   "name": "MATAAN_TLV.sbx",
+   "bytes": 132
+  },
+  {
+   "name": "MATAAN_TLV.shp",
+   "bytes": 76628
+  },
+  {
+   "name": "MATAAN_TLV.shx",
+   "bytes": 292
+  },
+  {
+   "name": "MATAAN_TLV.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MATAAN_TLV.dbf",
+   "bytes": 4514
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_mataan_tlv/mataan_tlv.zip"
+}

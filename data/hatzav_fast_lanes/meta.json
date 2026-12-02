@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_fast_lanes",
+ "title": "חצב (geo.mot.gov.il) – נתיבים מהירים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/3bf88891-4cb3-4288-81ef-bad6a9f8d625/resource/88839de5-2d74-4447-8a64-bbf8fbc7acff/download/fast_lanes.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/3bf88891-4cb3-4288-81ef-bad6a9f8d625/resource/3d816e5a-3018-4d67-a1cc-2781fcdbe0a5/download/fast_lanes.csv",
+ "checked": "2026-12-02T19:15:25Z",
+ "file": "fast_lanes.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/3bf88891-4cb3-4288-81ef-bad6a9f8d625/resource/88839de5-2d74-4447-8a64-bbf8fbc7acff/download/fast_lanes.zip",
+ "bytes": 42482,
+ "sha256": "86aea80dcb5cb823213f502a4fa8cf59775fd96dd73fe0557e5f2898714b2833",
+ "files": [
+  {
+   "name": "FAST_LANES.lyr",
+   "bytes": 10240
+  },
+  {
+   "name": "FAST_LANES.prj",
+   "bytes": 428
+  },
+  {
+   "name": "FAST_LANES.sbn",
+   "bytes": 260
+  },
+  {
+   "name": "FAST_LANES.sbx",
+   "bytes": 132
+  },
+  {
+   "name": "FAST_LANES.shp",
+   "bytes": 55784
+  },
+  {
+   "name": "FAST_LANES.shx",
+   "bytes": 204
+  },
+  {
+   "name": "FAST_LANES.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "FAST_LANES.dbf",
+   "bytes": 4060
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_fast_lanes/fast_lanes.zip"
+}

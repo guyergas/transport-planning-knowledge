@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_cvfr_mot",
+ "title": "חצב (geo.mot.gov.il) – נתיבי טיסה",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/360fb8b4-ea71-4485-b80b-c5b996d25cae/resource/e5436712-2829-4079-982f-576195277766/download/cvfr.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/cvfr/resource/3811ad6d-ee91-4d18-87b4-c2f672f03a6a/download/cvfr.csv",
+ "checked": "2026-12-02T19:15:43Z",
+ "file": "cvfr.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/360fb8b4-ea71-4485-b80b-c5b996d25cae/resource/e5436712-2829-4079-982f-576195277766/download/cvfr.zip",
+ "bytes": 100717,
+ "sha256": "1eaebd699b7068fab503a251853bf476dec1ddbb626cf822d083104f276a826d",
+ "files": [
+  {
+   "name": "CVFR_MOT.lyr",
+   "bytes": 8192
+  },
+  {
+   "name": "CVFR_MOT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "CVFR_MOT.sbn",
+   "bytes": 132
+  },
+  {
+   "name": "CVFR_MOT.sbx",
+   "bytes": 116
+  },
+  {
+   "name": "CVFR_MOT.shp",
+   "bytes": 144060
+  },
+  {
+   "name": "CVFR_MOT.shx",
+   "bytes": 108
+  },
+  {
+   "name": "CVFR_MOT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "CVFR_MOT.dbf",
+   "bytes": 179
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_cvfr_mot/cvfr.zip"
+}

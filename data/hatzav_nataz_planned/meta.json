@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_nataz_planned",
+ "title": "חצב (geo.mot.gov.il) – נתיבי העדפה מתוכננים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/75812a55-3f2c-4cec-9e54-d1a977cabdb7/resource/fbcc4ecb-9844-4573-847d-fd10ebd04fa6/download/nataz_planned.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/75812a55-3f2c-4cec-9e54-d1a977cabdb7/resource/a3952398-2aed-4d0e-bcd8-253d32fe9975/download/nataz_planned.csv",
+ "checked": "2026-12-02T19:15:12Z",
+ "file": "nataz_planned.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/75812a55-3f2c-4cec-9e54-d1a977cabdb7/resource/fbcc4ecb-9844-4573-847d-fd10ebd04fa6/download/nataz_planned.zip",
+ "bytes": 1224335,
+ "sha256": "741997767232b5604a932d47867bb5d1a8864014bb078b5874e504b1e8cd6e31",
+ "files": [
+  {
+   "name": "NATAZ_PLANNED.dbf",
+   "bytes": 3559436
+  },
+  {
+   "name": "NATAZ_PLANNED.prj",
+   "bytes": 428
+  },
+  {
+   "name": "NATAZ_PLANNED.sbn",
+   "bytes": 32884
+  },
+  {
+   "name": "NATAZ_PLANNED.sbx",
+   "bytes": 1164
+  },
+  {
+   "name": "NATAZ_PLANNED.shp",
+   "bytes": 1686948
+  },
+  {
+   "name": "NATAZ_PLANNED.shx",
+   "bytes": 27764
+  },
+  {
+   "name": "NATAZ_PLANNED.lyr",
+   "bytes": 17408
+  },
+  {
+   "name": "NATAZ_PLANNED.cpg",
+   "bytes": 5
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_nataz_planned/nataz_planned.zip"
+}

@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_mataan_ashkelon",
+ "title": "חצב (geo.mot.gov.il) – אסטרטגית למתע",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/mataan_ashkelon/resource/3b19be6d-bb7a-4012-8c62-82e400214d3c/download/mataan_ashkelon.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/mataan_ashkelon/resource/06980e45-e0a9-4f12-912c-ea4ae8392f30/download/mataan_ashkelon.csv",
+ "checked": "2026-12-02T19:29:03Z",
+ "file": "mataan_ashkelon.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/mataan_ashkelon/resource/3b19be6d-bb7a-4012-8c62-82e400214d3c/download/mataan_ashkelon.zip",
+ "bytes": 25858,
+ "sha256": "abcab918424df67fe1c448c9ac1d90a8310d7de781486f25452c294e09e0a797",
+ "files": [
+  {
+   "name": "MATAAN_ASHKELON.lyr",
+   "bytes": 13312
+  },
+  {
+   "name": "MATAAN_ASHKELON.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MATAAN_ASHKELON.sbn",
+   "bytes": 236
+  },
+  {
+   "name": "MATAAN_ASHKELON.sbx",
+   "bytes": 132
+  },
+  {
+   "name": "MATAAN_ASHKELON.shp",
+   "bytes": 31296
+  },
+  {
+   "name": "MATAAN_ASHKELON.shx",
+   "bytes": 180
+  },
+  {
+   "name": "MATAAN_ASHKELON.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MATAAN_ASHKELON.dbf",
+   "bytes": 4254
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_mataan_ashkelon/mataan_ashkelon.zip"
+}

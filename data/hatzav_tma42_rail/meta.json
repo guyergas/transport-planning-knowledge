@@ -1,0 +1,53 @@
+{
+ "name": "hatzav_tma42_rail",
+ "title": "חצב (geo.mot.gov.il) – תמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/0c8bd9ee-a7f8-4f49-9557-647f528acb1b/download/tma42_rail.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/3e1f2b5b-c940-4f33-acaa-ca128e244924/download/tma42_rail.csv",
+ "checked": "2026-12-02T19:29:11Z",
+ "file": "tma42_rail.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/0c8bd9ee-a7f8-4f49-9557-647f528acb1b/download/tma42_rail.zip",
+ "bytes": 410461,
+ "sha256": "115f4ab956b2a91201295d8a7e4cc7a0baea7dcd746188be3c9351d1251aae6c",
+ "files": [
+  {
+   "name": "TMA42_RAIL.shp",
+   "bytes": 503780
+  },
+  {
+   "name": "TMA42_RAIL.shp.xml",
+   "bytes": 94547
+  },
+  {
+   "name": "TMA42_RAIL.shx",
+   "bytes": 3140
+  },
+  {
+   "name": "TMA42_RAIL.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TMA42_RAIL.dbf",
+   "bytes": 67834
+  },
+  {
+   "name": "TMA42_RAIL.lyr",
+   "bytes": 12288
+  },
+  {
+   "name": "TMA42_RAIL.prj",
+   "bytes": 428
+  },
+  {
+   "name": "TMA42_RAIL.sbn",
+   "bytes": 3860
+  },
+  {
+   "name": "TMA42_RAIL.sbx",
+   "bytes": 364
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_tma42_rail/tma42_rail.zip"
+}

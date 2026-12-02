@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_rail_flow_2040",
+ "title": "חצב (geo.mot.gov.il) – רכבת כבדה - מספר נוסעים 2040",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/1e6a05aa-7e6e-47be-b759-4f57a25a447d/resource/2cdc1b6f-24eb-4302-83c8-9c49fd8ddb0a/download/rail_flow_2040.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/1e6a05aa-7e6e-47be-b759-4f57a25a447d/resource/87cf8b7a-94d8-481c-bc56-ed40a40fd01e/download/rail_flow_2040.csv",
+ "checked": "2026-12-02T19:15:40Z",
+ "file": "rail_flow_2040.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/1e6a05aa-7e6e-47be-b759-4f57a25a447d/resource/2cdc1b6f-24eb-4302-83c8-9c49fd8ddb0a/download/rail_flow_2040.zip",
+ "bytes": 367710,
+ "sha256": "3d5806e881c5f22b95bb41f7dbc614bdf4b9879e62131acd48fc49901be11794",
+ "files": [
+  {
+   "name": "RAIL_FLOW_2040.shp",
+   "bytes": 345532
+  },
+  {
+   "name": "RAIL_FLOW_2040.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "RAIL_FLOW_2040.dbf",
+   "bytes": 6608
+  },
+  {
+   "name": "RAIL_FLOW_2040.prj",
+   "bytes": 428
+  },
+  {
+   "name": "RAIL_FLOW_2040.sbn",
+   "bytes": 2204
+  },
+  {
+   "name": "RAIL_FLOW_2040.sbx",
+   "bytes": 236
+  },
+  {
+   "name": "RAIL_FLOW_2040.shp.xml",
+   "bytes": 9935
+  },
+  {
+   "name": "RAIL_FLOW_2040.shx",
+   "bytes": 1836
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_rail_flow_2040/rail_flow_2040.zip"
+}

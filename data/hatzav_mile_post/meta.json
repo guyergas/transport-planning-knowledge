@@ -1,0 +1,45 @@
+{
+ "name": "hatzav_mile_post",
+ "title": "חצב (geo.mot.gov.il) – אבני ק",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/12723fc3-635a-4065-9554-9b3d7fbaa4a7/resource/62cf77f4-51bb-4ca3-9771-99ba8ef44f97/download/mile_post.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/12723fc3-635a-4065-9554-9b3d7fbaa4a7/resource/29511ef7-59ba-45bf-aed4-4be1f71ad834/download/mile_post.csv",
+ "checked": "2026-12-02T19:28:57Z",
+ "file": "mile_post.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/12723fc3-635a-4065-9554-9b3d7fbaa4a7/resource/62cf77f4-51bb-4ca3-9771-99ba8ef44f97/download/mile_post.zip",
+ "bytes": 292789,
+ "sha256": "e9211d8ee9ffa5c8fa5f5412a7f192a84033e662cafed4ff99342732e1b79833",
+ "files": [
+  {
+   "name": "MILE_POST.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MILE_POST.dbf",
+   "bytes": 865258
+  },
+  {
+   "name": "MILE_POST.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MILE_POST.sbn",
+   "bytes": 63612
+  },
+  {
+   "name": "MILE_POST.sbx",
+   "bytes": 3612
+  },
+  {
+   "name": "MILE_POST.shp",
+   "bytes": 234244
+  },
+  {
+   "name": "MILE_POST.shx",
+   "bytes": 52132
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_mile_post/mile_post.zip"
+}

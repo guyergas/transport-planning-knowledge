@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_park_n_ride",
+ "title": "חצב (geo.mot.gov.il) – חניוני חנה וסע",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/263e3397-aac1-4f8a-b1e3-caff7eabcbff/resource/c8fa89e8-4bc3-4a0a-949e-2580aa349574/download/park_n_ride.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/263e3397-aac1-4f8a-b1e3-caff7eabcbff/resource/e1666064-8b58-41ec-b770-c909a5075134/download/park_n_ride.csv",
+ "checked": "2026-12-02T19:28:34Z",
+ "file": "park_n_ride.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/263e3397-aac1-4f8a-b1e3-caff7eabcbff/resource/c8fa89e8-4bc3-4a0a-949e-2580aa349574/download/park_n_ride.zip",
+ "bytes": 64454,
+ "sha256": "fe3a19d1eb64d52023dcb4e01e69019934c7e7b9ede87062603afd1a44b4ee59",
+ "files": [
+  {
+   "name": "PARK_AND_RIDE.lyr",
+   "bytes": 11264
+  },
+  {
+   "name": "PARK_AND_RIDE.prj",
+   "bytes": 428
+  },
+  {
+   "name": "PARK_AND_RIDE.sbn",
+   "bytes": 1924
+  },
+  {
+   "name": "PARK_AND_RIDE.sbx",
+   "bytes": 204
+  },
+  {
+   "name": "PARK_AND_RIDE.shp",
+   "bytes": 61468
+  },
+  {
+   "name": "PARK_AND_RIDE.shx",
+   "bytes": 1588
+  },
+  {
+   "name": "PARK_AND_RIDE.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "PARK_AND_RIDE.dbf",
+   "bytes": 345338
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_park_n_ride/park_n_ride.zip"
+}

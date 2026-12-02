@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_tma_3_points",
+ "title": "חצב (geo.mot.gov.il) – תמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/8a2361f6-9518-457a-8bf1-e8c4cbb301fc/resource/eac66038-3830-4fb9-9b4d-739147e7a49b/download/tma_3_points.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/8a2361f6-9518-457a-8bf1-e8c4cbb301fc/resource/cc777f34-02cd-4ff8-b28a-944fd072117c/download/tma_3_points.csv",
+ "checked": "2026-12-02T19:16:01Z",
+ "file": "tma_3_points.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/8a2361f6-9518-457a-8bf1-e8c4cbb301fc/resource/eac66038-3830-4fb9-9b4d-739147e7a49b/download/tma_3_points.zip",
+ "bytes": 44814,
+ "sha256": "9ea83dd6bcab4f15693c259b2000e491da64b1200ccd296c8d83bbf14cf5a694",
+ "files": [
+  {
+   "name": "TMA_3_POINTS.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TMA_3_POINTS.dbf",
+   "bytes": 1157742
+  },
+  {
+   "name": "TMA_3_POINTS.prj",
+   "bytes": 428
+  },
+  {
+   "name": "TMA_3_POINTS.sbn",
+   "bytes": 7132
+  },
+  {
+   "name": "TMA_3_POINTS.sbx",
+   "bytes": 372
+  },
+  {
+   "name": "TMA_3_POINTS.shp",
+   "bytes": 20400
+  },
+  {
+   "name": "TMA_3_POINTS.shp.xml",
+   "bytes": 35209
+  },
+  {
+   "name": "TMA_3_POINTS.shx",
+   "bytes": 5900
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_tma_3_points/tma_3_points.zip"
+}

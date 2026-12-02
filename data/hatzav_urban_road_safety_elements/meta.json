@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_urban_road_safety_elements",
+ "title": "חצב (geo.mot.gov.il) – אמצעי בטיחות בערים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/urban_road_safety_elements/resource/2d9f7385-d136-4f5d-b947-7966a59602d7/download/urban_road_safety_elements.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/urban_road_safety_elements/resource/86b983c3-5acf-4776-8871-2a3af97f9b0d/download/urban_road_safety_elements.csv",
+ "checked": "2026-12-02T19:31:55Z",
+ "file": "urban_road_safety_elements.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/urban_road_safety_elements/resource/2d9f7385-d136-4f5d-b947-7966a59602d7/download/urban_road_safety_elements.zip",
+ "bytes": 827173,
+ "sha256": "2cb715490e9f87a817f1586be10e754cee4b9749966602cdaa2caba0bc8ee20d",
+ "files": [
+  {
+   "name": "URBAN_ROAD_SAFETY_ELEMENTS.lyr",
+   "bytes": 12800
+  },
+  {
+   "name": "URBAN_ROAD_SAFETY_ELEMENTS.prj",
+   "bytes": 428
+  },
+  {
+   "name": "URBAN_ROAD_SAFETY_ELEMENTS.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "URBAN_ROAD_SAFETY_ELEMENTS.dbf",
+   "bytes": 7058352
+  },
+  {
+   "name": "URBAN_ROAD_SAFETY_ELEMENTS.sbn",
+   "bytes": 41388
+  },
+  {
+   "name": "URBAN_ROAD_SAFETY_ELEMENTS.sbx",
+   "bytes": 492
+  },
+  {
+   "name": "URBAN_ROAD_SAFETY_ELEMENTS.shp",
+   "bytes": 1091324
+  },
+  {
+   "name": "URBAN_ROAD_SAFETY_ELEMENTS.shx",
+   "bytes": 32812
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_urban_road_safety_elements/urban_road_safety_elements.zip"
+}

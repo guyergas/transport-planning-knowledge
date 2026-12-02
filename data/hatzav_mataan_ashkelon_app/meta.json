@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_mataan_ashkelon_app",
+ "title": "חצב (geo.mot.gov.il) – בדיקת ישימות למתע",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/mataan_ashkelon_app/resource/4bb9c324-d9de-48e9-b17b-37ca5f7810fd/download/mataan_ashkelon_app.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/mataan_ashkelon_app/resource/d2c09ef5-2f8c-4c16-9be3-2a94d75e4d08/download/mataan_ashkelon_app.csv",
+ "checked": "2026-12-02T19:29:05Z",
+ "file": "mataan_ashkelon_app.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/mataan_ashkelon_app/resource/4bb9c324-d9de-48e9-b17b-37ca5f7810fd/download/mataan_ashkelon_app.zip",
+ "bytes": 13680,
+ "sha256": "c267833add9e8a7f4a437790814221ef3aa14c871b6288f376c40b5eb7f6611a",
+ "files": [
+  {
+   "name": "MATAAN_ASHKELON_APP.lyr",
+   "bytes": 10240
+  },
+  {
+   "name": "MATAAN_ASHKELON_APP.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MATAAN_ASHKELON_APP.sbn",
+   "bytes": 196
+  },
+  {
+   "name": "MATAAN_ASHKELON_APP.sbx",
+   "bytes": 132
+  },
+  {
+   "name": "MATAAN_ASHKELON_APP.shp",
+   "bytes": 14316
+  },
+  {
+   "name": "MATAAN_ASHKELON_APP.shx",
+   "bytes": 140
+  },
+  {
+   "name": "MATAAN_ASHKELON_APP.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MATAAN_ASHKELON_APP.dbf",
+   "bytes": 1458
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_mataan_ashkelon_app/mataan_ashkelon_app.zip"
+}

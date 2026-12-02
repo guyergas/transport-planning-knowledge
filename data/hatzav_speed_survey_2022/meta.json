@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_speed_survey_2022",
+ "title": "חצב (geo.mot.gov.il) – סקר מהירות 2022",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/speed_survey_2022/resource/817bf1d1-2010-47cc-9649-60846284efdf/download/speed_survey_2022.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/speed_survey_2022/resource/3e7c5be6-aab9-4d45-abbb-acc7e1904838/download/speed_survey_2022.csv",
+ "checked": "2026-12-02T19:29:08Z",
+ "file": "speed_survey_2022.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/speed_survey_2022/resource/817bf1d1-2010-47cc-9649-60846284efdf/download/speed_survey_2022.zip",
+ "bytes": 14446,
+ "sha256": "4184fe106bfb4102d7bbb3a5db790c596236a737b0d1b5ac7cfb942ac144f97f",
+ "files": [
+  {
+   "name": "SPEED_SURVEY_2022.lyr",
+   "bytes": 9728
+  },
+  {
+   "name": "SPEED_SURVEY_2022.prj",
+   "bytes": 428
+  },
+  {
+   "name": "SPEED_SURVEY_2022.sbn",
+   "bytes": 1548
+  },
+  {
+   "name": "SPEED_SURVEY_2022.sbx",
+   "bytes": 220
+  },
+  {
+   "name": "SPEED_SURVEY_2022.shp",
+   "bytes": 3880
+  },
+  {
+   "name": "SPEED_SURVEY_2022.shx",
+   "bytes": 1180
+  },
+  {
+   "name": "SPEED_SURVEY_2022.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "SPEED_SURVEY_2022.dbf",
+   "bytes": 318471
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_speed_survey_2022/speed_survey_2022.zip"
+}

@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_lrt_entrance",
+ "title": "חצב (geo.mot.gov.il) – רק",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/lrt_entrance/resource/c7e75a50-f0c7-4e46-9977-0f03a9bf4e85/download/lrt_entrance.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/lrt_entrance/resource/4485ef14-64a8-4854-99b1-37454db31cb6/download/lrt_entrance.csv",
+ "checked": "2026-12-02T19:29:39Z",
+ "file": "lrt_entrance.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/lrt_entrance/resource/c7e75a50-f0c7-4e46-9977-0f03a9bf4e85/download/lrt_entrance.zip",
+ "bytes": 6742,
+ "sha256": "1f0dbd8961c5be86de17165df3d755913ec744dcc36db06aa7c8c5bd9a234845",
+ "files": [
+  {
+   "name": "LRT_ENTRANCE.sbn",
+   "bytes": 412
+  },
+  {
+   "name": "LRT_ENTRANCE.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "LRT_ENTRANCE.shp",
+   "bytes": 940
+  },
+  {
+   "name": "LRT_ENTRANCE.shx",
+   "bytes": 340
+  },
+  {
+   "name": "LRT_ENTRANCE.lyr",
+   "bytes": 8192
+  },
+  {
+   "name": "LRT_ENTRANCE.prj",
+   "bytes": 428
+  },
+  {
+   "name": "LRT_ENTRANCE.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "LRT_ENTRANCE.dbf",
+   "bytes": 30966
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_lrt_entrance/lrt_entrance.zip"
+}

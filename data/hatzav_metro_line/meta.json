@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_metro_line",
+ "title": "חצב (geo.mot.gov.il) – מטרו - קווים במטרופולין ת",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/metro_line/resource/ed60769d-a772-4894-860a-db289f21e612/download/metro_line.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/metro_line/resource/438c4cc5-a3aa-4db1-b203-525c52535259",
+ "checked": "2026-12-02T19:29:51Z",
+ "file": "metro_line.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/metro_line/resource/ed60769d-a772-4894-860a-db289f21e612/download/metro_line.zip",
+ "bytes": 36227,
+ "sha256": "e4fa55f57659ffa2a298520aae30d49646231514fe103c68446f9a94ca157b6b",
+ "files": [
+  {
+   "name": "METRO_LINE.lyr",
+   "bytes": 12800
+  },
+  {
+   "name": "METRO_LINE.prj",
+   "bytes": 428
+  },
+  {
+   "name": "METRO_LINE.sbn",
+   "bytes": 156
+  },
+  {
+   "name": "METRO_LINE.sbx",
+   "bytes": 116
+  },
+  {
+   "name": "METRO_LINE.shp",
+   "bytes": 41388
+  },
+  {
+   "name": "METRO_LINE.shx",
+   "bytes": 132
+  },
+  {
+   "name": "METRO_LINE.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "METRO_LINE.dbf",
+   "bytes": 698
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_metro_line/metro_line.zip"
+}

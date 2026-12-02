@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_metro_stat",
+ "title": "חצב (geo.mot.gov.il) – מטרו - תחנות במטרופולין ת",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/metro_stat/resource/2d0c5425-c1d8-4932-9995-3ccf6b8a24f2/download/metro_stat.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/metro_stat/resource/aaea25c0-1478-4ae6-9c61-1cce3cff5ae7/download/metro_stat.csv",
+ "checked": "2026-12-02T19:29:59Z",
+ "file": "metro_stat.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/metro_stat/resource/2d0c5425-c1d8-4932-9995-3ccf6b8a24f2/download/metro_stat.zip",
+ "bytes": 10963,
+ "sha256": "44ef4c87ea6d2af704b5091ba6938b3c9cfee09ef06da8c279413442cb3fb11e",
+ "files": [
+  {
+   "name": "METRO_STAT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "METRO_STAT.dbf",
+   "bytes": 23475
+  },
+  {
+   "name": "METRO_STAT.lyr",
+   "bytes": 13312
+  },
+  {
+   "name": "METRO_STAT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "METRO_STAT.sbn",
+   "bytes": 1164
+  },
+  {
+   "name": "METRO_STAT.sbx",
+   "bytes": 172
+  },
+  {
+   "name": "METRO_STAT.shp",
+   "bytes": 3152
+  },
+  {
+   "name": "METRO_STAT.shx",
+   "bytes": 972
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_metro_stat/metro_stat.zip"
+}

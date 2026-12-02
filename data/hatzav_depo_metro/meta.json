@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_depo_metro",
+ "title": "חצב (geo.mot.gov.il) – דיפו מטרו",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/depo_metro/resource/fb70b03f-83f4-4ff6-a625-f876ba42d450/download/depo_metro.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/depo_metro/resource/b38fe847-d431-4ec2-bd5d-2466fa557c70/download/depo_metro.csv",
+ "checked": "2026-12-02T19:29:47Z",
+ "file": "depo_metro.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/depo_metro/resource/fb70b03f-83f4-4ff6-a625-f876ba42d450/download/depo_metro.zip",
+ "bytes": 5980,
+ "sha256": "5743f52aaaab61b3f1362535e84c216736a0bd42466ae4d07b8b9ab6d79f2528",
+ "files": [
+  {
+   "name": "DEPO_METRO.shx",
+   "bytes": 132
+  },
+  {
+   "name": "DEPO_METRO.lyr",
+   "bytes": 8704
+  },
+  {
+   "name": "DEPO_METRO.prj",
+   "bytes": 428
+  },
+  {
+   "name": "DEPO_METRO.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "DEPO_METRO.dbf",
+   "bytes": 1238
+  },
+  {
+   "name": "DEPO_METRO.sbn",
+   "bytes": 180
+  },
+  {
+   "name": "DEPO_METRO.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "DEPO_METRO.shp",
+   "bytes": 1620
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_depo_metro/depo_metro.zip"
+}

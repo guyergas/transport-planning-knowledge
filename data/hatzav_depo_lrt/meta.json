@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_depo_lrt",
+ "title": "חצב (geo.mot.gov.il) – דיפו רק",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/depo_lrt/resource/fc97ea96-0e81-4221-bd91-b28a91395926/download/depo_lrt.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/depo_lrt/resource/1373a7ca-3ef8-48d4-9e11-24c80755bdd9/download/depo_lrt.csv",
+ "checked": "2026-12-02T19:29:41Z",
+ "file": "depo_lrt.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/depo_lrt/resource/fc97ea96-0e81-4221-bd91-b28a91395926/download/depo_lrt.zip",
+ "bytes": 10487,
+ "sha256": "0a46ce69ef05893188ae3b004edcd9db8aeac3049c554ec0fe34af9ec1c991d7",
+ "files": [
+  {
+   "name": "DEPO_LRT.lyr",
+   "bytes": 8704
+  },
+  {
+   "name": "DEPO_LRT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "DEPO_LRT.sbn",
+   "bytes": 244
+  },
+  {
+   "name": "DEPO_LRT.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "DEPO_LRT.shp",
+   "bytes": 7460
+  },
+  {
+   "name": "DEPO_LRT.shx",
+   "bytes": 196
+  },
+  {
+   "name": "DEPO_LRT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "DEPO_LRT.dbf",
+   "bytes": 3134
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_depo_lrt/depo_lrt.zip"
+}

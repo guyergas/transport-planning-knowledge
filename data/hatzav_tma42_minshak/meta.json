@@ -1,0 +1,53 @@
+{
+ "name": "hatzav_tma42_minshak",
+ "title": "חצב (geo.mot.gov.il) – תמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/f9e4865b-14b6-49d9-91b6-d02d1cedd4d9/download/tma42_minshak.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/d65cfb3a-3db2-46f5-a6cb-fddac454e6d9/download/tma42_minshak.csv",
+ "checked": "2026-12-02T19:28:37Z",
+ "file": "tma42_minshak.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/f9e4865b-14b6-49d9-91b6-d02d1cedd4d9/download/tma42_minshak.zip",
+ "bytes": 8647,
+ "sha256": "86b8c93e03e256f68a2d7bf32cf7f215d78d2bb139bbbbc3188346be3d4a8c53",
+ "files": [
+  {
+   "name": "TMA42_MINSHAK.sbn",
+   "bytes": 244
+  },
+  {
+   "name": "TMA42_MINSHAK.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "TMA42_MINSHAK.shp",
+   "bytes": 436
+  },
+  {
+   "name": "TMA42_MINSHAK.shp.xml",
+   "bytes": 19075
+  },
+  {
+   "name": "TMA42_MINSHAK.shx",
+   "bytes": 196
+  },
+  {
+   "name": "TMA42_MINSHAK.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TMA42_MINSHAK.dbf",
+   "bytes": 4470
+  },
+  {
+   "name": "TMA42_MINSHAK.lyr",
+   "bytes": 8192
+  },
+  {
+   "name": "TMA42_MINSHAK.prj",
+   "bytes": 428
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_tma42_minshak/tma42_minshak.zip"
+}

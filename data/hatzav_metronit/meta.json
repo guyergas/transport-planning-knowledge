@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_metronit",
+ "title": "חצב (geo.mot.gov.il) – BRT - מטרונית",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/metronit/resource/d9247cc9-d019-4a0b-a425-eec0fb8b1cfe/download/metronit.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/metronit/resource/94cf10b7-6f84-4563-b917-e42ab8e94472/download/metronit.csv",
+ "checked": "2026-12-02T19:30:14Z",
+ "file": "metronit.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/metronit/resource/d9247cc9-d019-4a0b-a425-eec0fb8b1cfe/download/metronit.zip",
+ "bytes": 50050,
+ "sha256": "08fdcabc3012398fd89f2ddd0c0b2c91904db6f1a9d6f425921ff655d8480d4d",
+ "files": [
+  {
+   "name": "METRONIT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "METRONIT.dbf",
+   "bytes": 4237
+  },
+  {
+   "name": "METRONIT.lyr",
+   "bytes": 16384
+  },
+  {
+   "name": "METRONIT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "METRONIT.sbn",
+   "bytes": 228
+  },
+  {
+   "name": "METRONIT.sbx",
+   "bytes": 132
+  },
+  {
+   "name": "METRONIT.shp",
+   "bytes": 83580
+  },
+  {
+   "name": "METRONIT.shx",
+   "bytes": 172
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_metronit/metronit.zip"
+}

@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_lrt_line",
+ "title": "חצב (geo.mot.gov.il) – רק",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/b65ae5cf-8aab-4b8e-ae08-de941368fff0/resource/9d98bcd1-8399-47fe-b9b2-af8971b0a16d/download/lrt_line.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/b65ae5cf-8aab-4b8e-ae08-de941368fff0/resource/ddd624b1-b244-4184-a94a-3629927cea0b/download/lrt_line.csv",
+ "checked": "2026-12-02T19:29:25Z",
+ "file": "lrt_line.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/b65ae5cf-8aab-4b8e-ae08-de941368fff0/resource/9d98bcd1-8399-47fe-b9b2-af8971b0a16d/download/lrt_line.zip",
+ "bytes": 72359,
+ "sha256": "e9abef9da3dca5ebc566d005ec4998e39e93a332e9fc873fd2fea475bd7aa8ac",
+ "files": [
+  {
+   "name": "LRT_LINE.lyr",
+   "bytes": 16384
+  },
+  {
+   "name": "LRT_LINE.prj",
+   "bytes": 428
+  },
+  {
+   "name": "LRT_LINE.sbn",
+   "bytes": 404
+  },
+  {
+   "name": "LRT_LINE.sbx",
+   "bytes": 132
+  },
+  {
+   "name": "LRT_LINE.shp",
+   "bytes": 119292
+  },
+  {
+   "name": "LRT_LINE.shx",
+   "bytes": 316
+  },
+  {
+   "name": "LRT_LINE.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "LRT_LINE.dbf",
+   "bytes": 11159
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_lrt_line/lrt_line.zip"
+}

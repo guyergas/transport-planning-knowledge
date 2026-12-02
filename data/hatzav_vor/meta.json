@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_vor",
+ "title": "חצב (geo.mot.gov.il) – מתקני עזר לניווט",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/c9f1e99d-1f95-481e-897f-858eb8735bfa/resource/3bba1d0b-9abf-4568-a19e-51e45250478c/download/vor.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/c9f1e99d-1f95-481e-897f-858eb8735bfa/resource/80f36b6a-68ce-43d9-9773-e88085cac0cc/download/vor.csv",
+ "checked": "2026-12-02T19:15:59Z",
+ "file": "vor.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/c9f1e99d-1f95-481e-897f-858eb8735bfa/resource/3bba1d0b-9abf-4568-a19e-51e45250478c/download/vor.zip",
+ "bytes": 25427,
+ "sha256": "54e3b495c0045f0dedb61874aef9848e2a2a08731b8c90181b094f01e2b14d7d",
+ "files": [
+  {
+   "name": "VOR.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "VOR.dbf",
+   "bytes": 1210
+  },
+  {
+   "name": "VOR.lyr",
+   "bytes": 8704
+  },
+  {
+   "name": "VOR.prj",
+   "bytes": 428
+  },
+  {
+   "name": "VOR.sbn",
+   "bytes": 220
+  },
+  {
+   "name": "VOR.sbx",
+   "bytes": 132
+  },
+  {
+   "name": "VOR.shp",
+   "bytes": 67972
+  },
+  {
+   "name": "VOR.shx",
+   "bytes": 164
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_vor/vor.zip"
+}

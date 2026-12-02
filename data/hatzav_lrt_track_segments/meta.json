@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_lrt_track_segments",
+ "title": "חצב (geo.mot.gov.il) – רק",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/lrt_track_segments/resource/ed81c110-5dc9-4505-99a6-002b936ccc4e/download/lrt_track_segments.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/lrt_track_segments/resource/310cee2e-ec53-43ee-9cdb-3f0cd50ae077/download/lrt_track_segments.csv",
+ "checked": "2026-12-02T19:29:34Z",
+ "file": "lrt_track_segments.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/lrt_track_segments/resource/ed81c110-5dc9-4505-99a6-002b936ccc4e/download/lrt_track_segments.zip",
+ "bytes": 108678,
+ "sha256": "31d67eca7bce11d12a0bec6b1fd28c00fa4d7a8d48b50d8ce0a7199c4416881d",
+ "files": [
+  {
+   "name": "LRT_TRACK_SEGMENTS.sbx",
+   "bytes": 236
+  },
+  {
+   "name": "LRT_TRACK_SEGMENTS.shp",
+   "bytes": 117444
+  },
+  {
+   "name": "LRT_TRACK_SEGMENTS.shx",
+   "bytes": 4996
+  },
+  {
+   "name": "LRT_TRACK_SEGMENTS.lyr",
+   "bytes": 10240
+  },
+  {
+   "name": "LRT_TRACK_SEGMENTS.prj",
+   "bytes": 428
+  },
+  {
+   "name": "LRT_TRACK_SEGMENTS.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "LRT_TRACK_SEGMENTS.dbf",
+   "bytes": 1446538
+  },
+  {
+   "name": "LRT_TRACK_SEGMENTS.sbn",
+   "bytes": 6012
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_lrt_track_segments/lrt_track_segments.zip"
+}

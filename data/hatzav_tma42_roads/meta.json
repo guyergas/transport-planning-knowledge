@@ -1,0 +1,53 @@
+{
+ "name": "hatzav_tma42_roads",
+ "title": "חצב (geo.mot.gov.il) – תמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/4ad969b4-b3fa-4cab-b90f-10e4c2b8f478/download/tma42_roads.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/d067b922-0f3f-4c91-8dee-9def54b3aee5/download/tma42_roads.csv",
+ "checked": "2026-12-02T19:28:51Z",
+ "file": "tma42_roads.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/4ad969b4-b3fa-4cab-b90f-10e4c2b8f478/download/tma42_roads.zip",
+ "bytes": 914071,
+ "sha256": "b5fa0d72fca818ac1dad2610fb296c810ad68aaa81e82935e0cef5e355a77fab",
+ "files": [
+  {
+   "name": "TMA42_ROADS.sbn",
+   "bytes": 7212
+  },
+  {
+   "name": "TMA42_ROADS.sbx",
+   "bytes": 428
+  },
+  {
+   "name": "TMA42_ROADS.shp",
+   "bytes": 1177172
+  },
+  {
+   "name": "TMA42_ROADS.shp.xml",
+   "bytes": 66079
+  },
+  {
+   "name": "TMA42_ROADS.shx",
+   "bytes": 5972
+  },
+  {
+   "name": "TMA42_ROADS.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TMA42_ROADS.dbf",
+   "bytes": 358450
+  },
+  {
+   "name": "TMA42_ROADS.lyr",
+   "bytes": 12800
+  },
+  {
+   "name": "TMA42_ROADS.prj",
+   "bytes": 428
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_tma42_roads/tma42_roads.zip"
+}

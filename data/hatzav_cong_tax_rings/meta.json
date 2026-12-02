@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_cong_tax_rings",
+ "title": "חצב (geo.mot.gov.il) – טבעות סל גודש",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/cong_tax_rings/resource/788a953a-5090-495b-a43d-4c2acce5ce71/download/CONG_TAX_RINGS.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/cong_tax_rings/resource/2e727979-7555-48f4-a5d8-3da29b392ffc/download/CONG_TAX_RINGS.CSV",
+ "checked": "2026-12-02T19:28:25Z",
+ "file": "CONG_TAX_RINGS.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/cong_tax_rings/resource/788a953a-5090-495b-a43d-4c2acce5ce71/download/CONG_TAX_RINGS.zip",
+ "bytes": 24061,
+ "sha256": "dba97a34995ede179cc02cbb95c64275013d38373309ea167f0805983016ebc9",
+ "files": [
+  {
+   "name": "CONG_TAX_RINGS.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "CONG_TAX_RINGS.dbf",
+   "bytes": 459
+  },
+  {
+   "name": "CONG_TAX_RINGS.lyr",
+   "bytes": 14848
+  },
+  {
+   "name": "CONG_TAX_RINGS.prj",
+   "bytes": 428
+  },
+  {
+   "name": "CONG_TAX_RINGS.sbn",
+   "bytes": 172
+  },
+  {
+   "name": "CONG_TAX_RINGS.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "CONG_TAX_RINGS.shp",
+   "bytes": 30092
+  },
+  {
+   "name": "CONG_TAX_RINGS.shx",
+   "bytes": 124
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_cong_tax_rings/CONG_TAX_RINGS.zip"
+}

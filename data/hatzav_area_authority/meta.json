@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_area_authority",
+ "title": "חצב (geo.mot.gov.il) – רשות תמרור - מתחמים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/area_authority/resource/d78e4de7-8e64-46b7-8af4-1453f322e925/download/area_authority.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/area_authority/resource/5056917d-fc31-4b0e-b40b-203958b8dbd9/download/area_authority.csv",
+ "checked": "2026-12-02T19:15:18Z",
+ "file": "area_authority.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/area_authority/resource/d78e4de7-8e64-46b7-8af4-1453f322e925/download/area_authority.zip",
+ "bytes": 1930184,
+ "sha256": "d6e01a28e002c9721538c294077ae6d7a3691c2f1d1df201710171a9911e4058",
+ "files": [
+  {
+   "name": "AREA_AUTHORITY.lyr",
+   "bytes": 21504
+  },
+  {
+   "name": "AREA_AUTHORITY.prj",
+   "bytes": 428
+  },
+  {
+   "name": "AREA_AUTHORITY.sbn",
+   "bytes": 2276
+  },
+  {
+   "name": "AREA_AUTHORITY.sbx",
+   "bytes": 212
+  },
+  {
+   "name": "AREA_AUTHORITY.shp",
+   "bytes": 5515484
+  },
+  {
+   "name": "AREA_AUTHORITY.shx",
+   "bytes": 1948
+  },
+  {
+   "name": "AREA_AUTHORITY.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "AREA_AUTHORITY.dbf",
+   "bytes": 36955
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_area_authority/area_authority.zip"
+}

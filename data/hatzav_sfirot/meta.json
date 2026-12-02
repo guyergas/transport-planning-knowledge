@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_sfirot",
+ "title": "חצב (geo.mot.gov.il) – ספירות תנועה",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/sfirot/resource/064caf81-ce5b-4e5d-91db-f679b3f9cdf6/download/sfirot.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/sfirot/resource/cb930bf3-388f-48da-b501-a69038ea959a/download/sfirot.csv",
+ "checked": "2026-12-02T19:29:17Z",
+ "file": "sfirot.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/sfirot/resource/064caf81-ce5b-4e5d-91db-f679b3f9cdf6/download/sfirot.zip",
+ "bytes": 977616,
+ "sha256": "1c03327d143a487329b6c847fa8e9272df6b9ec27c760741880fc671c5bf4460",
+ "files": [
+  {
+   "name": "SFIROT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "SFIROT.sbn",
+   "bytes": 84708
+  },
+  {
+   "name": "SFIROT.sbx",
+   "bytes": 3316
+  },
+  {
+   "name": "SFIROT.shp",
+   "bytes": 230232
+  },
+  {
+   "name": "SFIROT.shx",
+   "bytes": 65852
+  },
+  {
+   "name": "SFIROT.lyr",
+   "bytes": 15360
+  },
+  {
+   "name": "SFIROT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "SFIROT.dbf",
+   "bytes": 43191775
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_sfirot/sfirot.zip"
+}

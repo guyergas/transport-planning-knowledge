@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_nti_zhut_dereh",
+ "title": "חצב (geo.mot.gov.il) – נתיבי ישראל - זכות דרך",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/b5b76cd1-ba4a-4384-aa96-97241dbe37ee/resource/86f8aa5a-975b-4937-9c41-d8e12630e3b7/download/nti_zhut_dereh.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/b5b76cd1-ba4a-4384-aa96-97241dbe37ee/resource/25a1c308-353a-4fda-800b-4ae13e82d61a/download/nti_zhut_dereh.csv",
+ "checked": "2026-12-02T19:31:47Z",
+ "file": "nti_zhut_dereh.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/b5b76cd1-ba4a-4384-aa96-97241dbe37ee/resource/86f8aa5a-975b-4937-9c41-d8e12630e3b7/download/nti_zhut_dereh.zip",
+ "bytes": 10247474,
+ "sha256": "cfa3eaf869c4c778ba2ad56209715a3d1ad50848bd76e378b1a3c2a5c6459b83",
+ "files": [
+  {
+   "name": "NTI_ZHUT_DEREH.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "NTI_ZHUT_DEREH.dbf",
+   "bytes": 1034044
+  },
+  {
+   "name": "NTI_ZHUT_DEREH.lyr",
+   "bytes": 8704
+  },
+  {
+   "name": "NTI_ZHUT_DEREH.prj",
+   "bytes": 428
+  },
+  {
+   "name": "NTI_ZHUT_DEREH.sbn",
+   "bytes": 70012
+  },
+  {
+   "name": "NTI_ZHUT_DEREH.sbx",
+   "bytes": 2660
+  },
+  {
+   "name": "NTI_ZHUT_DEREH.shp",
+   "bytes": 15662976
+  },
+  {
+   "name": "NTI_ZHUT_DEREH.shx",
+   "bytes": 59604
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_nti_zhut_dereh/nti_zhut_dereh.zip"
+}

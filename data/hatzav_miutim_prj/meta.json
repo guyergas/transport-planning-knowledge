@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_miutim_prj",
+ "title": "חצב (geo.mot.gov.il) – פרויקטי תשתית בישובי החברה הערבית",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/miutim_prj/resource/bf440708-ea63-4a5e-a326-2b90fbdea41c/download/miutim_prj.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/miutim_prj/resource/c6973571-70b3-4e07-abd7-f590a8bea275/download/miutim_prj.csv",
+ "checked": "2026-12-02T19:15:50Z",
+ "file": "miutim_prj.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/miutim_prj/resource/bf440708-ea63-4a5e-a326-2b90fbdea41c/download/miutim_prj.zip",
+ "bytes": 472020,
+ "sha256": "19e85eafce2f8387eed9391a85f4235e5562e690ac1887e442eef1218a0e7891",
+ "files": [
+  {
+   "name": "MIUTIM_PRJ.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MIUTIM_PRJ.dbf",
+   "bytes": 356789
+  },
+  {
+   "name": "MIUTIM_PRJ.lyr",
+   "bytes": 16384
+  },
+  {
+   "name": "MIUTIM_PRJ.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MIUTIM_PRJ.sbn",
+   "bytes": 4252
+  },
+  {
+   "name": "MIUTIM_PRJ.sbx",
+   "bytes": 316
+  },
+  {
+   "name": "MIUTIM_PRJ.shp",
+   "bytes": 1477704
+  },
+  {
+   "name": "MIUTIM_PRJ.shx",
+   "bytes": 3532
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_miutim_prj/miutim_prj.zip"
+}

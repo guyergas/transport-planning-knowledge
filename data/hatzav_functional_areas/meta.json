@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_functional_areas",
+ "title": "חצב (geo.mot.gov.il) – אזורי תפקוד מינהל התכנון",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/7f386cdf-dd14-4d05-b00f-d5c6fd92af4d/resource/631a9f11-8a14-4b02-bf88-2f0930d6796b/download/functional_areas.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/functional_areas/resource/1ad4ce45-aacd-47a1-8216-39c67544242d/download/functional_areas.csv",
+ "checked": "2026-12-02T19:31:20Z",
+ "file": "functional_areas.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/7f386cdf-dd14-4d05-b00f-d5c6fd92af4d/resource/631a9f11-8a14-4b02-bf88-2f0930d6796b/download/functional_areas.zip",
+ "bytes": 2089098,
+ "sha256": "388c5d8f80ba4c0aef81a31264d9c9008cc22e3997d7ecaee540029a77628e3d",
+ "files": [
+  {
+   "name": "FUNCTIONAL_AREAS.lyr",
+   "bytes": 7680
+  },
+  {
+   "name": "FUNCTIONAL_AREAS.prj",
+   "bytes": 428
+  },
+  {
+   "name": "FUNCTIONAL_AREAS.sbn",
+   "bytes": 428
+  },
+  {
+   "name": "FUNCTIONAL_AREAS.sbx",
+   "bytes": 148
+  },
+  {
+   "name": "FUNCTIONAL_AREAS.shp",
+   "bytes": 3586756
+  },
+  {
+   "name": "FUNCTIONAL_AREAS.shx",
+   "bytes": 324
+  },
+  {
+   "name": "FUNCTIONAL_AREAS.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "FUNCTIONAL_AREAS.dbf",
+   "bytes": 2934
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_functional_areas/functional_areas.zip"
+}

@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_rail_strategic",
+ "title": "חצב (geo.mot.gov.il) – רכבת כבדה - מסילות 2040",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/d828a2a1-43ea-435c-a0e5-9e3a357b4755/resource/65c4cc65-1dde-4535-9cd0-28b164dc90fe/download/rail_strategic.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/d828a2a1-43ea-435c-a0e5-9e3a357b4755/resource/786456ec-3e97-42d7-839b-a2df1020034f/download/rail_strategic.csv",
+ "checked": "2026-12-02T19:16:56Z",
+ "file": "rail_strategic.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/d828a2a1-43ea-435c-a0e5-9e3a357b4755/resource/65c4cc65-1dde-4535-9cd0-28b164dc90fe/download/rail_strategic.zip",
+ "bytes": 462488,
+ "sha256": "9c83873ad28da59a543684c7238269634cdf6021f344de4367b43cf2b9a77d3d",
+ "files": [
+  {
+   "name": "RAIL_STRATEGIC.shp",
+   "bytes": 340140
+  },
+  {
+   "name": "RAIL_STRATEGIC.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "RAIL_STRATEGIC.dbf",
+   "bytes": 52089
+  },
+  {
+   "name": "RAIL_STRATEGIC.prj",
+   "bytes": 428
+  },
+  {
+   "name": "RAIL_STRATEGIC.sbn",
+   "bytes": 2204
+  },
+  {
+   "name": "RAIL_STRATEGIC.sbx",
+   "bytes": 236
+  },
+  {
+   "name": "RAIL_STRATEGIC.shp.xml",
+   "bytes": 64624
+  },
+  {
+   "name": "RAIL_STRATEGIC.shx",
+   "bytes": 1836
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_rail_strategic/rail_strategic.zip"
+}

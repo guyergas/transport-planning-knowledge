@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_rail_strat_station",
+ "title": "חצב (geo.mot.gov.il) – רכבת כבדה - תחנות 2040",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/c746650e-b4ba-479f-b71c-7b6662b16b85/resource/c63c380a-0828-4a74-9091-127da3cf623d/download/rail_strat_station.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/c746650e-b4ba-479f-b71c-7b6662b16b85/resource/f527e357-4847-4565-9dc4-b55f21d6c3b6/download/rail_strat_station.csv",
+ "checked": "2026-12-02T19:15:28Z",
+ "file": "rail_strat_station.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/c746650e-b4ba-479f-b71c-7b6662b16b85/resource/c63c380a-0828-4a74-9091-127da3cf623d/download/rail_strat_station.zip",
+ "bytes": 25612,
+ "sha256": "728a2e1a7443ce46c868c5182ed287008ad71497ac510937023e2414017f7583",
+ "files": [
+  {
+   "name": "RAIL_STRAT_STATION.shp",
+   "bytes": 1780
+  },
+  {
+   "name": "RAIL_STRAT_STATION.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "RAIL_STRAT_STATION.dbf",
+   "bytes": 12622
+  },
+  {
+   "name": "RAIL_STRAT_STATION.prj",
+   "bytes": 428
+  },
+  {
+   "name": "RAIL_STRAT_STATION.sbn",
+   "bytes": 740
+  },
+  {
+   "name": "RAIL_STRAT_STATION.sbx",
+   "bytes": 156
+  },
+  {
+   "name": "RAIL_STRAT_STATION.shp.xml",
+   "bytes": 8311
+  },
+  {
+   "name": "RAIL_STRAT_STATION.shx",
+   "bytes": 580
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_rail_strat_station/rail_strat_station.zip"
+}

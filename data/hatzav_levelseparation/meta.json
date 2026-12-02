@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_levelseparation",
+ "title": "חצב (geo.mot.gov.il) – הפרדות מפלסיות כביש מסילה",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/levelseparation/resource/ca6e95c5-fac7-4f73-81c7-b45b605fae30/download/LEVELSEPARATION_SHP.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/levelseparation/resource/58612e24-148a-443a-932a-e4d695396535/download/levelseparation.csv",
+ "checked": "2026-12-02T19:16:10Z",
+ "file": "LEVELSEPARATION_SHP.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/levelseparation/resource/ca6e95c5-fac7-4f73-81c7-b45b605fae30/download/LEVELSEPARATION_SHP.zip",
+ "bytes": 54697,
+ "sha256": "95edd2275e7a616d8e7b9fed8b57f1a3ad9b0f0e608623839188b6d784ac890c",
+ "files": [
+  {
+   "name": "LEVELSEPARATION.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "LEVELSEPARATION.dbf",
+   "bytes": 543086
+  },
+  {
+   "name": "LEVELSEPARATION.lyr",
+   "bytes": 16896
+  },
+  {
+   "name": "LEVELSEPARATION.prj",
+   "bytes": 428
+  },
+  {
+   "name": "LEVELSEPARATION.sbn",
+   "bytes": 6364
+  },
+  {
+   "name": "LEVELSEPARATION.sbx",
+   "bytes": 436
+  },
+  {
+   "name": "LEVELSEPARATION.shp",
+   "bytes": 17404
+  },
+  {
+   "name": "LEVELSEPARATION.shx",
+   "bytes": 5044
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_levelseparation/LEVELSEPARATION_SHP.zip"
+}

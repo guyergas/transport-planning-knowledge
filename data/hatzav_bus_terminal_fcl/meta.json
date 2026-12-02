@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_bus_terminal_fcl",
+ "title": "חצב (geo.mot.gov.il) – מסופים ומתקני תשתית מצב קיים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/bus_terminal_fcl/resource/2dcd861a-d605-4fc9-b59c-87c1523491e2/download/BUS_TERMINAL_FCL.ZIP",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/bus_terminal_fcl/resource/15e4d0e2-f961-4083-adbd-f93dcb14dde7/download/BUS_TERMINAL_FCL.csv",
+ "checked": "2026-12-02T19:30:06Z",
+ "file": "BUS_TERMINAL_FCL.ZIP",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/bus_terminal_fcl/resource/2dcd861a-d605-4fc9-b59c-87c1523491e2/download/BUS_TERMINAL_FCL.ZIP",
+ "bytes": 124486,
+ "sha256": "26b661c7aea986d2a9015c2a8183320bd01058049b3f9dfb593070b2bd5e4477",
+ "files": [
+  {
+   "name": "BUS_TERMINAL_FCL.dbf",
+   "bytes": 1566722
+  },
+  {
+   "name": "BUS_TERMINAL_FCL.lyr",
+   "bytes": 13312
+  },
+  {
+   "name": "BUS_TERMINAL_FCL.prj",
+   "bytes": 428
+  },
+  {
+   "name": "BUS_TERMINAL_FCL.sbn",
+   "bytes": 3108
+  },
+  {
+   "name": "BUS_TERMINAL_FCL.sbx",
+   "bytes": 284
+  },
+  {
+   "name": "BUS_TERMINAL_FCL.shp",
+   "bytes": 103264
+  },
+  {
+   "name": "BUS_TERMINAL_FCL.shx",
+   "bytes": 2468
+  },
+  {
+   "name": "BUS_TERMINAL_FCL.cpg",
+   "bytes": 5
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_bus_terminal_fcl/BUS_TERMINAL_FCL.ZIP"
+}

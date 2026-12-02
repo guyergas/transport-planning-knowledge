@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_airstrip",
+ "title": "חצב (geo.mot.gov.il) – מנחתים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/airstrip/resource/72d3d7dd-cc33-414c-a154-9f3ecdbe8865/download/airstrip.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/airstrip/resource/c39a02e2-3956-4b09-9a45-d3a1486f07bc/download/airstrip.csv",
+ "checked": "2026-12-02T19:15:16Z",
+ "file": "airstrip.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/airstrip/resource/72d3d7dd-cc33-414c-a154-9f3ecdbe8865/download/airstrip.zip",
+ "bytes": 24352,
+ "sha256": "80b9501d3a1fc3f5da0d1aa956c8aa8502cdef6a7f7205d447f04d135266d6fb",
+ "files": [
+  {
+   "name": "AIRSTRIP.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "AIRSTRIP.dbf",
+   "bytes": 3144
+  },
+  {
+   "name": "AIRSTRIP.lyr",
+   "bytes": 8704
+  },
+  {
+   "name": "AIRSTRIP.prj",
+   "bytes": 428
+  },
+  {
+   "name": "AIRSTRIP.sbn",
+   "bytes": 396
+  },
+  {
+   "name": "AIRSTRIP.sbx",
+   "bytes": 140
+  },
+  {
+   "name": "AIRSTRIP.shp",
+   "bytes": 28508
+  },
+  {
+   "name": "AIRSTRIP.shx",
+   "bytes": 300
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_airstrip/airstrip.zip"
+}

@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_tma42_bicycle",
+ "title": "חצב (geo.mot.gov.il) – תמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/810bc46a-aaef-4d53-bdf4-1b3162e41819/download/tma42_bicycle.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/60c39e3e-b526-40a0-ae73-568540ebcf23/download/tma42_bicycle.csv",
+ "checked": "2026-12-02T19:29:27Z",
+ "file": "tma42_bicycle.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/810bc46a-aaef-4d53-bdf4-1b3162e41819/download/tma42_bicycle.zip",
+ "bytes": 2620524,
+ "sha256": "3b1734c214ab6faaa1835ca33f5b27887390cc4a724101077e4e834fc8438460",
+ "files": [
+  {
+   "name": "TMA42_BICYCLE.sbx",
+   "bytes": 204
+  },
+  {
+   "name": "TMA42_BICYCLE.shp",
+   "bytes": 3757700
+  },
+  {
+   "name": "TMA42_BICYCLE.shx",
+   "bytes": 1316
+  },
+  {
+   "name": "TMA42_BICYCLE.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TMA42_BICYCLE.dbf",
+   "bytes": 13658
+  },
+  {
+   "name": "TMA42_BICYCLE.lyr",
+   "bytes": 8192
+  },
+  {
+   "name": "TMA42_BICYCLE.prj",
+   "bytes": 428
+  },
+  {
+   "name": "TMA42_BICYCLE.sbn",
+   "bytes": 1620
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_tma42_bicycle/tma42_bicycle.zip"
+}

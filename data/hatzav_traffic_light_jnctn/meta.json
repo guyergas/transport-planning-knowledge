@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_traffic_light_jnctn",
+ "title": "חצב (geo.mot.gov.il) – צמתים מרומזרים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/traffic_light_junction/resource/930c2979-ffb4-43bf-be30-13b271fffed4/download/traffic_light_junction.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/traffic_light_junction/resource/77c61c20-8bcb-45d9-98b3-5623375e5b33/download/traffic_light_jnctn.csv",
+ "checked": "2026-12-02T19:22:33Z",
+ "file": "traffic_light_junction.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/traffic_light_junction/resource/930c2979-ffb4-43bf-be30-13b271fffed4/download/traffic_light_junction.zip",
+ "bytes": 200341,
+ "sha256": "3019ddb2964bb099f15876c8f9e67b395bb4325bf29fc215fbe6f7c2cead2fdd",
+ "files": [
+  {
+   "name": "TRAFFIC_LIGHT_JNCTN.lyr",
+   "bytes": 9216
+  },
+  {
+   "name": "TRAFFIC_LIGHT_JNCTN.prj",
+   "bytes": 428
+  },
+  {
+   "name": "TRAFFIC_LIGHT_JNCTN.sbn",
+   "bytes": 30844
+  },
+  {
+   "name": "TRAFFIC_LIGHT_JNCTN.sbx",
+   "bytes": 1060
+  },
+  {
+   "name": "TRAFFIC_LIGHT_JNCTN.shp",
+   "bytes": 90848
+  },
+  {
+   "name": "TRAFFIC_LIGHT_JNCTN.shx",
+   "bytes": 26028
+  },
+  {
+   "name": "TRAFFIC_LIGHT_JNCTN.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TRAFFIC_LIGHT_JNCTN.dbf",
+   "bytes": 2181611
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_traffic_light_jnctn/traffic_light_junction.zip"
+}

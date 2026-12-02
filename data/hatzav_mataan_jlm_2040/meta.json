@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_mataan_jlm_2040",
+ "title": "חצב (geo.mot.gov.il) – אסטרטגית למתע",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/mataan_jlm_2040/resource/b26784a0-29a9-4d0c-8540-1c24c8c25aa0/download/mataan_jlm_2040.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/mataan_jlm_2040/resource/ec40746e-0290-4e52-b8dc-a92c6d20974a/download/mataan_jlm_2040.csv",
+ "checked": "2026-12-02T19:28:39Z",
+ "file": "mataan_jlm_2040.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/mataan_jlm_2040/resource/b26784a0-29a9-4d0c-8540-1c24c8c25aa0/download/mataan_jlm_2040.zip",
+ "bytes": 46308,
+ "sha256": "14728c7433709e5e037d7c0ec3694ab5d242f264650cb1a6f6be54bf8f96a618",
+ "files": [
+  {
+   "name": "MATAAN_JLM_2040.shp",
+   "bytes": 112540
+  },
+  {
+   "name": "MATAAN_JLM_2040.shx",
+   "bytes": 220
+  },
+  {
+   "name": "MATAAN_JLM_2040.lyr",
+   "bytes": 10752
+  },
+  {
+   "name": "MATAAN_JLM_2040.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MATAAN_JLM_2040.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MATAAN_JLM_2040.dbf",
+   "bytes": 3601
+  },
+  {
+   "name": "MATAAN_JLM_2040.sbn",
+   "bytes": 260
+  },
+  {
+   "name": "MATAAN_JLM_2040.sbx",
+   "bytes": 124
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_mataan_jlm_2040/mataan_jlm_2040.zip"
+}

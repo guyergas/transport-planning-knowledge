@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_bph_infra_exist",
+ "title": "חצב (geo.mot.gov.il) – שבילי אופניים - תשתית רכיבה קיימת",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/bph_infra_exist/resource/abb1f19f-4482-40df-9da8-bf0bf126bf9e/download/BPH_INFRA_EXIST.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/bph_infra_exist/resource/6c6f191a-0839-411d-ac4f-59abe36a3593/download/bph_infra_exist.csv",
+ "checked": "2026-12-02T19:31:30Z",
+ "file": "BPH_INFRA_EXIST.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/bph_infra_exist/resource/abb1f19f-4482-40df-9da8-bf0bf126bf9e/download/BPH_INFRA_EXIST.zip",
+ "bytes": 3002432,
+ "sha256": "a51e5d21f75a434e02f9056fba6d64e051f389c7efef1bc610cb167648ce70bb",
+ "files": [
+  {
+   "name": "BPH_Infra_Exist.dbf",
+   "bytes": 76213182
+  },
+  {
+   "name": "BPH_Infra_Exist.sbn",
+   "bytes": 131700
+  },
+  {
+   "name": "BPH_Infra_Exist.sbx",
+   "bytes": 2564
+  },
+  {
+   "name": "BPH_Infra_Exist.shp",
+   "bytes": 2498100
+  },
+  {
+   "name": "BPH_Infra_Exist.shx",
+   "bytes": 113300
+  },
+  {
+   "name": "BPH_Infra_Exist.lyr",
+   "bytes": 16896
+  },
+  {
+   "name": "BPH_Infra_Exist.prj",
+   "bytes": 428
+  },
+  {
+   "name": "BPH_Infra_Exist.cpg",
+   "bytes": 5
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_bph_infra_exist/BPH_INFRA_EXIST.zip"
+}

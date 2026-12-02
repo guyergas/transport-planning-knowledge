@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_metro_line_jlm",
+ "title": "חצב (geo.mot.gov.il) – מטרו - קווים במטרופולין ירושלים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/metro_line_jlm/resource/f717c289-d5a4-45c2-854a-0289af973314/download/metro_line_jlm.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/metro_line_jlm/resource/138a1a7f-3b83-4e3b-acc3-e191565ae619/download/metro_line_jlm.csv",
+ "checked": "2026-12-02T19:29:57Z",
+ "file": "metro_line_jlm.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/metro_line_jlm/resource/f717c289-d5a4-45c2-854a-0289af973314/download/metro_line_jlm.zip",
+ "bytes": 8479,
+ "sha256": "71d6dbe935d6843faab9819c826a50a85046e8c24e0b8602a7b2d2aecfc41a9a",
+ "files": [
+  {
+   "name": "METRO_LINE_JLM.prj",
+   "bytes": 428
+  },
+  {
+   "name": "METRO_LINE_JLM.sbn",
+   "bytes": 172
+  },
+  {
+   "name": "METRO_LINE_JLM.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "METRO_LINE_JLM.shp",
+   "bytes": 5108
+  },
+  {
+   "name": "METRO_LINE_JLM.shx",
+   "bytes": 132
+  },
+  {
+   "name": "METRO_LINE_JLM.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "METRO_LINE_JLM.dbf",
+   "bytes": 594
+  },
+  {
+   "name": "METRO_LINE_JLM.lyr",
+   "bytes": 8192
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_metro_line_jlm/metro_line_jlm.zip"
+}

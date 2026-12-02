@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_wplan_muni",
+ "title": "חצב (geo.mot.gov.il) – פרויקטי רשויות מקומיות",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/wplan_muni/resource/6ac8ceb0-d3db-41c1-81fb-cb591033ece6/download/wplan_muni.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/wplan_muni/resource/ddba1b76-e45c-45d6-a94d-d9b7ddad8235/download/wplan_muni.csv",
+ "checked": "2026-12-02T19:15:22Z",
+ "file": "wplan_muni.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/wplan_muni/resource/6ac8ceb0-d3db-41c1-81fb-cb591033ece6/download/wplan_muni.zip",
+ "bytes": 47991,
+ "sha256": "ecd49c72df5d7743aebdb8fd94c890a27eddb6cf90a22ace4b6563b349d2e2ef",
+ "files": [
+  {
+   "name": "WPLAN_MUNI.sbx",
+   "bytes": 284
+  },
+  {
+   "name": "WPLAN_MUNI.shp",
+   "bytes": 43388
+  },
+  {
+   "name": "WPLAN_MUNI.shx",
+   "bytes": 2332
+  },
+  {
+   "name": "WPLAN_MUNI.lyr",
+   "bytes": 9216
+  },
+  {
+   "name": "WPLAN_MUNI.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "WPLAN_MUNI.dbf",
+   "bytes": 463837
+  },
+  {
+   "name": "WPLAN_MUNI.prj",
+   "bytes": 428
+  },
+  {
+   "name": "WPLAN_MUNI.sbn",
+   "bytes": 3004
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_wplan_muni/wplan_muni.zip"
+}

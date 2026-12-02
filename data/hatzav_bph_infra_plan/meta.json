@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_bph_infra_plan",
+ "title": "חצב (geo.mot.gov.il) – שבילי אופניים - תשתית רכיבה מתוכננת",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/bph_infra_plan/resource/2868b53e-5edb-4b9b-8dd0-abd793eac974/download/bph_infra_plan.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/bph_infra_plan/resource/560aff58-62b2-4853-b8c8-bab0069a736f/download/bph_infra_plan.csv",
+ "checked": "2026-12-02T19:31:33Z",
+ "file": "bph_infra_plan.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/bph_infra_plan/resource/2868b53e-5edb-4b9b-8dd0-abd793eac974/download/bph_infra_plan.zip",
+ "bytes": 616834,
+ "sha256": "c5c4b3bd9f4ac7a58f42f4a837f4e2ba7b9429550aaa8106c3c2f608dec6b75b",
+ "files": [
+  {
+   "name": "BPH_INFRA_PLAN.lyr",
+   "bytes": 23040
+  },
+  {
+   "name": "BPH_INFRA_PLAN.prj",
+   "bytes": 428
+  },
+  {
+   "name": "BPH_INFRA_PLAN.sbn",
+   "bytes": 29404
+  },
+  {
+   "name": "BPH_INFRA_PLAN.sbx",
+   "bytes": 660
+  },
+  {
+   "name": "BPH_INFRA_PLAN.shp",
+   "bytes": 587476
+  },
+  {
+   "name": "BPH_INFRA_PLAN.shx",
+   "bytes": 24900
+  },
+  {
+   "name": "BPH_INFRA_PLAN.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "BPH_INFRA_PLAN.dbf",
+   "bytes": 16158674
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_bph_infra_plan/bph_infra_plan.zip"
+}

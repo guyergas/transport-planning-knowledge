@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_airport",
+ "title": "חצב (geo.mot.gov.il) – שדות תעופה",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/d80c9929-afa2-464a-9abe-b9c38a13a5ad/resource/38309681-4d3c-4302-9010-d453b09b8cb4/download/airport.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/d80c9929-afa2-464a-9abe-b9c38a13a5ad/resource/1176fc86-c40e-4b9c-ade2-ed3829d3dd0f/download/airport.csv",
+ "checked": "2026-12-02T19:15:09Z",
+ "file": "airport.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/d80c9929-afa2-464a-9abe-b9c38a13a5ad/resource/38309681-4d3c-4302-9010-d453b09b8cb4/download/airport.zip",
+ "bytes": 20691,
+ "sha256": "eccef6a9491aec289c8ceecf8648f81230f63469a0485e05d53f974890c5a555",
+ "files": [
+  {
+   "name": "AIRPORT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "AIRPORT.dbf",
+   "bytes": 1138
+  },
+  {
+   "name": "AIRPORT.lyr",
+   "bytes": 8192
+  },
+  {
+   "name": "AIRPORT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "AIRPORT.sbn",
+   "bytes": 220
+  },
+  {
+   "name": "AIRPORT.sbx",
+   "bytes": 132
+  },
+  {
+   "name": "AIRPORT.shp",
+   "bytes": 24164
+  },
+  {
+   "name": "AIRPORT.shx",
+   "bytes": 164
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_airport/airport.zip"
+}

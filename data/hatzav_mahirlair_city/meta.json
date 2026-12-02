@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_mahirlair_city",
+ "title": "חצב (geo.mot.gov.il) – מהיר לעיר - עירוני",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/a0644744-f352-46f2-a082-b133a4f299b6/resource/fa75d57c-1170-42f6-ba38-c44b0bed4652/download/mahirlair_city.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/a0644744-f352-46f2-a082-b133a4f299b6/resource/aefa18aa-e4fb-4356-b484-4706c7bd4f81/download/mahirlair_city.csv",
+ "checked": "2026-12-02T19:15:53Z",
+ "file": "mahirlair_city.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/a0644744-f352-46f2-a082-b133a4f299b6/resource/fa75d57c-1170-42f6-ba38-c44b0bed4652/download/mahirlair_city.zip",
+ "bytes": 80291,
+ "sha256": "fd89462cd8d7ec6b96c0482747aaf89fcea60c69fef581d544d052f12f0048ac",
+ "files": [
+  {
+   "name": "MAHIRLAIR_CITY.lyr",
+   "bytes": 12288
+  },
+  {
+   "name": "MAHIRLAIR_CITY.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MAHIRLAIR_CITY.sbn",
+   "bytes": 1876
+  },
+  {
+   "name": "MAHIRLAIR_CITY.sbx",
+   "bytes": 268
+  },
+  {
+   "name": "MAHIRLAIR_CITY.shp",
+   "bytes": 89736
+  },
+  {
+   "name": "MAHIRLAIR_CITY.shx",
+   "bytes": 1460
+  },
+  {
+   "name": "MAHIRLAIR_CITY.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MAHIRLAIR_CITY.dbf",
+   "bytes": 195028
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_mahirlair_city/mahirlair_city.zip"
+}

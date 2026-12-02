@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_helipad",
+ "title": "חצב (geo.mot.gov.il) – מנחתי בתי חולים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/helipad/resource/23d521c1-6886-4a65-8313-3e707e3bcffd/download/helipad.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/helipad/resource/d848ff09-3b60-4db9-a932-740e3ec73389/download/helipad.csv",
+ "checked": "2026-12-02T19:15:31Z",
+ "file": "helipad.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/helipad/resource/23d521c1-6886-4a65-8313-3e707e3bcffd/download/helipad.zip",
+ "bytes": 12009,
+ "sha256": "4ba721f0a1645fb36ae09613d0445b898c936f5c651a4e00a728689d1652bfde",
+ "files": [
+  {
+   "name": "HELIPAD.dbf",
+   "bytes": 2241
+  },
+  {
+   "name": "HELIPAD.lyr",
+   "bytes": 8192
+  },
+  {
+   "name": "HELIPAD.prj",
+   "bytes": 428
+  },
+  {
+   "name": "HELIPAD.sbn",
+   "bytes": 316
+  },
+  {
+   "name": "HELIPAD.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "HELIPAD.shp",
+   "bytes": 9756
+  },
+  {
+   "name": "HELIPAD.shx",
+   "bytes": 268
+  },
+  {
+   "name": "HELIPAD.cpg",
+   "bytes": 5
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_helipad/helipad.zip"
+}

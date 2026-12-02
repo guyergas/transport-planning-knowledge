@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_mataan_hdr_ntn",
+ "title": "חצב (geo.mot.gov.il) – אסטרטגית למתע",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/mataan_hdr_ntn/resource/0b3cc1f9-629e-492b-99d8-d04d36ca8514/download/MATAAN_HDR_NTN.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/mataan_hdr_ntn/resource/03bcb366-0468-4cbe-8f89-eac1e7866356/download/MATAAN_HDR_NTN.CSV",
+ "checked": "2026-12-02T19:28:45Z",
+ "file": "MATAAN_HDR_NTN.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/mataan_hdr_ntn/resource/0b3cc1f9-629e-492b-99d8-d04d36ca8514/download/MATAAN_HDR_NTN.zip",
+ "bytes": 12874,
+ "sha256": "d26e48c1b837652f3e59d3f776e3a14b1afb9900a34706cc0dc9e0ed97a4b181",
+ "files": [
+  {
+   "name": "MATAAN_HDR_NTN.lyr",
+   "bytes": 11776
+  },
+  {
+   "name": "MATAAN_HDR_NTN.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MATAAN_HDR_NTN.sbn",
+   "bytes": 204
+  },
+  {
+   "name": "MATAAN_HDR_NTN.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "MATAAN_HDR_NTN.shp",
+   "bytes": 8692
+  },
+  {
+   "name": "MATAAN_HDR_NTN.shx",
+   "bytes": 156
+  },
+  {
+   "name": "MATAAN_HDR_NTN.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MATAAN_HDR_NTN.dbf",
+   "bytes": 5485
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_mataan_hdr_ntn/MATAAN_HDR_NTN.zip"
+}

@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_lrt_tunnels",
+ "title": "חצב (geo.mot.gov.il) – מנהרות רכבת קלה",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/lrt_tunnels/resource/d26c1868-1895-4981-bfc3-a43c5b2e041f/download/lrt_tunnels.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/lrt_tunnels/resource/9f12c381-7ae6-43ae-a4cb-41b5b0a988b8/download/lrt_tunnels.csv",
+ "checked": "2026-12-02T19:29:44Z",
+ "file": "lrt_tunnels.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/lrt_tunnels/resource/d26c1868-1895-4981-bfc3-a43c5b2e041f/download/lrt_tunnels.zip",
+ "bytes": 9242,
+ "sha256": "2b769d0b902f38f70ee23a179379c6901e5fea781ddfe76fb125fe6e857dfaaf",
+ "files": [
+  {
+   "name": "LRT_TUNNELS.lyr",
+   "bytes": 8192
+  },
+  {
+   "name": "LRT_TUNNELS.prj",
+   "bytes": 428
+  },
+  {
+   "name": "LRT_TUNNELS.sbn",
+   "bytes": 164
+  },
+  {
+   "name": "LRT_TUNNELS.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "LRT_TUNNELS.shp",
+   "bytes": 6240
+  },
+  {
+   "name": "LRT_TUNNELS.shx",
+   "bytes": 124
+  },
+  {
+   "name": "LRT_TUNNELS.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "LRT_TUNNELS.dbf",
+   "bytes": 1146
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_lrt_tunnels/lrt_tunnels.zip"
+}

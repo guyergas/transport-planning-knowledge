@@ -1,0 +1,45 @@
+{
+ "name": "hatzav_ims_stat",
+ "title": "חצב (geo.mot.gov.il) – תחנות מטאורולוגיות",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/ims_stat/resource/7c7afffc-5f83-492f-8b29-372e67e220fe/download/ims_stat.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/ims_stat/resource/d5b0c0f4-f2a1-49e7-af7d-0720a935399a/download/ims_stat.csv",
+ "checked": "2026-12-02T19:29:00Z",
+ "file": "ims_stat.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/ims_stat/resource/7c7afffc-5f83-492f-8b29-372e67e220fe/download/ims_stat.zip",
+ "bytes": 66650,
+ "sha256": "0a6404c92bb54e56613b6bcff4c07d4a3d4a1d06d54034abf2abb92153487b40",
+ "files": [
+  {
+   "name": "IMS_STAT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "IMS_STAT.dbf",
+   "bytes": 143058
+  },
+  {
+   "name": "IMS_STAT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "IMS_STAT.sbn",
+   "bytes": 1012
+  },
+  {
+   "name": "IMS_STAT.sbx",
+   "bytes": 188
+  },
+  {
+   "name": "IMS_STAT.shp",
+   "bytes": 131604
+  },
+  {
+   "name": "IMS_STAT.shx",
+   "bytes": 804
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_ims_stat/ims_stat.zip"
+}

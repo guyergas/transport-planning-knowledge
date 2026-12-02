@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_lrt_stations_area",
+ "title": "חצב (geo.mot.gov.il) – רק",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/lrt_stations_area/resource/90c9ae30-e898-4807-be1a-d356846e871a/download/lrt_stations_area.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/lrt_stations_area/resource/7dd473fb-f9f2-45f9-9b16-393e059cc00f/download/lrt_stations_area.csv",
+ "checked": "2026-12-02T19:29:36Z",
+ "file": "lrt_stations_area.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/lrt_stations_area/resource/90c9ae30-e898-4807-be1a-d356846e871a/download/lrt_stations_area.zip",
+ "bytes": 25040,
+ "sha256": "2c1ea85c43fc8e883daf10c8522415f8f1a0bbca64ac61b94e42fa2f68bb8b06",
+ "files": [
+  {
+   "name": "LRT_STATIONS_AREA.lyr",
+   "bytes": 12800
+  },
+  {
+   "name": "LRT_STATIONS_AREA.prj",
+   "bytes": 428
+  },
+  {
+   "name": "LRT_STATIONS_AREA.sbn",
+   "bytes": 788
+  },
+  {
+   "name": "LRT_STATIONS_AREA.sbx",
+   "bytes": 132
+  },
+  {
+   "name": "LRT_STATIONS_AREA.shp",
+   "bytes": 15644
+  },
+  {
+   "name": "LRT_STATIONS_AREA.shx",
+   "bytes": 652
+  },
+  {
+   "name": "LRT_STATIONS_AREA.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "LRT_STATIONS_AREA.dbf",
+   "bytes": 337462
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_lrt_stations_area/lrt_stations_area.zip"
+}

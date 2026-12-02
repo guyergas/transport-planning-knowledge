@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_agg_charge_stations",
+ "title": "חצב (geo.mot.gov.il) – עמדות טעינה לרכב חשמלי",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/agg_charge_stations/resource/d2433ac8-98b4-4934-a805-4ceafc871165/download/agg_charge_stations.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/agg_charge_stations/resource/528482f2-d410-4d62-8b17-566ab23a1c52/download/agg_charge_stations.csv",
+ "checked": "2026-12-02T19:28:48Z",
+ "file": "agg_charge_stations.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/agg_charge_stations/resource/d2433ac8-98b4-4934-a805-4ceafc871165/download/agg_charge_stations.zip",
+ "bytes": 129168,
+ "sha256": "3547477c8c6e3d205212f22efac4bba6683a224dafaedb46fbc1176f38e90840",
+ "files": [
+  {
+   "name": "AGG_CHARGE_STATIONS.lyr",
+   "bytes": 10752
+  },
+  {
+   "name": "AGG_CHARGE_STATIONS.prj",
+   "bytes": 428
+  },
+  {
+   "name": "AGG_CHARGE_STATIONS.sbn",
+   "bytes": 23228
+  },
+  {
+   "name": "AGG_CHARGE_STATIONS.sbx",
+   "bytes": 1212
+  },
+  {
+   "name": "AGG_CHARGE_STATIONS.shp",
+   "bytes": 63408
+  },
+  {
+   "name": "AGG_CHARGE_STATIONS.shx",
+   "bytes": 18188
+  },
+  {
+   "name": "AGG_CHARGE_STATIONS.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "AGG_CHARGE_STATIONS.dbf",
+   "bytes": 1836190
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_agg_charge_stations/agg_charge_stations.zip"
+}

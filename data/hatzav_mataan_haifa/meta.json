@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_mataan_haifa",
+ "title": "חצב (geo.mot.gov.il) – אסטרטגית למתע",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/mataan_haifa/resource/a957b958-43d5-4daf-b9b1-46cca4cf1e65/download/mataan_haifa.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/mataan_haifa/resource/b9c0d3b2-2660-4bb9-b253-76b15f1e3d7b/download/mataan_haifa.csv",
+ "checked": "2026-12-02T19:22:41Z",
+ "file": "mataan_haifa.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/mataan_haifa/resource/a957b958-43d5-4daf-b9b1-46cca4cf1e65/download/mataan_haifa.zip",
+ "bytes": 292544,
+ "sha256": "a6ceff1118946ff5e0a560132b0c110b3a5858c6745aea1b063988d873fd151e",
+ "files": [
+  {
+   "name": "MATAAN_HAIFA.lyr",
+   "bytes": 13824
+  },
+  {
+   "name": "MATAAN_HAIFA.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MATAAN_HAIFA.sbn",
+   "bytes": 924
+  },
+  {
+   "name": "MATAAN_HAIFA.sbx",
+   "bytes": 180
+  },
+  {
+   "name": "MATAAN_HAIFA.shp",
+   "bytes": 487380
+  },
+  {
+   "name": "MATAAN_HAIFA.shx",
+   "bytes": 724
+  },
+  {
+   "name": "MATAAN_HAIFA.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MATAAN_HAIFA.dbf",
+   "bytes": 48430
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_mataan_haifa/mataan_haifa.zip"
+}

@@ -1,0 +1,14 @@
+{
+ "name": "hatzav_tma75_kavim",
+ "title": "חצב (geo.mot.gov.il) – תמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://mavat.iplan.gov.il/SV4/1/99005192822/310",
+ "refresh_days": 30,
+ "csv": "https://mavat.iplan.gov.il/SV4/1/99005192822/310",
+ "checked": "2026-12-02T19:30:27Z",
+ "file": "310",
+ "status": 0,
+ "errors": [
+  "https://mavat.iplan.gov.il/SV4/1/99005192822/310: 200 got an HTML page instead of the file (login/challenge)"
+ ]
+}

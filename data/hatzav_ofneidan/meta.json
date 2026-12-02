@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_ofneidan",
+ "title": "חצב (geo.mot.gov.il) – אופנידן",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/0ec0c9e6-36f0-4ca2-8e93-c9a394786455/resource/06cf6cd4-32d2-424b-ae41-5236b14b3c35/download/ofneidan.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/0ec0c9e6-36f0-4ca2-8e93-c9a394786455/resource/94c34998-b8fe-414b-94d8-23e92299ed4a/download/ofneidan.csv",
+ "checked": "2026-12-02T19:31:36Z",
+ "file": "ofneidan.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/0ec0c9e6-36f0-4ca2-8e93-c9a394786455/resource/06cf6cd4-32d2-424b-ae41-5236b14b3c35/download/ofneidan.zip",
+ "bytes": 175520,
+ "sha256": "dbb03784eedbb3eda4ac8c601a9a0238be4986c1bfcec7fd072d29ac30aa1a5f",
+ "files": [
+  {
+   "name": "OFNEIDAN.shp",
+   "bytes": 219176
+  },
+  {
+   "name": "OFNEIDAN.shx",
+   "bytes": 1644
+  },
+  {
+   "name": "OFNEIDAN.lyr",
+   "bytes": 52736
+  },
+  {
+   "name": "OFNEIDAN.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "OFNEIDAN.dbf",
+   "bytes": 136966
+  },
+  {
+   "name": "OFNEIDAN.prj",
+   "bytes": 428
+  },
+  {
+   "name": "OFNEIDAN.sbn",
+   "bytes": 2060
+  },
+  {
+   "name": "OFNEIDAN.sbx",
+   "bytes": 268
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_ofneidan/ofneidan.zip"
+}

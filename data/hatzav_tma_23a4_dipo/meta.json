@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_tma_23a4_dipo",
+ "title": "חצב (geo.mot.gov.il) – תמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/3179d831-37b1-4082-a460-1325316d0db8/resource/dd5f8c61-e32e-40f4-ad83-217526fb6693/download/tma_23a4_dipo.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/3179d831-37b1-4082-a460-1325316d0db8/resource/f4ed636a-79db-49a9-a322-dbcacf0a5652/download/tma_23a4_dipo.csv",
+ "checked": "2026-12-02T19:16:30Z",
+ "file": "tma_23a4_dipo.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/3179d831-37b1-4082-a460-1325316d0db8/resource/dd5f8c61-e32e-40f4-ad83-217526fb6693/download/tma_23a4_dipo.zip",
+ "bytes": 10300,
+ "sha256": "00aa9a15839a511105cc19ce98a237f5de3afc5342143ea2769f65fcf0dd589b",
+ "files": [
+  {
+   "name": "TMA_23A4_DIPO.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TMA_23A4_DIPO.dbf",
+   "bytes": 1052
+  },
+  {
+   "name": "TMA_23A4_DIPO.prj",
+   "bytes": 454
+  },
+  {
+   "name": "TMA_23A4_DIPO.sbn",
+   "bytes": 236
+  },
+  {
+   "name": "TMA_23A4_DIPO.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "TMA_23A4_DIPO.shp",
+   "bytes": 9324
+  },
+  {
+   "name": "TMA_23A4_DIPO.shp.xml",
+   "bytes": 6252
+  },
+  {
+   "name": "TMA_23A4_DIPO.shx",
+   "bytes": 188
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_tma_23a4_dipo/tma_23a4_dipo.zip"
+}

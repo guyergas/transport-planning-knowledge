@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_kishuriyut_metronit",
+ "title": "חצב (geo.mot.gov.il) – קישוריות מטרונית",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/kishuriyut_metronit/resource/c9269839-87f7-454d-9824-15b8290969a0/download/kishuriyut_metronit.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/kishuriyut_metronit/resource/8548cdbc-97ec-4a2a-ac97-82872e971acd/download/kishuriyut_metronit.csv",
+ "checked": "2026-12-02T19:31:14Z",
+ "file": "kishuriyut_metronit.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/kishuriyut_metronit/resource/c9269839-87f7-454d-9824-15b8290969a0/download/kishuriyut_metronit.zip",
+ "bytes": 174190,
+ "sha256": "a1d082c18d20ecbf35db5a823080ee031f45d40c4b246efc0d73ec42d850118c",
+ "files": [
+  {
+   "name": "KISHURIYUT_METRONIT.lyr",
+   "bytes": 15872
+  },
+  {
+   "name": "KISHURIYUT_METRONIT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "KISHURIYUT_METRONIT.sbn",
+   "bytes": 956
+  },
+  {
+   "name": "KISHURIYUT_METRONIT.sbx",
+   "bytes": 172
+  },
+  {
+   "name": "KISHURIYUT_METRONIT.shp",
+   "bytes": 237420
+  },
+  {
+   "name": "KISHURIYUT_METRONIT.shx",
+   "bytes": 764
+  },
+  {
+   "name": "KISHURIYUT_METRONIT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "KISHURIYUT_METRONIT.dbf",
+   "bytes": 172158
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_kishuriyut_metronit/kishuriyut_metronit.zip"
+}

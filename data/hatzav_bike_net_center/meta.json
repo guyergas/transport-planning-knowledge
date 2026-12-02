@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_bike_net_center",
+ "title": "חצב (geo.mot.gov.il) – רשת רכיבה מחוז מרכז",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/7b2cae8d-f7cd-494b-ba0a-0b8c6c16c66a/resource/860bb09a-56be-4da6-9010-b47ece4bab89/download/bike_net_CENTER.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/7b2cae8d-f7cd-494b-ba0a-0b8c6c16c66a/resource/af8f8d15-fa17-4a83-9c82-02604a7a52a3/download/bike_net_CENTER.csv",
+ "checked": "2026-12-02T19:31:42Z",
+ "file": "bike_net_CENTER.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/7b2cae8d-f7cd-494b-ba0a-0b8c6c16c66a/resource/860bb09a-56be-4da6-9010-b47ece4bab89/download/bike_net_CENTER.zip",
+ "bytes": 179287,
+ "sha256": "d2f959f31f9cc70dac4a4b25514ddb6803b74b58901881c0d08bd9d686d916aa",
+ "files": [
+  {
+   "name": "BIKE_NET_CENTER.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "BIKE_NET_CENTER.dbf",
+   "bytes": 108874
+  },
+  {
+   "name": "BIKE_NET_CENTER.lyr",
+   "bytes": 9728
+  },
+  {
+   "name": "BIKE_NET_CENTER.prj",
+   "bytes": 428
+  },
+  {
+   "name": "BIKE_NET_CENTER.sbn",
+   "bytes": 12740
+  },
+  {
+   "name": "BIKE_NET_CENTER.sbx",
+   "bytes": 948
+  },
+  {
+   "name": "BIKE_NET_CENTER.shp",
+   "bytes": 250524
+  },
+  {
+   "name": "BIKE_NET_CENTER.shx",
+   "bytes": 9980
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_bike_net_center/bike_net_CENTER.zip"
+}

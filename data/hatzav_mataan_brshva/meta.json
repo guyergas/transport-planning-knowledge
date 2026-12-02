@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_mataan_brshva",
+ "title": "חצב (geo.mot.gov.il) – אסטרטגית למתע",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/mataan_brshva/resource/f243a1c4-40cd-45e5-b9da-ff39e4412401/download/mataan_brshva.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/mataan_brshva/resource/cbceb2be-59fa-48bd-859c-cacbd18ad4a9/download/mataan_brshva.csv",
+ "checked": "2026-12-02T19:22:36Z",
+ "file": "mataan_brshva.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/mataan_brshva/resource/f243a1c4-40cd-45e5-b9da-ff39e4412401/download/mataan_brshva.zip",
+ "bytes": 13778,
+ "sha256": "43e0f20d3ac7de00d2267be2b8c6b49faf30842600baeeb7f85d8f8b31298357",
+ "files": [
+  {
+   "name": "MATAAN_BRSHVA.lyr",
+   "bytes": 9216
+  },
+  {
+   "name": "MATAAN_BRSHVA.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MATAAN_BRSHVA.sbn",
+   "bytes": 188
+  },
+  {
+   "name": "MATAAN_BRSHVA.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "MATAAN_BRSHVA.shp",
+   "bytes": 14252
+  },
+  {
+   "name": "MATAAN_BRSHVA.shx",
+   "bytes": 140
+  },
+  {
+   "name": "MATAAN_BRSHVA.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MATAAN_BRSHVA.dbf",
+   "bytes": 1576
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_mataan_brshva/mataan_brshva.zip"
+}

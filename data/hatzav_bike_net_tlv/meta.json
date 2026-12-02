@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_bike_net_tlv",
+ "title": "חצב (geo.mot.gov.il) – רשת רכיבה מחוז תל אביב",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/bike_net_tlv/resource/51c76a6c-49f8-4995-81e7-503cdf4243b2/download/bike_net_tlv.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/bike_net_tlv/resource/d45559c9-2c81-483c-9b86-4ebde6c646b2/download/bike_net_tlv.csv",
+ "checked": "2026-12-02T19:31:45Z",
+ "file": "bike_net_tlv.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/bike_net_tlv/resource/51c76a6c-49f8-4995-81e7-503cdf4243b2/download/bike_net_tlv.zip",
+ "bytes": 158562,
+ "sha256": "9ace9314b656adfb68d2c3733e82bd3431187865cc6b526d390b4dcbc4a69dc7",
+ "files": [
+  {
+   "name": "BIKE_NET_TLV.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "BIKE_NET_TLV.dbf",
+   "bytes": 153842
+  },
+  {
+   "name": "BIKE_NET_TLV.lyr",
+   "bytes": 9728
+  },
+  {
+   "name": "BIKE_NET_TLV.prj",
+   "bytes": 428
+  },
+  {
+   "name": "BIKE_NET_TLV.sbn",
+   "bytes": 17404
+  },
+  {
+   "name": "BIKE_NET_TLV.sbx",
+   "bytes": 1396
+  },
+  {
+   "name": "BIKE_NET_TLV.shp",
+   "bytes": 241588
+  },
+  {
+   "name": "BIKE_NET_TLV.shx",
+   "bytes": 14068
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_bike_net_tlv/bike_net_tlv.zip"
+}

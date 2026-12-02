@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_mataan_ntn_app",
+ "title": "חצב (geo.mot.gov.il) – בדיקת ישימות למתע",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/mataan_ntn_app/resource/aaba4095-6ad5-4bec-aca5-717e485e24f6/download/mataan_ntn_app.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/mataan_ntn_app/resource/e380fd05-848c-43cc-a87d-af7bab4272a5/download/mataan_ntn_app.csv",
+ "checked": "2026-12-02T19:28:54Z",
+ "file": "mataan_ntn_app.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/mataan_ntn_app/resource/aaba4095-6ad5-4bec-aca5-717e485e24f6/download/mataan_ntn_app.zip",
+ "bytes": 6996,
+ "sha256": "a668962a3dc9be46b781c3d85d4fb4e6629e21c361d55404b2f568d0bb509ed3",
+ "files": [
+  {
+   "name": "MATAAN_NTN_APP.lyr",
+   "bytes": 8704
+  },
+  {
+   "name": "MATAAN_NTN_APP.prj",
+   "bytes": 428
+  },
+  {
+   "name": "MATAAN_NTN_APP.sbn",
+   "bytes": 180
+  },
+  {
+   "name": "MATAAN_NTN_APP.sbx",
+   "bytes": 124
+  },
+  {
+   "name": "MATAAN_NTN_APP.shp",
+   "bytes": 4772
+  },
+  {
+   "name": "MATAAN_NTN_APP.shx",
+   "bytes": 132
+  },
+  {
+   "name": "MATAAN_NTN_APP.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "MATAAN_NTN_APP.dbf",
+   "bytes": 4010
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_mataan_ntn_app/mataan_ntn_app.zip"
+}

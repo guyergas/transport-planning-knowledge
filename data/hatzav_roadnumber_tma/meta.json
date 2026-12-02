@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_roadnumber_tma",
+ "title": "חצב (geo.mot.gov.il) – מספור דרכים בתמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/roadnumber_tma/resource/e88ea565-61c1-4a6a-b45f-e694f8e8441c/download/roadnumber_tma.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/roadnumber_tma/resource/5a4d20d7-b16c-4d77-83aa-f6648ec14982/download/roadnumber_tma.csv",
+ "checked": "2026-12-02T19:16:36Z",
+ "file": "roadnumber_tma.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/roadnumber_tma/resource/e88ea565-61c1-4a6a-b45f-e694f8e8441c/download/roadnumber_tma.zip",
+ "bytes": 603591,
+ "sha256": "f2fda20e113a9a019abbf2ab81f545a51a3741145068a9c2d1704e353598e1e5",
+ "files": [
+  {
+   "name": "ROADNUMBER_TMA.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "ROADNUMBER_TMA.dbf",
+   "bytes": 67080
+  },
+  {
+   "name": "ROADNUMBER_TMA.lyr",
+   "bytes": 14336
+  },
+  {
+   "name": "ROADNUMBER_TMA.prj",
+   "bytes": 428
+  },
+  {
+   "name": "ROADNUMBER_TMA.sbn",
+   "bytes": 5468
+  },
+  {
+   "name": "ROADNUMBER_TMA.sbx",
+   "bytes": 412
+  },
+  {
+   "name": "ROADNUMBER_TMA.shp",
+   "bytes": 858164
+  },
+  {
+   "name": "ROADNUMBER_TMA.shx",
+   "bytes": 4244
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_roadnumber_tma/roadnumber_tma.zip"
+}

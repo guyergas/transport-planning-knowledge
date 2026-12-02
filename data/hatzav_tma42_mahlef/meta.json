@@ -1,0 +1,53 @@
+{
+ "name": "hatzav_tma42_mahlef",
+ "title": "חצב (geo.mot.gov.il) – תמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/52e1fe06-d932-470d-b801-6e0eb146c185/download/tma42_mahlef.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/358b7ab5-0c8c-463c-abd7-0728d1eadec6/download/tma42_mahlef.csv",
+ "checked": "2026-12-02T19:22:44Z",
+ "file": "tma42_mahlef.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/52e1fe06-d932-470d-b801-6e0eb146c185/download/tma42_mahlef.zip",
+ "bytes": 23946,
+ "sha256": "e12ac3492478a6cba5ec8c26d7ffc814a20517ef76c08332001a25ec92a00e61",
+ "files": [
+  {
+   "name": "TMA42_MAHLEF.shp",
+   "bytes": 10992
+  },
+  {
+   "name": "TMA42_MAHLEF.shp.xml",
+   "bytes": 21579
+  },
+  {
+   "name": "TMA42_MAHLEF.shx",
+   "bytes": 3212
+  },
+  {
+   "name": "TMA42_MAHLEF.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TMA42_MAHLEF.dbf",
+   "bytes": 182667
+  },
+  {
+   "name": "TMA42_MAHLEF.lyr",
+   "bytes": 10752
+  },
+  {
+   "name": "TMA42_MAHLEF.prj",
+   "bytes": 428
+  },
+  {
+   "name": "TMA42_MAHLEF.sbn",
+   "bytes": 3852
+  },
+  {
+   "name": "TMA42_MAHLEF.sbx",
+   "bytes": 284
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_tma42_mahlef/tma42_mahlef.zip"
+}

@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_hoze_zhut",
+ "title": "חצב (geo.mot.gov.il) – חוצה ישראל - זכות דרך",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/e97d6972-b183-4c74-b27c-92c17d193cfc/resource/7ceaf395-6c91-4791-abbb-0d05aa71b56f/download/hoze_zhut.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/e97d6972-b183-4c74-b27c-92c17d193cfc/resource/fa247fb4-e9e9-4b12-860d-326b93e860c2/download/hoze_zhut.csv",
+ "checked": "2026-12-02T19:31:52Z",
+ "file": "hoze_zhut.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/e97d6972-b183-4c74-b27c-92c17d193cfc/resource/7ceaf395-6c91-4791-abbb-0d05aa71b56f/download/hoze_zhut.zip",
+ "bytes": 2676766,
+ "sha256": "4bc36343056176b52673dbbee8fe5fac819c3122b1e6ceb0429a643d2b5a87d6",
+ "files": [
+  {
+   "name": "HOZE_ZHUT.lyr",
+   "bytes": 7680
+  },
+  {
+   "name": "HOZE_ZHUT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "HOZE_ZHUT.sbn",
+   "bytes": 1524
+  },
+  {
+   "name": "HOZE_ZHUT.sbx",
+   "bytes": 220
+  },
+  {
+   "name": "HOZE_ZHUT.shp",
+   "bytes": 4491372
+  },
+  {
+   "name": "HOZE_ZHUT.shx",
+   "bytes": 1156
+  },
+  {
+   "name": "HOZE_ZHUT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "HOZE_ZHUT.dbf",
+   "bytes": 25142
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_hoze_zhut/hoze_zhut.zip"
+}

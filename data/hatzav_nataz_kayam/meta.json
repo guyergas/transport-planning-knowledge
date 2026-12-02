@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_nataz_kayam",
+ "title": "חצב (geo.mot.gov.il) – נתיבי העדפה קיימים",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/4bee0109-501e-4ae0-aa9e-a70f713b84d0/resource/fa793198-ad02-46c5-bf17-be08fdb912b0/download/nataz_kayam.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/4bee0109-501e-4ae0-aa9e-a70f713b84d0/resource/a853e465-b435-445c-b38b-26fadd795df5/download/nataz_kayam.csv",
+ "checked": "2026-12-02T19:14:56Z",
+ "file": "nataz_kayam.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/4bee0109-501e-4ae0-aa9e-a70f713b84d0/resource/fa793198-ad02-46c5-bf17-be08fdb912b0/download/nataz_kayam.zip",
+ "bytes": 275488,
+ "sha256": "9abadcd4f9cfd5e2079478c9b6abf025b29f000393ae7a847000d141f7731497",
+ "files": [
+  {
+   "name": "NATAZ_KAYAM.lyr",
+   "bytes": 16384
+  },
+  {
+   "name": "NATAZ_KAYAM.prj",
+   "bytes": 428
+  },
+  {
+   "name": "NATAZ_KAYAM.sbn",
+   "bytes": 9324
+  },
+  {
+   "name": "NATAZ_KAYAM.sbx",
+   "bytes": 380
+  },
+  {
+   "name": "NATAZ_KAYAM.shp",
+   "bytes": 295892
+  },
+  {
+   "name": "NATAZ_KAYAM.shx",
+   "bytes": 8164
+  },
+  {
+   "name": "NATAZ_KAYAM.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "NATAZ_KAYAM.dbf",
+   "bytes": 1354850
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_nataz_kayam/nataz_kayam.zip"
+}

@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_bus_speed_delta",
+ "title": "חצב (geo.mot.gov.il) – אוטובוסים - הפרשי מהירות",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/bus_speed/resource/a92b1de1-8006-4369-9d7f-f3b4f711671d/download/BUS_SPEED.ZIP",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/bus_speed/resource/ccea1923-e1b2-4b64-a334-968235adc415/download/BUS_SPEED.csv",
+ "checked": "2026-12-02T19:30:53Z",
+ "file": "BUS_SPEED.ZIP",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/bus_speed/resource/a92b1de1-8006-4369-9d7f-f3b4f711671d/download/BUS_SPEED.ZIP",
+ "bytes": 124554029,
+ "sha256": "ca12f00b1d0ede6e1dda5b434c06c6168132521e21e304ea002f9a51b0ef4566",
+ "files": [
+  {
+   "name": "BUS_SPEED.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "BUS_SPEED.dbf",
+   "bytes": 502617090
+  },
+  {
+   "name": "BUS_SPEED.lyr",
+   "bytes": 15872
+  },
+  {
+   "name": "BUS_SPEED.prj",
+   "bytes": 428
+  },
+  {
+   "name": "BUS_SPEED.sbn",
+   "bytes": 6295828
+  },
+  {
+   "name": "BUS_SPEED.sbx",
+   "bytes": 81524
+  },
+  {
+   "name": "BUS_SPEED.shp",
+   "bytes": 62827084
+  },
+  {
+   "name": "BUS_SPEED.shx",
+   "bytes": 5711644
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_bus_speed_delta/BUS_SPEED.ZIP"
+}

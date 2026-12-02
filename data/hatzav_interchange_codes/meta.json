@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_interchange_codes",
+ "title": "חצב (geo.mot.gov.il) – קוד מחלף",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/interchange_codes/resource/fcbbe754-edd7-4364-ac4f-6f9596ec241c/download/interchange_codes.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/interchange_codes/resource/b669cece-8cdd-4db9-8591-5fb6e9a7e1b9/download/interchange_codes.csv",
+ "checked": "2026-12-02T19:32:07Z",
+ "file": "interchange_codes.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/interchange_codes/resource/fcbbe754-edd7-4364-ac4f-6f9596ec241c/download/interchange_codes.zip",
+ "bytes": 15830,
+ "sha256": "a774ba4278f031a672997ba2608102f7377b241be7c614820aa9d2fded4b629b",
+ "files": [
+  {
+   "name": "INTERCHANGE_CODES.lyr",
+   "bytes": 7168
+  },
+  {
+   "name": "INTERCHANGE_CODES.prj",
+   "bytes": 428
+  },
+  {
+   "name": "INTERCHANGE_CODES.sbn",
+   "bytes": 2860
+  },
+  {
+   "name": "INTERCHANGE_CODES.sbx",
+   "bytes": 284
+  },
+  {
+   "name": "INTERCHANGE_CODES.shp",
+   "bytes": 7436
+  },
+  {
+   "name": "INTERCHANGE_CODES.shx",
+   "bytes": 2196
+  },
+  {
+   "name": "INTERCHANGE_CODES.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "INTERCHANGE_CODES.dbf",
+   "bytes": 49252
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_interchange_codes/interchange_codes.zip"
+}

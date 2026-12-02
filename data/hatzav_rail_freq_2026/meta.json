@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_rail_freq_2026",
+ "title": "חצב (geo.mot.gov.il) – רכבת כבדה - תדירות שעתית 2026",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/rail_freq_2026/resource/a1bfa0d7-e0e2-49ef-b26a-a0d62cfa0ee0/download/rail_freq_2026.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/rail_freq_2026/resource/24a68c2d-2f6f-4cac-9662-6cd07b3b21c3/download/rail_freq_2026.csv",
+ "checked": "2026-12-02T19:29:14Z",
+ "file": "rail_freq_2026.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/rail_freq_2026/resource/a1bfa0d7-e0e2-49ef-b26a-a0d62cfa0ee0/download/rail_freq_2026.zip",
+ "bytes": 55800,
+ "sha256": "8747e88f063d17758ce82345203308e3b1b8f8a8639fd806b1690ae498cd7eb8",
+ "files": [
+  {
+   "name": "RAIL_FREQ_2026.lyr",
+   "bytes": 8704
+  },
+  {
+   "name": "RAIL_FREQ_2026.prj",
+   "bytes": 428
+  },
+  {
+   "name": "RAIL_FREQ_2026.sbn",
+   "bytes": 1068
+  },
+  {
+   "name": "RAIL_FREQ_2026.sbx",
+   "bytes": 196
+  },
+  {
+   "name": "RAIL_FREQ_2026.shp",
+   "bytes": 70660
+  },
+  {
+   "name": "RAIL_FREQ_2026.shx",
+   "bytes": 852
+  },
+  {
+   "name": "RAIL_FREQ_2026.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "RAIL_FREQ_2026.dbf",
+   "bytes": 10440
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_rail_freq_2026/rail_freq_2026.zip"
+}

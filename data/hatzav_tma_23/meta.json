@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_tma_23",
+ "title": "חצב (geo.mot.gov.il) – תמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/9e0aca66-772f-4a3f-8d8d-3a8095abebc6/resource/5490d11d-f092-4e0a-b68f-2bcda4cc1cb2/download/tma_23.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/9e0aca66-772f-4a3f-8d8d-3a8095abebc6/resource/1d421a2a-c7cd-4216-830c-c56419378d0e/download/tma_23.csv",
+ "checked": "2026-12-02T19:16:19Z",
+ "file": "tma_23.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/9e0aca66-772f-4a3f-8d8d-3a8095abebc6/resource/5490d11d-f092-4e0a-b68f-2bcda4cc1cb2/download/tma_23.zip",
+ "bytes": 198088,
+ "sha256": "db62730fa4358d8d71b4b6614edd847f73f74de5516ca9747e382ebb731a222e",
+ "files": [
+  {
+   "name": "TMA_23.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TMA_23.dbf",
+   "bytes": 45797
+  },
+  {
+   "name": "TMA_23.prj",
+   "bytes": 428
+  },
+  {
+   "name": "TMA_23.sbn",
+   "bytes": 2316
+  },
+  {
+   "name": "TMA_23.sbx",
+   "bytes": 252
+  },
+  {
+   "name": "TMA_23.shp",
+   "bytes": 292588
+  },
+  {
+   "name": "TMA_23.shp.xml",
+   "bytes": 19501
+  },
+  {
+   "name": "TMA_23.shx",
+   "bytes": 1932
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_tma_23/tma_23.zip"
+}

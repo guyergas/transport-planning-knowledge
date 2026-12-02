@@ -1,0 +1,45 @@
+{
+ "name": "hatzav_metrofan",
+ "title": "חצב (geo.mot.gov.il) – מטרופן",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/ce345e12-77fc-4fcb-9cb3-a369b5f87709/resource/5f6cfbd5-f733-4f3b-ba8f-1c7b6e4f031b/download/metrofan.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/ce345e12-77fc-4fcb-9cb3-a369b5f87709/resource/6ac4334d-808a-4ee6-8ef8-6a2f129256ea/download/metrofan.csv",
+ "checked": "2026-12-02T19:31:39Z",
+ "file": "metrofan.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/ce345e12-77fc-4fcb-9cb3-a369b5f87709/resource/5f6cfbd5-f733-4f3b-ba8f-1c7b6e4f031b/download/metrofan.zip",
+ "bytes": 111130,
+ "sha256": "89e521973c692ba1a164b9b3a30618b909a7ae72eb6a13fe447e699da6046e5f",
+ "files": [
+  {
+   "name": "METROFAN.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "METROFAN.dbf",
+   "bytes": 139272
+  },
+  {
+   "name": "METROFAN.prj",
+   "bytes": 428
+  },
+  {
+   "name": "METROFAN.sbn",
+   "bytes": 4196
+  },
+  {
+   "name": "METROFAN.sbx",
+   "bytes": 404
+  },
+  {
+   "name": "METROFAN.shp",
+   "bytes": 144540
+  },
+  {
+   "name": "METROFAN.shx",
+   "bytes": 3388
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_metrofan/metrofan.zip"
+}

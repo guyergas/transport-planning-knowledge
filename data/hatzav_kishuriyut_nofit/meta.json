@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_kishuriyut_nofit",
+ "title": "חצב (geo.mot.gov.il) – קישוריות רק",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/kishuriyut_nofit/resource/14ffc1dc-83d7-4823-8871-c7c552f237c5/download/kishuriyut_nofit.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/kishuriyut_nofit/resource/9e2893d2-3eef-4240-abad-76255678d4ba/download/kishuriyut_nofit.csv",
+ "checked": "2026-12-02T19:31:17Z",
+ "file": "kishuriyut_nofit.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/kishuriyut_nofit/resource/14ffc1dc-83d7-4823-8871-c7c552f237c5/download/kishuriyut_nofit.zip",
+ "bytes": 54164,
+ "sha256": "8e635174e7994aaec174cec7834e92a3765949c6548bf407f9dc19c773363074",
+ "files": [
+  {
+   "name": "KISHURIYUT_NOFIT.sbn",
+   "bytes": 1476
+  },
+  {
+   "name": "KISHURIYUT_NOFIT.sbx",
+   "bytes": 188
+  },
+  {
+   "name": "KISHURIYUT_NOFIT.shp",
+   "bytes": 59816
+  },
+  {
+   "name": "KISHURIYUT_NOFIT.shx",
+   "bytes": 1180
+  },
+  {
+   "name": "KISHURIYUT_NOFIT.lyr",
+   "bytes": 15360
+  },
+  {
+   "name": "KISHURIYUT_NOFIT.prj",
+   "bytes": 428
+  },
+  {
+   "name": "KISHURIYUT_NOFIT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "KISHURIYUT_NOFIT.dbf",
+   "bytes": 78139
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_kishuriyut_nofit/kishuriyut_nofit.zip"
+}

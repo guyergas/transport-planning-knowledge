@@ -1,0 +1,53 @@
+{
+ "name": "hatzav_tma42_pass",
+ "title": "חצב (geo.mot.gov.il) – תמ",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/26cb2892-de98-46f5-992f-b5fdd20c6b9d/download/tma42_pass.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/140656f2-58b8-4914-91ef-d03aa5e4ed74/download/tma42_pass.csv",
+ "checked": "2026-12-02T19:22:47Z",
+ "file": "tma42_pass.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/cb1f204e-3edb-4bdd-93c3-2c7f5de579a3/resource/26cb2892-de98-46f5-992f-b5fdd20c6b9d/download/tma42_pass.zip",
+ "bytes": 7480,
+ "sha256": "e73e6df1ef11d83d11750148328cfed5e89574d4b0b06c3658f911c598da6dd7",
+ "files": [
+  {
+   "name": "TMA42_PASS.sbn",
+   "bytes": 148
+  },
+  {
+   "name": "TMA42_PASS.sbx",
+   "bytes": 116
+  },
+  {
+   "name": "TMA42_PASS.shp",
+   "bytes": 128
+  },
+  {
+   "name": "TMA42_PASS.shp.xml",
+   "bytes": 16035
+  },
+  {
+   "name": "TMA42_PASS.shx",
+   "bytes": 108
+  },
+  {
+   "name": "TMA42_PASS.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TMA42_PASS.dbf",
+   "bytes": 157
+  },
+  {
+   "name": "TMA42_PASS.lyr",
+   "bytes": 7680
+  },
+  {
+   "name": "TMA42_PASS.prj",
+   "bytes": 428
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_tma42_pass/tma42_pass.zip"
+}

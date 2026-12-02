@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_brt_line",
+ "title": "חצב (geo.mot.gov.il) – BRT - קווים במטרופולין  ת",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/66ba64f9-f47c-4c0a-917f-e3cdaf1cf6b1/resource/8d4d11cc-0406-4cb4-8344-d2752b89e003/download/brt_line.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/66ba64f9-f47c-4c0a-917f-e3cdaf1cf6b1/resource/1859ef16-1f1e-45d1-8265-297e8be40fde/download/brt_line.csv",
+ "checked": "2026-12-02T19:30:18Z",
+ "file": "brt_line.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/66ba64f9-f47c-4c0a-917f-e3cdaf1cf6b1/resource/8d4d11cc-0406-4cb4-8344-d2752b89e003/download/brt_line.zip",
+ "bytes": 38030,
+ "sha256": "4969a1508efd5aaefcb3b8b19d6534bdcb449a87e9d9c2036a3f6309e8903c6d",
+ "files": [
+  {
+   "name": "BRT_LINE.lyr",
+   "bytes": 12800
+  },
+  {
+   "name": "BRT_LINE.prj",
+   "bytes": 428
+  },
+  {
+   "name": "BRT_LINE.sbn",
+   "bytes": 308
+  },
+  {
+   "name": "BRT_LINE.sbx",
+   "bytes": 132
+  },
+  {
+   "name": "BRT_LINE.shp",
+   "bytes": 46696
+  },
+  {
+   "name": "BRT_LINE.shx",
+   "bytes": 252
+  },
+  {
+   "name": "BRT_LINE.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "BRT_LINE.dbf",
+   "bytes": 16042
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_brt_line/brt_line.zip"
+}

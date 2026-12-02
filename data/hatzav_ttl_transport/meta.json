@@ -1,0 +1,49 @@
+{
+ "name": "hatzav_ttl_transport",
+ "title": "חצב (geo.mot.gov.il) – תת",
+ "page": "https://geo.mot.gov.il/",
+ "url": "https://data.gov.il/dataset/5641b8c0-52d6-415d-95f7-abf9e1218ea1/resource/c50fdc71-d52a-4b8f-ac7c-f99af53022e6/download/ttl_transport.zip",
+ "refresh_days": 30,
+ "csv": "https://data.gov.il/dataset/ttl_transport/resource/1f2d023b-da8e-4afd-b478-5f01f5865f77/download/ttl_transport.csv",
+ "checked": "2026-12-02T19:31:26Z",
+ "file": "ttl_transport.zip",
+ "status": 200,
+ "via": "https://data.gov.il/dataset/5641b8c0-52d6-415d-95f7-abf9e1218ea1/resource/c50fdc71-d52a-4b8f-ac7c-f99af53022e6/download/ttl_transport.zip",
+ "bytes": 3096424,
+ "sha256": "fb7c90b063d907d61a62f4a64ebcf68925b71b90df626dcaac51fe04ddf257ab",
+ "files": [
+  {
+   "name": "TTL_TRANSPORT.sbn",
+   "bytes": 1636
+  },
+  {
+   "name": "TTL_TRANSPORT.sbx",
+   "bytes": 204
+  },
+  {
+   "name": "TTL_TRANSPORT.shp",
+   "bytes": 5075528
+  },
+  {
+   "name": "TTL_TRANSPORT.shx",
+   "bytes": 1316
+  },
+  {
+   "name": "TTL_TRANSPORT.cpg",
+   "bytes": 5
+  },
+  {
+   "name": "TTL_TRANSPORT.dbf",
+   "bytes": 161658
+  },
+  {
+   "name": "TTL_TRANSPORT.lyr",
+   "bytes": 8192
+  },
+  {
+   "name": "TTL_TRANSPORT.prj",
+   "bytes": 428
+  }
+ ],
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-hatzav_ttl_transport/ttl_transport.zip"
+}
