@@ -18,10 +18,20 @@ def main():
       if msgs: log('messages: ' + ' | '.join(msgs)[:300])
       for f in pg.frames:
           log(f'frame: {f.url.split("?")[0]}')
+      reqs = []
+      pg.on('request', lambda r: reqs.append(r.method + ' ' + r.url.split('?')[0]) if r.resource_type in ('xhr', 'fetch') else None)
+      for label in ['דוחות', 'שכבות', 'תח"צ', 'תחנות', 'קווים', 'קבצי מקור']:
+          try:
+              pg.get_by_text(label, exact=True).first.click(timeout=5000); time.sleep(4)
+              txt = re.sub(r'\s+', ' ', pg.inner_text('body'))
+              log(f'after click {label}: ' + txt[:600])
+          except Exception as e:
+              log(f'click {label}: {str(e)[:80]}')
+      for u in dict.fromkeys(reqs): log('xhr: ' + u)
       seen = set()
       for a in pg.query_selector_all('a, [onclick], button, li'):
-          t = re.sub(r'\s+', ' ', (a.inner_text() or '')).strip()[:60]; h = (a.get_attribute('href') or a.get_attribute('onclick') or '')[:120]
-          if t and (t, h) not in seen and not re.search(r'@|\d{9,}', t): seen.add((t, h)); log(f'item: {t} -> {h}')
+          t = re.sub(r'\s+', ' ', ((a.text_content() or ''))).strip()[:60]; h = (a.get_attribute('href') or a.get_attribute('onclick') or '')[:120]
+          if t and (t, h) not in seen and 'openProfileMenu' not in h and not re.search(r'@|\d{9,}', t): seen.add((t, h)); log(f'item: {t} -> {h}')
       ids = sorted({e.get_attribute('id') for e in pg.query_selector_all('input, select') if e.get_attribute('id')})
       log('fields: ' + ', '.join(ids)[:800])
       b.close()
