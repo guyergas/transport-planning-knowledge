@@ -1,3 +1,5 @@
-# Hatzav code
-https://geo.mot.gov.il/mainfunctionalities.js
-https://geo.mot.gov.il/
+# Tiltan entry points
+https://tiltan.ayalonhw.co.il/
+https://tiltan.ayalonhw.co.il/tiltan/
+https://tiltan.ayalonhw.co.il/Tiltan
+https://tiltan.ayalonhw.co.il/tiltan/login
