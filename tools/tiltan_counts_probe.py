@@ -45,19 +45,19 @@ try:
                 for j in range(5):
                     x = R['xmin'] + (R['xmax'] - R['xmin']) * i / 6; y = R['ymin'] + (R['ymax'] - R['ymin']) * j / 4
                     pts.append(list(tr.transform(x, y)))
-            res = pg.evaluate(JS_QUERY, [a['ci'], a['ai'], a['gi'], li, bi, pts[:3]])
+            res = pg.evaluate(JS_QUERY, [a['ci'], a['ai'], a['gi'], li, bi, pts[:1]])
             for r in res: log('q: ' + json.dumps(r, ensure_ascii=False)[:1500])
         # visual check: count stations and land-use layers over the area and over Jerusalem (control)
         os.makedirs('tiltan/shots', exist_ok=True)
         tr = Transformer.from_crs(2039, 4326, always_xy=True)
         cx, cy = tr.transform((R['xmin'] + R['xmax']) / 2, (R['ymin'] + R['ymax']) / 2)
+        lo0, la0 = tr.transform(R['xmin'], R['ymin']); lo1, la1 = tr.transform(R['xmax'], R['ymax'])
         for lyr in ['תחנות ספירה', 'ייעודי קרקע', 'תשתית רכיבה קיימת', 'מגרשי חניה']:
-            for tag, (lo, la, z) in {'area': (cx, cy, 14), 'jlm': (35.2137, 31.7683, 13)}.items():
+            for tag, bb in {'area': [[la0, lo0], [la1, lo1]], 'jlm': [[31.74, 35.17], [31.80, 35.25]]}.items():
                 try:
-                    pg.evaluate("""([l,lo,la,z])=>{ try{toolkit.pgl_map.show_layer([l],"On");}catch(e){}; leafletUtil.map.setView([la,lo],z,{animate:false}); }""", [lyr, lo, la, z])
-                    time.sleep(12)
-                    h = pg.evaluate_handle('() => leafletUtil.map.getContainer()')
-                    h.as_element().screenshot(path=f'tiltan/shots/{lyr.replace(" ", "_")}_{tag}.png')
+                    pg.evaluate("""([l,bb])=>{ try{toolkit.pgl_map.show_layer([l],"On");}catch(e){}; leafletUtil.map.fitBounds(bb); }""", [lyr, bb])
+                    time.sleep(15)
+                    pg.screenshot(path=f'tiltan/shots/{lyr.replace(" ", "_")}_{tag}.png', clip={'x': 80, 'y': 62, 'width': 1065, 'height': 900})
                     log(f'shot {lyr} {tag} ok')
                 except Exception as e: log(f'shot {lyr} {tag}: {str(e)[:200]}')
                 try: pg.evaluate("(l)=>{try{toolkit.pgl_map.show_layer([l],'Off');}catch(e){}}", lyr)
