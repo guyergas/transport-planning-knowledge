@@ -120,7 +120,7 @@ Same method as the hebrew-pdf-read skill.
 
 ## Israel-only access test (il-access, in trial)
 Workflow `il-access` connects through ExpressVPN (Israel exit) and checks geo.mot.gov.il (Hatzav) and Tiltan.
-Secrets set by Guy on github.com only: `EXPRESSVPN_OVPN`, `EXPRESSVPN_USER`, `EXPRESSVPN_PASS`. Run: push a new line to
+Secrets (environment "Env") set by Guy on github.com only: `EXPRESSVPN_OVPN`, `EXPRESSVPN_USER`, `EXPRESSVPN_PASS`. Run: push a new line to
 `il-access/run.txt`. Result: `il-access/result.txt` (no credentials). Not in the spec until the test passes.
 
 ## Known limits

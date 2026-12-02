@@ -16,6 +16,7 @@ concurrency: il-access
 jobs:
   test:
     runs-on: ubuntu-latest
+    environment: Env
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
