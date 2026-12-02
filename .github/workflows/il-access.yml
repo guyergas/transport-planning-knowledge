@@ -33,6 +33,9 @@ jobs:
           echo "country before VPN: $(curl -s --max-time 15 https://ipinfo.io/country)" >> $out
           if [ -z "$OVPN" ] || [ -z "$U" ] || [ -z "$P" ]; then echo "missing secrets" >> $out; exit 0; fi
           umask 077
+          U=$(printf '%s' "$U" | tr -d '\r\n\t ' ); P=$(printf '%s' "$P" | tr -d '\r\n\t ' )
+          # diagnostics without values: lengths, email-like username
+          echo "user: len=${#U} email_like=$(case "$U" in *@*) echo yes;; *) echo no;; esac) | pass: len=${#P}" >> $out
           # Windows-only / removed options in the vendor file; replaced for OpenVPN 2.6 on Linux
           printf '%s\n' "$OVPN" | sed -e '/^route-method/d' -e '/^route-delay/d' -e 's/^ns-cert-type server/remote-cert-tls server/' > /tmp/vpn.ovpn
           printf '%s\n%s\n' "$U" "$P" > /tmp/auth.txt
