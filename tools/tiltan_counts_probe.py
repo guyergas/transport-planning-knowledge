@@ -47,21 +47,36 @@ try:
                     pts.append(list(tr.transform(x, y)))
             res = pg.evaluate(JS_QUERY, [a['ci'], a['ai'], a['gi'], li, bi, pts[:1]])
             for r in res: log('q: ' + json.dumps(r, ensure_ascii=False)[:1500])
-        # visual check: count stations and land-use layers over the area and over Jerusalem (control)
+        # area view: fit, nudge the map so the app redraws, screenshot, find station markers, ask each one for its info
+        from PIL import Image
         os.makedirs('tiltan/shots', exist_ok=True)
         tr = Transformer.from_crs(2039, 4326, always_xy=True)
-        cx, cy = tr.transform((R['xmin'] + R['xmax']) / 2, (R['ymin'] + R['ymax']) / 2)
         lo0, la0 = tr.transform(R['xmin'], R['ymin']); lo1, la1 = tr.transform(R['xmax'], R['ymax'])
-        for lyr in ['תחנות ספירה', 'ייעודי קרקע', 'תשתית רכיבה קיימת', 'מגרשי חניה']:
-            for tag, bb in {'area': [[la0, lo0], [la1, lo1]], 'jlm': [[31.74, 35.17], [31.80, 35.25]]}.items():
-                try:
-                    pg.evaluate("""([l,bb])=>{ try{toolkit.pgl_map.show_layer([l],"On");}catch(e){}; leafletUtil.map.fitBounds(bb); }""", [lyr, bb])
-                    time.sleep(15)
-                    pg.screenshot(path=f'tiltan/shots/{lyr.replace(" ", "_")}_{tag}.png', clip={'x': 80, 'y': 62, 'width': 1065, 'height': 900})
-                    log(f'shot {lyr} {tag} ok')
-                except Exception as e: log(f'shot {lyr} {tag}: {str(e)[:200]}')
-                try: pg.evaluate("(l)=>{try{toolkit.pgl_map.show_layer([l],'Off');}catch(e){}}", lyr)
-                except Exception: pass
+        a, li, bi = hit[0]
+        pg.evaluate("""([ci,ai,gi,li,bb])=>{CurrentClass=ci;CurrentApp=ai;CurrentGroup=gi;CurrentLayer=li;
+            const g=ClassesObjArr[ci].AppsObjArr[ai].GroupsObjArr[gi]; try{toolkit.pgl_map.show_layer([g.targetLayer[li]],"On");}catch(e){}
+            leafletUtil.map.fitBounds(bb);}""", [a['ci'], a['ai'], a['gi'], li, [[la0, lo0], [la1, lo1]]])
+        time.sleep(8); pg.mouse.move(600, 500); pg.mouse.down(); pg.mouse.move(610, 505, steps=5); pg.mouse.up(); time.sleep(15)
+        rect = pg.evaluate("() => { const r = leafletUtil.map.getContainer().getBoundingClientRect(); return [r.x, r.y, r.width, r.height]; }")
+        log('map rect ' + str(rect) + ' bounds ' + json.dumps(pg.evaluate("() => leafletUtil.map.getBounds().toBBoxString()")))
+        pg.screenshot(path='/tmp/full.png'); pg.screenshot(path='tiltan/shots/counts_area.png', clip={'x': 80, 'y': 62, 'width': 1065, 'height': 900})
+        im = Image.open('/tmp/full.png').convert('RGB'); W, H = im.size; px = im.load(); seen = []
+        for y in range(70, min(H, 960), 2):
+            for x in range(80, 1140, 2):
+                r_, g_, b_ = px[x, y]
+                if r_ > 200 and g_ < 40 and b_ < 40 and all(abs(x - sx) > 8 or abs(y - sy) > 8 for sx, sy in seen): seen.append((x, y))
+        log(f'markers: {len(seen)}')
+        for (x, y) in seen[:60]:
+            r = pg.evaluate("""async ([ci,ai,gi,li,bi,cx,cy])=>{ const g=ClassesObjArr[ci].AppsObjArr[ai].GroupsObjArr[gi];
+              const req=caliper.map.getRequest(); req.UI=toolkit.regions.World.app_name; req.click_x=cx; req.click_y=cy;
+              req.layerName=g.targetLayer[li]; req.filedsArr=g.targetButtons[li][bi].countstable.filedsArr; req.DataStatus="all";
+              return await new Promise(ok=>{ const t=setTimeout(()=>ok({timeout:1}),40000);
+                caliper.map.RunMacro('StationCountsClass.GetStationInfo', req, "MapService.config", "MapControl",
+                  resp=>{clearTimeout(t); try{ ok(fromJsonString(decodeUtf8(caliper.get_json_string(resp)))); }catch(e){ ok({raw:String(caliper.get_json_string(resp)).slice(0,2000)}); }}, 'transparent'); }); }""",
+                [a['ci'], a['ai'], a['gi'], li, bi, x - rect[0], y - rect[1]])
+            if isinstance(r, dict):
+                for k in ('MapServerUserName', 'MapServerSessionID', 'MapServerGuestName'): r.pop(k, None)
+            log('station: ' + json.dumps(r, ensure_ascii=False)[:1200])
         b.close()
 except Exception:
     log('ERROR: ' + traceback.format_exc()[-1500:])

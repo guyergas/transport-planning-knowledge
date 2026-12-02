@@ -18,7 +18,7 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq openvpn
-          pip install -q playwright pyproj mapbox-vector-tile && python -m playwright install --with-deps chromium >/dev/null
+          pip install -q playwright pyproj mapbox-vector-tile pillow && python -m playwright install --with-deps chromium >/dev/null
       - name: VPN (Israel)
         env:
           OVPN: ${{ secrets.EXPRESSVPN_OVPN }}
