@@ -10,7 +10,7 @@ def main():
       b = p.chromium.launch(); pg = b.new_page(locale='he-IL', viewport={'width': 1600, 'height': 1000})
       pg.goto('https://tiltan.ayalonhw.co.il/', wait_until='networkidle', timeout=90000)
       pg.fill('#emailTextBox', os.environ['TILTAN_USER'].strip()); pg.fill('#passwordTextBox', os.environ['TILTAN_PASS'].strip())
-      pg.click('#submitButton'); time.sleep(8); pg.wait_for_load_state('networkidle', timeout=60000)
+      pg.click('#submitButton'); time.sleep(5); pg.wait_for_load_state('domcontentloaded', timeout=60000); time.sleep(15)
       still = pg.query_selector('#passwordTextBox') is not None and pg.is_visible('#passwordTextBox')
       log(f'login: {"FAILED (login form still shown)" if still else "ok"}')
       log(f'url: {pg.url.split("?")[0]}  title: {pg.title().strip()}')
