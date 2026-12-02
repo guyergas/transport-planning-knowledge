@@ -55,7 +55,7 @@ try:
         a, li, bi = hit[0]
         pg.evaluate("""([ci,ai,gi,li,bb])=>{CurrentClass=ci;CurrentApp=ai;CurrentGroup=gi;CurrentLayer=li;
             const g=ClassesObjArr[ci].AppsObjArr[ai].GroupsObjArr[gi]; try{toolkit.pgl_map.show_layer([g.targetLayer[li]],"On");}catch(e){}
-            leafletUtil.map.fitBounds(bb);}""", [a['ci'], a['ai'], a['gi'], li, [[la0, lo0], [la1, lo1]]])
+            leafletUtil.map.fitBounds(bb,{paddingBottomRight:[470,0]});}""", [a['ci'], a['ai'], a['gi'], li, [[la0, lo0], [la1, lo1]]])
         time.sleep(8); pg.mouse.move(600, 500); pg.mouse.down(); pg.mouse.move(610, 505, steps=5); pg.mouse.up(); time.sleep(15)
         rect = pg.evaluate("() => { const r = leafletUtil.map.getContainer().getBoundingClientRect(); return [r.x, r.y, r.width, r.height]; }")
         log('map rect ' + str(rect) + ' bounds ' + json.dumps(pg.evaluate("() => leafletUtil.map.getBounds().toBBoxString()")))
@@ -66,7 +66,7 @@ try:
                 r_, g_, b_ = px[x, y]
                 if r_ > 200 and g_ < 40 and b_ < 40 and all(abs(x - sx) > 8 or abs(y - sy) > 8 for sx, sy in seen): seen.append((x, y))
         log(f'markers: {len(seen)}')
-        for (x, y) in seen[:60]:
+        for (x, y) in seen[:120]:
             r = pg.evaluate("""async ([ci,ai,gi,li,bi,cx,cy])=>{ const g=ClassesObjArr[ci].AppsObjArr[ai].GroupsObjArr[gi];
               const req=caliper.map.getRequest(); req.UI=toolkit.regions.World.app_name; req.click_x=cx; req.click_y=cy;
               req.layerName=g.targetLayer[li]; req.filedsArr=g.targetButtons[li][bi].countstable.filedsArr; req.DataStatus="all";
