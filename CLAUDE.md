@@ -132,7 +132,9 @@ Drive folder and deletes the asset. Downloadable layers also exist as national d
 
 ## Tiltan (tiltan)
 Workflow `tiltan` (VPN Israel, environment Env; secrets `TILTAN_USER`, `TILTAN_PASS`): push a new line to `tiltan/run.txt` →
-`tools/tiltan_probe.py` logs in (reCAPTCHA is only on the registration dialog) and writes `tiltan/probe.txt` (no credentials, no personal data).
+`tools/tiltan_probe.py` logs in (reCAPTCHA is only on the registration dialog) and writes `tiltan/probe.txt` + `tiltan/js/` (app code).
+Area pull: push `tiltan/requests/<name>.json` {"xmin","ymin","xmax","ymax"} (ITM) → `tools/tiltan_area.py`: every GTFS stop in the area →
+`StationValidations.ashx` (validations + residence distribution per stop) → Release `tiltan-area`, asset `<name>.json`; request file deleted after the run.
 
 ## Known limits
 - www.iroads.co.il: Imperva blocks GitHub IPs, even with Chromium (403).

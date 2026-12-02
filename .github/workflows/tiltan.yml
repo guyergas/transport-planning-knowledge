@@ -3,7 +3,7 @@ name: tiltan
 # Secrets (environment Env): EXPRESSVPN_*, TILTAN_USER, TILTAN_PASS. Output: tiltan/probe.txt (no credentials, no personal data).
 on:
   push:
-    paths: ['tiltan/run.txt']
+    paths: ['tiltan/run.txt', 'tiltan/requests/*.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,7 +18,7 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq openvpn
-          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+          pip install -q playwright pyproj && python -m playwright install --with-deps chromium >/dev/null
       - name: VPN (Israel)
         env:
           OVPN: ${{ secrets.EXPRESSVPN_OVPN }}
@@ -37,7 +37,16 @@ jobs:
         env:
           TILTAN_USER: ${{ secrets.TILTAN_USER }}
           TILTAN_PASS: ${{ secrets.TILTAN_PASS }}
-        run: python tools/tiltan_probe.py || true
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python tools/tiltan_probe.py || true
+          for f in tiltan/requests/*.json; do
+            [ -f "$f" ] || continue; n=$(basename "$f" .json)
+            gh release view tiltan-area >/dev/null 2>&1 || gh release create tiltan-area -t tiltan-area -n "Tiltan area pulls (transit; copied to project folders, then deleted)"
+            python tools/tiltan_area.py "$f" || true
+            cp "out/$n/tiltan_stations.json" "/tmp/$n.json" 2>/dev/null; gh release upload tiltan-area "/tmp/$n.json" --clobber || true
+            git rm -q "$f"
+          done
       - name: Save
         if: always()
         run: |
