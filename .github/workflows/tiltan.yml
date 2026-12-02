@@ -1,0 +1,45 @@
+name: tiltan
+# Tiltan (tiltan.ayalonhw.co.il) behind ExpressVPN (Israel exit). Trigger: push a new line to tiltan/run.txt.
+# Secrets (environment Env): EXPRESSVPN_*, TILTAN_USER, TILTAN_PASS. Output: tiltan/probe.txt (no credentials, no personal data).
+on:
+  push:
+    paths: ['tiltan/run.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: tiltan
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    environment: Env
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq openvpn
+          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+      - name: VPN (Israel)
+        env:
+          OVPN: ${{ secrets.EXPRESSVPN_OVPN }}
+          U: ${{ secrets.EXPRESSVPN_USER }}
+          P: ${{ secrets.EXPRESSVPN_PASS }}
+        run: |
+          umask 077
+          U=$(printf '%s' "$U" | tr -d '\r\n\t '); P=$(printf '%s' "$P" | tr -d '\r\n\t ')
+          printf '%s\n' "$OVPN" | sed -e '/^route-method/d' -e '/^route-delay/d' -e 's/^ns-cert-type server/remote-cert-tls server/' > /tmp/vpn.ovpn
+          printf '%s\n%s\n' "$U" "$P" > /tmp/auth.txt
+          sudo openvpn --config /tmp/vpn.ovpn --auth-user-pass /tmp/auth.txt --daemon --log /tmp/vpn.log
+          for i in $(seq 1 30); do sudo grep -q "Initialization Sequence Completed" /tmp/vpn.log && break; sleep 2; done
+          rm -f /tmp/auth.txt /tmp/vpn.ovpn
+          sudo grep -q "Initialization Sequence Completed" /tmp/vpn.log || { echo "VPN failed"; exit 1; }
+      - name: Probe
+        env:
+          TILTAN_USER: ${{ secrets.TILTAN_USER }}
+          TILTAN_PASS: ${{ secrets.TILTAN_PASS }}
+        run: python tools/tiltan_probe.py || true
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "fetch-bot"; git config user.email "fetch-bot@users.noreply.github.com"
+          git add tiltan/probe.txt 2>/dev/null; git diff --cached --quiet || { git commit -qm "tiltan: probe"; git pull -q --rebase && git push -q; }

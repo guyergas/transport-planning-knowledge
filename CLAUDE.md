@@ -86,7 +86,7 @@ Big data files (CSV/ZIP/PBF/XLSX) that projects clip locally — no OCR, no inde
 - Result: Release `data-<name>` (latest file, same name each time) + `data/<name>/meta.json` (status, checked, bytes, sha256, zip file list, asset URL; for ckan: per resource).
 - Project fetch tasks (spec section 15) download the asset and clip to the study area; never store national files in project folders. Record `checked` + `sha256` from meta.json as the source version. In reports, cite the ORIGINAL source (publisher, dataset, `url`/`page`, retrieval date, version), never the repo; links appear as short descriptive clickable text (Word hyperlink), never as a raw URL.
 - Query services stay in the project task (area query, no national file): Open Bus Stride API, iplan ArcGIS, GovMap, street-imagery APIs (KartaView/Mapillary), Tiltan boardings, Civil Administration plans (J&S), orthophoto. Decided by Guy 18.11.2026: these are pulled per project, not stored here. Split of responsibility: this repo only fetches and refreshes national files; component A (the project fetch task) does everything else — clipping national files to the study area, area-query services, processing, saving to the project folder, report.
-- Current: `tripscelular_1819` (cellular OD 2018–19 v1.3), `gtfs`, `cbs_accidents_puf`, `cbs_localities`, `osm_israel`, bicycle: `bike_infra_plan`, `bike_infra_exist`, `bike_ofneidan`, `bike_metrofan`, `bike_net_tlv`; Hatzav (geo.mot.gov.il, MOT GIS portal): `hatzav_<layer>` = the 115 downloadable layers (Shapefile zip from data.gov.il, as linked by the portal's DataNew.js; `csv` = attribute table URL), refresh 30 days. The other ~80 portal layers have no download (view only); `tikufim` = public-transport validations (clearing-house data behind Tiltan; Tiltan itself has reCAPTCHA login and is not automated). Data dictionaries/reports (PDF) go through the normal document pipeline (requests/).
+- Current: `tripscelular_1819` (cellular OD 2018–19 v1.3), `gtfs`, `cbs_accidents_puf`, `cbs_localities`, `osm_israel`, bicycle: `bike_infra_plan`, `bike_infra_exist`, `bike_ofneidan`, `bike_metrofan`, `bike_net_tlv`; Hatzav (geo.mot.gov.il, MOT GIS portal): `hatzav_<layer>` = the 115 downloadable layers (Shapefile zip from data.gov.il, as linked by the portal's DataNew.js; `csv` = attribute table URL), refresh 30 days. The other ~80 portal layers have no download (view only); `tikufim` = public-transport validations (clearing-house data behind Tiltan). Data dictionaries/reports (PDF) go through the normal document pipeline (requests/).
 
 ## CAD previews (DWG → SVG/PNG)
 Workflow `cad`: `cad/in/*.dwg` + `cad/sources.txt` (URLs of .dwg/.zip) → LibreDWG `dwg2dxf` → `tools/cad_render.py` (ezdxf + matplotlib) → `cad/out/<name>.png` + `<name>.txt` (texts/blocks with layer and position) +
@@ -129,6 +129,10 @@ Workflow `hatzav-area` (VPN Israel, environment Env): push `hatzav/requests/<nam
 saves a map image (jpg) and the features inside the area (json); `tools/hatzav_counts.py` adds the full traffic-count files in the area (`counts/`, from geo.mot.gov.il/downloadFiles, list from `hatzav_sfirot`) → Release `hatzav-area`, asset `<name>.zip`.
 The request file is deleted after the run (no project data stays here). The session copies the zip content to the project's
 Drive folder and deletes the asset. Downloadable layers also exist as national datasets `hatzav_<layer>` (above).
+
+## Tiltan (tiltan)
+Workflow `tiltan` (VPN Israel, environment Env; secrets `TILTAN_USER`, `TILTAN_PASS`): push a new line to `tiltan/run.txt` →
+`tools/tiltan_probe.py` logs in (reCAPTCHA is only on the registration dialog) and writes `tiltan/probe.txt` (no credentials, no personal data).
 
 ## Known limits
 - www.iroads.co.il: Imperva blocks GitHub IPs, even with Chromium (403).
