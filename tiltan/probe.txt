@@ -61,9 +61,9 @@ js: leaflet_leaflet.ScaleFactor-master_leaflet.scalefactor.js 1876
 inline js: 2532085
 ctl: INPUT __EVENTTARGET | | | 
 ctl: INPUT __EVENTARGUMENT | | | 
-ctl: INPUT __VIEWSTATE | | /wEPDwULLTEwNTExMDI1NDBkZJtq5nPCsCcHkP1a | 
+ctl: INPUT __VIEWSTATE | | /wEPDwULLTEwNTExMDI1NDBkZK+Q2Gprlgfk6qAr | 
 ctl: INPUT __VIEWSTATEGENERATOR | | 7E16A3A6 | 
-ctl: INPUT __EVENTVALIDATION | | /wEdAALh5PkK8I17Tqms6ACJ35hz/YhwaAURalWP | 
+ctl: INPUT __EVENTVALIDATION | | /wEdAAJ6S318lTQQevML71PqgTiR/YhwaAURalWP | 
 ctl: BUTTON apps_button | | | 
 ctl: BUTTON library_button | | | setLibrary(); $(this).addClass('selected-tool-button-header').removeClass('hover-button-header'); $(this).parent().css({
 ctl: BUTTON status_button | | | ToggleMapStatusWindow($(this)); return false;
@@ -179,8 +179,8 @@ ctl: INPUT radius_value | | |
 ctl: SELECT area_geoSelect_layer_list | | | 
 ctl: INPUT switch_selc_button | | | 
 ctl: SELECT FSL_תחנות_ספירה | | -1 | 
-ctl: INPUT dp1796246108805 | | | 
-ctl: INPUT dp1796246108806 | | | 
+ctl: INPUT dp1796246454257 | | | 
+ctl: INPUT dp1796246454258 | | | 
 ctl: INPUT filterZoom_checkbox | | on | if (this.checked) filterSelectControl.is_filter_zoom = true; else filterSelectControl.is_filter_zoom = false;
 ctl: INPUT yyyy | | עדכן | setFilterSelection();
 ctl: INPUT pppp | | נקה | cleanFilterSelection();
