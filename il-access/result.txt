@@ -1,4 +1,4 @@
-run: 2026-12-02T19:32:05Z
+run: 2026-12-02T20:26:05Z
 country before VPN: US
 user: len=24 email_like=no | pass: len=24
 vpn: connected
@@ -11,5 +11,7 @@ country after VPN: {
 }
 https://geo.mot.gov.il/ -> 200 https://geo.mot.gov.il/ (375382 bytes, title:  משרד התחבורה GIS )
 https://tiltan.ayalonhw.co.il/tiltan -> 404 https://tiltan.ayalonhw.co.il/tiltan (0 bytes, title: )
-probe 1: https://geo.mot.gov.il/mainfunctionalities.js -> 200 application/javascript (937165 bytes)
-probe 2: https://geo.mot.gov.il/ -> 200 text/html (375382 bytes)
+probe 1: https://tiltan.ayalonhw.co.il/ -> 200 text/html; charset=utf-8 (109863 bytes)
+probe 2: https://tiltan.ayalonhw.co.il/tiltan/ -> 404  (0 bytes)
+probe 3: https://tiltan.ayalonhw.co.il/Tiltan -> 404  (0 bytes)
+probe 4: https://tiltan.ayalonhw.co.il/tiltan/login -> 404  (0 bytes)
