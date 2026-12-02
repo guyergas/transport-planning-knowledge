@@ -1,0 +1,54 @@
+name: hatzav-area
+# Area pull from Hatzav (geo.mot.gov.il) behind ExpressVPN (Israel exit): map image + features per layer.
+# Trigger: push hatzav/requests/<name>.json {"xmin","ymin","xmax","ymax"} (ITM) [,"layers":[...]].
+# Output: Release "hatzav-area", asset <name>.zip (images + json + index.json). The request file is removed after the run,
+# so no project data stays in the repo; the session copies the zip to the project's Drive folder and deletes the asset.
+on:
+  push:
+    paths: ['hatzav/requests/*.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: hatzav-area
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    environment: Env
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq openvpn zip
+          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+      - name: VPN (Israel)
+        env:
+          OVPN: ${{ secrets.EXPRESSVPN_OVPN }}
+          U: ${{ secrets.EXPRESSVPN_USER }}
+          P: ${{ secrets.EXPRESSVPN_PASS }}
+        run: |
+          umask 077
+          U=$(printf '%s' "$U" | tr -d '\r\n\t '); P=$(printf '%s' "$P" | tr -d '\r\n\t ')
+          printf '%s\n' "$OVPN" | sed -e '/^route-method/d' -e '/^route-delay/d' -e 's/^ns-cert-type server/remote-cert-tls server/' > /tmp/vpn.ovpn
+          printf '%s\n%s\n' "$U" "$P" > /tmp/auth.txt
+          sudo openvpn --config /tmp/vpn.ovpn --auth-user-pass /tmp/auth.txt --daemon --log /tmp/vpn.log
+          for i in $(seq 1 30); do sudo grep -q "Initialization Sequence Completed" /tmp/vpn.log && break; sleep 2; done
+          rm -f /tmp/auth.txt /tmp/vpn.ovpn
+          sudo grep -q "Initialization Sequence Completed" /tmp/vpn.log || { echo "VPN failed"; exit 1; }
+      - name: Pull
+        run: |
+          gh release view hatzav-area >/dev/null 2>&1 || gh release create hatzav-area -t hatzav-area -n "Hatzav area pulls (transit; copied to project folders, then deleted)"
+          for f in hatzav/requests/*.json; do
+            [ -f "$f" ] || continue; n=$(basename "$f" .json)
+            python tools/hatzav_area.py "$f" || true
+            (cd out && zip -qr "../$n.zip" "$n")
+            gh release upload hatzav-area "$n.zip" --clobber
+            git rm -q "$f"
+          done
+      - name: Clean request files
+        if: always()
+        run: |
+          git config user.name "fetch-bot"; git config user.email "fetch-bot@users.noreply.github.com"
+          git diff --cached --quiet || { git commit -qm "hatzav-area: done"; git pull -q --rebase && git push -q; }

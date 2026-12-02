@@ -123,6 +123,13 @@ Workflow `il-access` connects through ExpressVPN (Israel exit) and checks geo.mo
 Secrets (environment "Env") set by Guy on github.com only: `EXPRESSVPN_OVPN`, `EXPRESSVPN_USER`, `EXPRESSVPN_PASS`. Run: push a new line to
 `il-access/run.txt`. Result: `il-access/result.txt` (no credentials). Not in the spec until the test passes.
 
+## Hatzav area pull (hatzav-area)
+Workflow `hatzav-area` (VPN Israel, environment Env): push `hatzav/requests/<name>.json` {"xmin","ymin","xmax","ymax"} in ITM
+[, "layers": [...]] → `tools/hatzav_area.py` opens geo.mot.gov.il in Chromium, zooms to the area and, per portal layer,
+saves a map image (jpg) and the features inside the area (json) → Release `hatzav-area`, asset `<name>.zip`.
+The request file is deleted after the run (no project data stays here). The session copies the zip content to the project's
+Drive folder and deletes the asset. Downloadable layers also exist as national datasets `hatzav_<layer>` (above).
+
 ## Known limits
 - www.iroads.co.il: Imperva blocks GitHub IPs, even with Chromium (403).
 - gov.il HTML pages need the Chromium fallback (Cloudflare 403 to curl); gov.il BlobFolder files download directly.
