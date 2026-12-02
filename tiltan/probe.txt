@@ -1,455 +1,343 @@
-login: ok
-url: https://tiltan.ayalonhw.co.il/App.aspx  title: מערכת תלתן - GIS
-frame: https://tiltan.ayalonhw.co.il/App.aspx
-frame: about:blank
-frame: about:blank
-click דוחות: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for get_by_text("ד
-click שכבות: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for get_by_text("ש
-click תח"צ: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for get_by_text("ת
-click תחנות: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for get_by_text("ת
-click קווים: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for get_by_text("ק
-click קבצי מקור: Locator.click: Timeout 5000ms exceeded.
-Call log:
-  - waiting for get_by_text("ק
-item: יישומים -> 
-item: שכבות -> 
-item: דוחות -> setLibrary(); $(this).addClass('selected-tool-button-header').removeClass('hover-button-header'); $(this).parent().css({
-item: סטטוס -> ToggleMapStatusWindow($(this)); return false;
-item: עזרה -> window.open('/helpcenter/main.html?30112026'); return false;
-item: Bubble with inner icon (centered) Chat bubble with centered  -> window.open('https://chatgpt.com/g/g-69724c4592948191a6d27a5e028f6670-m-rkt-tltn'); return false;
-item: שיתוף -> openMapURLMenu(); return false;
-item: חיפוש -> openStreetSearchingMenu(); return false;
-item: פתח ב.. -> openSharingMenu(); return false;
-item: שמירה -> openMapCropMenu(); return false;
-item: איפוס -> newRefershLayerTree();
-item: תח"צ -> 
-item: תנועה -> 
-item: סטטוטוריקה -> 
-item: סקרים -> 
-item: אזורים -> 
-item: רישוי -> 
-item: רישוי -> #
-item: מדדי תפקוד -> 
-item: מדדי תפקוד -> #
-item: תשתיות -> 
-item: תשתיות -> #
-item: תכניות תח"צ -> 
-item: תכניות תח"צ -> #
-item: רכבת כבדה -> 
-item: רכבת כבדה -> #
-item: רק"ל מצב קיים -> 
-item: רק"ל מצב קיים -> #
-item: מתע"ן מצב מתוכנן -> 
-item: מתע"ן מצב מתוכנן -> #
-item: אחר -> 
-item: אחר -> #
-item: תפקוד -> 
-item: תפקוד -> #
-item: אופניים -> 
-item: אופניים -> #
-item: הליכתיות -> 
-item: הליכתיות -> #
-item: שימושי קרקע -> 
-item: שימושי קרקע -> #
-item: פרצלציה -> 
-item: פרצלציה -> #
-item: מבנים -> 
-item: מבנים -> #
-item: סקר סלולרי -> 
-item: סקר סלולרי -> #
-item: סקר חניה ירושלים -> 
-item: סקר חניה ירושלים -> #
-item: למ"ס -> 
-item: למ"ס -> #
-item: רמה ארצית -> 
-item: רמה ארצית -> #
-item: מטרופולין תל אביב -> 
-item: מטרופולין תל אביב -> #
-item: מטרופולין ירושלים -> 
-item: מטרופולין ירושלים -> #
-item: מטרופולין חיפה -> 
-item: מטרופולין חיפה -> #
-item: נקה תחום נוכחי -> unselectingtAppsClass();
-item: איפוס כל התחומים -> showUnselectAppsWindow($(this));
-item: פרויקטים -> 
-item: נתוני רקע -> 
-item: קווים -> 
-item: תחנות -> 
-item: מתודולוגיה -> https://ayalonhw.co.il/
-item: קבצי מקור -> #
-item: כאן -> https://ayalonhw.co.il/
-item: התמקד -> leafletUtil.map.setZoom($(this).data('step'));
-item: x -> hideOverlay();
-item: תחבורהותעסוקה במזרח ירושלים -> 
-item: תחבורהותעסוקה במזרח ירושלים -> javascript:void(0);
-item: רכבת ישראל -> 
-item: רכבת ישראל -> javascript:void(0);
-item: סקרי תנועהתל-אביב -> 
-item: סקרי תנועהתל-אביב -> javascript:void(0);
-item: סקרי נוסעים -> 
-item: סקרי נוסעים -> javascript:void(0);
-item: סקרי חניהירושלים -> 
-item: סקרי חניהירושלים -> javascript:void(0);
-item: סקרי הרגלינסיעה -> 
-item: סקרי הרגלינסיעה -> javascript:void(0);
-item: סקר שביעותרצון משתמשיתחצ -> 
-item: סקר שביעותרצון משתמשיתחצ -> javascript:void(0);
-item: נתיבי העדפהלתחבורהציבורית -> 
-item: נתיבי העדפהלתחבורהציבורית -> javascript:void(0);
-item: נתוניםסלולריים -> 
-item: נתוניםסלולריים -> javascript:void(0);
-item: נתוניםמרכזיים בתחצ -> 
-item: נתוניםמרכזיים בתחצ -> javascript:void(0);
-item: מתודולוגיה -> 
-item: מתודולוגיה -> javascript:void(0);
-item: מאיץ מפות עירוניות -> 
-item: מאיץ מפות עירוניות -> javascript:void(0);
-item: בקרת פעילותהרכבת הקלהירושלים -> 
-item: בקרת פעילותהרכבת הקלהירושלים -> javascript:void(0);
-item: 1 -> 
-item: 2 -> 
-item: 3 -> 
-item: סקר סלולריארצי2018-2019 -> 
-item: סקר סלולריארצי2018-2019 -> javascript:void(0);
-item: סקרי תחבורהציבוריתתל-אביב -> 
-item: סקרי תחבורהציבוריתתל-אביב -> javascript:void(0);
-item: סקרי תחבורהציבוריתירושלים -> 
-item: סקרי תחבורהציבוריתירושלים -> javascript:void(0);
-item: סקרי תחבורהציבורית חיפה -> 
-item: סקרי תחבורהציבורית חיפה -> javascript:void(0);
-item: ספירת נוסעים -> 
-item: ספירת נוסעים -> javascript:void(0);
-item: שכבות פעילות -> 
-item: שכבות פעילות -> #
-item: WGS84: -> 
-item: ITM: -> 
-item: פרופיל משתמש -> 
-item: הגדרות משתמש -> 
-item: הגדרות משתמש -> update_blockUI('userSettingWindow');
-item: סביבות עבודה שלי -> 
-item: סביבות עבודה שלי -> jQuery('#choice_window').hide(); update_blockUI('userWorkspacesWindow');
-item: יציאה -> 
-item: יציאה -> javascript:__doPostBack('HeaderControl1$btnClick','')
-item: שלח -> askQuestionNew(document.getElementById('chatAIQuestion').value); return false;
-item: טען אזורים -> loadPostgresLayerFromServer();
-item: טען אזורים -> loadPostgresVectorTileLayer("1703", null, []);
-item: תווית -> setPostgresVectorTileLabel("1703","taz_1270");
-item: הסר שכבה -> removePostgresVectorTileLayer("1703");
-item: הצגת מתודולוגיה -> https://tiltan.ayalonhw.co.il/TiltanFiles/Methodology/מתודולוגיה  -  התפלגות מיקום מגורים לפי תחנה.pdf
-item: תצוגת מפה תצוגת דוח -> toggleStationValidationsMapView();
-item: × -> closeStationValidations();
-item: Developed by PGL -> https://pgl.co.il
-item: Powered by TransCAD for the Web -> https://www.caliper.com/web/transcad.htm
-item: Leaflet -> https://leafletjs.com
-item: עזרה -> load_and_update_blockUI('help_message', function () { update_blockUI('help_message'); }, 'Help/start.htm');
-item: תנאי שימוש -> load_and_update_blockUI('help_message', function () { update_blockUI('help_message'); }, 'Help/Conditions.htm');
-item: אודות -> load_and_update_blockUI('help_message', function () { update_blockUI('help_message'); }, 'Help/About.htm');
-item: + -> #
-item: − -> #
-item: מדידה -> #
-item: צור מדידה חדשה -> 
-item: צור מדידה חדשה -> #
-item: סגור -> 
-item: סגור -> #
-item: בטל -> 
-item: בטל -> #
-item: סיים מדידה -> 
-item: סיים מדידה -> #
-item: Leaflet -> http://leafletjs.com
-item: Esri -> https://www.esri.com
-item: פתח מפה ב.. -> 
-item: Google Maps מפה תצלום אוויר עומסי תנועה -> 
-item: Google Maps -> javascript:void(0);
-item: מפה -> 
-item: מפה -> javascript:void(0);
-item: תצלום אוויר -> 
-item: תצלום אוויר -> javascript:void(0);
-item: עומסי תנועה -> 
-item: עומסי תנועה -> javascript:void(0);
-item: govMap מפה תצלום אוויר תצלום אוויר משולב גושים וחלקות יעודי  -> 
-item: govMap -> javascript:void(0);
-item: תצלום אוויר משולב -> 
-item: תצלום אוויר משולב -> javascript:void(0);
-item: גושים וחלקות -> 
-item: גושים וחלקות -> javascript:void(0);
-item: יעודי קרקע מבא"ת -> 
-item: יעודי קרקע מבא"ת -> javascript:void(0);
-item: תב"ע מגרשים רמ"י -> 
-item: תב"ע מגרשים רמ"י -> javascript:void(0);
-item: תחנות אוטובוס -> 
-item: תחנות אוטובוס -> javascript:void(0);
-item: geoMot מפה פרויקטי תשתית תחבורה חניוני חנה וסע ממשקים אגף תכ -> 
-item: geoMot -> javascript:void(0);
-item: פרויקטי תשתית תחבורה -> 
-item: פרויקטי תשתית תחבורה -> javascript:void(0);
-item: חניוני חנה וסע -> 
-item: חניוני חנה וסע -> javascript:void(0);
-item: ממשקים אגף תכנון 2023 -> 
-item: ממשקים אגף תכנון 2023 -> javascript:void(0);
-item: ממשקים אגף תכנון 2030 -> 
-item: ממשקים אגף תכנון 2030 -> javascript:void(0);
-item: כלי מדידה -> 
-item: x -> $('#mapViewMenu').toggle(); closeMapURLMenu();
-item: X -> jQuery('#compute_window').hide()
-item: X -> jQuery('#help_window').hide()
-item: X -> jQuery('#status_window').hide()
-item: X -> hideMeasureWindow();
-item: X -> jQuery('#alwaysShow_window').hide();
-item: X -> toolkit.pgl_info.remove_dataview(this)
-item: נקה -> cleanAllRSMultipleLists(); ClearRoutesAndStop();
-item: נקה הכל -> 
-item: נקה -> deleteTihkurMap();
-item: הורדת קובץ מקור -> /TiltanFiles/Transit/tihkur_kav/v202602/ניתוח צפיפות לפי קו שעה_Q1_26.zip
-item: X -> jQuery('#PhysicalStopWindowInfo').css('visibility', 'hidden'); leafletUtil.clearMarkersByID('physicalStopInfo');
-item: שמירת מפה -> 
-item: חיפוש -> 
-item: שתף קישור -> 
-item: X -> DisplayGeneratorSurveyControl();
-item: X -> jQuery('#station_counts_info').css('visibility', 'hidden'); leafletUtil.clearMarkersByID('StationInfo');
-item: ייצא -> if (!$(this).hasClass('disabled')) { $('#dvData1').html(station_counts_html_report); exportTableToCSV($('#dvData1'), 'Ch
-item: נפח תנועה -> 
-item: סוגי רכב -> 
-item: X -> DisplayTrMenuControl($('#app_button' + TrMenu.iterator), TrMenu.iterator)
-item: ידני -> 
-item: ידני -> #selction_by_sign
-item: אזורים -> #selection_by_area
-item: סוג -> #
-item: צורה -> #
-item: אזור -> #
-item: מת"צ -> #
-item: מספר ספירות בתחנה -> #
-item: רק עם נתונים -> #
-item: שנת ספירה אחרונה בתחנה -> #
-item: תאריך ספירה -> #
-item: רק בכביש -> #
-item: רק מחוץ לכביש -> #
-item: עם הפרדת תנועות -> #
-item: עם ספירות רב יומיות -> #
-item: סוג רכב -> #
-item: תחבורה קלה -> #
-item: רכב פלסטיני -> #
-item: לפי מבצע -> #
-item: לפי מזמין -> #
-item: לפי מקור הספירה -> #
-item: שם רשות -> #
-item: שלמות הספירה -> #
-item: תוספת הולכי רגל -> #
-item: תוספת אופניים -> #
-item: תוספת אורך תור -> #
-item: תוספת שבועית -> #
-item: אופן ביצוע -> #
-item: סטטוס קליטה -> #
-item: חומרת תאונה -> #
-item: סוג תאונה -> #
-item: סוג דרך -> #
-item: שנת תאונה -> #
-item: חודש תאונה -> #
-item: יום בשבוע -> #
-item: תקופה ביממה -> #
-item: רמת הפרדה -> #
-item: תשתית השביל -> #
-item: היררכיית כביש -> #
-item: מיקום בזכות הדרך -> #
-item: שמישות -> #
-item: סטריות תשתית רכיבה -> #
-item: הפרדה מרכבים -> #
-item: הפרדה מהולכי רגל -> #
-item: תמרור -> #
-item: נתיב חניית רכבים -> #
-item: מפלס -> #
-item: הגוונה -> #
-item: נטיעות -> #
-item: רוחב רצועת רכיבה -> #
-item: שנת פתיחה -> #
-item: סוג תשתית -> #
-item: רמזור -> #
-item: סטטוטוריקה -> #
-item: קווים תדירים -> #
-item: מפעיל -> #
-item: אשכול -> #
-item: סוג קו -> #
-item: סוג שירות -> #
-item: יחודיות קו -> #
-item: מאושר שבת -> #
-item: נגישות נכים -> #
-item: סוג אוטובוס -> #
-item: חלופה ראשית -> #
-item: תאור קו -> #
-item: סוג תחנה -> #
-item: מבנה תחנה -> #
-item: שלט סטטי -> #
-item: שלט אלקטרוני -> #
-item: מכונת טעינה -> #
-item: מפעיל אחראי -> #
-item: תחנת קצה -> #
-item: כמות קווים עוצרים -> #
-item: תיקופים ממוצע יום חול -> #
-item: ממוצע עצירות יום חול -> #
-item: אומדן אחוז מעברים -> #
-item: נתצ -> #
-item: צבע אבן שפה -> #
-item: יעוד ראשי -> #
-item: יעוד משני -> #
-item: אופן תשלום -> #
-item: תנוחת חניה -> #
-item: סימון חניה -> #
-item: על מדרכה -> #
-item: לפי סוג -> #
-item: סוג מבנה -> #
-item: מקומות חניה -> #
-item: מידע כמותי -> #
-item: אור ירוק אדום -> #
-item: סוג תמרור -> #
-item: סוג חניה -> #
-item: הימצאות תמרור פיזי -> #
-item: מקור הנתונים -> #
-item: מקור הפרויקט -> #
-item: גורם אחראי -> #
-item: מצב תכנוני -> #
-item: סוג פרויקט -> #
-item: רמת ההפרדה -> #
-item: מחוז -> #
-item: סוג מתחם -> #
-item: סוג תכנית -> #
-item: סטטוס -> #
-item: מגזר -> #
-item: מקור מידע ראשי -> #
-item: ייעוד קרקע עיקרי לפי מחוז -> #
-item: שימוש סטטוטורי-עיקרי -> #
-item: שימוש סטטוטורי-מסחר -> #
-item: שימוש סטטוטורי-משרדים -> #
-item: שימוש סטטוטורי-ת.כבדה -> #
-item: שימוש סטטוטורי-ת.עתירת ידע -> #
-item: שימוש סטטוטורי-ת.ומלאכה קלה -> #
-item: שימוש סטטוטורי-אחר -> #
-item: שימוש עיקרי -> #
-item: אחוז מימוש מגרשים -> #
-item: שימוש בפועל-מסחר -> #
-item: שימוש בפועל-משרדים -> #
-item: שימוש בפועל-ת.כבדה -> #
-item: שימוש בפועל-ת.עתירת ידע -> #
-item: שימוש בפועל-ת.ומלאכה קלה -> #
-item: שימוש בפועל-אחר -> #
-item: הערכת מימוש כללי באחוזים -> #
-item: הערכת מימוש-מסחר -> #
-item: הערכת מימוש-משרדים -> #
-item: הערכת מימוש-תעשיה כבדה -> #
-item: הערכת מימוש-תעשיה עתירת ידע -> #
-item: הערכת מימוש-ת.ומלאכה קלה -> #
-item: הערכת מימוש-אחר -> #
-item: תיעדופים -> #
-item: שימוש עיקרי ב-2040 -> #
-item: מסחר -> #
-item: משרדים -> #
-item: תעשיה כבדה -> #
-item: תעשיה עתירת ידע -> #
-item: תעשיה קלה ומלאכה -> #
-item: מרלוג -> #
-item: מגורים -> #
-item: סוג נת"צ -> #
-item: אופן תפעול -> #
-item: תחום חיצוני -> #
-item: מס' נתיבי העדפה לכיוון -> #
-item: מס' שאר הנתיבים לכיוון -> #
-item: חניה במקביל לנת"צ -> #
-item: הפרדה בכיוון הנסיעה -> #
-item: הפרדת תנועה נגדית -> #
-item: אמצעי אכיפה גלויים -> #
-item: נר"ת -> #
-item: BRT -> #
-item: ציר רק"ל -> #
-item: נתיב מהיר -> #
-item: אוטובוסים-רק קווי שירות -> #
-item: אוטובוסים-אחר -> #
-item: מוניות -> #
-item: רכב דו גלגלי -> #
-item: רכב נכה -> #
-item: שירות לאוטובוסים -> #
-item: שירות לרכבת כבדה -> #
-item: שירות לרכבת קלה -> #
-item: חניה בתשלום -> #
-item: שביל אופניים -> #
-item: נתיב טקטי -> #
-item: גורם מתכנן -> #
-item: גורם מבצע -> #
-item: נגזר מהתכנית -> #
-item: מקור נתונים -> #
-item: מספר מקטע -> #
-item: סוג מסוף -> #
-item: גודל מסוף -> #
-item: חנה וסע -> #
-item: פעילות נוסעים -> #
-item: חדר נהגים -> #
-item: קישור למתע"ן -> #
-item: שירותים ציבוריים -> #
-item: מסוף במעבר -> #
-item: שטחי מסחר -> #
-item: סוג המתקן -> #
-item: סטטוס המתקן -> #
-item: סוג בעלות -> #
-item: תב"ע תקפה-סטטוטורי -> #
-item: תב"ע מקודמת -> #
-item: תב"ע מקודמת-סטטוטורי -> #
-item: שם מחוז -> #
-item: קווי רק"ל -> #
-item: שלב תכנוני -> #
-item: חברה מבצעת -> #
-item: תחנות רק"ל -> #
-item: סוג מסילה -> #
-item: קווי BRT -> #
-item: סוג דיפו -> #
-item: קווי שירות -> #
-item: סוג המסילה -> #
-item: מקום בחתך רחוב -> #
-item: סטריות -> #
-item: סוג נקודת התחלה -> #
-item: סוג נקודת סיום -> #
-item: מיקום התחנה -> #
-item: ארגון הרציפים -> #
-item: שירות לנוסע -> #
-item: שימוש בתחנה -> #
-item: קישור לרכבת כבדה -> #
-item: קישור לקווי אוטובוס -> #
-item: קישור לתחבורה קלה -> #
-item: נשק וסע -> #
-item: סוג השימוש -> #
-item: סוג כניסה -> #
-item: סיווג מיקום -> #
-item: הגבהה -> #
-item: הצרת מיסעה -> #
-item: מיקום בצומת/דרך -> #
-item: סוג צומת -> #
-item: תפקיד צומת -> #
-item: רשות תמרור מקומית -> #
-item: נקה -> deleteLinkFlowMap();
-item: נקה -> deleteLinkSpeedMap();
-item: נקה -> deleteGoogleLinkSpeedMap();
-item: נקה -> deleteLinkPassMap();
-item: מיקום -> 
-item: מיקום -> #geoRS
-item: אזורים -> #areaSelectionRS
-item: נקה -> deleteCelSurveyMap();
-item: קבצי מקור -> https://data.gov.il/dataset/tripscelular_1819
-item: נקה -> deleteNodeFlowMap();
-item: שמור -> addItem()
-item: תלתן - סביבת בסיס(01/12/2025) -> 
-item: טען -> loadWorkspace();
-item: עדכן -> updateItem();
-item: מחק -> deleteSelected();
-item: מפות -> DisplayThematicMapsControl(this);
-item: אישור -> 
-item: ביטול -> jQuery('#choice_window').hide(); return false;
-item: Developed by PGL -> https://pgl.co.il/
-item: כאן -> https://dev.pgl.co.il/helpcenter/main.html?01072025?072025
-item: כאן -> mailto:gis_support@pgl.co.il
-fields: ACB1, ACB3, ArrowHeads, AttractCentersB1, AttractCentersB2, B1, B2, B3, B4, B5, Checkbox1, CreateReport, FSL_תחנות_ספירה, GoogleLinkSpeedB1, LinkFlowB1, LinkPassB1, LinkPass_periods_list, LinkPass_periods_list_from, LinkPass_periods_list_to, LinkSpeedB1, LinkSpeed_comparePeriods_list_to, LinkSpeed_periods_list, LinkSpeed_periods_list_from, LinkSpeed_periods_list_to, M1, M2, NodeFlowB1, NodeFlowB3, NodeFlowHelpCheckbox, P1, P2, P3, P4, P5, PHB1, PHB4, Pass_basePeriod_list, Pass_days_list, RS1, RS2, RSArea_onlyStations, RS_area_geoSelect_layer_list, RS_listSeleCheckbox, RScircle_onlyStations, RSinstitution_onlyStations, RSshape_onlyStations, RealMapB1, RealMapB2, SB1, SB10, SB11, SB12, SB2, SB3, SB4, SB5, SB6, SB7, SB8, SB9, SouthLayoutsB1, SouthLayoutsB2, Speed_basePeriod_list, Speed_compar
+login: ok https://tiltan.ayalonhw.co.il/App.aspx
+js: caliper_CaliperBrowserFunctions.js 7689
+js: application_AppConfig.js 3721
+js: pgl_leafletUtil.js 48133
+js: pgl_pglstrt.js 20041
+js: jquery_js_jquery.qtip-1.0.0-rc3.min.js 38418
+js: jquery_select2-master_dist_js_select2.full.js 162707
+js: jquery_windows-1255_windows-1255.js 6945
+js: jquery_jqplot_jquery.jqplot.js 3098
+js: jquery_jqplot_jqplot.core.js 177027
+js: jquery_jqplot_jqplot.linearTickGenerator.js 14028
+js: jquery_jqplot_jqplot.linearAxisRenderer.js 45487
+js: jquery_jqplot_jqplot.axisTickRenderer.js 6570
+js: jquery_jqplot_jqplot.axisLabelRenderer.js 3275
+js: jquery_jqplot_jqplot.tableLegendRenderer.js 13478
+js: jquery_jqplot_jqplot.lineRenderer.js 52457
+js: jquery_jqplot_jqplot.markerRenderer.js 9045
+js: jquery_jqplot_jqplot.divTitleRenderer.js 4174
+js: jquery_jqplot_jqplot.canvasGridRenderer.js 19588
+js: jquery_jqplot_jqplot.linePattern.js 4772
+js: jquery_jqplot_jqplot.shadowRenderer.js 5769
+js: jquery_jqplot_jqplot.shapeRenderer.js 6369
+js: jquery_jqplot_jqplot.sprintf.js 14391
+js: jquery_jqplot_jsdate.js 56620
+js: jquery_jqplot_jqplot.themeEngine.js 31016
+js: jquery_jqplot_jqplot.toImage.js 14469
+js: jquery_jqplot_jqplot.effects.core.js 9013
+js: jquery_jqplot_jqplot.effects.blind.js 2592
+js: jquery_intersectionSolution.js 14678
+js: jquery_jquery-ui-autocomplete-scroll-master_jquery.ui.autocomplete.scroll.min.js 581
+js: jquery_LC-switch-master_lc_switch.js 4089
+js: jquery_jquery.slidemenu.js 23868
+js: bootstrap_bootstrap-table-develop_dist_bootstrap-table-fix.js 244747
+js: rap_bootstrap-table-develop_dist_extensions_export_bootstrap-table-export-fix.js 87387
+js: jquery_tableExport.jquery.plugin-master_tableExport-fix.js 270831
+js: leaflet_js-itm-master_js-itm.js 17913
+js: leaflet_leaflet-measure-master_leaflet-measure.he.js 65014
+js: leaflet_leaflet-coord-projection-master_coord-projection.js 2668
+js: caliper_CaliperJsonFunctions.js 2283
+js: caliper_CaliperFormFunctions.js 14144
+js: caliper_CaliperMapFunctions.js 12759
+js: caliper_CaliperMapSettings.js 10557
+js: caliper_CaliperTranscadFunctions.js 45927
+js: caliper_MapControlEvents.js 180216
+js: caliper_MapControlUtils.js 62351
+js: caliper_MapToolboxFunctions.js 14134
+js: caliper_MapInfoFunctions.js 11330
+js: caliper_MapLegendFunctions.js 21442
+js: caliper_CaliperTableFunctions.js 45839
+js: caliper_CaliperjQueryPlugins.js 9592
+js: caliper_ObjectFunctions.js 2795
+js: application_ToolkitApp.js 46022
+js: application_PlacesApp.js 9748
+js: application_Tdict.js 299532
+js: pgl_dvlp.js 5084
+js: pgl_pglMap.js 164855
+js: pgl_pglutil.js 256329
+js: pgl_pglInfo.js 40503
+js: caliper_CaliperPageEvents.js 13136
+js: leaflet_leaflet.ScaleFactor-master_leaflet.scalefactor.js 1876
+inline js: 2532085
+ctl: INPUT __EVENTTARGET | | | 
+ctl: INPUT __EVENTARGUMENT | | | 
+ctl: INPUT __VIEWSTATE | | /wEPDwULLTEwNTExMDI1NDBkZJtq5nPCsCcHkP1a | 
+ctl: INPUT __VIEWSTATEGENERATOR | | 7E16A3A6 | 
+ctl: INPUT __EVENTVALIDATION | | /wEdAALh5PkK8I17Tqms6ACJ35hz/YhwaAURalWP | 
+ctl: BUTTON apps_button | | | 
+ctl: BUTTON library_button | | | setLibrary(); $(this).addClass('selected-tool-button-header').removeClass('hover-button-header'); $(this).parent().css({
+ctl: BUTTON status_button | | | ToggleMapStatusWindow($(this)); return false;
+ctl: SELECT list_of_places | | -1 | 
+ctl: BUTTON sharing_mapurl_button | | | openMapURLMenu(); return false;
+ctl: BUTTON searching_street_button | | | openStreetSearchingMenu(); return false;
+ctl: BUTTON sharing_button | | | openSharingMenu(); return false;
+ctl: BUTTON saving_mapImage_button | | | openMapCropMenu(); return false;
+ctl: BUTTON profile_button | | | openProfileMenu(); return false;
+ctl: INPUT tree_container_search | | | 
+ctl: BUTTON group_layers0 | | | 
+ctl: BUTTON group_layers1 | | | 
+ctl: BUTTON group_layers2 | | | 
+ctl: BUTTON group_layers3 | | | 
+ctl: BUTTON group_layers4 | | | 
+ctl: BUTTON class_apps1 | | | 
+ctl: BUTTON class_apps2 | | | 
+ctl: BUTTON class_apps3 | | | 
+ctl: BUTTON class_apps4 | | | 
+ctl: BUTTON class_apps5 | | | 
+ctl: SELECT list_of_apps | | -1 | 
+ctl: INPUT helpApps | | | 
+ctl: SELECT list_of_layers | | | 
+ctl: INPUT library_container_search | | | 
+ctl: BUTTON chatAIsubmit | | | askQuestionNew(document.getElementById('chatAIQuestion').value); return false;
+ctl: BUTTON btnLoadPostgresLayer | | | loadPostgresLayerFromServer();
+ctl: BUTTON stationValidationsMapButton | | | toggleStationValidationsMapView();
+ctl: BUTTON stationValidationsExportXlsx | | | exportStationValidationsWorkbook();
+ctl: INPUT stationValidationsDarkMode | | on | setStationValidationsDarkMode(this.checked);
+ctl: INPUT stationValidationsShowPlaceNames | | on | stationValidationsShowMapPlaceNames(this.checked);
+ctl: INPUT clean_measure_button | | נקה | 
+ctl: INPUT B1 | | 1 | GetTestArrs()
+ctl: INPUT B2 | | 2 | firsttest11()
+ctl: INPUT B3 | | 3 | Test_Delete_Select()
+ctl: INPUT B4 | | 4 | saveMap()
+ctl: INPUT B5 | | 5 | Test_AddLyr()
+ctl: INPUT M1 | | M1 | MButton_test()
+ctl: INPUT M2 | | M2 | MButton2_test()
+ctl: SELECT list_of_thematicGroups | | | 
+ctl: SELECT list_of_thematicMaps | | | 
+ctl: INPUT RS_listSeleCheckbox | עדכן לפי שאילתת קווים | on | setRSListResultsBySeleRouteIDs(this)
+ctl: SELECT mode_RS_list | | | 
+ctl: SELECT operator_RS_list | | | 
+ctl: SELECT eshkol_RS_list | | | 
+ctl: SELECT routeNum_RS_list | | | 
+ctl: SELECT list2 | | | ShowRoutes()
+ctl: SELECT selectedRouteList | | | 
+ctl: INPUT RS1 | | | displayRSControlWindow(this);
+ctl: INPUT RS2 | | | displaySearchRouteControlWindow(this);
+ctl: INPUT searchRoute | | | 
+ctl: SELECT list_of_alternatives | | | 
+ctl: INPUT tihkur_graph_button | | הפק גרף | displayGeneratorTihkurFlowWindow();
+ctl: SELECT tihkur_routes_list | | | 
+ctl: SELECT tihkur_days_list | | | 
+ctl: SELECT tihkur_stops_list | | | 
+ctl: SELECT tihkur_hours_list | | | 
+ctl: INPUT TihkurCheckbox | תווית | on | setTihkurMapLable(this);
+ctl: INPUT TihkurGraphCheckbox | גרף | on | if (this.checked) {Tihkur.isGraph= 1;} else {Tihkur.isGraph= 0;}
+ctl: INPUT tihkur_create_button | | הצג מפה | createTihkurMap();
+ctl: INPUT PHB1 | | | DisplayPhysicalStopWindowSearch(this.id, document.getElementById(this.id).style.background);
+ctl: INPUT makat | | הקלד מק"ט... | 
+ctl: INPUT PHB4 | | נקה | document.getElementById('makat').value = ''; jQuery('#PHP1').css('display', 'none'); document.getElementById('makat').fo
+ctl: INPUT P1 | | | 
+ctl: INPUT P2 | | | 
+ctl: INPUT P3 | | | 
+ctl: INPUT P4 | | | 
+ctl: INPUT P5 | | | 
+ctl: INPUT checkbox_imageGeoreference | שמירה כקובץ עיגון (Zip) | on | setImageGeoreference(this);
+ctl: INPUT saveMapImage | | שמירה | saveMapCropImage();
+ctl: INPUT city | | עיר | 
+ctl: INPUT address | | רחוב | 
+ctl: INPUT search_coord | | | 
+ctl: INPUT ACB1 | | הצג | ShowSearch();
+ctl: INPUT ACB3 | | נקה | ClearSearchStreet();
+ctl: INPUT mapUrl | | | 
+ctl: SELECT SurveyList1 | | ללא | if ($(this).find('option:selected').val() != '') {SUR.GeoSet = $(this).find('option:selected').val();} else {SUR.GeoSet 
+ctl: SELECT SurveyList3 | | | 
+ctl: INPUT SB1 | | | 
+ctl: INPUT SB2 | | | 
+ctl: INPUT SB3 | | | 
+ctl: SELECT SurveyList2 | | | 
+ctl: INPUT SB4 | | | 
+ctl: INPUT SB5 | | | 
+ctl: INPUT SB6 | | | 
+ctl: INPUT SB7 | | | 
+ctl: INPUT SB8 | | | 
+ctl: SELECT SurveyList4 | | | 
+ctl: INPUT SB9 | | | 
+ctl: INPUT SB10 | | | 
+ctl: INPUT SB11 | | הפעל | 
+ctl: INPUT SB12 | | נקה | 
+ctl: SELECT SurveyList6 | | | changePivotValue();
+ctl: SELECT SurveyList7 | | | setPivotTable();
+ctl: SELECT SurveyList8 | | onlyValue | setShowTable();
+ctl: SELECT SurveyList5 | | 1 | setchart();
+ctl: INPUT radioPie | | | if (this.checked) { setchart(); }
+ctl: INPUT radioBar | | | if (this.checked) { setchart(); }
+ctl: SELECT day_date_list | | | 
+ctl: SELECT from_minutes_list | | | 
+ctl: SELECT from_hours_list | | | 
+ctl: SELECT to_minutes_list | | | 
+ctl: SELECT to_hours_list | | | 
+ctl: SELECT to_periods_list | | | 
+ctl: SELECT station_counts_cars_list | | | 
+ctl: INPUT station_counts_yaram | יר"מ | on | cleanCountChart();
+ctl: SELECT counts_move_list | | | 
+ctl: INPUT imageBackgroundCountCheckbox | מפת רקע | on | count_prop.option_btn= this.checked ? (count_prop.option_btn === 1 ? 9 : count_prop.option_btn === 2 ? 10 : count_prop.o
+ctl: SELECT station_arm_list | | | 
+ctl: INPUT station_yaram | יר"מ | on | cleanStationImage();
+ctl: INPUT manual_radius | | on | if (this.checked) { changeRadius(true); }
+ctl: INPUT fixed_radius | | on | if (this.checked) { changeRadius(false); }
+ctl: INPUT radius_value | | | 
+ctl: SELECT area_geoSelect_layer_list | | | 
+ctl: INPUT switch_selc_button | | | 
+ctl: SELECT FSL_תחנות_ספירה | | -1 | 
+ctl: INPUT dp1796245575650 | | | 
+ctl: INPUT dp1796245575651 | | | 
+ctl: INPUT filterZoom_checkbox | | on | if (this.checked) filterSelectControl.is_filter_zoom = true; else filterSelectControl.is_filter_zoom = false;
+ctl: INPUT yyyy | | עדכן | setFilterSelection();
+ctl: INPUT pppp | | נקה | cleanFilterSelection();
+ctl: SELECT linkFlow_days_list | | 1 | 
+ctl: INPUT checkbox_label_link_flow | תווית | on | setLinkFlowLable(this);
+ctl: SELECT linkFlow_hours_list | | | 
+ctl: SELECT linkFlow_periods_list | | | 
+ctl: INPUT LinkFlowB1 | | הפעלה | createLinkFlowMap();
+ctl: SELECT Speed_basePeriod_list | | | 
+ctl: SELECT Speed_days_list | | 3 | 
+ctl: SELECT LinkSpeed_periods_list | | | 
+ctl: INPUT checkbox_average_link_speed | תווית מהירויות | on | setLinkSpeedLable(this);
+ctl: SELECT LinkSpeed_periods_list_from | | | 
+ctl: SELECT LinkSpeed_periods_list_to | | | 
+ctl: INPUT checkbox_compare_link_speed | תווית מהירות שעת עניין | on | setLinkSpeedLable(this);
+ctl: SELECT Speed_comparePeriod_list | | | 
+ctl: SELECT LinkSpeed_comparePeriods_list_to | | | 
+ctl: INPUT checkbox_comparePeriod_link_speed | תווית מהירות תקופת בסיס | on | setLinkSpeedLable(this);
+ctl: INPUT LinkSpeedB1 | | הצג | createLinkSpeedMap();
+ctl: SELECT googleSpeed_basePeriod_list | | | 
+ctl: SELECT googleSpeed_days_list | | 1 | 
+ctl: SELECT googleLinkSpeed_periods_list | | | 
+ctl: INPUT checkbox_average_link_speed | תווית מהירויות | on | setGoogleLinkSpeedLable(this);
+ctl: SELECT googleLinkSpeed_periods_list_from | | | 
+ctl: SELECT googleLinkSpeed_periods_list_to | | | 
+ctl: INPUT checkbox_compare_link_speed | תווית מהירות שעת עניין | on | setGoogleLinkSpeedLable(this);
+ctl: SELECT googleSpeed_comparePeriod_list | | | 
+ctl: SELECT googleLinkSpeed_comparePeriods_list_to | | | 
+ctl: INPUT checkbox_comparePeriod_link_speed | תווית מהירות תקופת בסיס | on | setGoogleLinkSpeedLable(this);
+ctl: INPUT GoogleLinkSpeedB1 | | הצג | createGoogleLinkSpeedMap();
+ctl: SELECT Pass_basePeriod_list | | | 
+ctl: SELECT Pass_days_list | | 3 | 
+ctl: SELECT LinkPass_periods_list | | | 
+ctl: INPUT checkbox_average_link_pass | תווית נוסעים | on | setLinkPassLable(this);
+ctl: SELECT LinkPass_periods_list_from | | | 
+ctl: SELECT LinkPass_periods_list_to | | | 
+ctl: INPUT checkbox_compare_link_pass | תווית נוסעים בשעת בסיס | on | setLinkPassLable(this);
+ctl: INPUT LinkPassB1 | | הצג | createLinkPassMap();
+ctl: INPUT RSshape_onlyStations | רק עם תחנות | on | RSSelection.shape.is_change = true; if (this.checked) { RSSelection.shape.onlyStations = 1; } else { RSSelection.shape.o
+ctl: INPUT RScircle_onlyStations | רק עם תחנות | on | RSSelection.circle.is_change = true; if (this.checked) { RSSelection.circle.onlyStations = 1; } else { RSSelection.circl
+ctl: INPUT fixed_RS_radius | | | 
+ctl: INPUT RSinstitution_onlyStations | רק עם תחנות | on | RSSelection.institution.is_change = true; if (this.checked) { RSSelection.institution.onlyStations = 1; } else { RSSelec
+ctl: SELECT RS_area_geoSelect_layer_list | | | 
+ctl: INPUT RSArea_onlyStations | | on | RSSelection.area.is_change = true; if (this.checked) { RSSelection.area.onlyStations = 1; } else { RSSelection.area.only
+ctl: INPUT ArrowHeads | | on | if (this.checked) { ChangeRSStyleArrowHeads(1) } else { ChangeRSStyleArrowHeads(0) }
+ctl: SELECT ls3 | | 2.5 | 
+ctl: SELECT ls4 | | null | 
+ctl: INPUT Checkbox1 | | on | ChangeLayerVisibility()
+ctl: INPUT AttractCentersB1 | | הפעל | createAttractCentersMap();
+ctl: INPUT AttractCentersB2 | | נקה | deleteAttractCentersMap();
+ctl: INPUT SouthLayoutsB1 | | הפעל | createSouthLayoutsMap();
+ctl: INPUT SouthLayoutsB2 | | נקה | deleteSouthLayoutsMap();
+ctl: INPUT geoExcelSelRadioB | | geo | setExcelSelectionType(this);
+ctl: INPUT filterExcelSelRadioB | | filter | setExcelSelectionType(this);
+ctl: INPUT combinedExcelSelRadioB | | Combined | setExcelSelectionType(this);
+ctl: INPUT downloadExcelButton | | הורד | getExcelSelectionRecords();
+ctl: INPUT geoCountExcelSelRadioB | | geo | setCountExcelSelectionType(this);
+ctl: INPUT filterCountExcelSelRadioB | | filter | setCountExcelSelectionType(this);
+ctl: INPUT combinedCountExcelSelRadioB | | Combined | setCountExcelSelectionType(this);
+ctl: INPUT downloadCountExcelButton | | הורד | getCountExcelSelectionPaths()
+ctl: SELECT list_of_cityMarkers | | | 
+ctl: INPUT cityReportButton2 | | הפק דוח | generateCityReport();
+ctl: SELECT cel_matrix_list | | | 
+ctl: SELECT cel_map_area_list | | | 
+ctl: SELECT cel_period_list | | | 
+ctl: INPUT origin_celSurvey1 | נסיעות מהאזור | origin | setODProperties(this)
+ctl: INPUT destination_celSurvey1 | נסיעות לאזור | destination | setODProperties(this)
+ctl: INPUT width_graph_celSurvey1 | | 10 | odmap['tab' + CelularSurvey.curr_idx].width = parseInt(this.value);
+ctl: INPUT drive_lable_celSurvey1 | מס' נסיעות | on | 
+ctl: INPUT area_lable_celSurvey1 | שם אזור | on | 
+ctl: INPUT line_scale_celSurvey1 | | 20 | 
+ctl: INPUT minimum_line_celSurvey1 | | | 
+ctl: INPUT line_lable_celSurvey1 | קווי מטרה | on | 
+ctl: SELECT cel_from_area_list | | | 
+ctl: INPUT width_graph_celSurvey2 | | 10 | odmap['tab' + CelularSurvey.curr_idx].width = parseInt(this.value);
+ctl: INPUT drive_lable_celSurvey2 | מס' נסיעות | on | 
+ctl: INPUT area_lable_celSurvey2 | שם אזור | on | 
+ctl: INPUT line_scale_celSurvey2 | | 20 | 
+ctl: INPUT minimum_line_celSurvey2 | | | 
+ctl: INPUT line_lable_celSurvey2 | קווי מטרה | on | 
+ctl: SELECT cel_to_area_list | | | 
+ctl: INPUT width_graph_celSurvey3 | | 10 | odmap['tab' + CelularSurvey.curr_idx].width = parseInt(this.value);
+ctl: INPUT drive_lable_celSurvey3 | מס' נסיעות | on | 
+ctl: INPUT area_lable_celSurvey3 | שם אזור | on | 
+ctl: INPUT line_scale_celSurvey3 | | 20 | 
+ctl: INPUT minimum_line_celSurvey3 | | | 
+ctl: INPUT line_lable_celSurvey3 | קווי מטרה | on | 
+ctl: INPUT celSurveyB4 | | הפק גרף | 
+ctl: INPUT celSurveyB3 | | הפק דו"ח | 
+ctl: INPUT celSurveyB1 | | הצג במפה | createCelSurveyMap();
+ctl: INPUT label_real_map | תויות | on | setReliabilityLable(this);
+ctl: INPUT RealMapB1 | | הפעל | createReliabilityMap();
+ctl: INPUT RealMapB2 | | נקה | deleteReliabilityMap();
+ctl: SELECT nodeFlow_days_list | | 1 | 
+ctl: SELECT nodeFlow_hours_list | | | 
+ctl: SELECT nodeFlow_periods_list | | | 
+ctl: INPUT NodeFlowB1 | | הפעלה | createNodeFlowChart();
+ctl: INPUT NodeFlowHelpCheckbox | אל תציג שוב | on | if (this.checked) {localStorage.setItem('nodeflowhelp', false);} else {localStorage.setItem('nodeflowhelp', true);}
+ctl: INPUT NodeFlowB3 | | סגור | isDisplayNodeFlowHelp = false; $.unblockUI();
+ctl: INPUT drawingToolColor | | #78d6c3 | 
+ctl: INPUT checkbox_drawingFillOpacity | ללא מילוי | on | setDrawingFillOpacity(this);
+ctl: INPUT drawingToolExport | | הורד | exportToJsonFile(JSON.stringify(drawControl.items.toGeoJSON()), 'export-drawing.geojson');
+ctl: INPUT drawingToolImport | | טען | importDrawingItems();
+ctl: INPUT itemInput | | | 
+ctl: BUTTON saveBtn | | | addItem()
+ctl: BUTTON updateBtn | | | updateItem();
+ctl: BUTTON deleteBtn | | | deleteSelected();
+ctl: BUTTON yes_choice | | | 
+ctl: BUTTON no_choice | | | jQuery('#choice_window').hide(); return false;
+ctl: SELECT excelSelect | | | 
+ctl: INPUT CreateReport | | בצע | 
+ctl: INPUT closer | | סגור | 
+ctl: INPUT newsletterCheckbox | | on | if (this.checked) {localStorage.setItem('newsletter', false);} else {localStorage.setItem('newsletter', true);}
+ctl: INPUT read_news_button | | סגור | $.unblockUI();
+ctl: INPUT newsletterCheckbox | | on | if (this.checked) {localStorage.setItem('newsletter', false);} else {localStorage.setItem('newsletter', true);}
+ctl: INPUT read_news_button | | סגור | $.unblockUI();
+xhr: GET https://tiltan.ayalonhw.co.il/application/AppConfig.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/FilterSetConfig.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/mrkrs.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/TreeDataConfig.json
+xhr: GET https://tiltan.ayalonhw.co.il/data/lib/libDict.json
+xhr: GET https://tiltan.ayalonhw.co.il/DataMapHandler.ashx
+xhr: GET https://tiltan.ayalonhw.co.il/data/layers/PHStopsRishuy%20WGS84.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/LayerStatusConfig.json
+xhr: GET https://mp.map.co.il/arcgs/rest/services/basemaps/Gisrael_GreyHeb_MapiScales/MapServer/
+xhr: GET https://tiltan.ayalonhw.co.il/application/LayerDataConfig.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/download.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/main.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1526.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1527.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1528.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1529.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1530.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1531.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1803.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr329.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Routes.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Stations.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Infras.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Roads.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Areas.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/TransitPlan.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Traffic/Counts.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Traffic/GoogleSpeeds.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Traffic/Accidents_Web.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Traffic/Bicycle_Exist.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Projects/Priority.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Projects/Buses.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Projects/Bicycle.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Projects/Matan.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Surveys/Celular.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Surveys/Parking.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Surveys/Stones.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Surveys/Stations.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Surveys/Handicap.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/General/CityReport.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/General/Strategic2040.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/apps/General/LandUse.json
+xhr: POST https://tiltan.ayalonhw.co.il/MapServer.aspx
+xhr: GET https://tiltan.ayalonhw.co.il/application/SearchStreet.json
