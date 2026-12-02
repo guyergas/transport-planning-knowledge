@@ -1,31 +1,110 @@
-URL: https://geo.mot.gov.il/server/rest/services?f=json
-RESULT: 404 text/html
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1"/>
-<title>404 - File or directory not found.</title>
-<style type="text/css">
-<!--
-body{margin:0;font-size:.7em;font-family:Verdana, Arial, Helvetica, sans-serif;background:#EEEEEE;}
-fieldset{padding:0 15px 10px 15px;} 
-h1{font-size:2.4em;margin:0;color:#FFF;}
-h2{font-size:1.7em;margin:0;color:#CC0000;} 
-h3{font-size:1.2em;margin:10px 0 0 0;color:#000000;} 
-#header{width:96%;margin:0 0 0 0;padding:6px 2% 6px 2%;font-family:"trebuchet MS", Verdana, sans-serif;color:#FFF;
-background-color:#555555;}
-#content{margin:0 0 0 2%;position:relative;}
-.content-container{background:#FFF;width:96%;margin-top:8px;padding:10px;position:relative;}
--->
-</style>
-</head>
-<body>
-<div id="header"><h1>Server Error</h1></div>
-<div id="content">
- <div class="content-container"><fieldset>
-  <h2>404 - File or directory not found.</h2>
-  <h3>The resource you are looking for might have been removed, had its name changed, or is temporarily unavailable.</h3>
- </fieldset></div>
-</div>
-</body>
-</html>
+URL: https://geo.mot.gov.il/files/firebaseauth.js
+RESULT: 200 application/javascript
+ // Import the functions you need from the SDKs you need
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-auth.js";
+
+// special keys generated for geomot  
+const firebaseConfig = {
+    apiKey: "AIzaSyDBsKOBOkDaskz4Mtm6dWPnpnf_u_6-Nkw",
+    authDomain: "geomotauthentication.firebaseapp.com",
+    projectId: "geomotauthentication",
+    storageBucket: "geomotauthentication.firebasestorage.app",
+    messagingSenderId: "819314229912",
+    appId: "1:819314229912:web:cdd1a38e262fd53da9c6ed"
+};
+
+ // Initialize Firebase
+ const app = initializeApp(firebaseConfig);
+
+ function showMessage(message, divId){
+    var messageDiv=document.getElementById(divId);
+    messageDiv.style.display="block";
+    messageDiv.innerHTML=message;
+    messageDiv.style.opacity = 1;
+     messageDiv.style.textAlign = 'right';
+    setTimeout(function(){
+        messageDiv.style.opacity=0;
+    },3000);
+ }
+ //const signUp=document.getElementById('submitSignUp');
+ //signUp.addEventListener('click', (event)=>{
+ //   event.preventDefault();
+ //   const email=document.getElementById('rEmail').value;
+ //   const password=document.getElementById('rPassword').value;
+ //   const firstName=document.getElementById('fName').value;
+ //   const lastName=document.getElementById('lName').value;
+
+ //   const auth=getAuth();
+ //   const db=getFirestore();
+
+ //   createUserWithEmailAndPassword(auth, email, password)
+ //   .then((userCredential)=>{
+ //       const user=userCredential.user;
+ //       const userData={
+ //           email: email,
+ //           firstName: firstName,
+ //           lastName:lastName
+ //       };
+ //       showMessage('Account Created Successfully', 'signUpMessage');
+ //       const docRef=doc(db, "users", user.uid);
+ //       setDoc(docRef,userData)
+ //       .then(()=>{
+ //           window.location.href='index.html';
+ //       })
+ //       .catch((error)=>{
+ //           console.error("error writing document", error);
+
+ //       });
+ //   })
+ //   .catch((error)=>{
+ //       const errorCode=error.code;
+ //       if(errorCode=='auth/email-already-in-use'){
+ //           showMessage('Email Address Already Exists !!!', 'signUpMessage');
+ //       }
+ //       else{
+ //           showMessage('unable to create User', 'signUpMessage');
+ //       }
+ //   })
+ //});
+
+//const validateSignIn = vdocument.getElementById("");
+//validateSignIn.addEventListener('click', (event) =>
+//{
+    
+//};
+
+const signIn=document.getElementById('submitSignIn');
+signIn.addEventListener('click', (event) =>
+{
+    event.preventDefault();
+
+    const email=document.getElementById('emailFB').value;
+    const password=document.getElementById('passwordFB').value;
+    const auth=getAuth();
+
+    signInWithEmailAndPassword(auth, email,password)
+    .then((userCredential)=>{
+        //showMessage('login is successful', 'signInMessage');
+        const user=userCredential.user;
+        localStorage.setItem('loggedInUserId', user.uid);
+         $('#signIn').hide();
+        sgnin.value = '1';
+    })
+        .catch((error) =>
+        {
+        sgnin.value = '0';
+        const errorCode = error.code;
+        if (errorCode === 'auth/invalid-email')
+            showMessage('כתובת מייל לא תקינה', 'signInMessage');
+        else if (errorCode === 'auth/missing-password')
+            showMessage('ססמה לא תקינה', 'signInMessage');
+        else if(errorCode==='auth/invalid-credential'){
+            showMessage('משתמש לא קיים במערכת', 'signInMessage');
+        }
+        else{
+            showMessage('שם משתמש או ססמה לא תקינים', 'signInMessage');
+        }
+    })
+ })

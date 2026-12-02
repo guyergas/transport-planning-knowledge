@@ -1,12 +1,11 @@
-run: 2026-12-02T18:28:08Z
+run: 2026-12-02T18:30:32Z
 country before VPN: US
 user: len=24 email_like=no | pass: len=24
 vpn: connected
 country after VPN: IL
 https://geo.mot.gov.il/ -> 200 https://geo.mot.gov.il/ (375382 bytes, title:  משרד התחבורה GIS )
 https://tiltan.ayalonhw.co.il/tiltan -> 404 https://tiltan.ayalonhw.co.il/tiltan (0 bytes, title: )
-probe 1: https://geo.mot.gov.il/ -> 200 text/html (375382 bytes)
-probe 2: https://geo.mot.gov.il/arcgis/rest/services?f=json -> 404 text/html (1245 bytes)
-probe 3: https://geo.mot.gov.il/server/rest/services?f=json -> 404 text/html (1245 bytes)
-probe 4: https://geo.mot.gov.il/portal/sharing/rest?f=json -> 404 text/html (1245 bytes)
-probe 5: https://geo.mot.gov.il/arcgis/sharing/rest/portals/self?f=json -> 404 text/html (1245 bytes)
+probe 1: https://geo.mot.gov.il/DataNew.js -> 200 application/javascript (468484 bytes)
+probe 2: https://geo.mot.gov.il/LayersInformationNew.js -> 200 application/javascript (662879 bytes)
+probe 3: https://geo.mot.gov.il/files/firebaseauth.js -> 200 application/javascript (3864 bytes)
+probe 4: https://geo.mot.gov.il/mainfunctionalities.js -> 200 application/javascript (937165 bytes)
