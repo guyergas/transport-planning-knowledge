@@ -42,4 +42,4 @@ jobs:
         if: always()
         run: |
           git config user.name "fetch-bot"; git config user.email "fetch-bot@users.noreply.github.com"
-          git add tiltan/probe.txt 2>/dev/null; git diff --cached --quiet || { git commit -qm "tiltan: probe"; git pull -q --rebase && git push -q; }
+          git add tiltan 2>/dev/null; git diff --cached --quiet || { git commit -qm "tiltan: probe"; git pull -q --rebase && git push -q; }
