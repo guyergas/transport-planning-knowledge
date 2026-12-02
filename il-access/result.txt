@@ -1,7 +1,8 @@
-run: 2026-12-02T17:21:32Z
+run: 2026-12-02T17:24:10Z
 country before VPN: US
+user: len=18 email_like=yes | pass: len=9
 vpn: FAILED
-2026-12-02 17:21:33 AUTH: Received control message: AUTH_FAILED
+2026-12-02 17:24:11 AUTH: Received control message: AUTH_FAILED
 country after VPN: US
 https://geo.mot.gov.il/ -> 000 https://geo.mot.gov.il/FAIL (0 bytes, title: )
 https://tiltan.ayalonhw.co.il/tiltan -> 403 https://tiltan.ayalonhw.co.il/tiltan (334 bytes, title: 403 Forbidden)
