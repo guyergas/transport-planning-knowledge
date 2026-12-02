@@ -537,7 +537,7 @@ function SetTimeStatusObj() {
     console.log("TASKIR func_name:", caliper_map_response.tc_func);
     timeStatus["func_name"] = caliper_map_response.tc_func;
 
-    timeStatus["source_id"] = "test1";
+    timeStatus["source_id"] = "test2";
     console.log("TASKIR source_id:", timeStatus["source_id"]);
 
     /*
