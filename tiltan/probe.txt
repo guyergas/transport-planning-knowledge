@@ -61,9 +61,9 @@ js: leaflet_leaflet.ScaleFactor-master_leaflet.scalefactor.js 1876
 inline js: 2532085
 ctl: INPUT __EVENTTARGET | | | 
 ctl: INPUT __EVENTARGUMENT | | | 
-ctl: INPUT __VIEWSTATE | | /wEPDwULLTEwNTExMDI1NDBkZK+Q2Gprlgfk6qAr | 
+ctl: INPUT __VIEWSTATE | | /wEPDwULLTEwNTExMDI1NDBkZJtq5nPCsCcHkP1a | 
 ctl: INPUT __VIEWSTATEGENERATOR | | 7E16A3A6 | 
-ctl: INPUT __EVENTVALIDATION | | /wEdAAJ6S318lTQQevML71PqgTiR/YhwaAURalWP | 
+ctl: INPUT __EVENTVALIDATION | | /wEdAALh5PkK8I17Tqms6ACJ35hz/YhwaAURalWP | 
 ctl: BUTTON apps_button | | | 
 ctl: BUTTON library_button | | | setLibrary(); $(this).addClass('selected-tool-button-header').removeClass('hover-button-header'); $(this).parent().css({
 ctl: BUTTON status_button | | | ToggleMapStatusWindow($(this)); return false;
@@ -179,8 +179,8 @@ ctl: INPUT radius_value | | |
 ctl: SELECT area_geoSelect_layer_list | | | 
 ctl: INPUT switch_selc_button | | | 
 ctl: SELECT FSL_תחנות_ספירה | | -1 | 
-ctl: INPUT dp1796247412339 | | | 
-ctl: INPUT dp1796247412340 | | | 
+ctl: INPUT dp1796247626893 | | | 
+ctl: INPUT dp1796247626894 | | | 
 ctl: INPUT filterZoom_checkbox | | on | if (this.checked) filterSelectControl.is_filter_zoom = true; else filterSelectControl.is_filter_zoom = false;
 ctl: INPUT yyyy | | עדכן | setFilterSelection();
 ctl: INPUT pppp | | נקה | cleanFilterSelection();
@@ -309,6 +309,14 @@ xhr: GET https://mp.map.co.il/arcgs/rest/services/basemaps/Gisrael_GreyHeb_MapiS
 xhr: GET https://tiltan.ayalonhw.co.il/application/LayerDataConfig.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/download.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/main.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1526.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1527.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1528.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1529.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1530.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1531.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1803.json
+xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr329.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Routes.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Stations.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/apps/Transit/Infras.json
@@ -332,12 +340,4 @@ xhr: GET https://tiltan.ayalonhw.co.il/application/apps/General/CityReport.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/apps/General/Strategic2040.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/apps/General/LandUse.json
 xhr: POST https://tiltan.ayalonhw.co.il/MapServer.aspx
-xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1526.json
-xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1527.json
-xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1528.json
-xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1529.json
-xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1530.json
-xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1531.json
-xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr1803.json
-xhr: GET https://tiltan.ayalonhw.co.il/application/layersattr/lyr329.json
 xhr: GET https://tiltan.ayalonhw.co.il/application/SearchStreet.json
