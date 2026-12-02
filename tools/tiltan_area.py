@@ -34,6 +34,35 @@ with sync_playwright() as p:
         except Exception as e:
             data = {'error': str(e)[:200]}
         res['stations'].append({**s, 'tiltan': data}); time.sleep(1)
+    # map layers inside the area (PostgresTile.ashx vector tiles, as the Tiltan map loads them) + app configs
+    import math, mapbox_vector_tile
+    for c in ('application/TreeDataConfig.json', 'application/LayerStatusConfig.json'):
+        try: open(f'{out}/' + c.split('/')[-1], 'w').write(pg.request.get('https://tiltan.ayalonhw.co.il/' + c).text())
+        except Exception as e: print('cfg', c, e)
+    back = Transformer.from_crs(2039, 4326, always_xy=True)
+    lon0, lat0 = back.transform(R['xmin'], R['ymin']); lon1, lat1 = back.transform(R['xmax'], R['ymax'])
+    Z = 14
+    def tx(lon): return int((lon + 180) / 360 * 2**Z)
+    def ty(lat): r = math.radians(lat); return int((1 - math.log(math.tan(r) + 1 / math.cos(r)) / math.pi) / 2 * 2**Z)
+    layers = R.get('tiltan_layers') or [801, 405, 1508, 1510, 1801, 1802, 1803, 1505, 1504, 1502, 110, 327, 328, 211, 219, 227, 229, 601, 602, 600, 1003, 105, 104, 1800, 1528, 1510, 1210, 1205]
+    res['layers'] = {}
+    for L in dict.fromkeys(layers):
+        feats, errs = [], []
+        for x in range(tx(lon0), tx(lon1) + 1):
+            for y in range(ty(lat1), ty(lat0) + 1):
+                u = f'https://tiltan.ayalonhw.co.il/PostgresTile.ashx?layer={L}&mode=all&z={Z}&x={x}&y={y}&v=1'
+                try:
+                    r = pg.request.get(u, timeout=60000)
+                    if not r.ok: errs.append(r.status); continue
+                    body = r.body()
+                    if not body: continue
+                    t = mapbox_vector_tile.decode(body)
+                    for ln, lay in t.items():
+                        if ln.endswith('labels'): continue
+                        for f in lay['features']: feats.append({'tile': [x, y], 'props': f.get('properties'), 'type': f['geometry']['type']})
+                except Exception as e: errs.append(str(e)[:120])
+        res['layers'][str(L)] = {'n': len(feats), 'errors': errs[:3], 'features': feats}
+        print('layer', L, len(feats), errs[:2])
     b.close()
 json.dump(res, open(f'{out}/tiltan_stations.json', 'w'), ensure_ascii=False)
 ok = sum(1 for s in res['stations'] if isinstance(s['tiltan'], dict) and s['tiltan'].get('records'))
