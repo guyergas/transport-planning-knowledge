@@ -40,6 +40,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python tools/tiltan_probe.py || true
+          python tools/tiltan_counts_probe.py || true
           for f in tiltan/requests/*.json; do
             [ -f "$f" ] || continue; n=$(basename "$f" .json)
             gh release view tiltan-area >/dev/null 2>&1 || gh release create tiltan-area -t tiltan-area -n "Tiltan area pulls (transit; copied to project folders, then deleted)"
