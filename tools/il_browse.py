@@ -69,15 +69,16 @@ with sync_playwright() as p:
             elif t['type'] == 'mavat_plan':   # planning site (mavat): find a plan by its number, keep its data (status, dates, documents) and its instructions PDF
                 import re, urllib.parse as up
                 norm = lambda x: re.sub(r'\s+', '', x or '')
-                q = t.get('query') or t['numb']
-                pg.goto('https://mavat.iplan.gov.il/SV3?text=' + up.quote(q), wait_until='domcontentloaded', timeout=90000)
+                q = t.get('query') or t['numb']; sp = ctx.new_page()   # fresh pages: mavat's service worker hides responses from reused pages
+                sp.goto('https://mavat.iplan.gov.il/SV3?text=' + up.quote(q), wait_until='domcontentloaded', timeout=90000)
                 last, same = -1, 0
                 for _ in range(20):   # results come from an XHR after load: wait until the row count is stable (up to ~80 s)
-                    time.sleep(4); n_ = pg.evaluate("() => document.querySelectorAll('tr a[href*=\"/SV4/\"]').length")
+                    time.sleep(4); n_ = sp.evaluate("() => document.querySelectorAll('tr a[href*=\"/SV4/\"]').length")
                     same = same + 1 if n_ == last and n_ > 0 else 0; last = n_
                     if same >= 2: break
-                rows = pg.evaluate('''() => [...document.querySelectorAll('tr')].map(r => ({t: (r.innerText || '').replace(/\\s+/g, ' '), h: [...r.querySelectorAll('a')].map(a => a.href)}))''')
+                rows = sp.evaluate('''() => [...document.querySelectorAll('tr')].map(r => ({t: (r.innerText || '').replace(/\\s+/g, ' '), h: [...r.querySelectorAll('a')].map(a => a.href)}))''')
                 link = next((h for r in rows for h in r['h'] if '/SV4/1/' in h and re.match(re.escape(norm(t['numb'])) + r'(?![\d/])', norm(r['t']))), None)
+                sp.close()
                 if not link: rec.update(status='not found', rows=len(rows))
                 else:
                     js = []; dbg = []
@@ -86,11 +87,11 @@ with sync_playwright() as p:
                             if 'rest/api' in r.url: dbg.append([r.status, r.url[-80:], r.headers.get('content-type', '')])
                             if 'rest/api/SV4/1' in r.url: js.append(json.loads(r.body().decode('utf-8-sig')))
                         except Exception as e_: dbg.append(['err', str(e_)[:100]])
-                    np = ctx.new_page(); np.on('response', _j); np.goto(link, wait_until='domcontentloaded', timeout=90000)
+                    ctx.on('response', _j); np = ctx.new_page(); np.goto(link, wait_until='domcontentloaded', timeout=90000)
                     for _ in range(10):
                         time.sleep(4)
                         if js: break
-                    pg_plan = np; rec['dbg'] = dbg[:12]
+                    ctx.remove_listener('response', _j); pg_plan = np; rec['dbg'] = dbg[:6]
                     d = js[-1] if js else {}; base = nm
                     json.dump(d, open(f'{out}/{base}.json', 'w'), ensure_ascii=False); rec.update(status='ok', link=link, file=f'{base}.json', docs=len(d.get('rsPlanDocs') or []))
                     if any('הוראות' in (x.get('RUB_DESC') or '') for x in d.get('rsPlanDocs') or []):
