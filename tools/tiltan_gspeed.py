@@ -27,11 +27,26 @@ with sync_playwright() as p:
     pg.fill('#emailTextBox', os.environ['TILTAN_USER'].strip()); pg.fill('#passwordTextBox', os.environ['TILTAN_PASS'].strip())
     pg.click('#submitButton'); time.sleep(5); pg.wait_for_load_state('domcontentloaded', timeout=60000)
     pg.wait_for_function("typeof ClassesObjArr!=='undefined' && ClassesObjArr.length>0 && typeof leafletUtil!=='undefined'", timeout=120000); TL.settle(6, 90)
-    grp = pg.evaluate("""() => { for (const [ci,c] of (ClassesObjArr||[]).entries()) for (const [ai,a] of (c.AppsObjArr||[]).entries())
-        for (const [gi,g] of (a.GroupsObjArr||[]).entries()) for (const [bi,bt] of (g.appButtons||[]).entries())
-        if (bt && bt.speedLayerName && (bt.periods||[]).length && String(bt.speedLayerName).toLowerCase().includes('g'))
-          return {ci,ai,gi,bi, layer: bt.speedLayerName, periods: bt.periods, hours: bt.hours, keys: Object.keys(bt)};
-      return null; }""")
+    grp = pg.evaluate("""async () => {
+      const m = await (await fetch(relative_url + 'application/main.json?v=' + Date.now())).json();
+      const found = [];
+      const walk = (o, path) => { if (!o || typeof o !== 'object') return;
+        if (o.speedLayerName || o.start === 'GoogleSpeedsStart' || JSON.stringify(o).length < 4000 && /GoogleSpeed/.test(JSON.stringify(o)) && o.periods)
+          found.push({path, o});
+        for (const k in o) walk(o[k], path + '/' + k); };
+      walk(m, '');
+      let live = null;
+      for (const [ci,c] of (ClassesObjArr||[]).entries()) for (const [ai,a] of ((c||{}).AppsObjArr||[]).entries())
+        for (const [gi,g] of ((a||{}).GroupsObjArr||[]).entries()) for (const [bi,bt] of ((g||{}).appButtons||[]).entries())
+          if (bt && bt.speedLayerName) live = live || {ci,ai,gi,bi};
+      const g = found.map(f => f.o).find(o => o.speedLayerName && /g/i.test(String(o.speedLayerName)) && (o.periods||[]).length)
+             || found.map(f => f.o).find(o => o.speedLayerName && (o.periods||[]).length);
+      return {user_level: typeof user_level !== 'undefined' ? user_level : null, live,
+              found: found.map(f => ({path: f.path, keys: Object.keys(f.o), level: f.o.level, layer: f.o.speedLayerName, name: f.o.name || f.o.text})),
+              layer: g && g.speedLayerName, periods: g && g.periods, hours: g && g.hours,
+              ci: live && live.ci, ai: live && live.ai, gi: live && live.gi}; }""")
+    res['main'] = grp
+    if grp and not grp.get('layer'): grp = None
     res['group'] = grp; print('group', json.dumps(grp, ensure_ascii=False)[:2000], flush=True)
     if grp:
         BB = TL.bbox_ll(R)
@@ -41,7 +56,7 @@ with sync_playwright() as p:
                 hours = grp['hours'] or []
                 ids = [j + 1 for j, h in enumerate(hours) if any(str(x).zfill(2) in str(h)[:2] for x in range(h0, h1))] or list(range(h0 + 1, h1 + 1))
                 err = pg.evaluate("""([g, ids]) => { try {
-                    CurrentClass=g.ci; CurrentApp=g.ai; CurrentGroup=g.gi;
+                    if (g.ci != null) { CurrentClass=g.ci; CurrentApp=g.ai; CurrentGroup=g.gi; }
                     displayGoogleLinkSpeed.layerName = g.layer; displayGoogleLinkSpeed.basePeriod = g.periods[g.periods.length-1][0];
                     displayGoogleLinkSpeed.period = ids; displayGoogleLinkSpeed.fromPeriod = ids[0]; displayGoogleLinkSpeed.toPeriod = ids[ids.length-1];
                     displayGoogleLinkSpeed.tab_id = 1; displayGoogleLinkSpeed.type_1 = 1; displayGoogleLinkSpeed.label_1 = 1; displayGoogleLinkSpeed.is_change = true;
