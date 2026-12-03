@@ -10,6 +10,33 @@ import tiltan_lib as TL
 req = sys.argv[1]; name = os.path.splitext(os.path.basename(req))[0]; R = json.load(open(req))
 out = f'out/{name}'; os.makedirs(out, exist_ok=True)
 USER = [os.environ.get('TILTAN_USER', '').strip(), os.environ.get('TILTAN_USER', '').strip().split('@')[0]]
+GEOSEL = """async ([ci, ai, gi]) => {
+  CurrentClass = ci; CurrentApp = ai; CurrentGroup = gi;
+  const G = ClassesObjArr[ci].AppsObjArr[ai].GroupsObjArr[gi];
+  G.geoSet = G.geoSet || {}; for (const k of ['active','recordsFound','scope','bootstrapTableIDs','bootstrapTableScopeIDs','tableValues']) G.geoSet[k] = G.geoSet[k] || [];
+  const tl = [].concat(G.targetLayer || []); const res = {targetLayer: tl, infoTable: G.infoTable, layers: []};
+  for (let li = 0; li < tl.length; li++) {
+    CurrentLayer = li;
+    const r = await new Promise(done => { try {
+      const request = caliper.map.getRequest(); const size = caliper.map.get_size();
+      const W = Math.round(size.width), H = Math.round(size.height);
+      request.ImageWidth = W; request.ImageHeight = H;
+      request.MapScope = (typeof caliper_map_response["MapScope"] == "string") ? caliper_map_response["MapScope"] : caliper.map.map_scope;
+      request.ActiveLayer = tl[li]; request.LassoPoints = [0,0,W,0,W,H,0,H,0,0].join('|');
+      request.minPoint = {x: 0, y: 0}; request.maxPoint = {x: W, y: H}; request.centerPoint = {x: Math.round(W/2), y: Math.round(H/2)};
+      request.Command = 'select_by_lasso'; request.SelectingAction = 'Add'; request.SelectionMethod = 'Intersecting'; request.SelectionName = null;
+      request.CountRecordsFound = 0; request.selScope = null; request.RecordsFound = null; request.OnlyGetValues = true;
+      request.UI = toolkit.regions.World.app_name; request.Factor = 1.25; request.offset = 0.0; request.setZoom = false; request.is_crs = leafletUtil.crs;
+      try { request.selFields = G.infoTable[li].fields } catch (e) {}
+      const t = setTimeout(() => done({error: 'timeout'}), 120000);
+      caliper.map.RunMacro('SelectClass.MakeGeoSelect', request, 'MapService.config', 'MapControl', resp => { clearTimeout(t);
+        try { const j = fromJsonString(decodeUtf8(caliper.get_json_string(resp)));
+          done({RecordsFound: resp.RecordsFound, keys: Object.keys(j || {}), dataFields: j && j.dataFields, recordScopes: j && j.recordScopes, selFields: request.selFields}) }
+        catch (e) { done({error: String(e)}) } });
+    } catch (e) { done({error: String(e)}) } });
+    res.layers.push({layer: tl[li], ...r});
+  }
+  return res; }"""
 res = {'request': {k: R[k] for k in ('xmin', 'ymin', 'xmax', 'ymax')}, 'bands': {}}
 replies = []
 
@@ -39,20 +66,18 @@ with sync_playwright() as p:
       for (const [ci,c] of (ClassesObjArr||[]).entries()) for (const [ai,a] of ((c||{}).AppsObjArr||[]).entries())
         for (const [gi,g] of ((a||{}).GroupsObjArr||[]).entries()) for (const [bi,bt] of ((g||{}).appButtons||[]).entries())
           if (bt && bt.speedLayerName) live = live || {ci,ai,gi,bi};
-      const g = found.map(f => f.o).find(o => o.speedLayerName && /g/i.test(String(o.speedLayerName)) && (o.periods||[]).length)
-             || found.map(f => f.o).find(o => o.speedLayerName && (o.periods||[]).length);
       const btns = [];
       for (const [ci,c] of (ClassesObjArr||[]).entries()) for (const [ai,a] of ((c||{}).AppsObjArr||[]).entries())
         for (const [gi,g] of ((a||{}).GroupsObjArr||[]).entries()) {
           btns.push({ci,ai,gi, group: g && (g.name||g.text), start: g && g.start, gkeys: g ? Object.keys(g) : []});
           for (const [bi,bt] of ((g||{}).appButtons||[]).entries()) if (bt) btns.push({ci,ai,gi,bi, name: bt.name||bt.text||bt.title,
             keys: Object.keys(bt), speedLayerName: bt.speedLayerName, periods: bt.periods, hours: bt.hours, start: bt.start}); }
-      const mtxt = JSON.stringify(m);
+      const mtxt = JSON.stringify(m); const gb = btns.find(b => /גוגל/.test(String(b.speedLayerName || '')));
       const gi = mtxt.search(/oogle/);
       return {btns, main_keys: Object.keys(m), main_len: mtxt.length, main_google: gi >= 0 ? mtxt.slice(Math.max(0, gi-1500), gi+1500) : null, user_level: typeof user_level !== 'undefined' ? user_level : null, live,
               found: found.map(f => ({path: f.path, keys: Object.keys(f.o), level: f.o.level, layer: f.o.speedLayerName, name: f.o.name || f.o.text})),
-              layer: g && g.speedLayerName, periods: g && g.periods, hours: g && g.hours,
-              ci: live && live.ci, ai: live && live.ai, gi: live && live.gi}; }""")
+              layer: gb && gb.speedLayerName, periods: gb && gb.periods, hours: gb && gb.hours,
+              ci: gb && gb.ci, ai: gb && gb.ai, gi: gb && gb.gi}; }""")
     res['main'] = grp
     if grp and not grp.get('layer'): grp = None
     res['group'] = grp; print('group', json.dumps(grp, ensure_ascii=False)[:2000], flush=True)
@@ -73,11 +98,24 @@ with sync_playwright() as p:
                 pg.evaluate("(bb)=>leafletUtil.map.fitBounds(bb,{paddingBottomRight:[470,0]})", BB); TL.settle(4, 60)
                 pg.mouse.move(600, 500); pg.mouse.down(); pg.mouse.move(606, 503, steps=4); pg.mouse.up(); TL.settle(4, 60)
                 f = f'gspeed_{band}.png'; pg.screenshot(path=f'{out}/{f}', clip={'x': 80, 'y': 62, 'width': 1040, 'height': 900})
-                res['bands'][band] = {'hours': [h0, h1], 'ids': ids, 'error': err, 'image': f, 'period': grp['periods'][-1],
+                try: sel = pg.evaluate(GEOSEL, [grp['ci'], grp['ai'], grp['gi']])
+                except Exception as e: sel = {'error': str(e)[:300]}
+                json.dump(sel, open(f'{out}/select_{band}.json', 'w'), ensure_ascii=False)
+                res['bands'][band] = {'select': {k: (v if k != 'layers' else [{kk: vv for kk, vv in l.items() if kk not in ('dataFields', 'recordScopes')} for l in v]) for k, v in sel.items() if k != 'infoTable'} if isinstance(sel, dict) else None,'hours': [h0, h1], 'ids': ids, 'error': err, 'image': f, 'period': grp['periods'][-1],
                                       'replies': len(replies)}
                 json.dump(replies, open(f'{out}/replies_{band}.json', 'w'), ensure_ascii=False)
             except Exception as e:
-                res['bands'][band] = {'error': str(e)[:300]}
+                try: sel = pg.evaluate(GEOSEL, [grp['ci'], grp['ai'], grp['gi']])
+                except Exception as e: sel = {'error': str(e)[:300]}
+                json.dump(sel, open(f'{out}/select_{band}.json', 'w'), ensure_ascii=False)
+                res['bands'][band] = {'select': {k: (v if k != 'layers' else [{kk: vv for kk, vv in l.items() if kk not in ('dataFields', 'recordScopes')} for l in v]) for k, v in sel.items() if k != 'infoTable'} if isinstance(sel, dict) else None,'error': str(e)[:300]}
             print(band, res['bands'][band], flush=True)
+    try:
+        bus = pg.evaluate("""() => { for (const [ci,c] of ClassesObjArr.entries()) for (const [ai,a] of ((c||{}).AppsObjArr||[]).entries())
+          for (const [gi,g] of ((a||{}).GroupsObjArr||[]).entries()) if ((g.appButtons||[]).some(b => b && b.passLayerName)) return [ci,ai,gi]; return null }""")
+        if bus:
+            sel = pg.evaluate(GEOSEL, bus); json.dump(sel, open(f'{out}/select_bus.json', 'w'), ensure_ascii=False)
+            res['bus'] = {'group': bus, 'layers': [{kk: vv for kk, vv in l.items() if kk not in ('dataFields', 'recordScopes')} for l in sel.get('layers', [])]}
+    except Exception as e: res['bus'] = {'error': str(e)[:300]}
     b.close()
 json.dump(res, open(f'{out}/gspeed.json', 'w'), ensure_ascii=False, indent=1)
