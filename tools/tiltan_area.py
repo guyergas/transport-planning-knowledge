@@ -66,13 +66,18 @@ with sync_playwright() as p:
                         r_, g_, b_ = px[x, y]
                         if r_ > 200 and g_ < 40 and b_ < 40 and all(abs(x - sx) > 8 or abs(y - sy) > 8 for sx, sy in seen): seen.append((x, y))
                 for (x, y) in seen:
-                    r = pg.evaluate("""async ([a,cx,cy])=>{ const g=ClassesObjArr[a[0]].AppsObjArr[a[1]].GroupsObjArr[a[2]];
+                    for attempt in range(4 if res.get('bad_streak', 0) < 5 else 1):   # the Caliper server answers 'Timeout - Server Exception' when busy: wait and ask again
+                        r = pg.evaluate("""async ([a,cx,cy])=>{ const g=ClassesObjArr[a[0]].AppsObjArr[a[1]].GroupsObjArr[a[2]];
                       const req=caliper.map.getRequest(); req.UI=toolkit.regions.World.app_name; req.click_x=cx; req.click_y=cy;
                       req.layerName=g.targetLayer[a[3]]; req.filedsArr=g.targetButtons[a[3]][a[4]].countstable.filedsArr; req.DataStatus="all";
                       return await new Promise(ok=>{ const t=setTimeout(()=>ok(null),40000);
                         caliper.map.RunMacro('StationCountsClass.GetStationInfo', req, "MapService.config", "MapControl",
                           resp=>{clearTimeout(t); try{ ok(fromJsonString(decodeUtf8(caliper.get_json_string(resp)))); }catch(e){ ok(null); }}, 'transparent'); }); }""",
                         [app, x - rect[0], y - rect[1]])
+                        if isinstance(r, dict) and r.get('Error') in ('True', True):
+                            res.setdefault('marker_errors', []).append(str(r.get('Message'))[:120]); time.sleep(20 * (attempt + 1)); continue
+                        break
+                    res['bad_streak'] = res.get('bad_streak', 0) + 1 if isinstance(r, dict) and r.get('Error') in ('True', True) else 0
                     if len(res['scan']) == 0 and len(stations) < 1: print('marker reply', x, y, ({k: str(r.get(k))[:300] for k in ('Error', 'Exception', 'Message', 'GISDK Macro', 'Handler')} if isinstance(r, dict) else r), flush=True)
                     if not r or not r.get('StationName') or not r.get('longlat'): continue
                     lon, lat = r['longlat'][0] / 1e6, r['longlat'][1] / 1e6
