@@ -1,35 +1,26 @@
 {
  "front": {
   "dates": [
-   "2018",
-   "1964",
-   "1970"
+   "2010",
+   "2011",
+   "2005",
+   "2008",
+   "2000"
   ],
   "verify": "candidates from text; confirm on cover page image"
  },
  "pages": {},
  "toc_pages": [
-  8,
-  9,
-  678,
-  679
+  90
  ],
  "sections": [
   {
-   "num": "1.1",
-   "title": "סאטסאסאסאם",
+   "num": "9",
+   "title": "Nl ונו",
    "chapter": null,
-   "start": 7,
-   "level": 2,
-   "end": 679
-  },
-  {
-   "num": "2",
-   "title": "LAER ואר AEA",
-   "chapter": null,
-   "start": 680,
+   "start": 86,
    "level": 1,
-   "end": 680
+   "end": 112
   }
  ],
  "coverage": "page-only"
