@@ -81,17 +81,13 @@ with sync_playwright() as p:
                 sp.close()
                 if not link: rec.update(status='not found', rows=len(rows))
                 else:
-                    js = []; dbg = []
-                    def _j(r):
-                        try:
-                            if 'rest/api' in r.url: dbg.append([r.status, r.url[-80:], r.headers.get('content-type', '')])
-                            if 'rest/api/SV4/1' in r.url: js.append(json.loads(r.body().decode('utf-8-sig')))
-                        except Exception as e_: dbg.append(['err', str(e_)[:100]])
-                    ctx.on('response', _j); np = ctx.new_page(); np.goto(link, wait_until='domcontentloaded', timeout=90000)
-                    for _ in range(10):
-                        time.sleep(4)
-                        if js: break
-                    ctx.remove_listener('response', _j); pg_plan = np; rec['dbg'] = dbg[:6]
+                    js = []; np = ctx.new_page()
+                    try:
+                        with np.expect_response(lambda r: 'rest/api/SV4/1' in r.url, timeout=90000) as ri:
+                            np.goto(link, wait_until='domcontentloaded', timeout=90000)
+                        js.append(json.loads(ri.value.body().decode('utf-8-sig'))); time.sleep(6)
+                    except Exception as e_: rec['json_error'] = str(e_)[:150]
+                    pg_plan = np
                     d = js[-1] if js else {}; base = nm
                     json.dump(d, open(f'{out}/{base}.json', 'w'), ensure_ascii=False); rec.update(status='ok', link=link, file=f'{base}.json', docs=len(d.get('rsPlanDocs') or []))
                     if any('הוראות' in (x.get('RUB_DESC') or '') for x in d.get('rsPlanDocs') or []):
