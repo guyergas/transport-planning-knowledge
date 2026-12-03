@@ -66,6 +66,29 @@ with sync_playwright() as p:
                     except Exception as e: files.append('error: ' + str(e)[:200])
                 json.dump(reqs[:500], open(f'{out}/{nm}_responses.json', 'w')); pg.screenshot(path=f'{out}/{nm}.png')
                 files += got; rec.update(status='ok' if got or any(not x.startswith(('error', 'no download')) for x in files) else 'error', files=files)
+            elif t['type'] == 'mavat_plan':   # planning site (mavat): find a plan by its number, keep its data (status, dates, documents) and its instructions PDF
+                import re, urllib.parse as up
+                norm = lambda x: re.sub(r'\s+', '', x or '')
+                pg.goto('https://mavat.iplan.gov.il/SV3?text=' + up.quote(t['numb']), wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20))
+                rows = pg.evaluate('''() => [...document.querySelectorAll('tr')].map(r => ({t: (r.innerText || '').replace(/\\s+/g, ' '), h: [...r.querySelectorAll('a')].map(a => a.href)}))''')
+                link = next((h for r in rows for h in r['h'] if '/SV4/1/' in h and norm(r['t']).startswith(norm(t['numb']))), None)
+                if not link: rec.update(status='not found', rows=len(rows))
+                else:
+                    js = []
+                    def _j(r):
+                        try:
+                            if 'rest/api/SV4/1' in r.url and 'json' in r.headers.get('content-type', ''): js.append(r.json())
+                        except Exception: pass
+                    pg.on('response', _j); pg.goto(link, wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20)); pg.remove_listener('response', _j)
+                    d = js[-1] if js else {}; base = nm
+                    json.dump(d, open(f'{out}/{base}.json', 'w'), ensure_ascii=False); rec.update(status='ok', link=link, file=f'{base}.json', docs=len(d.get('rsPlanDocs') or []))
+                    if any('הוראות' in (x.get('RUB_DESC') or '') for x in d.get('rsPlanDocs') or []):
+                        try:
+                            with pg.expect_download(timeout=60000) as dl:
+                                pg.evaluate('''(txt) => { const els = [...document.querySelectorAll('*')].filter(e => e.offsetParent !== null && (e.innerText || '').replace(/\\s+/g, ' ').trim() === txt);
+                                    const e = els[els.length - 1]; if (e) (e.closest('a,button,[role=button],div') || e).click(); }''', 'הוראות התכנית')
+                            dl.value.save_as(f'{out}/{base}.pdf'); rec['pdf'] = f'{base}.pdf'
+                        except Exception as e1: rec['pdf_error'] = str(e1)[:150]
             elif t['type'] == 'olgrab':   # OpenLayers map page (GovMap): georeferenced shots at a set resolution
                 pg.goto(t['url'], wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20))
                 shots = []
