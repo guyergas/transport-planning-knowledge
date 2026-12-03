@@ -34,6 +34,21 @@ with sync_playwright() as p:
                     except Exception as e: rec['eval'] = 'error: ' + str(e)[:300]
                 c = t.get('clip'); f = f'{nm}.png'
                 pg.screenshot(path=f'{out}/{f}', clip=dict(zip(('x', 'y', 'width', 'height'), c)) if c else None); rec.update(status='ok', file=f)
+            elif t['type'] == 'olgrab':   # OpenLayers map page (GovMap): georeferenced shots at a set resolution
+                pg.goto(t['url'], wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20))
+                pg.add_style_tag(content='body *:not(canvas){visibility:hidden !important} canvas{visibility:visible !important}')
+                shots = []
+                for x, y, pn in t['points']:
+                    info = pg.evaluate('''([x, y, r]) => { const m = window.__olMap, v = m.getView(); v.setCenter([x, y]); v.setResolution(r);
+                        return {crs: v.getProjection().getCode()} }''', [x, y, t.get('res', 0.2)])
+                    time.sleep(t.get('settle', 10))
+                    geo = pg.evaluate('''() => { const m = window.__olMap, el = m.getTargetElement(), b = el.getBoundingClientRect(), s = m.getSize();
+                        return {rect: [b.left, b.top, b.width, b.height], size: s, tl: m.getCoordinateFromPixel([0, 0]), br: m.getCoordinateFromPixel([s[0], s[1]]),
+                                res: m.getView().getResolution(), crs: m.getView().getProjection().getCode()} }''')
+                    f = f"{nm}_{pn}.png"; r_ = geo['rect']
+                    pg.screenshot(path=f'{out}/{f}', clip={'x': r_[0], 'y': r_[1], 'width': r_[2], 'height': r_[3]})
+                    shots.append({'file': f, 'point': pn, **geo})
+                json.dump(shots, open(f'{out}/{nm}.json', 'w'), indent=1); rec.update(status='ok', shots=len(shots))
         except Exception as e:
             rec.update(status='error', error=str(e)[:300])
         idx.append(rec); print(rec, flush=True)
