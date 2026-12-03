@@ -1,0 +1,1 @@
+{"tasks": [{"type": "download", "name": "tile", "url": "https://mavat.iplan.gov.il/SV4/1/7000936579/310", "wait": 20, "click_visible": "הוראות התכנית", "save_json": "rest/api/SV4"}]}

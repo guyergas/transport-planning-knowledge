@@ -47,7 +47,14 @@ with sync_playwright() as p:
                 pg.on('response', _resp); ctx.on('page', lambda np: np.on('response', _resp))
                 pg.goto(t['url'], wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20))
                 files = []
-                for k, txt in enumerate(t['click'] if isinstance(t['click'], list) else [t['click']]):
+                if t.get('click_visible'):   # click the first VISIBLE element whose own text is exactly this (tiles hidden twins)
+                    try:
+                        with pg.expect_download(timeout=t.get('dl_timeout', 40) * 1000) as dl:
+                            rec['clicked'] = pg.evaluate('''(txt) => { const els = [...document.querySelectorAll('*')].filter(e => e.offsetParent !== null && (e.innerText || '').trim() === txt);
+                                const e = els[els.length - 1]; if (!e) return 'none'; (e.closest('a,button,[role=button],div') || e).click(); return e.tagName + ':' + els.length }''', t['click_visible'])
+                        d = dl.value; f = f"{nm}_v_{d.suggested_filename}"; d.save_as(f'{out}/{f}'); files.append(f)
+                    except Exception as e1: time.sleep(15); files.append('no download event: ' + str(e1)[:120])
+                for k, txt in enumerate(t.get('click', []) if isinstance(t.get('click', []), list) else [t['click']]):
                     try:
                         el = pg.get_by_text(txt, exact=False).first
                         try:
