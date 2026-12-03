@@ -69,7 +69,9 @@ with sync_playwright() as p:
             elif t['type'] == 'mavat_plan':   # planning site (mavat): find a plan by its number, keep its data (status, dates, documents) and its instructions PDF
                 import re, urllib.parse as up
                 norm = lambda x: re.sub(r'\s+', '', x or '')
-                q = t.get('query') or t['numb']; sp = ctx.new_page()   # fresh pages: mavat's service worker hides responses from reused pages
+                ctx.close(); ctx = b.new_context(locale='he-IL', service_workers='block', viewport={'width': 1600, 'height': 1000},
+                                                user_agent='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36')   # a clean session per plan
+                pg = ctx.new_page(); q = t.get('query') or t['numb']; sp = ctx.new_page()   # fresh pages: mavat's service worker hides responses from reused pages
                 sp.goto('https://mavat.iplan.gov.il/SV3?text=' + up.quote(q), wait_until='domcontentloaded', timeout=90000)
                 last, same = -1, 0
                 for _ in range(20):   # results come from an XHR after load: wait until the row count is stable (up to ~80 s)
