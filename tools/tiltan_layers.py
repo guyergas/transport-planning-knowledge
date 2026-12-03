@@ -170,6 +170,8 @@ with sync_playwright() as p:
                 if not err and not any('does not contain' in m for m in msg): break
                 time.sleep(8)
             rec['tries'] = tries
+            ok = [t for t in tries if not t['js_error'] and not any('does not contain' in m for m in t['messages'])]
+            rec['method'] = ok[0]['how'] if ok else None
             pg.evaluate("(bb)=>leafletUtil.map.fitBounds(bb,{paddingBottomRight:[470,0]})", BB)
             pg.mouse.move(600, 500); pg.mouse.down(); pg.mouse.move(606, 503, steps=4); pg.mouse.up()
             settle(pg)
@@ -196,8 +198,8 @@ with sync_playwright() as p:
     # second pass: layers that failed get a fresh page state (reload) and are tried again
     failed = [i for i, r in enumerate(idx) if not r.get('method') or r.get('error')]
     if failed and time.time() - T0 < R.get('max_minutes', 80) * 60:
-        pg.reload(wait_until='networkidle'); time.sleep(5)
         try:
+            pg.reload(wait_until='domcontentloaded', timeout=120000); time.sleep(5)
             pg.wait_for_function("typeof leafletUtil!=='undefined' && $('#tree_container').jstree(true)", timeout=120000); settle(pg, 6, 90)
         except Exception: pass
         for i in failed:
@@ -212,6 +214,7 @@ with sync_playwright() as p:
                 rec['retry'] = {'error': str(e)[:300]}
             print('retry', i, n['text'], rec['retry'], flush=True)
     json.dump(idx, open(f'{out}/index.json', 'w'), ensure_ascii=False)
-    download_phase(pg)
+    try: download_phase(pg)
+    except Exception as e: print('download phase failed', e, flush=True)
     b.close()
 json.dump({'request': {k: R[k] for k in ('xmin', 'ymin', 'xmax', 'ymax')}, 'layers': idx}, open(f'{out}/index.json', 'w'), ensure_ascii=False)
