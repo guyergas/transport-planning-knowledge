@@ -1,1 +1,0 @@
-{"tasks": [{"type": "download", "name": "p1224", "url": "https://mavat.iplan.gov.il/SV4/1/7000936579/310", "wait": 25, "save_json": "rest/api/SV4", "click": ["הוראות התכנית"]}, {"type": "download", "name": "p122_6", "url": "https://mavat.iplan.gov.il/SV4/1/7000268593/310", "wait": 25, "save_json": "rest/api/SV4", "click": ["הוראות התכנית"]}]}
