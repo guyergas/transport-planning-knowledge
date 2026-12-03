@@ -36,17 +36,29 @@ with sync_playwright() as p:
                 c = t.get('clip'); f = f'{nm}.png'
                 pg.screenshot(path=f'{out}/{f}', clip=dict(zip(('x', 'y', 'width', 'height'), c)) if c else None); rec.update(status='ok', file=f)
             elif t['type'] == 'download':   # open a page, click an element by its text, save the file it downloads (e.g. mavat plan instructions)
-                reqs = []; pg.on('response', lambda r: reqs.append([r.status, r.url]) if r.request.resource_type in ('fetch', 'xhr', 'document') else None)
+                reqs = []; got = []; pat = t.get('save_json')   # also keep the JSON replies whose URL matches save_json and every PDF the page receives
+                def _resp(r):
+                    if r.request.resource_type in ('fetch', 'xhr', 'document'): reqs.append([r.status, r.url])
+                    try:
+                        ct = r.headers.get('content-type', '')
+                        if 'pdf' in ct: f_ = f'{nm}_pdf{len(got) + 1}.pdf'; open(f'{out}/{f_}', 'wb').write(r.body()); got.append(f_)
+                        elif pat and pat in r.url and 'json' in ct: f_ = f'{nm}_json{len(got) + 1}.json'; open(f'{out}/{f_}', 'wb').write(r.body()); got.append(f_)
+                    except Exception: pass
+                pg.on('response', _resp); ctx.on('page', lambda np: np.on('response', _resp))
                 pg.goto(t['url'], wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20))
                 files = []
                 for k, txt in enumerate(t['click'] if isinstance(t['click'], list) else [t['click']]):
                     try:
-                        with pg.expect_download(timeout=t.get('dl_timeout', 60) * 1000) as dl:
-                            pg.get_by_text(txt, exact=False).first.click()
-                        d = dl.value; f = f"{nm}_{k + 1}_{d.suggested_filename}"; d.save_as(f'{out}/{f}'); files.append(f)
+                        el = pg.get_by_text(txt, exact=False).first
+                        try:
+                            with pg.expect_download(timeout=t.get('dl_timeout', 40) * 1000) as dl:
+                                el.click(force=True, timeout=15000)
+                            d = dl.value; f = f"{nm}_{k + 1}_{d.suggested_filename}"; d.save_as(f'{out}/{f}'); files.append(f)
+                        except Exception as e1:
+                            time.sleep(10); files.append('no download event: ' + str(e1)[:120])   # PDFs opened in a tab are kept by _resp
                     except Exception as e: files.append('error: ' + str(e)[:200])
                 json.dump(reqs[:500], open(f'{out}/{nm}_responses.json', 'w')); pg.screenshot(path=f'{out}/{nm}.png')
-                rec.update(status='ok' if any(not x.startswith('error') for x in files) else 'error', files=files)
+                files += got; rec.update(status='ok' if got or any(not x.startswith(('error', 'no download')) for x in files) else 'error', files=files)
             elif t['type'] == 'olgrab':   # OpenLayers map page (GovMap): georeferenced shots at a set resolution
                 pg.goto(t['url'], wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20))
                 shots = []
