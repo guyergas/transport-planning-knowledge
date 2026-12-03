@@ -19,7 +19,7 @@ for r in csv.DictReader(io.TextIOWrapper(z.open('stops.txt'), encoding='utf-8-si
     if R['xmin'] <= x <= R['xmax'] and R['ymin'] <= y <= R['ymax'] and r.get('stop_code'):
         stops.append({'stop_code': r['stop_code'], 'stop_name': r['stop_name'], 'x': round(x), 'y': round(y)})
 print('stops in area:', len(stops))
-res = {'source': 'Tiltan (tiltan.ayalonhw.co.il) StationValidations', 'gtfs_version': {k: gt.get(k) for k in ('checked', 'sha256')},
+res = {'source': 'Tiltan (tiltan.ayalonhw.co.il) StationValidations', 'request': {k: R[k] for k in ('xmin', 'ymin', 'xmax', 'ymax')}, 'gtfs_version': {k: gt.get(k) for k in ('checked', 'sha256')},
        'pulled': time.strftime('%FT%TZ', time.gmtime()), 'stations': []}
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(locale='he-IL'); TL.watch(pg)
