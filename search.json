@@ -1,9 +1,9 @@
 {
- "built": "2026-11-29T09:04:47Z",
- "docs": 798,
- "pages": 23243,
- "source_commit": "eb183ca3e4458881ca0f60b48d981f518b3f1221",
- "docs_hash": "1920f0f9a18dc74d74dcb55967e321e86ca58149d61bf2e61e4e499792fb3d17",
- "bytes": 220192768,
- "sha256": "e52dbcbd729a94503544780130b46a422f217657a66daf75e14e945607c28a98"
+ "built": "2026-12-03T21:05:18Z",
+ "docs": 799,
+ "pages": 23261,
+ "source_commit": "241d703bde85e271f83526780f3b49a534cfabe0",
+ "docs_hash": "d9bd33b622f91e6e53ccc98ff739f95f19a881a68aac9bc1c21674e8bdc3db22",
+ "bytes": 220323840,
+ "sha256": "006f66f1aaedeecee88ee473e4e59193ef4b814f603f826f4ba73031588156ce"
 }
