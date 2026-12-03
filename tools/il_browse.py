@@ -71,16 +71,20 @@ with sync_playwright() as p:
                 norm = lambda x: re.sub(r'\s+', '', x or '')
                 ctx.close(); ctx = b.new_context(locale='he-IL', service_workers='block', viewport={'width': 1600, 'height': 1000},
                                                 user_agent='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36')   # a clean session per plan
-                pg = ctx.new_page(); q = t.get('query') or t['numb']; sp = ctx.new_page()   # fresh pages: mavat's service worker hides responses from reused pages
-                sp.goto('https://mavat.iplan.gov.il/SV3?text=' + up.quote(q), wait_until='domcontentloaded', timeout=90000)
-                last, same = -1, 0
-                for _ in range(20):   # results come from an XHR after load: wait until the row count is stable (up to ~80 s)
-                    time.sleep(4); n_ = sp.evaluate("() => document.querySelectorAll('tr a[href*=\"/SV4/\"]').length")
-                    same = same + 1 if n_ == last and n_ > 0 else 0; last = n_
-                    if same >= 2: break
-                rows = sp.evaluate('''() => [...document.querySelectorAll('tr')].map(r => ({t: (r.innerText || '').replace(/\\s+/g, ' '), h: [...r.querySelectorAll('a')].map(a => a.href)}))''')
-                link = next((h for r in rows for h in r['h'] if '/SV4/1/' in h and re.match(re.escape(norm(t['numb'])) + r'(?![\d/])', norm(r['t']))), None)
-                sp.close()
+                pg = ctx.new_page(); link = None; rows = []
+                qs = t.get('queries') or [t.get('query') or t['numb']]
+                for q in qs:   # several search texts: mavat's free-text search is not exact
+                    sp = ctx.new_page()
+                    sp.goto('https://mavat.iplan.gov.il/SV3?text=' + up.quote(q), wait_until='domcontentloaded', timeout=90000)
+                    last, same = -1, 0
+                    for _ in range(15):
+                        time.sleep(4); n_ = sp.evaluate("() => document.querySelectorAll('tr a[href*=\"/SV4/\"]').length")
+                        same = same + 1 if n_ == last and n_ > 0 else 0; last = n_
+                        if same >= 2: break
+                    rows = sp.evaluate('''() => [...document.querySelectorAll('tr')].map(r => ({t: (r.innerText || '').replace(/\\s+/g, ' '), h: [...r.querySelectorAll('a')].map(a => a.href)}))''')
+                    link = next((h for r in rows for h in r['h'] if '/SV4/1/' in h and re.match(re.escape(norm(t['numb'])) + r'(?![\d/])', norm(r['t']))), None)
+                    sp.close(); rec.setdefault('tried', []).append([q, len(rows)])
+                    if link: break
                 if not link: rec.update(status='not found', rows=len(rows))
                 else:
                     js = []; np = ctx.new_page()
