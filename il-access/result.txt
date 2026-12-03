@@ -1,17 +1,13 @@
-run: 2026-12-02T20:26:05Z
+run: 2026-12-03T14:01:03Z
 country before VPN: US
 user: len=24 email_like=no | pass: len=24
 vpn: connected
-country after VPN: {
-  "status": 429,
-  "error": {
-    "title": "Rate limit hit",
-    "message": "Sign up at ipinfo.io"
-  }
-}
+country after VPN: IL
 https://geo.mot.gov.il/ -> 200 https://geo.mot.gov.il/ (375382 bytes, title:  משרד התחבורה GIS )
 https://tiltan.ayalonhw.co.il/tiltan -> 404 https://tiltan.ayalonhw.co.il/tiltan (0 bytes, title: )
-probe 1: https://tiltan.ayalonhw.co.il/ -> 200 text/html; charset=utf-8 (109863 bytes)
-probe 2: https://tiltan.ayalonhw.co.il/tiltan/ -> 404  (0 bytes)
-probe 3: https://tiltan.ayalonhw.co.il/Tiltan -> 404  (0 bytes)
-probe 4: https://tiltan.ayalonhw.co.il/tiltan/login -> 404  (0 bytes)
+probe 1: https://ags.iplan.gov.il/arcgisiplan/rest/services/PlanningPublic/Xplan/MapServer?f=json -> 200 text/html (3336 bytes)
+probe 2: https://ags.iplan.gov.il/arcgisiplan/rest/services/PlanningPublic/Xplan/MapServer/1/query?where=1%3D1&geometry=198586%2C667059%2C204592%2C670624&geometryType=esriGeometryEnvelope&inSR=2039&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json -> 200 text/html (3336 bytes)
+probe 3: https://gis.ics.gov.il/arcgis/rest/services?f=json -> 000 FAIL (3336 bytes)
+probe 4: https://www.govmap.gov.il/ -> 200 text/html (10343 bytes)
+probe 5: https://ags.govmap.gov.il/ -> 000 FAIL (10343 bytes)
+probe 6: https://www.gov.il/he/departments/civil_administration_in_judea_and_samaria/govil-landing-page -> 403 text/html; charset=UTF-8 (5187 bytes)

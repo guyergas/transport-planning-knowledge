@@ -1,0 +1,145 @@
+URL: https://ags.govmap.gov.il/
+RESULT: 000 FAIL
+<!DOCTYPE html>
+<html translate="no" lang="en" style="overscroll-behavior: none;">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Govmap מפות ישראל</title>
+    <meta name="theme-color" content="#448fff" />
+    <meta name="description" content="אתר המפות הרשמי של מדינת ישראל. מאפשר: חיפושים שונים כגון כתובת, גוש/חלקה, צפייה בשכבות מידע במגוון נושאים, יכולות שיתוף מפה, יצירת שכבות מידע אישיות ועוד." />
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />    
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96.png" />
+    <link rel="icon" type="image/png" sizes="180x180" href="/favicon/favicon-180.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/favicon/favicon-512.png" />
+    <link rel="manifest" href="/assets/manifest-Dyvq5gYI.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="apple-touch-icon" href="/favicon/favicon-192x192.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Native apps that embed the map in an Android WebView with DOM storage off get
+         localStorage/sessionStorage as null, and some blocked-storage browsers throw on access.
+         The app calls both directly, so swap in an in-memory Storage before the bundle runs. -->
+    <script>
+      (function () {
+        function memoryStorage() {
+          var data = Object.create(null);
+          return {
+            get length() { return Object.keys(data).length; },
+            key: function (i) { var k = Object.keys(data)[i]; return k === undefined ? null : k; },
+            getItem: function (k) { k = String(k); return k in data ? data[k] : null; },
+            setItem: function (k, v) { data[String(k)] = String(v); },
+            removeItem: function (k) { delete data[String(k)]; },
+            clear: function () { data = Object.create(null); }
+          };
+        }
+        ['localStorage', 'sessionStorage'].forEach(function (name) {
+          try {
+            window[name].getItem('');
+            return;
+          } catch (e) {}
+          try {
+            Object.defineProperty(window, name, { value: memoryStorage(), configurable: true, writable: true });
+          } catch (e) {}
+        });
+      })();
+    </script>
+    <!-- Hotjar Tracking Code for Site 4978668 (name missing) -->
+<script>
+    if(0) {
+      (function(h,o,t,j,a,r){
+          h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+          h._hjSettings={hjid:6403228,hjsv:6};
+          a=o.getElementsByTagName('head')[0];
+          r=o.createElement('script');r.async=1;
+          r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+          a.appendChild(r);
+      })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    }
+</script>
+  <script type="module" crossorigin src="/assets/index-BKRWenW9.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-C0FnF6B9.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-runtime-DAEWRuiY.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-mui-BZn6tCMn.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-cesium-Bcrzxfmy.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-ol-D3EdQdyV.js">
+  <link rel="modulepreload" crossorigin href="/assets/vendor-misc-DnUIWA-O.js">
+  <link rel="modulepreload" crossorigin href="/assets/src-DtlVcM42.js">
+  <link rel="modulepreload" crossorigin href="/assets/src-BqX__4XC.js">
+  <link rel="modulepreload" crossorigin href="/assets/delay-pRatosTN.js">
+  <link rel="modulepreload" crossorigin href="/assets/configuration-CSNKOlNA.js">
+  <link rel="modulepreload" crossorigin href="/assets/src-JupCHq0-.js">
+  <link rel="modulepreload" crossorigin href="/assets/useGlobalSnackbar-Bwzirt_Z.js">
+  <link rel="modulepreload" crossorigin href="/assets/axiosInstance-BHFnrvUW.js">
+  <link rel="modulepreload" crossorigin href="/assets/client-Cp2czjwS.js">
+  <link rel="modulepreload" crossorigin href="/assets/esri-utils-DVMMIPPp.js">
+  <link rel="modulepreload" crossorigin href="/assets/entities.details.selectors-8j1HtVRz.js">
+  <link rel="modulepreload" crossorigin href="/assets/src-vOLSY1vM.js">
+  <link rel="modulepreload" crossorigin href="/assets/src-BynuW2Tc.js">
+  <link rel="modulepreload" crossorigin href="/assets/ScopeIcon-CvufuTrE.js">
+  <link rel="modulepreload" crossorigin href="/assets/Icons-DtLwN_km.js">
+  <link rel="modulepreload" crossorigin href="/assets/useToggle-C-ZZ9bRJ.js">
+  <link rel="modulepreload" crossorigin href="/assets/ShareMapMainPage-BBqFyyu-.js">
+  <link rel="modulepreload" crossorigin href="/assets/SymbolMap-CnpLxolX.js">
+  <link rel="modulepreload" crossorigin href="/assets/LayerIcon-BjoNzTTr.js">
+  <link rel="modulepreload" crossorigin href="/assets/iframeMode.selector-DPIoLqVu.js">
+  <link rel="modulepreload" crossorigin href="/assets/constants-AR1p4an8.js">
+  <link rel="modulepreload" crossorigin href="/assets/useDeviceStyles-BCCjMiaB.js">
+  <link rel="modulepreload" crossorigin href="/assets/panels-3cDJ__9p.js">
+  <link rel="modulepreload" crossorigin href="/assets/CatalogService-BXizg8O2.js">
+  <link rel="modulepreload" crossorigin href="/assets/DeleteDialog-Caw1rz5I.js">
+  <link rel="modulepreload" crossorigin href="/assets/MainButton-D6FcXUhd.js">
+  <link rel="modulepreload" crossorigin href="/assets/domainUtils-Cj86m77o.js">
+  <link rel="modulepreload" crossorigin href="/assets/i18n-Bugqc4bm.js">
+  <link rel="modulepreload" crossorigin href="/assets/appUtils-YHVmxAJR.js">
+  <link rel="modulepreload" crossorigin href="/assets/LayerStatusPill-D8mZB04e.js">
+  <link rel="modulepreload" crossorigin href="/assets/fetchWithTraceAndUserIds-RXy8J3K0.js">
+  <link rel="modulepreload" crossorigin href="/assets/legendService-Bae1GECJ.js">
+  <link rel="modulepreload" crossorigin href="/assets/LayersLegend-CkO4bfwF.js">
+  <link rel="modulepreload" crossorigin href="/assets/LayerFilters-Db8a-ZSZ.js">
+  <link rel="modulepreload" crossorigin href="/assets/src-CV_ls1KB.js">
+  <link rel="modulepreload" crossorigin href="/assets/src-ClJV6SZ0.js">
+  <link rel="modulepreload" crossorigin href="/assets/url-BY7QkYWh.js">
+  <link rel="modulepreload" crossorigin href="/assets/url-LNc3WxSB.js">
+  <link rel="modulepreload" crossorigin href="/assets/featureVersionParam-hBeEpt_V.js">
+  <link rel="modulepreload" crossorigin href="/assets/style-Bmol4hnd.js">
+  <link rel="modulepreload" crossorigin href="/assets/urlService-DiDN2CTj.js">
+  <link rel="modulepreload" crossorigin href="/assets/uploadFileService-B5iCVYRs.js">
+  <link rel="modulepreload" crossorigin href="/assets/imageUtils-NCz_d6M6.js">
+  <link rel="modulepreload" crossorigin href="/assets/QrScanField.module-OXWi2lnr.js">
+  <link rel="modulepreload" crossorigin href="/assets/TargetMapIcon-B4ZDR2fE.js">
+  <link rel="modulepreload" crossorigin href="/assets/SmartFormPage-DlZdz0R_.js">
+  <link rel="modulepreload" crossorigin href="/assets/PersonalWorkspaceService-BT7R7LQ-.js">
+  <link rel="modulepreload" crossorigin href="/assets/CloseButton-bXW6x0Me.js">
+  <link rel="modulepreload" crossorigin href="/assets/SliderComponent-D3buE71O.js">
+  <link rel="stylesheet" crossorigin href="/assets/vendor-cesium-CUavhNo0.css">
+  <link rel="stylesheet" crossorigin href="/assets/vendor-ol-BtPuoxOl.css">
+  <link rel="stylesheet" crossorigin href="/assets/vendor-misc-CJSGo9Re.css">
+  <link rel="stylesheet" crossorigin href="/assets/src-CzBr_cLP.css">
+  <link rel="stylesheet" crossorigin href="/assets/ShareMapMainPage-EWWnpD5b.css">
+  <link rel="stylesheet" crossorigin href="/assets/LayerIcon-S7ac6JFg.css">
+  <link rel="stylesheet" crossorigin href="/assets/DeleteDialog-BpQn5dvR.css">
+  <link rel="stylesheet" crossorigin href="/assets/MainButton-DG7iKJ5D.css">
+  <link rel="stylesheet" crossorigin href="/assets/LayerStatusPill-DyJBoauh.css">
+  <link rel="stylesheet" crossorigin href="/assets/LayersLegend-CmHDgeyy.css">
+  <link rel="stylesheet" crossorigin href="/assets/LayerFilters-CCyoLKm5.css">
+  <link rel="stylesheet" crossorigin href="/assets/QrScanField-CzDcN14O.css">
+  <link rel="stylesheet" crossorigin href="/assets/SmartFormPage-CHXCQmPI.css">
+  <link rel="stylesheet" crossorigin href="/assets/SliderComponent-BRnvz3uC.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-CAItHG9q.css">
+  <script type="module">import'data:text/javascript,if(!import.meta.resolve)throw Error("import.meta.resolve not supported")';import.meta.url;import("_").catch(()=>1);(async function*(){})().next();window.__vite_is_modern_browser=true</script>
+  <script type="module">!function(){if(window.__vite_is_modern_browser)return;console.warn("vite: loading legacy chunks, syntax error above and the same error below should be ignored");var e=document.getElementById("vite-legacy-polyfill"),n=document.createElement("script");n.src=e.src,n.onload=function(){System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))},document.body.appendChild(n)}();</script>
+</head>
+
+<body style="overscroll-behavior: none; max-height: 100vh;">
+    <div id="root"></div>
+  <script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
+  <script nomodule crossorigin id="vite-legacy-polyfill" src="/assets/polyfills-legacy-DwlG-eMh.js"></script>
+  <script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-BtccDy3O.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+</body>
+
+</html>
