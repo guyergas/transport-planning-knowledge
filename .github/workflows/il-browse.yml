@@ -1,0 +1,51 @@
+name: il-browse
+# Israel-only web sources (iplan, govmap, ...) through ExpressVPN (Israel exit) with Chromium: tools/il_browse.py.
+# Trigger: push il-browse/requests/<name>.json. Output: Release il-browse, asset <name>.zip (request file deleted after the run).
+on:
+  push:
+    paths: ['il-browse/requests/*.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: il-browse
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    environment: Env
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq openvpn zip
+          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+      - name: VPN (Israel)
+        env:
+          OVPN: ${{ secrets.EXPRESSVPN_OVPN }}
+          U: ${{ secrets.EXPRESSVPN_USER }}
+          P: ${{ secrets.EXPRESSVPN_PASS }}
+        run: |
+          umask 077
+          U=$(printf '%s' "$U" | tr -d '\r\n\t '); P=$(printf '%s' "$P" | tr -d '\r\n\t ')
+          printf '%s\n' "$OVPN" | sed -e '/^route-method/d' -e '/^route-delay/d' -e 's/^ns-cert-type server/remote-cert-tls server/' > /tmp/vpn.ovpn
+          printf '%s\n%s\n' "$U" "$P" > /tmp/auth.txt
+          sudo openvpn --config /tmp/vpn.ovpn --auth-user-pass /tmp/auth.txt --daemon --log /tmp/vpn.log
+          for i in $(seq 1 30); do sudo grep -q "Initialization Sequence Completed" /tmp/vpn.log && break; sleep 2; done
+          rm -f /tmp/auth.txt /tmp/vpn.ovpn
+          sudo grep -q "Initialization Sequence Completed" /tmp/vpn.log || { echo "VPN failed"; exit 1; }
+      - name: Run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view il-browse >/dev/null 2>&1 || gh release create il-browse -t il-browse -n "Israel-only web pulls (transit; copied to project folders, then deleted)"
+          for f in il-browse/requests/*.json; do
+            [ -f "$f" ] || continue; n=$(basename "$f" .json)
+            python -u tools/il_browse.py "$f" || true
+            (cd out && zip -qr "../$n.zip" "$n") && gh release upload il-browse "$n.zip" --clobber || true
+            git rm -q "$f"
+          done
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "fetch-bot"; git config user.email "fetch-bot@users.noreply.github.com"
+          git diff --cached --quiet || { git commit -qm "il-browse: done"; git pull -q --rebase && git push -q; }
