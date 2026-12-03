@@ -69,7 +69,11 @@ with sync_playwright() as p:
             elif t['type'] == 'mavat_plan':   # planning site (mavat): find a plan by its number, keep its data (status, dates, documents) and its instructions PDF
                 import re, urllib.parse as up
                 norm = lambda x: re.sub(r'\s+', '', x or '')
-                pg.goto('https://mavat.iplan.gov.il/SV3?text=' + up.quote(t['numb']), wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20))
+                pg.goto('https://mavat.iplan.gov.il/SV3?text=' + up.quote(t['numb']), wait_until='domcontentloaded', timeout=90000)
+                for _ in range(12):   # results come from an XHR after load: poll until rows appear (up to ~60 s)
+                    time.sleep(5)
+                    if pg.evaluate("() => document.querySelectorAll('tr').length") > 1: break
+                time.sleep(2)
                 rows = pg.evaluate('''() => [...document.querySelectorAll('tr')].map(r => ({t: (r.innerText || '').replace(/\\s+/g, ' '), h: [...r.querySelectorAll('a')].map(a => a.href)}))''')
                 link = next((h for r in rows for h in r['h'] if '/SV4/1/' in h and norm(r['t']).startswith(norm(t['numb']))), None)
                 if not link: rec.update(status='not found', rows=len(rows))
@@ -77,7 +81,7 @@ with sync_playwright() as p:
                     js = []
                     def _j(r):
                         try:
-                            if 'rest/api/SV4/1' in r.url and 'json' in r.headers.get('content-type', ''): js.append(r.json())
+                            if 'rest/api/SV4/1' in r.url and 'json' in r.headers.get('content-type', ''): js.append(json.loads(r.body()))
                         except Exception: pass
                     pg.on('response', _j); pg.goto(link, wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20)); pg.remove_listener('response', _j)
                     d = js[-1] if js else {}; base = nm
