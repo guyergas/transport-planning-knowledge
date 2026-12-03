@@ -1,7 +1,0 @@
-{"tasks": [
- {"type": "get", "name": "xplan_service", "origin": "https://ags.iplan.gov.il/", "url": "https://ags.iplan.gov.il/arcgisiplan/rest/services/PlanningPublic/Xplan/MapServer?f=json"},
- {"type": "get", "name": "xplan_505", "origin": "https://ags.iplan.gov.il/", "url": "https://ags.iplan.gov.il/arcgisiplan/rest/services/PlanningPublic/Xplan/MapServer/1/query?where=1%3D1&geometry=198586%2C667059%2C204592%2C670624&geometryType=esriGeometryEnvelope&inSR=2039&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json"},
- {"type": "get", "name": "iplan_services", "origin": "https://ags.iplan.gov.il/", "url": "https://ags.iplan.gov.il/arcgisiplan/rest/services?f=json"},
- {"type": "shot", "name": "govmap_ortho_505", "url": "https://www.govmap.gov.il/?c=201589,668841&z=6&b=1", "wait": 20},
- {"type": "shot", "name": "govmap_ortho_n04", "url": "https://www.govmap.gov.il/?c=200133,668396&z=9&b=1", "wait": 20}
-]}
