@@ -44,7 +44,7 @@ jobs:
           for f in tiltan/requests/*.json; do
             [ -f "$f" ] || continue; n=$(basename "$f" .json)
             gh release view tiltan-area >/dev/null 2>&1 || gh release create tiltan-area -t tiltan-area -n "Tiltan area pulls (transit; copied to project folders, then deleted)"
-            if grep -q layers_probe "$f"; then python -u tools/tiltan_layers.py "$f" || true; else python tools/tiltan_area.py "$f" || true; fi
+            if grep -q gspeed "$f"; then python -u tools/tiltan_gspeed.py "$f" || true; elif grep -q layers_probe "$f"; then python -u tools/tiltan_layers.py "$f" || true; else python tools/tiltan_area.py "$f" || true; fi
             (cd out && zip -qr "../$n.zip" "$n") && gh release upload tiltan-area "$n.zip" --clobber || true
             git rm -q "$f"
           done
