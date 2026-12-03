@@ -126,7 +126,7 @@ Secrets (environment "Env") set by Guy on github.com only: `EXPRESSVPN_OVPN`, `E
 ## Hatzav area pull (hatzav-area)
 Workflow `hatzav-area` (VPN Israel, environment Env): push `hatzav/requests/<name>.json` {"xmin","ymin","xmax","ymax"} in ITM
 [, "layers": [...]] → `tools/hatzav_area.py` opens geo.mot.gov.il in Chromium, zooms to the area and, per portal layer,
-saves a map image (jpg) and the features inside the area (json); `tools/hatzav_counts.py` adds the full traffic-count files in the area (`counts/`, from geo.mot.gov.il/downloadFiles, list from `hatzav_sfirot`) → Release `hatzav-area`, asset `<name>.zip`.
+saves a map image (jpg) and the features inside the area (json; a reply of 500 features is split into quarters, up to 3 levels); `tools/hatzav_counts.py` adds the full traffic-count files in the area (`counts/`, from geo.mot.gov.il/downloadFiles, list from `hatzav_sfirot`) → Release `hatzav-area`, asset `<name>.zip`.
 The request file is deleted after the run (no project data stays here). The session copies the zip content to the project's
 Drive folder and deletes the asset. Downloadable layers also exist as national datasets `hatzav_<layer>` (above).
 
@@ -134,7 +134,8 @@ Drive folder and deletes the asset. Downloadable layers also exist as national d
 Workflow `tiltan` (VPN Israel, environment Env; secrets `TILTAN_USER`, `TILTAN_PASS`): push a new line to `tiltan/run.txt` →
 `tools/tiltan_probe.py` logs in (reCAPTCHA is only on the registration dialog) and writes `tiltan/probe.txt` + `tiltan/js/` (app code).
 Area pull: push `tiltan/requests/<name>.json` {"xmin","ymin","xmax","ymax"} (ITM) → `tools/tiltan_area.py`: every GTFS stop in the area →
-`StationValidations.ashx` (validations + residence distribution per stop) → Release `tiltan-area`, asset `<name>.json`; request file deleted after the run.
+`StationValidations.ashx` (validations + residence distribution per stop) + traffic-count stations in the area (counts app, marker scan per 3 km cell) → Release `tiltan-area`, asset `<name>.zip`; request file deleted after the run.
+Component A (Drive generic code `il_sources.py`) pushes both area requests (`hatzav/requests`, `tiltan/requests`) for the project nodes' box + 1,000 m and keeps the results as project inputs (zip parts in 'קלטים/נתונים ציבוריים').
 
 ## Known limits
 - www.iroads.co.il: Imperva blocks GitHub IPs, even with Chromium (403).
