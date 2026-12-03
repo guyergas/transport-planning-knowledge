@@ -41,7 +41,15 @@ with sync_playwright() as p:
           if (bt && bt.speedLayerName) live = live || {ci,ai,gi,bi};
       const g = found.map(f => f.o).find(o => o.speedLayerName && /g/i.test(String(o.speedLayerName)) && (o.periods||[]).length)
              || found.map(f => f.o).find(o => o.speedLayerName && (o.periods||[]).length);
-      return {user_level: typeof user_level !== 'undefined' ? user_level : null, live,
+      const btns = [];
+      for (const [ci,c] of (ClassesObjArr||[]).entries()) for (const [ai,a] of ((c||{}).AppsObjArr||[]).entries())
+        for (const [gi,g] of ((a||{}).GroupsObjArr||[]).entries()) {
+          btns.push({ci,ai,gi, group: g && (g.name||g.text), start: g && g.start, gkeys: g ? Object.keys(g) : []});
+          for (const [bi,bt] of ((g||{}).appButtons||[]).entries()) if (bt) btns.push({ci,ai,gi,bi, name: bt.name||bt.text||bt.title,
+            keys: Object.keys(bt), speedLayerName: bt.speedLayerName, periods: bt.periods, hours: bt.hours, start: bt.start}); }
+      const mtxt = JSON.stringify(m);
+      const gi = mtxt.search(/oogle/);
+      return {btns, main_keys: Object.keys(m), main_len: mtxt.length, main_google: gi >= 0 ? mtxt.slice(Math.max(0, gi-1500), gi+1500) : null, user_level: typeof user_level !== 'undefined' ? user_level : null, live,
               found: found.map(f => ({path: f.path, keys: Object.keys(f.o), level: f.o.level, layer: f.o.speedLayerName, name: f.o.name || f.o.text})),
               layer: g && g.speedLayerName, periods: g && g.periods, hours: g && g.hours,
               ci: live && live.ci, ai: live && live.ai, gi: live && live.gi}; }""")
