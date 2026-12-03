@@ -42,6 +42,99 @@ DIALOGS = """()=>{ const out=[]; for (const e of document.querySelectorAll('body
       out.push(box.textContent.replace(/\\s+/g,' ').trim().slice(0,300)); box.style.display='none'; } }
   return out; }"""
 
+ON = {  # tried in order until one works without an error or a "no layer" message
+  'tree': "(i)=>{ const t=$('#tree_container').jstree(true); t.check_node(i.id); return null }",
+  'show_layer': "(i)=>{ toolkit.pgl_map.show_layer([i.name],'On'); return null }",
+  'postgres': "(i)=>{ return loadPostgresLayerByName(i.name)===null ? 'not in dictionary' : null }",
+  'tree_text': "(i)=>{ toolkit.pgl_map.show_layer([i.text],'On'); return null }"}
+OFF = ["(i)=>{ $('#tree_container').jstree(true).uncheck_node(i.id) }", "(i)=>{ toolkit.pgl_map.show_layer([i.name],'Off') }",
+       "(i)=>{ toolkit.pgl_map.show_layer([i.text],'Off') }"]
+
+def switch(pg, n, mode):
+    if mode == 'off':
+        for js in OFF:
+            try: pg.evaluate(js, n); return
+            except Exception: pass
+        return
+    order = ['tree'] + (['postgres', 'show_layer'] if n.get('source') not in (1, '1') else ['show_layer', 'postgres']) + ['tree_text']
+    tries = []
+    for m in order:
+        for attempt in (1, 2):  # same method twice: the app sometimes fails on the first call (map not ready)
+            pg.evaluate(DIALOGS); log.clear()
+            try:
+                err = pg.evaluate(ON[m], n); settle(pg, 3, 30)
+                msgs = pg.evaluate(DIALOGS)
+                bad = [x for x in msgs if 'does not contain' in x or 'error' in x.lower() or 'שגיאה' in x]
+                if not err and not bad: return m, tries
+                tries.append(f'{m}#{attempt}: {err or bad}')
+            except Exception as e:
+                tries.append(f'{m}#{attempt}: {str(e)[:160]}'); time.sleep(3)
+    return None, tries
+
+def download_phase(pg):
+    """Every file the app offers for download (application/download.json -> /TiltanFiles/Download/<id>/<file>):
+    size, type, schema; spatial files clipped to the area (GeoJSON, WGS84). Full national files are not kept."""
+    os.makedirs(f'{out}/downloads', exist_ok=True); res = []
+    try: dl = pg.evaluate("()=>fetch('application/download.json',{cache:'no-store'}).then(r=>r.json())")
+    except Exception as e: dl = {}; res.append({'error': f'download.json: {e}'})
+    json.dump(dl, open(f'{out}/downloads/download.json', 'w'), ensure_ascii=False, indent=1)
+    for lid, files in (dl or {}).items():
+        for typ, fn in (files or {}).items():
+            r = {'layer_id': lid, 'type': typ, 'file': fn}
+            for attempt in (1, 2, 3):
+                try:
+                    resp = pg.request.get(f'https://tiltan.ayalonhw.co.il/TiltanFiles/Download/{lid}/{fn}', timeout=600000)
+                    body = resp.body(); r.update(status=resp.status, ctype=resp.headers.get('content-type'), bytes=len(body))
+                    if resp.status == 200 and body: break
+                except Exception as e:
+                    r['error'] = str(e)[:200]
+                time.sleep(10 * attempt)
+            else:
+                res.append(r); print('download failed', r, flush=True); continue
+            local = f'/tmp/dl_{lid}_{fn}'; open(local, 'wb').write(body)
+            try: r.update(clip(local, f'{out}/downloads/{lid}_{typ}'))
+            except Exception as e: r['clip_error'] = str(e)[:300]
+            os.remove(local); res.append(r); print('download', r, flush=True)
+            json.dump(res, open(f'{out}/downloads/index.json', 'w'), ensure_ascii=False, indent=1)
+
+def clip(path, stem):
+    import zipfile, geopandas as gpd, pandas as pd
+    from shapely.geometry import box
+    info = {}; low = path.lower()
+    if zipfile.is_zipfile(path):
+        names = zipfile.ZipFile(path).namelist(); info['zip'] = names[:50]
+        shp = [x for x in names if x.lower().endswith(('.shp', '.geojson', '.gpkg', '.kml'))]
+        tab = [x for x in names if x.lower().endswith(('.csv', '.xlsx', '.xls', '.dbf')) and not shp]
+        if shp: src = f'zip://{path}!{shp[0]}'
+        elif tab:
+            d = '/tmp/unz'; zipfile.ZipFile(path).extract(tab[0], d); return {**info, **table(f'{d}/{tab[0]}', stem)}
+        else: return info
+    elif low.endswith(('.csv', '.xlsx', '.xls')): return table(path, stem)
+    else: src = path
+    g = gpd.read_file(src); info.update(features=len(g), crs=str(g.crs), columns=list(g.columns)[:80], geom=sorted(set(g.geom_type.dropna())))
+    if g.crs is None: g = g.set_crs(2039 if g.total_bounds[0] > 1000 else 4326)
+    a = g.to_crs(2039); a = a[a.intersects(box(R['xmin'], R['ymin'], R['xmax'], R['ymax']))]
+    info['in_area'] = len(a)
+    if len(a): a.to_crs(4326).to_file(f'{stem}.geojson', driver='GeoJSON'); info['area_file'] = os.path.basename(stem) + '.geojson'
+    return info
+
+def table(path, stem):
+    import pandas as pd
+    t = pd.read_csv(path, encoding_errors='replace', low_memory=False) if path.lower().endswith('.csv') else pd.read_excel(path, sheet_name=0)
+    info = {'rows': len(t), 'columns': [str(c) for c in t.columns][:80]}
+    xs = [c for c in t.columns if str(c).lower() in ('x', 'itm_x', 'east', 'easting', 'lon', 'long', 'longitude', 'x_itm', 'coord_x')]
+    ys = [c for c in t.columns if str(c).lower() in ('y', 'itm_y', 'north', 'northing', 'lat', 'latitude', 'y_itm', 'coord_y')]
+    if xs and ys:
+        x = pd.to_numeric(t[xs[0]], errors='coerce'); y = pd.to_numeric(t[ys[0]], errors='coerce')
+        if x.median() < 1000:
+            tx = Transformer.from_crs(4326, 2039, always_xy=True); x, y = tx.transform(x.values, y.values); x = pd.Series(x); y = pd.Series(y)
+        m = (x >= R['xmin']) & (x <= R['xmax']) & (y >= R['ymin']) & (y <= R['ymax'])
+        info['in_area'] = int(m.sum())
+        if m.any(): t[m.values].to_csv(f'{stem}.csv', index=False); info['area_file'] = os.path.basename(stem) + '.csv'
+    else:
+        t.head(20).to_csv(f'{stem}_head.csv', index=False); info['head_file'] = os.path.basename(stem) + '_head.csv'
+    return info
+
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(locale='he-IL', viewport={'width': 1600, 'height': 1000})
     pg.on('response', on_resp)
@@ -63,7 +156,7 @@ with sync_playwright() as p:
     settle(pg); pg.evaluate(DIALOGS); log.clear()
     print('layers:', len(leaves), flush=True); prev = None
     for k, n in enumerate(leaves):
-        rec = {'layer': n['name'], 'text': n['text'], 'path': n['path'], 'source': n['source']}
+        rec = {'id': n['id'], 'layer': n['name'], 'text': n['text'], 'path': n['path'], 'source': n['source']}
         if time.time() - T0 > R.get('max_minutes', 80) * 60:
             rec['error'] = 'not reached (time limit)'; idx.append(rec); continue
         try:
@@ -100,5 +193,25 @@ with sync_playwright() as p:
             rec['error'] = str(e)[:300]
         idx.append(rec); print(k, n['text'], len(rec.get('replies', [])), [(t['how'], t['js_error']) for t in rec.get('tries', [])], rec.get('messages'), rec.get('error', ''), flush=True)
         json.dump(idx, open(f'{out}/index.json', 'w'), ensure_ascii=False)
+    # second pass: layers that failed get a fresh page state (reload) and are tried again
+    failed = [i for i, r in enumerate(idx) if not r.get('method') or r.get('error')]
+    if failed and time.time() - T0 < R.get('max_minutes', 80) * 60:
+        pg.reload(wait_until='networkidle'); time.sleep(5)
+        try:
+            pg.wait_for_function("typeof leafletUtil!=='undefined' && $('#tree_container').jstree(true)", timeout=120000); settle(pg, 6, 90)
+        except Exception: pass
+        for i in failed:
+            n = next(x for x in leaves if x['id'] == idx[i]['id']); rec = idx[i]
+            try:
+                m, tries = switch(pg, n, 'on'); rec['retry'] = {'method': m, 'tries': tries}
+                if m:
+                    settle(pg); pg.evaluate("(bb)=>leafletUtil.map.fitBounds(bb,{paddingBottomRight:[470,0]})", BB); settle(pg)
+                    f = f'{i:02d}_retry.png'; pg.screenshot(path=f'{out}/{f}', clip={'x': 80, 'y': 62, 'width': 1040, 'height': 900}); rec['retry']['image'] = f
+                    switch(pg, n, 'off'); settle(pg, 3, 20)
+            except Exception as e:
+                rec['retry'] = {'error': str(e)[:300]}
+            print('retry', i, n['text'], rec['retry'], flush=True)
+    json.dump(idx, open(f'{out}/index.json', 'w'), ensure_ascii=False)
+    download_phase(pg)
     b.close()
 json.dump({'request': {k: R[k] for k in ('xmin', 'ymin', 'xmax', 'ymax')}, 'layers': idx}, open(f'{out}/index.json', 'w'), ensure_ascii=False)

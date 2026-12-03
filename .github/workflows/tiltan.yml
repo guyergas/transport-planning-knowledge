@@ -12,14 +12,14 @@ jobs:
   run:
     runs-on: ubuntu-latest
     environment: Env
-    timeout-minutes: 90
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
         with: {fetch-depth: 2}
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq openvpn zip
-          pip install -q playwright pyproj pillow && python -m playwright install --with-deps chromium >/dev/null
+          pip install -q playwright pyproj pillow geopandas pyogrio openpyxl xlrd && python -m playwright install --with-deps chromium >/dev/null
       - name: VPN (Israel)
         env:
           OVPN: ${{ secrets.EXPRESSVPN_OVPN }}
