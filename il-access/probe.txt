@@ -1,5 +1,8 @@
-# Tiltan entry points
-https://tiltan.ayalonhw.co.il/
-https://tiltan.ayalonhw.co.il/tiltan/
-https://tiltan.ayalonhw.co.il/Tiltan
-https://tiltan.ayalonhw.co.il/tiltan/login
+# iplan Xplan – plans intersecting the 505 area (ITM bbox)
+https://ags.iplan.gov.il/arcgisiplan/rest/services/PlanningPublic/Xplan/MapServer?f=json
+https://ags.iplan.gov.il/arcgisiplan/rest/services/PlanningPublic/Xplan/MapServer/1/query?where=1%3D1&geometry=198586%2C667059%2C204592%2C670624&geometryType=esriGeometryEnvelope&inSR=2039&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json
+# Civil Administration (J&S) planning GIS – service directory
+https://gis.ics.gov.il/arcgis/rest/services?f=json
+https://www.govmap.gov.il/
+https://ags.govmap.gov.il/
+https://www.gov.il/he/departments/civil_administration_in_judea_and_samaria/govil-landing-page
