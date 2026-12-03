@@ -1,1 +1,0 @@
-{"tasks": [{"type": "shot", "name": "mavat_plan", "url": "https://mavat.iplan.gov.il/SV4/1/4005390938/310", "wait": 30, "net": true}, {"type": "shot", "name": "mavat_sv1", "url": "https://mavat.iplan.gov.il/SV1", "wait": 25, "net": true}]}
