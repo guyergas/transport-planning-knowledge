@@ -1,0 +1,1 @@
+{"tasks": [{"type": "download", "name": "mv_hor", "url": "https://mavat.iplan.gov.il/SV4/1/4005390938/310", "wait": 25, "click": ["הוראות התכנית"]}, {"type": "shot", "name": "mv_search_js", "url": "https://mavat.iplan.gov.il/SV3?text=125/12", "wait": 25, "net": true}]}
