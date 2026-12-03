@@ -73,7 +73,7 @@ with sync_playwright() as p:
                         caliper.map.RunMacro('StationCountsClass.GetStationInfo', req, "MapService.config", "MapControl",
                           resp=>{clearTimeout(t); try{ ok(fromJsonString(decodeUtf8(caliper.get_json_string(resp)))); }catch(e){ ok(null); }}, 'transparent'); }); }""",
                         [app, x - rect[0], y - rect[1]])
-                    if len(res['scan']) == 0 and len(stations) < 1: print('marker reply', x, y, (sorted(r)[:12] if isinstance(r, dict) else r), flush=True)
+                    if len(res['scan']) == 0 and len(stations) < 1: print('marker reply', x, y, ({k: str(r.get(k))[:300] for k in ('Error', 'Exception', 'Message', 'GISDK Macro', 'Handler')} if isinstance(r, dict) else r), flush=True)
                     if not r or not r.get('StationName') or not r.get('longlat'): continue
                     lon, lat = r['longlat'][0] / 1e6, r['longlat'][1] / 1e6
                     X, Y = Transformer.from_crs(4326, 2039, always_xy=True).transform(lon, lat)
