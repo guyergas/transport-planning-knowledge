@@ -71,24 +71,26 @@ with sync_playwright() as p:
                 norm = lambda x: re.sub(r'\s+', '', x or '')
                 q = t.get('query') or t['numb']
                 pg.goto('https://mavat.iplan.gov.il/SV3?text=' + up.quote(q), wait_until='domcontentloaded', timeout=90000)
-                for _ in range(12):   # results come from an XHR after load: poll until rows appear (up to ~60 s)
-                    time.sleep(5)
-                    if pg.evaluate("() => document.querySelectorAll('tr').length") > 1: break
-                time.sleep(2)
+                last, same = -1, 0
+                for _ in range(20):   # results come from an XHR after load: wait until the row count is stable (up to ~80 s)
+                    time.sleep(4); n_ = pg.evaluate("() => document.querySelectorAll('tr a[href*=\"/SV4/\"]').length")
+                    same = same + 1 if n_ == last and n_ > 0 else 0; last = n_
+                    if same >= 2: break
                 rows = pg.evaluate('''() => [...document.querySelectorAll('tr')].map(r => ({t: (r.innerText || '').replace(/\\s+/g, ' '), h: [...r.querySelectorAll('a')].map(a => a.href)}))''')
                 link = next((h for r in rows for h in r['h'] if '/SV4/1/' in h and re.match(re.escape(norm(t['numb'])) + r'(?![\d/])', norm(r['t']))), None)
                 if not link: rec.update(status='not found', rows=len(rows))
                 else:
-                    js = []
+                    js = []; dbg = []
                     def _j(r):
                         try:
-                            if 'rest/api/SV4/1' in r.url and 'json' in r.headers.get('content-type', ''): js.append(json.loads(r.body()))
-                        except Exception: pass
+                            if 'rest/api' in r.url: dbg.append([r.status, r.url[-80:], r.headers.get('content-type', '')])
+                            if 'rest/api/SV4/1' in r.url: js.append(json.loads(r.body().decode('utf-8-sig')))
+                        except Exception as e_: dbg.append(['err', str(e_)[:100]])
                     np = ctx.new_page(); np.on('response', _j); np.goto(link, wait_until='domcontentloaded', timeout=90000)
                     for _ in range(10):
                         time.sleep(4)
                         if js: break
-                    pg_plan = np
+                    pg_plan = np; rec['dbg'] = dbg[:12]
                     d = js[-1] if js else {}; base = nm
                     json.dump(d, open(f'{out}/{base}.json', 'w'), ensure_ascii=False); rec.update(status='ok', link=link, file=f'{base}.json', docs=len(d.get('rsPlanDocs') or []))
                     if any('הוראות' in (x.get('RUB_DESC') or '') for x in d.get('rsPlanDocs') or []):
