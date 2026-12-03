@@ -69,13 +69,14 @@ with sync_playwright() as p:
             elif t['type'] == 'mavat_plan':   # planning site (mavat): find a plan by its number, keep its data (status, dates, documents) and its instructions PDF
                 import re, urllib.parse as up
                 norm = lambda x: re.sub(r'\s+', '', x or '')
-                pg.goto('https://mavat.iplan.gov.il/SV3?text=' + up.quote(t['numb']), wait_until='domcontentloaded', timeout=90000)
+                q = t.get('query') or t['numb']
+                pg.goto('https://mavat.iplan.gov.il/SV3?text=' + up.quote(q), wait_until='domcontentloaded', timeout=90000)
                 for _ in range(12):   # results come from an XHR after load: poll until rows appear (up to ~60 s)
                     time.sleep(5)
                     if pg.evaluate("() => document.querySelectorAll('tr').length") > 1: break
                 time.sleep(2)
                 rows = pg.evaluate('''() => [...document.querySelectorAll('tr')].map(r => ({t: (r.innerText || '').replace(/\\s+/g, ' '), h: [...r.querySelectorAll('a')].map(a => a.href)}))''')
-                link = next((h for r in rows for h in r['h'] if '/SV4/1/' in h and norm(r['t']).startswith(norm(t['numb']))), None)
+                link = next((h for r in rows for h in r['h'] if '/SV4/1/' in h and re.match(re.escape(norm(t['numb'])) + r'(?![\d/])', norm(r['t']))), None)
                 if not link: rec.update(status='not found', rows=len(rows))
                 else:
                     js = []
@@ -83,16 +84,21 @@ with sync_playwright() as p:
                         try:
                             if 'rest/api/SV4/1' in r.url and 'json' in r.headers.get('content-type', ''): js.append(json.loads(r.body()))
                         except Exception: pass
-                    pg.on('response', _j); pg.goto(link, wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20)); pg.remove_listener('response', _j)
+                    np = ctx.new_page(); np.on('response', _j); np.goto(link, wait_until='domcontentloaded', timeout=90000)
+                    for _ in range(10):
+                        time.sleep(4)
+                        if js: break
+                    pg_plan = np
                     d = js[-1] if js else {}; base = nm
                     json.dump(d, open(f'{out}/{base}.json', 'w'), ensure_ascii=False); rec.update(status='ok', link=link, file=f'{base}.json', docs=len(d.get('rsPlanDocs') or []))
                     if any('הוראות' in (x.get('RUB_DESC') or '') for x in d.get('rsPlanDocs') or []):
                         try:
-                            with pg.expect_download(timeout=60000) as dl:
-                                pg.evaluate('''(txt) => { const els = [...document.querySelectorAll('*')].filter(e => e.offsetParent !== null && (e.innerText || '').replace(/\\s+/g, ' ').trim() === txt);
+                            with pg_plan.expect_download(timeout=60000) as dl:
+                                pg_plan.evaluate('''(txt) => { const els = [...document.querySelectorAll('*')].filter(e => e.offsetParent !== null && (e.innerText || '').replace(/\\s+/g, ' ').trim() === txt);
                                     const e = els[els.length - 1]; if (e) (e.closest('a,button,[role=button],div') || e).click(); }''', 'הוראות התכנית')
                             dl.value.save_as(f'{out}/{base}.pdf'); rec['pdf'] = f'{base}.pdf'
                         except Exception as e1: rec['pdf_error'] = str(e1)[:150]
+                    pg_plan.close()
             elif t['type'] == 'olgrab':   # OpenLayers map page (GovMap): georeferenced shots at a set resolution
                 pg.goto(t['url'], wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20))
                 shots = []
