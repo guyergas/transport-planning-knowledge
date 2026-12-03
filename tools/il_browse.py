@@ -12,7 +12,7 @@ with sync_playwright() as p:
                                                 user_agent='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36')
     pg = ctx.new_page(); seen = set()
     for i, t in enumerate(R.get('tasks', [])):
-        nm = t.get('name') or f't{i + 1:02d}'; rec = {'name': nm, 'type': t['type'], 'url': t['url']}
+        nm = t.get('name') or f't{i + 1:02d}'; rec = {'name': nm, 'type': t['type'], 'url': t.get('url', t.get('numb', ''))}
         try:
             if t['type'] == 'get':
                 o = t.get('origin')
