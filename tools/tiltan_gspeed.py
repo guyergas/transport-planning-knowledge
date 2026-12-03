@@ -24,10 +24,16 @@ FIND = """() => { const r = {};
   return r; }"""
 
 GOOGLE = """([g, ids]) => { CurrentClass=g.ci; CurrentApp=g.ai; CurrentGroup=g.gi;
+  try {   // as the app's own control does: open it, pick the period and the hours in its lists, then draw
+    if (displayGoogleLinkSpeed.is_firstTime) GoogleSpeedsStart([]);
+    $('#googleSpeed_basePeriod_list').val(g.periods[0][0]).trigger('change'); displayGoogleLinkSpeed.basePeriod = g.periods[0][0];
+    const L = $('#googleLinkSpeed_periods_list'); L.val(ids.map(String)).trigger('change'); selectGoogleLinkSpeedPeriod.call(L[0]);
+  } catch (e) { window.__gs_ui_err = String(e) }
   displayGoogleLinkSpeed.layerName = g.layer; displayGoogleLinkSpeed.basePeriod = g.periods[0][0];
   displayGoogleLinkSpeed.period = ids; displayGoogleLinkSpeed.fromPeriod = ids[0]; displayGoogleLinkSpeed.toPeriod = ids[ids.length-1];
-  displayGoogleLinkSpeed.tab_id = 1; displayGoogleLinkSpeed.type_1 = 1; displayGoogleLinkSpeed.label_1 = 1; displayGoogleLinkSpeed.is_change = true;
-  createGoogleLinkSpeedMapCallback(); }"""
+  displayGoogleLinkSpeed.tab_id = 1; displayGoogleLinkSpeed.type = 1; displayGoogleLinkSpeed.type_1 = 1; displayGoogleLinkSpeed.label_1 = 1; displayGoogleLinkSpeed.is_change = true;
+  createGoogleLinkSpeedMapCallback();
+  return {ui_err: window.__gs_ui_err || null, state: JSON.parse(JSON.stringify(displayGoogleLinkSpeed))}; }"""
 
 BUS = """([b, hours]) => { CurrentClass=b.ci; CurrentApp=b.ai; CurrentGroup=b.gi;
   try { deleteGoogleLinkSpeedMap() } catch (e) {}
@@ -55,7 +61,7 @@ def shot(pg, bb, fname, meta):
 
 def shots(pg, kind, band, meta):
     shot(pg, TL.bbox_ll(R), f'{kind}_{band}.png', {'kind': kind, 'band': band, 'where': 'area', **meta})
-    for x, y, hs, nm in (G.get('zooms') or []) if band != 'ref' else []:
+    for x, y, hs, nm in (G.get('zooms') or []) if band in ('am', 'pm') else []:
         for sfx, h in (('', hs), ('_w', hs * 2)):
             shot(pg, TL.bbox_ll({'xmin': x - h, 'ymin': y - h, 'xmax': x + h, 'ymax': y + h}), f'{kind}_{band}_{nm}{sfx}.png',
                  {'kind': kind, 'band': band, 'where': nm, 'half_size_m': h, **meta})
@@ -76,7 +82,7 @@ with sync_playwright() as p:
         if gg:
             try:
                 ids = [j + 1 for j, h in enumerate(gg['hours'] or []) if int(str(h)[:2]) in hrs]
-                pg.evaluate(CLEAR_BUS); pg.evaluate(GOOGLE, [gg, ids]); TL.settle(5, 90)
+                pg.evaluate(CLEAR_BUS); st = pg.evaluate(GOOGLE, [gg, ids]); TL.settle(5, 90); res.setdefault('state', {})[band] = st
                 shots(pg, 'gspeed', band, {'hours': [h0, h1], 'period': gg['periods'][0][1], 'unit': 'km/h'})
             except Exception as e: res['errors'].append(f'gspeed {band}: {str(e)[:300]}')
         if bus and G.get('busvol'):
