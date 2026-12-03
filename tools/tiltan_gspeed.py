@@ -1,5 +1,5 @@
 """Tiltan speeds and bus volumes for an area, as screenshots (the app returns map images, not link values).
-Per hour band: Google link speeds (newest period, link labels in km/h per direction) and bus volumes (buses per link and
+Per hour band: Google link speeds (newest period, link labels in km/h per direction; "ref" band 20–22 = reference for the peak ratio, area map only) and, with "busvol": true, bus volumes (buses per link and
 hour, labels), each as one map of the whole area plus zoomed maps per point at two scales. Every image has its geographic
 bounds (WGS84 of the image corners) so code can lay it over its own base map.
 Input: tiltan/requests/<name>.json {"xmin","ymin","xmax","ymax","gspeed": {"bands": {"am": [7, 9], "pm": [16, 18]},
@@ -55,7 +55,7 @@ def shot(pg, bb, fname, meta):
 
 def shots(pg, kind, band, meta):
     shot(pg, TL.bbox_ll(R), f'{kind}_{band}.png', {'kind': kind, 'band': band, 'where': 'area', **meta})
-    for x, y, hs, nm in G.get('zooms') or []:
+    for x, y, hs, nm in (G.get('zooms') or []) if band != 'ref' else []:
         for sfx, h in (('', hs), ('_w', hs * 2)):
             shot(pg, TL.bbox_ll({'xmin': x - h, 'ymin': y - h, 'xmax': x + h, 'ymax': y + h}), f'{kind}_{band}_{nm}{sfx}.png',
                  {'kind': kind, 'band': band, 'where': nm, 'half_size_m': h, **meta})
@@ -71,7 +71,7 @@ with sync_playwright() as p:
     F = pg.evaluate(FIND); gg, bus = F.get('google'), F.get('bus')
     res['google'] = gg and {'layer': gg['layer'], 'period': gg['periods'][0], 'periods': gg['periods'], 'hours': gg['hours']}
     res['bus'] = bus and {'periods': bus['periods'], 'prop': bus['prop']}
-    for band, (h0, h1) in (G.get('bands') or {'am': [7, 9], 'pm': [16, 18]}).items():
+    for band, (h0, h1) in (G.get('bands') or {'am': [7, 9], 'pm': [16, 18], 'ref': [20, 22]}).items():
         hrs = list(range(h0, h1))
         if gg:
             try:
@@ -79,7 +79,7 @@ with sync_playwright() as p:
                 pg.evaluate(CLEAR_BUS); pg.evaluate(GOOGLE, [gg, ids]); TL.settle(5, 90)
                 shots(pg, 'gspeed', band, {'hours': [h0, h1], 'period': gg['periods'][0][1], 'unit': 'km/h'})
             except Exception as e: res['errors'].append(f'gspeed {band}: {str(e)[:300]}')
-        if bus:
+        if bus and G.get('busvol'):
             try:
                 pg.evaluate(BUS, [bus, hrs]); TL.settle(5, 90)
                 shots(pg, 'busvol', band, {'hours': [h0, h1], 'unit': 'buses per link (weekday, selected hours)'})
