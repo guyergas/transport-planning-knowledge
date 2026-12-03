@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 req = sys.argv[1]; name = os.path.splitext(os.path.basename(req))[0]; R = json.load(open(req))
 out = f'out/{name}'; os.makedirs(out, exist_ok=True); idx = []
 with sync_playwright() as p:
-    b = p.chromium.launch(); ctx = b.new_context(locale='he-IL', viewport={'width': 1600, 'height': 1000}, device_scale_factor=R.get('dpr', 1),
+    b = p.chromium.launch(); ctx = b.new_context(locale='he-IL', service_workers='block', viewport={'width': 1600, 'height': 1000}, device_scale_factor=R.get('dpr', 1),
                                                 user_agent='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36')
     pg = ctx.new_page(); seen = set()
     for i, t in enumerate(R.get('tasks', [])):
