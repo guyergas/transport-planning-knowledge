@@ -32,6 +32,10 @@ def settle(pg, quiet=4, cap=45):
         if time.time() - last > quiet and time.time() - t > quiet: break
         time.sleep(1)
 
+UNCHECK = "(i)=>{ try { $('#tree_container').jstree(true).uncheck_node(i); return null } catch(e) { return String(e) } }"
+CHECK = "([i,nm,src])=>{ try { $('#tree_container').jstree(true).check_node(i); return null } catch(e) { return String(e) } }"
+DIRECT = """([i,nm,src])=>{ try { if (src==1) toolkit.pgl_map.show_layer([nm],'On'); else loadPostgresLayerByName(nm); return null }
+    catch(e) { return String(e) } }"""
 DIALOGS = """()=>{ const out=[]; for (const e of document.querySelectorAll('body *')) {
     if (e.children.length===0 && e.textContent.trim()==='הודעה' && e.offsetParent) {
       let box=e; for (let i=0;i<4 && box.parentElement;i++){ box=box.parentElement; if (box.textContent.trim().length>8) break; }
@@ -54,8 +58,8 @@ with sync_playwright() as p:
     want = R.get('layers_probe', 'all')
     leaves = [n for n in tree if n['leaf'] and (want == 'all' or n['name'] in want or n['text'] in want)]
     # start clean: uncheck whatever the app shows by default
-    pg.evaluate("""(ids)=>{ const t=$('#tree_container').jstree(true); ids.forEach(i=>{ if (t.is_checked(i)) t.uncheck_node(i); }); }""",
-                [n['id'] for n in tree if n['checked']])
+    for n0 in tree:
+        if n0['checked']: pg.evaluate(UNCHECK, n0['id'])
     settle(pg); pg.evaluate(DIALOGS); log.clear()
     print('layers:', len(leaves), flush=True); prev = None
     for k, n in enumerate(leaves):
@@ -63,14 +67,20 @@ with sync_playwright() as p:
         if time.time() - T0 > R.get('max_minutes', 80) * 60:
             rec['error'] = 'not reached (time limit)'; idx.append(rec); continue
         try:
-            if prev: pg.evaluate("(i)=>$('#tree_container').jstree(true).uncheck_node(i)", prev); settle(pg, 3, 20)
-            pg.evaluate(DIALOGS); log.clear()
-            pg.evaluate("(i)=>$('#tree_container').jstree(true).check_node(i)", n['id']); prev = n['id']
-            settle(pg)
+            if prev: pg.evaluate(UNCHECK, prev); settle(pg, 3, 20)
+            pg.evaluate(DIALOGS); log.clear(); prev = n['id']; tries = []
+            # 1: the app's tree (as a user click); 2: direct show_layer / Postgres loader; 3: tree again after a pause
+            for how in ('tree', 'direct', 'tree'):
+                err = pg.evaluate(CHECK if how == 'tree' else DIRECT, [n['id'], n['name'], n['source']])
+                settle(pg); msg = pg.evaluate(DIALOGS)
+                tries.append({'how': how, 'js_error': err, 'messages': msg, 'replies': len(log)})
+                if not err and not any('does not contain' in m for m in msg): break
+                time.sleep(8)
+            rec['tries'] = tries
             pg.evaluate("(bb)=>leafletUtil.map.fitBounds(bb,{paddingBottomRight:[470,0]})", BB)
             pg.mouse.move(600, 500); pg.mouse.down(); pg.mouse.move(606, 503, steps=4); pg.mouse.up()
             settle(pg)
-            rec['messages'] = pg.evaluate(DIALOGS)
+            rec['messages'] = sum((t['messages'] for t in tries), []) + pg.evaluate(DIALOGS)
             rec['status'] = pg.evaluate("""(nm)=>{ try { const s=caliper_map_response.LayerStatus; return s ? (s[nm]||null) : null } catch(e){ return null } }""", n['name'])
             f = f'{k:02d}.png'; pg.screenshot(path=f'{out}/{f}', clip={'x': 80, 'y': 62, 'width': 1040, 'height': 900}); rec['image'] = f
             reps = []; os.makedirs(f'{out}/{k:02d}', exist_ok=True)
@@ -88,7 +98,7 @@ with sync_playwright() as p:
             rec['replies'] = reps
         except Exception as e:
             rec['error'] = str(e)[:300]
-        idx.append(rec); print(k, n['text'], len(rec.get('replies', [])), rec.get('messages'), rec.get('error', ''), flush=True)
+        idx.append(rec); print(k, n['text'], len(rec.get('replies', [])), [(t['how'], t['js_error']) for t in rec.get('tries', [])], rec.get('messages'), rec.get('error', ''), flush=True)
         json.dump(idx, open(f'{out}/index.json', 'w'), ensure_ascii=False)
     b.close()
 json.dump({'request': {k: R[k] for k in ('xmin', 'ymin', 'xmax', 'ymax')}, 'layers': idx}, open(f'{out}/index.json', 'w'), ensure_ascii=False)
