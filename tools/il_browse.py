@@ -28,15 +28,15 @@ with sync_playwright() as p:
                 reqs = []
                 if t.get('net'): pg.on('request', lambda r: reqs.append(r.url) if r.resource_type in ('image', 'fetch', 'xhr') else None)
                 pg.goto(t['url'], wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 12))
-                if t.get('net'): json.dump(reqs[:3000], open(f'{out}/{nm}_requests.json', 'w'))
                 if t.get('eval'):
                     try: rec['eval'] = pg.evaluate(t['eval'])
                     except Exception as e: rec['eval'] = 'error: ' + str(e)[:300]
+                    time.sleep(t.get('after', 0))
+                if t.get('net'): json.dump(reqs[:3000], open(f'{out}/{nm}_requests.json', 'w'))
                 c = t.get('clip'); f = f'{nm}.png'
                 pg.screenshot(path=f'{out}/{f}', clip=dict(zip(('x', 'y', 'width', 'height'), c)) if c else None); rec.update(status='ok', file=f)
             elif t['type'] == 'olgrab':   # OpenLayers map page (GovMap): georeferenced shots at a set resolution
                 pg.goto(t['url'], wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20))
-                pg.add_style_tag(content='body *:not(canvas){visibility:hidden !important} canvas{visibility:visible !important}')
                 shots = []
                 for x, y, pn in t['points']:
                     info = pg.evaluate('''([x, y, r]) => { const m = window.__olMap, v = m.getView(); v.setCenter([x, y]); v.setResolution(r);
