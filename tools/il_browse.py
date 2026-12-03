@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 req = sys.argv[1]; name = os.path.splitext(os.path.basename(req))[0]; R = json.load(open(req))
 out = f'out/{name}'; os.makedirs(out, exist_ok=True); idx = []
 with sync_playwright() as p:
-    b = p.chromium.launch(); ctx = b.new_context(locale='he-IL', viewport={'width': 1600, 'height': 1000},
+    b = p.chromium.launch(); ctx = b.new_context(locale='he-IL', viewport={'width': 1600, 'height': 1000}, device_scale_factor=R.get('dpr', 1),
                                                 user_agent='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36')
     pg = ctx.new_page(); seen = set()
     for i, t in enumerate(R.get('tasks', [])):
@@ -39,8 +39,8 @@ with sync_playwright() as p:
                 pg.goto(t['url'], wait_until='domcontentloaded', timeout=90000); time.sleep(t.get('wait', 20))
                 shots = []
                 for x, y, pn in t['points']:
-                    info = pg.evaluate('''([x, y, r]) => { const m = window.__olMap, v = m.getView(); v.setCenter([x, y]); v.setResolution(r);
-                        return {crs: v.getProjection().getCode()} }''', [x, y, t.get('res', 0.2)])
+                    info = pg.evaluate('''([x, y, r]) => { const m = window.__olMap, v = m.getView(); v.setCenter([x, y]); if (r) v.setResolution(r);
+                        return {crs: v.getProjection().getCode()} }''', [x, y, t.get('res')])
                     time.sleep(t.get('settle', 10))
                     geo = pg.evaluate('''() => { const m = window.__olMap, el = m.getTargetElement(), b = el.getBoundingClientRect(), s = m.getSize();
                         return {rect: [b.left, b.top, b.width, b.height], size: s, tl: m.getCoordinateFromPixel([0, 0]), br: m.getCoordinateFromPixel([s[0], s[1]]),
