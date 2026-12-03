@@ -93,9 +93,10 @@ def _drawn(base, path):
     return float((np.abs(a - b)[m] > 25).mean() * 100)
 
 
-def layer_images(pg, out, R, max_minutes=120, min_drawn=0.15):
+def layer_images(pg, out, R, max_minutes=120, min_drawn=0.3):
     T0 = time.time(); os.makedirs(f'{out}/layers', exist_ok=True); BB = bbox_ll(R)
     t = tree(pg, out); leaves = [n for n in t if n['leaf']]
+    default_on = {n['id'] for n in t if n['checked']}   # shown by the app at start: their image is kept even if the base still shows them
     for n in t:
         if n['checked']: switch(pg, n, False)
     settle(); pg.evaluate(DIALOGS)
@@ -109,7 +110,7 @@ def layer_images(pg, out, R, max_minutes=120, min_drawn=0.15):
         if not m: return
         fit(); rec['messages'] = pg.evaluate(DIALOGS)
         p = f"{out}/layers/{n['id']}.png"; _shot(pg, p); rec['drawn_pct'] = round(_drawn(base, p), 2)
-        if rec['drawn_pct'] >= min_drawn: rec['image'] = os.path.basename(p)
+        if rec['drawn_pct'] >= min_drawn or n['id'] in default_on: rec['image'] = os.path.basename(p)
         else: os.remove(p)
         switch(pg, n, False); settle(3, 20)
 
