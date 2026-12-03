@@ -1,0 +1,36 @@
+{
+ "front": {
+  "dates": [
+   "2018",
+   "1964",
+   "1970"
+  ],
+  "verify": "candidates from text; confirm on cover page image"
+ },
+ "pages": {},
+ "toc_pages": [
+  8,
+  9,
+  678,
+  679
+ ],
+ "sections": [
+  {
+   "num": "1.1",
+   "title": "סאטסאסאסאם",
+   "chapter": null,
+   "start": 7,
+   "level": 2,
+   "end": 679
+  },
+  {
+   "num": "2",
+   "title": "LAER ואר AEA",
+   "chapter": null,
+   "start": 680,
+   "level": 1,
+   "end": 680
+  }
+ ],
+ "coverage": "page-only"
+}
