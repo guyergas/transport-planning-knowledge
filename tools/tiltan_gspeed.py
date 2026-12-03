@@ -90,7 +90,7 @@ with sync_playwright() as p:
                 ids = [j + 1 for j, h in enumerate(hours) if any(str(x).zfill(2) in str(h)[:2] for x in range(h0, h1))] or list(range(h0 + 1, h1 + 1))
                 err = pg.evaluate("""([g, ids]) => { try {
                     if (g.ci != null) { CurrentClass=g.ci; CurrentApp=g.ai; CurrentGroup=g.gi; }
-                    displayGoogleLinkSpeed.layerName = g.layer; displayGoogleLinkSpeed.basePeriod = g.periods[g.periods.length-1][0];
+                    displayGoogleLinkSpeed.layerName = g.layer; displayGoogleLinkSpeed.basePeriod = g.periods[0][0];
                     displayGoogleLinkSpeed.period = ids; displayGoogleLinkSpeed.fromPeriod = ids[0]; displayGoogleLinkSpeed.toPeriod = ids[ids.length-1];
                     displayGoogleLinkSpeed.tab_id = 1; displayGoogleLinkSpeed.type_1 = 1; displayGoogleLinkSpeed.label_1 = 1; displayGoogleLinkSpeed.is_change = true;
                     createGoogleLinkSpeedMapCallback(); return null } catch(e) { return String(e) } }""", [grp, ids])
@@ -101,14 +101,26 @@ with sync_playwright() as p:
                 try: sel = pg.evaluate(GEOSEL, [grp['ci'], grp['ai'], grp['gi']])
                 except Exception as e: sel = {'error': str(e)[:300]}
                 json.dump(sel, open(f'{out}/select_{band}.json', 'w'), ensure_ascii=False)
-                res['bands'][band] = {'select': {k: (v if k != 'layers' else [{kk: vv for kk, vv in l.items() if kk not in ('dataFields', 'recordScopes')} for l in v]) for k, v in sel.items() if k != 'infoTable'} if isinstance(sel, dict) else None,'hours': [h0, h1], 'ids': ids, 'error': err, 'image': f, 'period': grp['periods'][-1],
+                zs = []
+                for z in (R.get('gspeed', {}).get('zooms') or []):
+                    x, y, hs, nm = z
+                    pg.evaluate("(bb)=>leafletUtil.map.fitBounds(bb,{paddingBottomRight:[470,0]})", TL.bbox_ll({'xmin': x - hs, 'ymin': y - hs, 'xmax': x + hs, 'ymax': y + hs})); TL.settle(4, 60)
+                    pg.mouse.move(600, 500); pg.mouse.down(); pg.mouse.move(606, 503, steps=4); pg.mouse.up(); TL.settle(4, 60)
+                    fz = f'gspeed_{band}_{nm}.png'; pg.screenshot(path=f'{out}/{fz}', clip={'x': 80, 'y': 62, 'width': 1040, 'height': 900}); zs.append(fz)
+                res['bands'][band] = {'zooms': zs, 'select': {k: (v if k != 'layers' else [{kk: vv for kk, vv in l.items() if kk not in ('dataFields', 'recordScopes')} for l in v]) for k, v in sel.items() if k != 'infoTable'} if isinstance(sel, dict) else None,'hours': [h0, h1], 'ids': ids, 'error': err, 'image': f, 'period': grp['periods'][0],
                                       'replies': len(replies)}
                 json.dump(replies, open(f'{out}/replies_{band}.json', 'w'), ensure_ascii=False)
             except Exception as e:
                 try: sel = pg.evaluate(GEOSEL, [grp['ci'], grp['ai'], grp['gi']])
                 except Exception as e: sel = {'error': str(e)[:300]}
                 json.dump(sel, open(f'{out}/select_{band}.json', 'w'), ensure_ascii=False)
-                res['bands'][band] = {'select': {k: (v if k != 'layers' else [{kk: vv for kk, vv in l.items() if kk not in ('dataFields', 'recordScopes')} for l in v]) for k, v in sel.items() if k != 'infoTable'} if isinstance(sel, dict) else None,'error': str(e)[:300]}
+                zs = []
+                for z in (R.get('gspeed', {}).get('zooms') or []):
+                    x, y, hs, nm = z
+                    pg.evaluate("(bb)=>leafletUtil.map.fitBounds(bb,{paddingBottomRight:[470,0]})", TL.bbox_ll({'xmin': x - hs, 'ymin': y - hs, 'xmax': x + hs, 'ymax': y + hs})); TL.settle(4, 60)
+                    pg.mouse.move(600, 500); pg.mouse.down(); pg.mouse.move(606, 503, steps=4); pg.mouse.up(); TL.settle(4, 60)
+                    fz = f'gspeed_{band}_{nm}.png'; pg.screenshot(path=f'{out}/{fz}', clip={'x': 80, 'y': 62, 'width': 1040, 'height': 900}); zs.append(fz)
+                res['bands'][band] = {'zooms': zs, 'select': {k: (v if k != 'layers' else [{kk: vv for kk, vv in l.items() if kk not in ('dataFields', 'recordScopes')} for l in v]) for k, v in sel.items() if k != 'infoTable'} if isinstance(sel, dict) else None,'error': str(e)[:300]}
             print(band, res['bands'][band], flush=True)
     try:
         bus = pg.evaluate("""() => { for (const [ci,c] of ClassesObjArr.entries()) for (const [ai,a] of ((c||{}).AppsObjArr||[]).entries())
