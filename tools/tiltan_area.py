@@ -1,10 +1,13 @@
 """Tiltan area pull: per-stop validations (boardings, residence distribution by city / neighbourhood / statistical area)
 for every public-transport stop inside a study area (ITM bbox). Runs behind the Israeli VPN; login from env TILTAN_USER/PASS.
 Stops: national GTFS (Release data-gtfs, stops.txt stop_code = Tiltan ID_SEKER). Endpoint: StationValidations.ashx (as the
-Tiltan map uses it); traffic-count stations with their counts (counts app). Input: tiltan/requests/<name>.json {"xmin","ymin","xmax","ymax"}. Output: out/<name>/tiltan_stations.json"""
+Tiltan map uses it); traffic-count stations with their counts (counts app). Input: tiltan/requests/<name>.json {"xmin","ymin","xmax","ymax"}. Output: out/<name>/tiltan_stations.json
++ count files of the stations, every downloadable layer clipped to the area and a map image of every layer that draws
+in the area (tools/tiltan_lib.py). Optional request keys: "layers": false / "downloads": false to skip those parts."""
 import json, sys, os, io, zipfile, csv, time, urllib.request, urllib.parse
 from pyproj import Transformer
 from playwright.sync_api import sync_playwright
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import tiltan_lib as TL
 req = sys.argv[1]; name = os.path.splitext(os.path.basename(req))[0]; R = json.load(open(req))
 out = f'out/{name}'; os.makedirs(out, exist_ok=True)
 gt = json.load(open('data/gtfs/meta.json'))
@@ -19,7 +22,7 @@ print('stops in area:', len(stops))
 res = {'source': 'Tiltan (tiltan.ayalonhw.co.il) StationValidations', 'gtfs_version': {k: gt.get(k) for k in ('checked', 'sha256')},
        'pulled': time.strftime('%FT%TZ', time.gmtime()), 'stations': []}
 with sync_playwright() as p:
-    b = p.chromium.launch(); pg = b.new_page(locale='he-IL')
+    b = p.chromium.launch(); pg = b.new_page(locale='he-IL'); TL.watch(pg)
     pg.goto('https://tiltan.ayalonhw.co.il/', wait_until='networkidle', timeout=90000)
     pg.fill('#emailTextBox', os.environ['TILTAN_USER'].strip()); pg.fill('#passwordTextBox', os.environ['TILTAN_PASS'].strip())
     pg.click('#submitButton'); time.sleep(5); pg.wait_for_load_state('domcontentloaded', timeout=60000); time.sleep(10)
@@ -75,7 +78,7 @@ with sync_playwright() as p:
                     X, Y = Transformer.from_crs(4326, 2039, always_xy=True).transform(lon, lat)
                     if not (R['xmin'] <= X <= R['xmax'] and R['ymin'] <= Y <= R['ymax']): continue
                     stations[r.get('UserId')] = {'station_id': r.get('UserId'), 'name': r['StationName'].strip(), 'x': round(X), 'y': round(Y),
-                        'counts': [{'count_id': c[0], 'date': c[2], 'from': c[3], 'to': c[4], 'vehicles': c[8], 'file': (c[9] or '').split('\\')[-1]} for c in (r.get('Counts') or [])]}
+                        'counts': [{'count_id': c[0], 'date': c[2], 'from': c[3], 'to': c[4], 'vehicles': c[8], 'file': (c[9] or '').split('\\')[-1], 'path': c[9] or ''} for c in (r.get('Counts') or [])]}
                 print('cell', cx0, cy0, 'markers', len(seen), 'stations', len(stations)); res['scan'].append([cx0, cy0, len(seen), len(stations)])
     res['count_stations'] = list(stations.values()); res['counts_app'] = app
     # methodology of the validations data (Tiltan library), kept with the pull as the source document
@@ -84,6 +87,14 @@ with sync_playwright() as p:
         if r.ok and r.body()[:4] == b'%PDF': open(f'{out}/validations_methodology.pdf', 'wb').write(r.body()); res['methodology'] = 'validations_methodology.pdf'
         else: res['methodology'] = f'http {r.status}'
     except Exception as e: res['methodology'] = str(e)[:200]
+    for part, fn in (('count_files', lambda: TL.count_files(pg, out, res['count_stations'])),
+                     ('downloads', lambda: TL.downloads(pg, out, R, TL.tree(pg, out))),
+                     ('layers', lambda: TL.layer_images(pg, out, R))):
+        if R.get(part if part != 'count_files' else 'counts', True) is False: continue
+        try: fn()
+        except Exception as e: res.setdefault('errors', {})[part] = str(e)[:300]; print(part, 'failed', e, flush=True)
+    for s_ in res['count_stations']:
+        for c in s_['counts']: c.pop('path', None)   # server paths are not kept
     b.close()
 json.dump(res, open(f'{out}/tiltan_stations.json', 'w'), ensure_ascii=False)
 ok = sum(1 for s in res['stations'] if isinstance(s['tiltan'], dict) and s['tiltan'].get('records'))
