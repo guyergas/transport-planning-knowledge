@@ -1,0 +1,34 @@
+{
+ "tasks": [
+  {
+   "type": "get",
+   "name": "isr_layer",
+   "origin": "https://experience.arcgis.com/",
+   "url": "https://services7.arcgis.com/LNelXmPD58p66zmN/arcgis/rest/services/%D7%AA%D7%9B%D7%A0%D7%99%D7%95%D7%AA_%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D_%D7%91%D7%9E%D7%92%D7%96%D7%A8_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%9E%D7%99%D7%93%D7%A2/FeatureServer/0?f=json"
+  },
+  {
+   "type": "get",
+   "name": "isr_att",
+   "origin": "https://experience.arcgis.com/",
+   "url": "https://services7.arcgis.com/LNelXmPD58p66zmN/arcgis/rest/services/%D7%AA%D7%9B%D7%A0%D7%99%D7%95%D7%AA_%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D_%D7%91%D7%9E%D7%92%D7%96%D7%A8_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%9E%D7%99%D7%93%D7%A2/FeatureServer/0/queryAttachments?where=p_number+in+%28%27192%27%2C%27165_1%27%2C%27125%27%2C%2711_1_125%27%2C%2714_1_1_125%27%2C%275_1_121%27%2C%279_1_125%27%2C%27125_1_83%27%2C%271_83_125%27%29&f=json&returnUrl=true"
+  },
+  {
+   "type": "get",
+   "name": "roads_layer",
+   "origin": "https://experience.arcgis.com/",
+   "url": "https://services7.arcgis.com/LNelXmPD58p66zmN/arcgis/rest/services/%D7%90%D7%AA%D7%A8_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%9E%D7%99%D7%93%D7%A2_%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%A9%D7%9B%D7%91%D7%95%D7%AA/FeatureServer/75?f=json"
+  },
+  {
+   "type": "get",
+   "name": "roads_att",
+   "origin": "https://experience.arcgis.com/",
+   "url": "https://services7.arcgis.com/LNelXmPD58p66zmN/arcgis/rest/services/%D7%90%D7%AA%D7%A8_%D7%97%D7%95%D7%A4%D7%A9_%D7%94%D7%9E%D7%99%D7%93%D7%A2_%D7%A2%D7%93%D7%9B%D7%95%D7%9F_%D7%A9%D7%9B%D7%91%D7%95%D7%AA/FeatureServer/75/queryAttachments?where=1%3D1&f=json&returnUrl=true"
+  },
+  {
+   "type": "get",
+   "name": "services",
+   "origin": "https://experience.arcgis.com/",
+   "url": "https://services7.arcgis.com/LNelXmPD58p66zmN/arcgis/rest/services/?f=json"
+  }
+ ]
+}
