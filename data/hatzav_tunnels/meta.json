@@ -5,7 +5,7 @@
  "url": "https://data.gov.il/dataset/3d0fdf91-d1df-4202-9a79-52308d108793/resource/b8bc799c-bb94-44d8-a1dd-2a59d2518770/download/tunnels.zip",
  "refresh_days": 30,
  "csv": "https://data.gov.il/dataset/3d0fdf91-d1df-4202-9a79-52308d108793/resource/a3907f72-ebec-4ca9-8b7f-6a0a524f84c1/download/tunnels.csv",
- "checked": "2026-12-02T20:38:21Z",
+ "checked": "2026-12-05T16:37:38Z",
  "file": "tunnels.zip",
  "status": 0,
  "errors": [
