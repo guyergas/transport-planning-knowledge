@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/departments/policies/7-9-2023",
- "checked": "2026-11-29T08:57:23Z",
+ "checked": "2026-12-06T09:04:18Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/7-9-2023",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5188,
- "secs": 0.068475,
+ "bytes": 5209,
+ "secs": 0.02885,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [
@@ -30,7 +30,7 @@
    "text": "כלים לייעול ניידות במרחבים עירוניים: תוספת למערך בחינת ההשלכות התחבורתיות"
   }
  ],
- "all_links": 44,
+ "all_links": 45,
  "new_file_links": [],
  "unknown_file_links": [
   {

@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/departments/policies/guidelines_using_software_plan_traffic_lights",
- "checked": "2026-11-29T09:00:13Z",
+ "checked": "2026-12-06T09:06:58Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/guidelines_using_software_plan_traffic_lights",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5188,
- "secs": 0.034985,
+ "bytes": 5209,
+ "secs": 0.062428,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [
@@ -58,7 +58,7 @@
    "text": "נוהל אישור תוכנה לתכנון רמזורים נספח 2 – מהדורה 3 – אנגלית"
   }
  ],
- "all_links": 55,
+ "all_links": 56,
  "new_file_links": [],
  "unknown_file_links": [
   {
