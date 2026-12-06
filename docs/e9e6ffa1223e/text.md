@@ -26,7 +26,7 @@
                     שיתוף מקוון
                     קריאה לא מקוונת
 
-                      AI ספר דפים מתהפכים לסרטון
+                      Flipbook to Video
 
                     צ'אטבוט PDF
                     הטמעה
@@ -589,6 +589,8 @@ No description
 
 							More from תירוש הוצאה לאור | עיתונות מקצועית
 
+עלון הנוטע | נובמבר 26
+
 הקבלן 380 | נובמבר 26
 
 עלון הנוטע | אוק׳ 26
@@ -605,8 +607,6 @@ No description
 
 חשמל 113 | ספטמבר 26
 
-הקבלן 378 | יולי 26
-
 							גלה עוד ממשתמשים גלובליים
 							חקור
 
@@ -621,6 +621,8 @@ Onboard with Travelpack - Cruise Directory
 AB Service Booklet
 
 The Tasting Panel Magazine – January-February 2025
+
+Baumit Facadepuds Systemer │ Profile A/S
 
 Pure Media the Magazine, February 2026
 
@@ -638,7 +640,7 @@ EMOZIONI Travel Magazine numero 1_2025
 
 屋外に上質な寛ぎを – OHMMコレクション
 
-Gattinoni Travel | Tour 2027
+PFA Issue65 - AI in Biotech and Pharma
 
 College Catalogue
 
@@ -652,45 +654,43 @@ Programa de temporada. OSUG
 
 2026 Catálogo de exportaciones
 
-Avon Beleza - Ciclo 15
-
 2026 PSG VG
 
 GOLDENSHIP_2026-web
 
-December 2026 Digital Magazine
+Catalogur commercial 2027
 
-Little Ship Club Magazine Summer - Autumn 2026
+12-ICT MEDIA ARALIK 2026
 
-BBC Science Focus November 2026
+How to Master CCNA
 
-TTI November 2026 issue
+REDCAP-DEC-2026
 
-Straight Streams - November 2026
+Litchfield Fall-Winter 2026-27
 
-MODISH MUSE MUSIC | Issue 001: The Good Life, December 2026
+Black Belt Magazine - Billy Blanks x Bren Foster - Winter '26 - CMYK - 72dpi
 
-Rail Construction News - Issue 6-6
+FLORIDA LUXURY MAGAZINE 10ª EDIÇÃO
 
-Biodiversità Olivicola del Lazio
+SHOWSCENE-December2-2026
 
-Bright Uzbekıstan #3.2 (Eng)
+REVISTA 2026
 
-Healthy Food Guide - Meals For One & Two 2026
+Design & Developer Report, 2/2026
 
-Grammar Magazine 2026 Edition 4
+Africa Mining & Engineering Review  October - December 2026 Issue
 
-[V.01 COMPACT_WEB]COP30_Da candidatura ao legado copy
+PIZZANIN-OTESINDEKILER-UMUT-KAYA
 
-Embassy Direct 2026_Online_Nov 26
+ISLX_WINTER25_Digital
 
-EFY Dec 2026
+Revista Enfoque Comunidad Bet El - DIC 2026
 
-revista 2026 litew
+Stadtteilzeitung_2026-12_Low
 
-E-MODUL INTERAKTIF HIDROKARBON PBL-SSI-KAI
+Gitex Global Show Directory 2026_Dubai web
 
-창과문 2026년 12월호
+THÔNG TIN NỘI BỘ PHƯỜNG HOÀI NHƠN BẮC THÁNG 12.2026
 
 																	הכל
 																1234567891011121314151617181920212223242526272829303132333435363738394041424344							

@@ -1,44 +1,93 @@
 {
  "url": "https://eshed-mtl.co.il/documents/262/view",
- "checked": "2026-11-29T08:51:21Z",
+ "checked": "2026-12-06T09:07:48Z",
  "status": 200,
- "final_url": "https://eshed-mtl.co.il/documents/262/view",
+ "final_url": "http://web.archive.org/web/20260117102339id_/https://www.eshed-mtl.co.il/documents/262/view",
  "content_type": "text/html; charset=utf-8",
  "redirects": 0,
- "bytes": 43410,
- "secs": 1.061054,
- "server": "microsoft-iis/10.0",
+ "bytes": 42854,
+ "secs": 9.776204,
+ "error": "curl: (6) Could not resolve host: eshed-mtl.co.il\ncurl: (6) Could not resolve host: eshed-mtl.co.il\ncurl: (6) Could not resolve host: eshed-mtl.co.il",
+ "http_status": 0,
+ "server": "",
  "tries": [
-  200
+  0,
+  0,
+  0
  ],
  "id": "0cbd63e3c70c",
  "kind": "html",
- "result": "ok",
+ "result": "ok (archive copy 20260117)",
+ "browser": {
+  "url": "https://eshed-mtl.co.il/documents/262/view",
+  "retry_error": "Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at https://eshed-mtl.co.il/documents/262/view\\nCall log:\\n  - navigating to \"https://eshed-mtl.co.il/documents/262/view\", waiting until \"domcontentloaded\"\\",
+  "status": 0,
+  "final_url": "chrome-error://chromewebdata/",
+  "content_type": "text/html",
+  "redirects": 1
+ },
+ "archive_snapshot": "20260117102339",
+ "archive_url": "http://web.archive.org/web/20260117102339/https://www.eshed-mtl.co.il/documents/262/view",
+ "via": "wayback",
+ "first_try": {
+  "status": 0,
+  "result": "error 0",
+  "server": ""
+ },
  "title": "אשד - המינהלת לתכנון תחבורתי",
  "file_links": [
   {
-   "url": "https://eshed-mtl.co.il/documents/262/view",
+   "url": "http://web.archive.org/web/20260117102339id_/https://www.eshed-mtl.co.il/documents/262/view",
    "text": "Show user menu"
   },
   {
-   "url": "https://eshed-mtl.co.il/documents/262/request",
+   "url": "http://web.archive.org/documents/262/request",
    "text": "לצפיה במסמך לחצו כאן"
   },
   {
-   "url": "https://eshed-mtl.co.il/documents/262/view#forgot",
+   "url": "http://web.archive.org/web/20260117102339id_/https://www.eshed-mtl.co.il/documents/262/view#forgot",
    "text": "שכחתי סיסמה"
   },
   {
-   "url": "https://eshed-mtl.co.il/documents/262/view#login",
+   "url": "http://web.archive.org/web/20260117102339id_/https://www.eshed-mtl.co.il/documents/262/view#login",
    "text": "התחבר עכשיו"
   }
  ],
  "all_links": 44,
- "new_file_links": [],
+ "new_file_links": [
+  {
+   "url": "http://web.archive.org/web/20260117102339id_/https://www.eshed-mtl.co.il/documents/262/view",
+   "text": "Show user menu"
+  },
+  {
+   "url": "http://web.archive.org/documents/262/request",
+   "text": "לצפיה במסמך לחצו כאן"
+  },
+  {
+   "url": "http://web.archive.org/web/20260117102339id_/https://www.eshed-mtl.co.il/documents/262/view#forgot",
+   "text": "שכחתי סיסמה"
+  },
+  {
+   "url": "http://web.archive.org/web/20260117102339id_/https://www.eshed-mtl.co.il/documents/262/view#login",
+   "text": "התחבר עכשיו"
+  }
+ ],
  "unknown_file_links": [
   {
-   "url": "https://eshed-mtl.co.il/documents/262/request",
+   "url": "http://web.archive.org/web/20260117102339id_/https://www.eshed-mtl.co.il/documents/262/view",
+   "text": "Show user menu"
+  },
+  {
+   "url": "http://web.archive.org/documents/262/request",
    "text": "לצפיה במסמך לחצו כאן"
+  },
+  {
+   "url": "http://web.archive.org/web/20260117102339id_/https://www.eshed-mtl.co.il/documents/262/view#forgot",
+   "text": "שכחתי סיסמה"
+  },
+  {
+   "url": "http://web.archive.org/web/20260117102339id_/https://www.eshed-mtl.co.il/documents/262/view#login",
+   "text": "התחבר עכשיו"
   }
  ]
 }
