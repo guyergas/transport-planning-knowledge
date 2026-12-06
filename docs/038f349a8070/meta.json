@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/469cee15-72fe-4bfb-b807-188220289c44.pdf",
- "checked": "2026-11-29T08:55:26Z",
+ "checked": "2026-12-06T09:01:34Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/469cee15-72fe-4bfb-b807-188220289c44.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2505275,
- "secs": 6.774569,
+ "secs": 5.801746,
  "server": "cloudflare",
  "tries": [
   200

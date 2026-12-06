@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/railroad_crossing/he/RailroadCrossing_planning_instructions.pdf",
- "checked": "2026-11-29T08:54:48Z",
+ "checked": "2026-12-06T09:01:22Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/railroad_crossing/he/RailroadCrossing_planning_instructions.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 33891525,
- "secs": 88.513201,
+ "secs": 49.421293,
  "server": "cloudflare",
  "tries": [
   200
