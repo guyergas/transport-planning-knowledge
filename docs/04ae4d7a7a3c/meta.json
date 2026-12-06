@@ -1,12 +1,12 @@
 {
  "url": "https://ams3.digitaloceanspaces.com/budgetkey-files/government_decisions/techen-geometry.pdf",
- "checked": "2026-11-22T08:05:50Z",
+ "checked": "2026-12-06T08:59:03Z",
  "status": 200,
  "final_url": "https://ams3.digitaloceanspaces.com/budgetkey-files/government_decisions/techen-geometry.pdf",
  "content_type": "",
  "redirects": 0,
  "bytes": 10491592,
- "secs": 2.124444,
+ "secs": 1.85376,
  "server": "",
  "tries": [
   200

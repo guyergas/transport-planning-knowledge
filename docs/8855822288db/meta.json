@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/planning_development_chart_3_19-3.19.pdf",
- "checked": "2026-11-22T08:07:09Z",
+ "checked": "2026-12-06T09:00:39Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/planning_development_chart_3_19-3.19.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 61652,
- "secs": 0.288397,
+ "secs": 0.254086,
  "server": "cloudflare",
  "tries": [
   200
