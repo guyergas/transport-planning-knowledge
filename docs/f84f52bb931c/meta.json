@@ -1,12 +1,12 @@
 {
  "url": "https://www.tabainfo.co.il/meeting/5000039129",
- "checked": "2026-11-22T08:05:18Z",
+ "checked": "2026-12-06T08:58:14Z",
  "status": 200,
  "final_url": "https://www.tabainfo.co.il/meeting/5000039129",
  "content_type": "text/html; charset=utf-8",
  "redirects": 0,
- "bytes": 15341,
- "secs": 0.517695,
+ "bytes": 16816,
+ "secs": 0.188894,
  "server": "cloudflare",
  "tries": [
   200

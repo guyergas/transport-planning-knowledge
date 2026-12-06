@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/pages/urban-roadwork-sites-traffic-arrangements-guide",
- "checked": "2026-11-22T08:14:08Z",
+ "checked": "2026-12-06T09:06:05Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/urban-roadwork-sites-traffic-arrangements-guide",
  "content_type": "text/html",
  "redirects": 0,
- "bytes": 5188,
- "secs": 0.023467,
+ "bytes": 5211,
+ "secs": 0.032264,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [
@@ -30,7 +30,7 @@
    "text": "מדריך להסדרי תנועה באתרי עבודה בדרכים עירוניות מהדורה 01 ספטמבר 2026"
   }
  ],
- "all_links": 43,
+ "all_links": 44,
  "new_file_links": [],
  "unknown_file_links": [
   {

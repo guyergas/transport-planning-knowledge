@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/maor_badrahim/he/TRAFFIC_PLANNING_MaorBadrahim.pdf",
- "checked": "2026-11-22T08:06:46Z",
+ "checked": "2026-12-06T08:59:25Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/maor_badrahim/he/TRAFFIC_PLANNING_MaorBadrahim.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 27569610,
- "secs": 33.008708,
+ "secs": 28.99652,
  "server": "cloudflare",
  "tries": [
   200

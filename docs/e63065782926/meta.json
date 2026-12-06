@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/parking_planning_guidelines/he/RestrictiveParkingPolicyHE.pdf",
- "checked": "2026-11-22T08:05:17Z",
+ "checked": "2026-12-06T08:58:14Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/parking_planning_guidelines/he/RestrictiveParkingPolicyHE.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 674558,
- "secs": 4.170025,
+ "secs": 1.747293,
  "server": "cloudflare",
  "tries": [
   200

@@ -1,12 +1,12 @@
 {
  "url": "https://www.nta.co.il/media/achasz0r/%D7%9E%D7%A1%D7%9E%D7%9B%D7%99-%D7%94%D7%94%D7%9C%D7%99%D7%9A-%D7%90%D7%97%D7%95%D7%93.pdf",
- "checked": "2026-11-22T08:05:45Z",
+ "checked": "2026-12-06T08:58:18Z",
  "status": 200,
  "final_url": "https://www.nta.co.il/media/achasz0r/%D7%9E%D7%A1%D7%9E%D7%9B%D7%99-%D7%94%D7%94%D7%9C%D7%99%D7%9A-%D7%90%D7%97%D7%95%D7%93.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 5512185,
- "secs": 3.131333,
+ "secs": 1.734484,
  "server": "cloudflare",
  "tries": [
   200

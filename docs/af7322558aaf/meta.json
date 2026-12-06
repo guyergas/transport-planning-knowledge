@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/national_master_plan_traffic_management_control/he/BakaratTnuah.pdf",
- "checked": "2026-11-22T08:07:58Z",
+ "checked": "2026-12-06T09:00:08Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/national_master_plan_traffic_management_control/he/BakaratTnuah.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 322034,
- "secs": 0.491494,
+ "secs": 1.652452,
  "server": "cloudflare",
  "tries": [
   200

@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/calculation_quantitative_program_bus_terminal/he/PublicTrusnportPrograma.pdf",
- "checked": "2026-11-22T08:07:11Z",
+ "checked": "2026-12-06T08:59:49Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/calculation_quantitative_program_bus_terminal/he/PublicTrusnportPrograma.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 162174,
- "secs": 0.285682,
+ "secs": 0.193041,
  "server": "cloudflare",
  "tries": [
   200
