@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_geomatric_designer.pdf",
- "checked": "2026-11-29T08:58:50Z",
+ "checked": "2026-12-06T09:02:21Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_geomatric_designer.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 5819750,
- "secs": 18.945372,
+ "secs": 4.334287,
  "server": "cloudflare",
  "tries": [
   200

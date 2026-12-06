@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/metropolitan_tel_aviv/he/development_of_public_transport-metropolitan_tel_aviv.pdf",
- "checked": "2026-11-29T08:51:41Z",
+ "checked": "2026-12-06T08:58:45Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/metropolitan_tel_aviv/he/development_of_public_transport-metropolitan_tel_aviv.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 6440994,
- "secs": 22.695127,
+ "secs": 15.568158,
  "server": "cloudflare",
  "tries": [
   200

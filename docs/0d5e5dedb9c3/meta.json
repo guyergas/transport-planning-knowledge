@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/guide_to_traffic_arrangements_for_interurban_work_sites/he/TrafficWorkingSites.pdf",
- "checked": "2026-11-29T08:55:31Z",
+ "checked": "2026-12-06T09:00:37Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/guide_to_traffic_arrangements_for_interurban_work_sites/he/TrafficWorkingSites.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 22637977,
- "secs": 74.957543,
+ "secs": 20.854535,
  "server": "cloudflare",
  "tries": [
   200
@@ -61,8 +61,5 @@
   130,
   131
  ],
- "change": "unchanged",
- "aliases": [
-  "https://www.infocenters.co.il/rsa/multimedia/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%9C%D7%94%D7%A1%D7%93%D7%A8%D7%99%20%D7%AA%D7%A0%D7%95%D7%A2%D7%94%20%D7%91%D7%90%D7%AA%D7%A8%D7%99%20%D7%A2%D7%91%D7%95%D7%93%D7%94%20%D7%91%D7%93%D7%A8%D7%9B%D7%99%D7%9D%20%D7%91%D7%99%D7%9F%20%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99%D7%95%D7%AA.pdf"
- ]
+ "change": "unchanged"
 }

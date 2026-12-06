@@ -1,16 +1,15 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/tamrurim_takanot_hanhayot_2018/he/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA%20%D7%95%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA%20%D7%9C%D7%94%D7%A6%D7%91%D7%AA%20%D7%AA%D7%9E%D7%A8%D7%95%D7%A8%D7%99%D7%9D%202020.pdf",
- "checked": "2026-11-29T09:00:28Z",
+ "checked": "2026-12-06T09:02:29Z",
  "status": 200,
  "final_url": "http://web.archive.org/web/20221017135911id_/https://www.gov.il/BlobFolder/policy/tamrurim_takanot_hanhayot_2018/he/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA%20%D7%95%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA%20%D7%9C%D7%94%D7%A6%D7%91%D7%AA%20%D7%AA%D7%9E%D7%A8%D7%95%D7%A8%D7%99%D7%9D%202020.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 11079782,
- "secs": 1.071924,
+ "secs": 0.269291,
  "body_head": "<!DOCTYPE html> <html dir=\"rtl\" lang=\"he-IL\" class=\"no-js\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width\" /> <meta name=\"viewport\" content=\"initial-scale=1, maximum-scale=1, user-scalable=no\" /> <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin> <link href=\"https://fonts.googleapis.com/",
  "server": "cloudflare",
  "tries": [
-  0,
   404
  ],
  "id": "0992f412cfab",

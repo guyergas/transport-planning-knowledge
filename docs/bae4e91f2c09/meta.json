@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/Departments/policies/guidelines_planning_signs_roads_alternating_traffic_messages",
- "checked": "2026-11-29T09:01:54Z",
+ "checked": "2026-12-06T09:06:31Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/guidelines_planning_signs_roads_alternating_traffic_messages",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5187,
- "secs": 0.041497,
+ "bytes": 5209,
+ "secs": 0.25439,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [
@@ -42,7 +42,7 @@
    "text": "הנחיות לתכנון שילוט בדרכים באמצעות מסרי תנועה מתחלפים אוגוסט 2009 , עדכון מס' 1 - מאי 2022"
   }
  ],
- "all_links": 48,
+ "all_links": 49,
  "new_file_links": [],
  "unknown_file_links": [
   {
