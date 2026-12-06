@@ -1,12 +1,12 @@
 {
  "url": "https://apps.land.gov.il/IturTabotData/tabot/Artzi/9606701.pdf",
- "checked": "2026-11-29T08:51:51Z",
+ "checked": "2026-12-06T08:58:56Z",
  "status": 200,
  "final_url": "https://apps.land.gov.il/IturTabotData/tabot/Artzi/9606701.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 9083579,
- "secs": 21.588038,
+ "secs": 27.806179,
  "server": "",
  "tries": [
   200
