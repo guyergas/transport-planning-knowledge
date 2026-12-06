@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/202507_safe_system/he/202507_safe_system.pdf",
- "checked": "2026-11-22T08:08:01Z",
+ "checked": "2026-12-06T09:01:30Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/202507_safe_system/he/202507_safe_system.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 1009981,
- "secs": 1.790289,
+ "secs": 0.893008,
  "server": "cloudflare",
  "tries": [
   200

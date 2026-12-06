@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/traffic-light-plans/he/traffic%20light%20plans.pdf",
- "checked": "2026-11-22T08:08:01Z",
+ "checked": "2026-12-06T09:00:48Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/traffic-light-plans/he/traffic%20light%20plans.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 290176,
- "secs": 0.899873,
+ "secs": 0.33697,
  "server": "cloudflare",
  "tries": [
   200
