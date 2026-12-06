@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/December%202023%20H.pdf",
- "checked": "2026-11-22T08:07:07Z",
+ "checked": "2026-12-06T08:59:56Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/December%202023%20H.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2148831,
- "secs": 2.118063,
+ "secs": 4.531588,
  "server": "cloudflare",
  "tries": [
   200

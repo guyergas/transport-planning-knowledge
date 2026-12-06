@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_engineering_aspects.pdf",
- "checked": "2026-11-22T08:10:40Z",
+ "checked": "2026-12-06T09:00:26Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_engineering_aspects.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2308450,
- "secs": 2.565554,
+ "secs": 5.351511,
  "server": "cloudflare",
  "tries": [
   200

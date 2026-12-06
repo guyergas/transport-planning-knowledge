@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/Technical%20specifications%20for%20examining%20mobile%20fences%20for%20pedestrians.pdf",
- "checked": "2026-11-22T08:06:53Z",
+ "checked": "2026-12-06T08:59:40Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/Technical%20specifications%20for%20examining%20mobile%20fences%20for%20pedestrians.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 843508,
- "secs": 0.888937,
+ "secs": 1.226648,
  "server": "cloudflare",
  "tries": [
   200

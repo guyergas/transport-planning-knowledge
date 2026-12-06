@@ -1,13 +1,13 @@
 {
  "url": "https://www.iroads.co.il/media/9662/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA-%D7%9C%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%95%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%AA%D7%95%D7%9E%D7%9B%D7%95%D7%AA-%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%91%D7%A7%D7%A8%D7%AA-%D7%AA%D7%A0%D7%95%D7%A2%D7%94-%D7%9C%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A9%D7%95%D7%AA%D7%A6%D7%99%D7%9D-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F-%D7%A0%D7%A7%D7%99-01012019.pdf",
- "checked": "2026-11-24T02:03:11Z",
+ "checked": "2026-12-06T09:04:20Z",
  "status": 200,
  "final_url": "http://web.archive.org/web/20230103083200id_/https://www.iroads.co.il/media/9662/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA-%D7%9C%D7%AA%D7%9B%D7%A0%D7%95%D7%9F-%D7%95%D7%91%D7%99%D7%A6%D7%95%D7%A2-%D7%AA%D7%A9%D7%AA%D7%99%D7%95%D7%AA-%D7%AA%D7%95%D7%9E%D7%9B%D7%95%D7%AA-%D7%9C%D7%9E%D7%A2%D7%A8%D7%9B%D7%AA-%D7%91%D7%A7%D7%A8%D7%AA-%D7%AA%D7%A0%D7%95%D7%A2%D7%94-%D7%9C%D7%A0%D7%99%D7%94%D7%95%D7%9C-%D7%A9%D7%95%D7%AA%D7%A6%D7%99%D7%9D-%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F-%D7%A0%D7%A7%D7%99-01012019.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 423435,
- "secs": 0.157122,
- "body_head": "<html style=\"height:100%\"><head><META NAME=\"ROBOTS\" CONTENT=\"NOINDEX, NOFOLLOW\"><meta name=\"format-detection\" content=\"telephone=no\"><meta name=\"viewport\" content=\"initial-scale=1.0\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\"></head><body style=\"margin:0px;height:100%\"><iframe id=\"main-iframe\" src=\"/_Incapsula_Resource?CWUDNSAI=23&xinfo=40-51290669-0%202NNN%20RT%281795485791896%",
+ "secs": 0.045762,
+ "body_head": "<html style=\"height:100%\"><head><META NAME=\"ROBOTS\" CONTENT=\"NOINDEX, NOFOLLOW\"><meta name=\"format-detection\" content=\"telephone=no\"><meta name=\"viewport\" content=\"initial-scale=1.0\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\"></head><body style=\"margin:0px;height:100%\"><iframe id=\"main-iframe\" src=\"/_Incapsula_Resource?CWUDNSAI=23&xinfo=46-237709736-0%202NNN%20RT%281796547860526",
  "server": "",
  "tries": [
   403,
@@ -43,13 +43,14 @@
  "fonts_uni_no": 6,
  "sha256": "1762be17835780e1db6dbb75567a6e9f557b03c4aeba8820c352c9131a8a7036",
  "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/src-www-iroads-co-il/0b535ae8e31c.pdf",
+ "text_pages": 16,
+ "ocr_pages": 0,
+ "layer": "ok",
  "image_pages": 1,
  "table_pages": 0,
  "figure_ocr_pages": 1,
  "table_ocr_pages": 0,
  "ocr_conf_mean": null,
  "lowconf_pages": [],
- "text_pages": 16,
- "ocr_pages": 0,
- "layer": "ok"
+ "change": "unchanged"
 }
