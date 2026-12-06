@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/geometry_guidelines/he/planning_development_geometry_guidelines_Intercity%20roads_%20intersections%20_%20interchanges_visibility_distances_8.pdf",
- "checked": "2026-11-22T08:05:43Z",
+ "checked": "2026-12-06T08:58:59Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/geometry_guidelines/he/planning_development_geometry_guidelines_Intercity%20roads_%20intersections%20_%20interchanges_visibility_distances_8.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 611530,
- "secs": 1.193498,
+ "secs": 1.130132,
  "server": "cloudflare",
  "tries": [
   200

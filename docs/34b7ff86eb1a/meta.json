@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/ar/procedure-for-examination-of-devices-6.1.pdf",
- "checked": "2026-11-22T08:06:27Z",
+ "checked": "2026-12-06T08:59:43Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/ar/procedure-for-examination-of-devices-6.1.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 688915,
- "secs": 1.194258,
+ "secs": 0.903551,
  "server": "cloudflare",
  "tries": [
   200
