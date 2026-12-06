@@ -256,39 +256,6 @@
 {"id": "04ae4d7a7a3c", "num": "10.3.2", "title": "תחנת אוטובוס בסמוך לנת\"צ ימני בדרך דו-מסלולית (אוטובוס)", "chapter": "פרק 10 — שילוב תחבורה ציבורית", "start": 250, "level": 3, "end": 250}
 {"id": "04ae4d7a7a3c", "num": "10.3.3", "title": "תחנת אוטובוס בדרך חד-מסלולית (תנועה מעורבת ללא נת\"צ)", "chapter": "פרק 10 — שילוב תחבורה ציבורית", "start": 250, "level": 3, "end": 313}
 {"id": "05ec5413e31d", "num": "1", "title": "התכנית", "chapter": null, "start": 2, "level": 1, "end": 5}
-{"id": "06d5e8a31d64", "num": "3", "title": "דברי הסבר                                  תמ\"א 1", "chapter": null, "start": 4, "level": 1, "end": 16}
-{"id": "06d5e8a31d64", "num": "מי", "title": "ם", "chapter": "פרק מי — ם", "start": 17, "level": 0, "end": 40}
-{"id": "06d5e8a31d64", "num": "20", "title": "פרק מים                                               תמ\"א 1", "chapter": "פרק מי — ם", "start": 19, "level": 1, "end": 19}
-{"id": "06d5e8a31d64", "num": "21", "title": "פרק מים                                         תמ\"א 1", "chapter": "פרק מי — ם", "start": 20, "level": 1, "end": 20}
-{"id": "06d5e8a31d64", "num": "22", "title": "פרק מים                                   תמ\"א 1", "chapter": "פרק מי — ם", "start": 21, "level": 1, "end": 21}
-{"id": "06d5e8a31d64", "num": "23", "title": "פרק מים                                         תמ\"א 1", "chapter": "פרק מי — ם", "start": 22, "level": 1, "end": 22}
-{"id": "06d5e8a31d64", "num": "24", "title": "פרק מים                                           תמ\"א 1", "chapter": "פרק מי — ם", "start": 23, "level": 1, "end": 23}
-{"id": "06d5e8a31d64", "num": "25", "title": "פרק מים                                          תמ\"א 1", "chapter": "פרק מי — ם", "start": 24, "level": 1, "end": 24}
-{"id": "06d5e8a31d64", "num": "26", "title": "פרק מים                                            תמ\"א 1", "chapter": "פרק מי — ם", "start": 25, "level": 1, "end": 25}
-{"id": "06d5e8a31d64", "num": "27", "title": "פרק מים                                      תמ\"א 1", "chapter": "פרק מי — ם", "start": 26, "level": 1, "end": 26}
-{"id": "06d5e8a31d64", "num": "28", "title": "פרק מים                                         תמ\"א 1", "chapter": "פרק מי — ם", "start": 27, "level": 1, "end": 27}
-{"id": "06d5e8a31d64", "num": "29", "title": "פרק מים                                          תמ\"א 1", "chapter": "פרק מי — ם", "start": 28, "level": 1, "end": 28}
-{"id": "06d5e8a31d64", "num": "30", "title": "פרק מים                                            תמ\"א 1", "chapter": "פרק מי — ם", "start": 29, "level": 1, "end": 29}
-{"id": "06d5e8a31d64", "num": "31", "title": "פרק מים                                              תמ\"א 1", "chapter": "פרק מי — ם", "start": 30, "level": 1, "end": 30}
-{"id": "06d5e8a31d64", "num": "32", "title": "פרק מים                                           תמ\"א 1", "chapter": "פרק מי — ם", "start": 31, "level": 1, "end": 31}
-{"id": "06d5e8a31d64", "num": "33", "title": "פרק מים                                           תמ\"א 1", "chapter": "פרק מי — ם", "start": 32, "level": 1, "end": 32}
-{"id": "06d5e8a31d64", "num": "34", "title": "פרק מים                                         תמ\"א 1", "chapter": "פרק מי — ם", "start": 33, "level": 1, "end": 33}
-{"id": "06d5e8a31d64", "num": "35", "title": "פרק מים                                         תמ\"א 1", "chapter": "פרק מי — ם", "start": 34, "level": 1, "end": 34}
-{"id": "06d5e8a31d64", "num": "36", "title": "פרק מים                                            תמ\"א 1", "chapter": "פרק מי — ם", "start": 35, "level": 1, "end": 35}
-{"id": "06d5e8a31d64", "num": "6.1.3", "title": "בתמ\"א .35", "chapter": "פרק מי — ם", "start": 36, "level": 3, "end": 36}
-{"id": "06d5e8a31d64", "num": "37", "title": "פרק מים                                        תמ\"א 1", "chapter": "פרק מי — ם", "start": 36, "level": 1, "end": 40}
-{"id": "06d5e8a31d64", "num": "תח", "title": "נות כח קטנות", "chapter": "פרק תח — נות כח קטנות", "start": 41, "level": 0, "end": 44}
-{"id": "06d5e8a31d64", "num": "מת", "title": "קנים פוטו-וולטאיים", "chapter": "פרק מת — קנים פוטו-וולטאיים", "start": 45, "level": 0, "end": 56}
-{"id": "06d5e8a31d64", "num": "5.2.8", "title": "5.2.1 הוראות למתן היתרים על פי סעיפים  5.2.3עד", "chapter": "פרק מת — קנים פוטו-וולטאיים", "start": 51, "level": 3, "end": 56}
-{"id": "06d5e8a31d64", "num": "מע", "title": "רכת הגז הטבעי", "chapter": "פרק מע — רכת הגז הטבעי", "start": 57, "level": 0, "end": 69}
-{"id": "06d5e8a31d64", "num": "הפ", "title": "סולת", "chapter": "פרק הפ — סולת", "start": 70, "level": 0, "end": 84}
-{"id": "06d5e8a31d64", "num": "דר", "title": "כים", "chapter": "פרק דר — כים", "start": 85, "level": 0, "end": 92}
-{"id": "06d5e8a31d64", "num": "מס", "title": "ילות ברזל", "chapter": "פרק מס — ילות ברזל", "start": 93, "level": 0, "end": 114}
-{"id": "06d5e8a31d64", "num": "נח", "title": "לים", "chapter": "פרק נח — לים", "start": 115, "level": 0, "end": 122}
-{"id": "06d5e8a31d64", "num": "חו", "title": "פים", "chapter": "פרק חו — פים", "start": 123, "level": 0, "end": 175}
-{"id": "06d5e8a31d64", "num": "7.1", "title": "אמצעים למניעת נזקים", "chapter": "פרק חו — פים", "start": 151, "level": 2, "end": 155}
-{"id": "06d5e8a31d64", "num": "2.2", "title": "רקע סטטוטורי", "chapter": "פרק חו — פים", "start": 156, "level": 2, "end": 156}
-{"id": "06d5e8a31d64", "num": "2.3", "title": "שימושי קרקע (תכסית מצב קיים)", "chapter": "פרק חו — פים", "start": 156, "level": 2, "end": 175}
 {"id": "07d496a41944", "num": "1", "title": "מבוא", "chapter": "פרק 1 — מבוא", "start": 12, "level": 0, "end": 15}
 {"id": "07d496a41944", "num": "1", "title": "התפישה התכנונית שבבסיס ההנחיות", "chapter": "פרק 1 — מבוא", "start": 12, "level": 1, "end": 12}
 {"id": "07d496a41944", "num": "2", "title": "סטרת ההנחיות וייעודן", "chapter": "פרק 1 — מבוא", "start": 13, "level": 1, "end": 13}
