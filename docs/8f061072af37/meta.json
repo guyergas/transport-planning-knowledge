@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/pages/geometric_design_interurban_roads",
- "checked": "2026-11-22T08:12:01Z",
+ "checked": "2026-12-06T09:06:49Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/geometric_design_interurban_roads",
  "content_type": "text/html",
  "redirects": 0,
- "bytes": 5185,
- "secs": 0.032123,
+ "bytes": 5212,
+ "secs": 0.030578,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [
@@ -46,7 +46,7 @@
    "text": "להורדה"
   }
  ],
- "all_links": 49,
+ "all_links": 50,
  "new_file_links": [],
  "unknown_file_links": [
   {
@@ -65,8 +65,5 @@
    "url": "https://www.gov.il/he/pages/geometric-design-guidelines",
    "text": "להורדה"
   }
- ],
- "aliases": [
-  "https://www.gov.il/he/departments/policies/geometric_design_interurban_roads"
  ]
 }
