@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_integration_of_infrastructure_in_tunnels.pdf",
- "checked": "2026-11-22T08:07:48Z",
+ "checked": "2026-12-06T09:03:14Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_integration_of_infrastructure_in_tunnels.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3051096,
- "secs": 5.199864,
+ "secs": 4.127087,
  "server": "cloudflare",
  "tries": [
   200

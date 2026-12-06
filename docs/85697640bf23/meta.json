@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/306_2.2.pdf",
- "checked": "2026-11-22T08:09:57Z",
+ "checked": "2026-12-06T09:02:19Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/306_2.2.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 776095,
- "secs": 3.955085,
+ "secs": 1.215609,
  "server": "cloudflare",
  "tries": [
   200

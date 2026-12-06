@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA%20%D7%9C%D7%AA%D7%9B%D7%A0%D7%95%D7%9F%20%D7%A8%D7%9E%D7%96%D7%95%D7%A8%D7%99%D7%9D.pdf",
- "checked": "2026-11-22T08:07:24Z",
+ "checked": "2026-12-06T09:03:01Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/%D7%94%D7%A0%D7%97%D7%99%D7%95%D7%AA%20%D7%9C%D7%AA%D7%9B%D7%A0%D7%95%D7%9F%20%D7%A8%D7%9E%D7%96%D7%95%D7%A8%D7%99%D7%9D.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 15227396,
- "secs": 36.817528,
+ "secs": 30.953192,
  "server": "cloudflare",
  "tries": [
   200

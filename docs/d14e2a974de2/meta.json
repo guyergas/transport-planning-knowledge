@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/departments/general/cycling-infrastructure",
- "checked": "2026-11-22T08:14:09Z",
+ "checked": "2026-12-06T09:06:03Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/cycling-infrastructure",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5186,
- "secs": 0.045899,
+ "bytes": 5211,
+ "secs": 0.03604,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [
@@ -48,10 +48,19 @@
   {
    "url": "https://www.gov.il/BlobFolder/generalpage/cycling-infrastructure/he/BPH_Stru_1.52_Exist.xlsx",
    "text": "מפרט מיפוי והכנת שכבת ממ\"ג (GIS) של שכבות תשתיות רכיבה"
+  },
+  {
+   "url": "https://www.gov.il/BlobFolder/generalpage/cycling-infrastructure/he/CyclingInfrastructure_Template.zip",
+   "text": "zip שכבות תבנית לאיסוף נתונים."
   }
  ],
- "all_links": 48,
- "new_file_links": [],
+ "all_links": 51,
+ "new_file_links": [
+  {
+   "url": "https://www.gov.il/BlobFolder/generalpage/cycling-infrastructure/he/CyclingInfrastructure_Template.zip",
+   "text": "zip שכבות תבנית לאיסוף נתונים."
+  }
+ ],
  "unknown_file_links": [
   {
    "url": "https://www.gov.il/BlobFolder/generalpage/cycling-infrastructure/he/CyclingInfrastructure.zip",
@@ -76,6 +85,10 @@
   {
    "url": "https://www.gov.il/BlobFolder/generalpage/cycling-infrastructure/he/BPH_Stru_1.52_Exist.xlsx",
    "text": "מפרט מיפוי והכנת שכבת ממ\"ג (GIS) של שכבות תשתיות רכיבה"
+  },
+  {
+   "url": "https://www.gov.il/BlobFolder/generalpage/cycling-infrastructure/he/CyclingInfrastructure_Template.zip",
+   "text": "zip שכבות תבנית לאיסוף נתונים."
   }
  ]
 }

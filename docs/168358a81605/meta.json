@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/train_stations_spatial_planning_literature_survey/he/Train_Stations_Spatial_Planning_Literature_Survey.pdf",
- "checked": "2026-11-22T08:05:58Z",
+ "checked": "2026-12-06T08:59:30Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/train_stations_spatial_planning_literature_survey/he/Train_Stations_Spatial_Planning_Literature_Survey.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2171192,
- "secs": 4.759234,
+ "secs": 3.554348,
  "server": "cloudflare",
  "tries": [
   200
