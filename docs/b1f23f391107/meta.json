@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/2023_2024_cost_accidents_israel/he/%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA%20%D7%9E%D7%A9%D7%A7%D7%99%D7%95%D7%AA%20%D7%A9%D7%9C%20%D7%AA%D7%90%D7%95%D7%A0%D7%95%D7%AA%20%D7%93%D7%A8%D7%9B%D7%99%D7%9D%20%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%202023-2024.pdf",
- "checked": "2026-11-22T08:07:33Z",
+ "checked": "2026-12-06T09:00:52Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/2023_2024_cost_accidents_israel/he/%D7%A2%D7%9C%D7%95%D7%99%D7%95%D7%AA%20%D7%9E%D7%A9%D7%A7%D7%99%D7%95%D7%AA%20%D7%A9%D7%9C%20%D7%AA%D7%90%D7%95%D7%A0%D7%95%D7%AA%20%D7%93%D7%A8%D7%9B%D7%99%D7%9D%20%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%202023-2024.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 710932,
- "secs": 0.9659,
+ "secs": 1.165428,
  "server": "cloudflare",
  "tries": [
   200

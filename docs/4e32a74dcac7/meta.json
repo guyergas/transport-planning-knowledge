@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/12-5-24/he/%D7%A8%D7%A9%D7%95%D7%99%D7%95%D7%AA%20%D7%AA%D7%99%D7%9E%D7%A8%D7%95%D7%A8%20%D7%90%D7%97%D7%95%D7%93%20-%200324.pdf",
- "checked": "2026-11-22T08:05:59Z",
+ "checked": "2026-12-06T08:59:16Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/12-5-24/he/%D7%A8%D7%A9%D7%95%D7%99%D7%95%D7%AA%20%D7%AA%D7%99%D7%9E%D7%A8%D7%95%D7%A8%20%D7%90%D7%97%D7%95%D7%93%20-%200324.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2889782,
- "secs": 3.786236,
+ "secs": 4.459962,
  "server": "cloudflare",
  "tries": [
   200

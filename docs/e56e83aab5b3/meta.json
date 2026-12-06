@@ -1,12 +1,12 @@
 {
  "url": "https://web.archive.org/web/20220614223036id_/https://www.gov.il/BlobFolder/policy/uniform_format_traffic_counts/he/TRAFFIC_PLANNING_%D7%A4%D7%95%D7%A8%D7%9E%D7%98_%D7%90%D7%97%D7%95%D7%93_%D7%A1%D7%A4%D7%99%D7%A8%D7%95%D7%AA_%D7%AA%D7%A0%D7%95%D7%A2%D7%94_%D7%92%D7%A8%D7%A1%D7%94_2-01.pdf",
- "checked": "2026-11-22T08:05:56Z",
+ "checked": "2026-12-06T08:58:09Z",
  "status": 200,
  "final_url": "https://web.archive.org/web/20220614223036id_/https://www.gov.il/BlobFolder/policy/uniform_format_traffic_counts/he/TRAFFIC_PLANNING_%D7%A4%D7%95%D7%A8%D7%9E%D7%98_%D7%90%D7%97%D7%95%D7%93_%D7%A1%D7%A4%D7%99%D7%A8%D7%95%D7%AA_%D7%AA%D7%A0%D7%95%D7%A2%D7%94_%D7%92%D7%A8%D7%A1%D7%94_2-01.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 1479625,
- "secs": 0.790957,
+ "secs": 7.145779,
  "server": "nginx",
  "tries": [
   200
