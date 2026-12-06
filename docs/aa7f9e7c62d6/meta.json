@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/departments/policies/cad",
- "checked": "2026-11-29T08:59:26Z",
+ "checked": "2026-12-06T09:05:28Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/cad",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5188,
- "secs": 0.044113,
+ "bytes": 5212,
+ "secs": 0.030744,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [
@@ -30,10 +30,7 @@
    "text": "zip מפרט cad"
   }
  ],
- "all_links": 44,
+ "all_links": 45,
  "new_file_links": [],
- "unknown_file_links": [],
- "aliases": [
-  "https://www.gov.il/he/pages/cad"
- ]
+ "unknown_file_links": []
 }
