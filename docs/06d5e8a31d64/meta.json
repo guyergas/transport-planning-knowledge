@@ -1,40 +1,109 @@
 {
  "url": "https://www.magalim.co.il/wp-content/uploads/2024/01/%D7%AA%D7%9E%D7%90_-1_%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA.pdf",
- "checked": "2026-11-22T08:05:18Z",
+ "checked": "2026-12-06T08:57:58Z",
  "status": 200,
- "final_url": "https://www.magalim.co.il/wp-content/uploads/2024/01/%D7%AA%D7%9E%D7%90_-1_%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA.pdf",
- "content_type": "application/pdf",
- "redirects": 0,
- "bytes": 977064,
- "secs": 2.278264,
- "server": "nginx",
+ "final_url": "https://www.magalim.co.il/downloads",
+ "content_type": "text/html; charset=utf-8",
+ "redirects": 1,
+ "bytes": 51970,
+ "secs": 0.488176,
+ "server": "railway-hikari",
  "tries": [
   200
  ],
  "id": "06d5e8a31d64",
- "kind": "pdf",
- "result": "ok",
- "pages": 175,
- "pdf_meta": {
-  "Title": "",
-  "Producer": "GPL Ghostscript 9.55.0",
-  "Creator": "Microsoft® Word 2010",
-  "CreationDate": "Fri Jun 27 07:09:57 2025 UTC",
-  "ModDate": "Fri Jun 27 07:09:57 2025 UTC"
- },
- "fonts_uni_no": 4,
- "sha256": "268c2d10e33ed46d9afc61bda5a827fddccbed6514a193b5a66d999b1714ccb9",
- "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/src-www-magalim-co-il/06d5e8a31d64.pdf",
- "text_pages": 175,
- "ocr_pages": 64,
- "layer": "mixed",
- "image_pages": 4,
- "table_pages": 12,
- "figure_ocr_pages": 3,
- "table_ocr_pages": 0,
- "ocr_conf_mean": 87,
- "lowconf_pages": [
-  1
+ "kind": "html",
+ "result": "redirect",
+ "title": "מסמכים להורדה | קבוצת מעגלים",
+ "file_links": [
+  {
+   "url": "https://www.magalim.co.il/downloads#main",
+   "text": "דילוג לתוכן הראשי"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-energy-515997419-incorporation.pdf",
+   "text": "תעודת התאגדות (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-energy-515997419-tax-books-approval.pdf",
+   "text": "אישור ניהול ספרים ואישור לצורך ניכוי מס (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-investments-517026118-incorporation.pdf",
+   "text": "תעודת התאגדות (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-investments-517026118-tax-books-approval.pdf",
+   "text": "אישור ניהול ספרים ואישור לצורך ניכוי מס (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-company-profile.pdf",
+   "text": "פרופיל חברהפרופיל קבוצת מעגלים: הזרועות, תחומי הפעילות והפרויקטים.נפתח בכרטיסייה חדשה (PDF)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-prospectus-moshavim.pdf",
+   "text": "פרוספקט למושביםהפרוספקט הרשמי של הקבוצה למושבים ולבעלי משקים.נפתח בכרטיסייה חדשה (PDF)"
+  }
  ],
- "change": "unchanged"
+ "all_links": 46,
+ "new_file_links": [
+  {
+   "url": "https://www.magalim.co.il/downloads#main",
+   "text": "דילוג לתוכן הראשי"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-energy-515997419-incorporation.pdf",
+   "text": "תעודת התאגדות (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-energy-515997419-tax-books-approval.pdf",
+   "text": "אישור ניהול ספרים ואישור לצורך ניכוי מס (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-investments-517026118-incorporation.pdf",
+   "text": "תעודת התאגדות (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-investments-517026118-tax-books-approval.pdf",
+   "text": "אישור ניהול ספרים ואישור לצורך ניכוי מס (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-company-profile.pdf",
+   "text": "פרופיל חברהפרופיל קבוצת מעגלים: הזרועות, תחומי הפעילות והפרויקטים.נפתח בכרטיסייה חדשה (PDF)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-prospectus-moshavim.pdf",
+   "text": "פרוספקט למושביםהפרוספקט הרשמי של הקבוצה למושבים ולבעלי משקים.נפתח בכרטיסייה חדשה (PDF)"
+  }
+ ],
+ "unknown_file_links": [
+  {
+   "url": "https://www.magalim.co.il/downloads#main",
+   "text": "דילוג לתוכן הראשי"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-energy-515997419-incorporation.pdf",
+   "text": "תעודת התאגדות (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-energy-515997419-tax-books-approval.pdf",
+   "text": "אישור ניהול ספרים ואישור לצורך ניכוי מס (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-investments-517026118-incorporation.pdf",
+   "text": "תעודת התאגדות (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-investments-517026118-tax-books-approval.pdf",
+   "text": "אישור ניהול ספרים ואישור לצורך ניכוי מס (PDF, נפתח בכרטיסייה חדשה)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-company-profile.pdf",
+   "text": "פרופיל חברהפרופיל קבוצת מעגלים: הזרועות, תחומי הפעילות והפרויקטים.נפתח בכרטיסייה חדשה (PDF)"
+  },
+  {
+   "url": "https://www.magalim.co.il/media/docs/company/magalim-prospectus-moshavim.pdf",
+   "text": "פרוספקט למושביםהפרוספקט הרשמי של הקבוצה למושבים ולבעלי משקים.נפתח בכרטיסייה חדשה (PDF)"
+  }
+ ]
 }

@@ -1,12 +1,12 @@
 {
  "url": "https://nzc.org.il/uploads/n/1584259727.6546.pdf",
- "checked": "2026-11-22T08:05:22Z",
+ "checked": "2026-12-06T08:58:01Z",
  "status": 200,
  "final_url": "https://nzc.org.il/uploads/n/1584259727.6546.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 21037706,
- "secs": 4.456519,
+ "secs": 3.329725,
  "server": "cloudflare",
  "tries": [
   200

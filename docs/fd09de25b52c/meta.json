@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/Traffic-safety-and-traffic-light-devices-approved-for-installation-on-the-road-january%20%E2%80%93%202026.pdf",
- "checked": "2026-11-22T08:07:14Z",
+ "checked": "2026-12-06T09:00:57Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/Traffic-safety-and-traffic-light-devices-approved-for-installation-on-the-road-january%20%E2%80%93%202026.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 8432979,
- "secs": 15.484813,
+ "secs": 11.524793,
  "server": "cloudflare",
  "tries": [
   200
