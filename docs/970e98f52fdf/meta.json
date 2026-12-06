@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_bibliography.pdf",
- "checked": "2026-11-29T08:55:54Z",
+ "checked": "2026-12-06T09:01:20Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_bibliography.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 648788,
- "secs": 3.200706,
+ "secs": 0.971506,
  "server": "cloudflare",
  "tries": [
   200

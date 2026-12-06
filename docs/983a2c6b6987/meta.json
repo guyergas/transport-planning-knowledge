@@ -1,12 +1,12 @@
 {
  "url": "https://olaw.org.il/yalkut/yalkut-2247.pdf",
- "checked": "2026-11-29T08:51:26Z",
+ "checked": "2026-12-06T08:58:10Z",
  "status": 200,
  "final_url": "https://olaw.org.il/yalkut/yalkut-2247.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 1267170,
- "secs": 0.628678,
+ "secs": 0.294339,
  "server": "cloudflare",
  "tries": [
   200

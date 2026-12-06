@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/traffic_lights_detector.pdf",
- "checked": "2026-11-29T08:54:57Z",
+ "checked": "2026-12-06T09:00:44Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/traffic_lights_detector.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 217901,
- "secs": 0.868512,
+ "secs": 0.354358,
  "server": "cloudflare",
  "tries": [
   200

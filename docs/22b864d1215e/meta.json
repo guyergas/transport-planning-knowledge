@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/parking_planning_guidelines/he/TihnunParkingAappendix06_15.pdf",
- "checked": "2026-11-29T08:51:45Z",
+ "checked": "2026-12-06T08:58:21Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/parking_planning_guidelines/he/TihnunParkingAappendix06_15.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3455363,
- "secs": 11.29906,
+ "secs": 3.312993,
  "server": "cloudflare",
  "tries": [
   200
