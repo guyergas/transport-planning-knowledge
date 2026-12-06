@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/total_area/he/rz_installation_parking_spaces.pdf",
- "checked": "2026-11-22T08:05:43Z",
+ "checked": "2026-12-06T08:58:21Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/total_area/he/rz_installation_parking_spaces.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2172289,
- "secs": 4.050153,
+ "secs": 10.590361,
  "server": "cloudflare",
  "tries": [
   200

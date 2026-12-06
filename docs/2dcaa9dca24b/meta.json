@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/instructors_in_traffic_engineering/he/%D7%97%D7%A0%D7%99%D7%94%20-%202025.pdf",
- "checked": "2026-11-22T08:16:56Z",
+ "checked": "2026-12-06T08:59:08Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/instructors_in_traffic_engineering/he/%D7%97%D7%A0%D7%99%D7%94%20-%202025.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 40742339,
- "secs": 73.035935,
+ "secs": 39.804963,
  "server": "cloudflare",
  "tries": [
   200

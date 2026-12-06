@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_traffic_recessions/he/MT7_7.pdf",
- "checked": "2026-11-22T08:17:00Z",
+ "checked": "2026-12-06T08:59:13Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_traffic_recessions/he/MT7_7.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2065799,
- "secs": 3.951088,
+ "secs": 5.339601,
  "server": "cloudflare",
  "tries": [
   200

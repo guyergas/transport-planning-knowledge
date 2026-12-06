@@ -1,12 +1,12 @@
 {
  "url": "https://www.eshed-mtl.co.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%AA%D7%A0%D7%95%D7%A2%D7%94-%D7%96%D7%9E%D7%A0%D7%99%D7%99%D7%9D-%D7%91%D7%90%D7%AA%D7%A8%D7%99-%D7%A2%D7%91%D7%95%D7%93%D7%94",
- "checked": "2026-11-22T08:05:44Z",
+ "checked": "2026-12-06T08:58:28Z",
  "status": 200,
  "final_url": "https://www.eshed-mtl.co.il/%D7%94%D7%A1%D7%93%D7%A8%D7%99-%D7%AA%D7%A0%D7%95%D7%A2%D7%94-%D7%96%D7%9E%D7%A0%D7%99%D7%99%D7%9D-%D7%91%D7%90%D7%AA%D7%A8%D7%99-%D7%A2%D7%91%D7%95%D7%93%D7%94",
  "content_type": "text/html; charset=utf-8",
  "redirects": 0,
  "bytes": 43477,
- "secs": 0.8673,
+ "secs": 0.927295,
  "server": "microsoft-iis/10.0",
  "tries": [
   200
