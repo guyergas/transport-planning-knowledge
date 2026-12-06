@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/destination_names_for_directions_signage/he/MOTWebsiteUpdate%40mot.gov_.il_4561_Attachment1%20%282%29.pdf",
- "checked": "2026-11-29T08:52:32Z",
+ "checked": "2026-12-06T08:59:14Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/destination_names_for_directions_signage/he/MOTWebsiteUpdate%40mot.gov_.il_4561_Attachment1%20%282%29.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3243116,
- "secs": 7.980906,
+ "secs": 4.113889,
  "server": "cloudflare",
  "tries": [
   200
