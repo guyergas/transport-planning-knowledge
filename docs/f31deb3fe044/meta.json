@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/cycling-infrastructure/ar/MOT_BPH_FORMAT_METUCHNAN_1.52-2.pdf",
- "checked": "2026-11-29T08:51:52Z",
+ "checked": "2026-12-06T08:58:28Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/cycling-infrastructure/ar/MOT_BPH_FORMAT_METUCHNAN_1.52-2.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2174194,
- "secs": 4.610499,
+ "secs": 4.274676,
  "server": "cloudflare",
  "tries": [
   200

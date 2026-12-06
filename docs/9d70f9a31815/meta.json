@@ -1,12 +1,12 @@
 {
  "url": "https://apps.land.gov.il/IturTabotData/download/Artzi/9606701.zip",
- "checked": "2026-11-29T08:51:43Z",
+ "checked": "2026-12-06T08:58:19Z",
  "status": 200,
  "final_url": "https://apps.land.gov.il/IturTabotData/download/Artzi/9606701.zip",
  "content_type": "application/x-zip-compressed",
  "redirects": 0,
  "bytes": 223018,
- "secs": 2.035817,
+ "secs": 1.711089,
  "server": "",
  "tries": [
   200
