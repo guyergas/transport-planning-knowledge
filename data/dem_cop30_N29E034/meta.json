@@ -1,0 +1,14 @@
+{
+ "name": "dem_cop30_N29E034",
+ "title": "מודל גבהים Copernicus DEM GLO-30 (30 מ'), אריח N29E034 – ESA/Copernicus, AWS Open Data",
+ "page": "https://registry.opendata.aws/copernicus-dem/",
+ "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E034_00_DEM/Copernicus_DSM_COG_10_N29_00_E034_00_DEM.tif",
+ "refresh_days": 3650,
+ "checked": "2026-12-07T20:35:21Z",
+ "file": "Copernicus_DSM_COG_10_N29_00_E034_00_DEM.tif",
+ "status": 200,
+ "via": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E034_00_DEM/Copernicus_DSM_COG_10_N29_00_E034_00_DEM.tif",
+ "bytes": 38970733,
+ "sha256": "41f2f184e881d447d01474fb118d65b7138e93a2ac7000f1c4fb92187aa88dfb",
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-dem_cop30_N29E034/Copernicus_DSM_COG_10_N29_00_E034_00_DEM.tif"
+}
