@@ -5,7 +5,7 @@
  "url": "https://data.gov.il/dataset/3d0fdf91-d1df-4202-9a79-52308d108793/resource/b8bc799c-bb94-44d8-a1dd-2a59d2518770/download/RAIL_TUNNELS.zip",
  "refresh_days": 30,
  "csv": "https://data.gov.il/dataset/rail_tunnels/resource/764b05fc-b7b5-4729-86a9-2cf4ee947f02/download/rail_tunnels.csv",
- "checked": "2026-12-05T16:47:32Z",
+ "checked": "2026-12-07T12:07:47Z",
  "file": "RAIL_TUNNELS.zip",
  "status": 0,
  "errors": [
