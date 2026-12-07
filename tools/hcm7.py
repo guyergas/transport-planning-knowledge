@@ -53,8 +53,8 @@ def get(fs, key):
             if i < 0: continue
             seg = s[i:]
             cap = clean(seg[seg.find('>') + 1: seg.find('</p>')])
-            nxt = seg.find('class="figcaption"', 10)
-            seg = seg[: nxt if nxt > 0 else 60000]
+            ends = [x for x in (seg.find('class="figcaption"', 10), seg.find('class="eqcaption"', 10), seg.find('class="h1"', 10), seg.find('class="h2', 10)) if x > 0]
+            seg = seg[: min(ends) if ends else 60000]
             res = [f'{cap}  [{n}]']
             for t in re.findall(r'<table.*?</table>', seg, re.S):
                 res += ['  ' + r for r in table_rows(t)]

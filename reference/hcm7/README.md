@@ -5,7 +5,8 @@ HCM 7th Edition is copyrighted. This public repo holds **only the index**, never
 ## Private copy (the source)
 - Google Drive, folder `מוקוסאי הנדסה/מסמכי הגדרות`: `HCM7_text_mathml.zip` (id `1yHG49Yv5Ihn_LnN6HUQV8dn26cutJvZM`, sha256 `e951fd4d…154212`).
   All 38 chapters (Vol 1–4) as XHTML: every equation in MathML, every table as an HTML table. Figure images are NOT in it.
-- Full EPUB with figures (96 MB, sha256 `9c3ad9ee…721818`) and PDF (4,520 pages, sha256 `7427cd41…c0716`): too big to upload from a chat — Guy uploads manually to the same Drive folder.
+- Full EPUB with figures (69 MB, sha256 `9c3ad9ee…721818`): same folder, sub-folder `HCM7 - מקור פרטי (EPUB מלא בחלקים)` (id 1Yxx20QEVE3jyxRKWCfRamSt3EJXDcYmG), 12 parts of 6 MB + README; rebuild with `cat HCM7_epub_6m.part* > hcm7.epub`.
+- The PDF (4,520 pages, sha256 `7427cd41…c0716`) is a calibre conversion of that EPUB (`ebook-convert hcm7.epub hcm7.pdf`); not stored.
 - `pdf_page` in the map = page in that PDF (calibre conversion; the book's printed page numbers are not in it). Cite HCM by chapter/section/Equation/Exhibit number.
 
 ## Files here

@@ -37,7 +37,7 @@ sections 1 and 8) points here. When repo logic changes, update this file in the 
 (`tools/sheet_import.py` is kept only for re-importing an old export.)
 
 ## Reference files (not documents)
-- `reference/hcm7/` — HCM 7th Edition (full US manual, copyrighted): map only (chapters, sections, 1,118 equations, 1,284 exhibits → location) + `gaps.jsonl` vs the Israeli guidelines (doc 1053c04a7445). The book itself stays PRIVATE in Drive (`HCM7_text_mathml.zip`, id 1yHG49Yv5Ihn_LnN6HUQV8dn26cutJvZM; MathML equations + tables). Read an equation/exhibit: download it, `python3 tools/hcm7.py <zip> "Equation 20-67"`. Never commit book text, equations or tables here. See `reference/hcm7/README.md`.
+- `reference/hcm7/` — HCM 7th Edition (full US manual, copyrighted): map only (chapters, sections, 1,118 equations, 1,284 exhibits → location) + `gaps.jsonl` vs the Israeli guidelines (doc 1053c04a7445). The book itself stays PRIVATE in Drive (`HCM7_text_mathml.zip`, id 1yHG49Yv5Ihn_LnN6HUQV8dn26cutJvZM; MathML equations + tables; full EPUB with figures in 6 MB parts in sub-folder id 1Yxx20QEVE3jyxRKWCfRamSt3EJXDcYmG). Read an equation/exhibit: download it, `python3 tools/hcm7.py <zip> "Equation 20-67"`. Never commit book text, equations or tables here. See `reference/hcm7/README.md`.
 - `reference/Eshed_Document_Audit.tsv` — audit of the Eshed catalog (id, type, title, publisher, date, edition, filters, record target, open result, pages). Moved from Drive (folder הנחיות תכנון, deleted 18.11.2026).
 
 ## Quality flags
