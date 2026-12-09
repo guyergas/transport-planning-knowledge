@@ -875,6 +875,16 @@
     "decision": "המערכת, בהסמכת גיא 10.12.2026",
     "reason": "Area pulls (Hatzav, Tiltan, regional data): the project nodes' bounding box + this margin."
    }
+  },
+  "template_connector_max_len_m": {
+   "value": 1500,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Longest connector the alternatives planner builds from its template (short road between two existing junctions); a longer one is a new corridor and comes only from a statutory plan.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "A local bypass spans about two junction spacings; beyond that the alignment needs a statutory plan."
+   }
   }
  }
 }
