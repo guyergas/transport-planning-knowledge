@@ -759,6 +759,122 @@
     "decision": "המערכת, בהסמכת גיא 10.12.2026",
     "reason": "A widening ending this close to a junction centre is extended to it."
    }
+  },
+  "model_link_class": {
+   "value": {
+    "motorway": [
+     2000,
+     110,
+     2
+    ],
+    "trunk": [
+     1900,
+     90,
+     2
+    ],
+    "primary": [
+     1500,
+     70,
+     1
+    ],
+    "secondary": [
+     1200,
+     60,
+     1
+    ],
+    "tertiary": [
+     900,
+     50,
+     1
+    ],
+    "unclassified": [
+     700,
+     40,
+     1
+    ],
+    "residential": [
+     600,
+     30,
+     1
+    ],
+    "living_street": [
+     300,
+     15,
+     1
+    ],
+    "motorway_link": [
+     1500,
+     60,
+     1
+    ],
+    "trunk_link": [
+     1400,
+     50,
+     1
+    ],
+    "primary_link": [
+     1200,
+     40,
+     1
+    ],
+    "secondary_link": [
+     1000,
+     40,
+     1
+    ],
+    "tertiary_link": [
+     800,
+     30,
+     1
+    ]
+   },
+   "unit": "[capacity per lane veh/h, default speed km/h, default lanes per direction] by OSM class",
+   "method_parameter": true,
+   "note": "Sub-area model link defaults when OSM has no lanes / maxspeed; capacities are assignment (BPR) capacities, calibrated against the counts.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Model defaults; the calibration to the project counts absorbs their bias. Junction and section capacities in the reports come from the LOS engines, not from these."
+   }
+  },
+  "project_stop_radius_m": {
+   "value": 300,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Bus stops of the project: within this distance of a project junction centre.",
+   "source": {
+    "decision": "גיא 08.12.2026 (הערות דני לדוח התנועה)",
+    "reason": "Bus stops of the project: within this distance of a project junction centre."
+   }
+  },
+  "delay_display_cap_s": {
+   "value": 300,
+   "unit": "s",
+   "method_parameter": true,
+   "note": "HCM delays above this are shown as \">300\" (oversaturation: the value is not meaningful).",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "HCM delays above this are shown as \">300\" (oversaturation: the value is not meaningful)."
+   }
+  },
+  "section_cons_count_weight": {
+   "value": 25.0,
+   "unit": "ratio",
+   "method_parameter": true,
+   "note": "In the section volume fitting a counted arm volume costs this much more to change than an uncounted one.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "In the section volume fitting a counted arm volume costs this much more to change than an uncounted one."
+   }
+  },
+  "area_pull_margin_m": {
+   "value": 1000,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Area pulls (Hatzav, Tiltan, regional data): the project nodes' bounding box + this margin.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Area pulls (Hatzav, Tiltan, regional data): the project nodes' bounding box + this margin."
+   }
   }
  }
 }
