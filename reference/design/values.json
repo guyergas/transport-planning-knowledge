@@ -3,77 +3,433 @@
  "_cite": "python3 tools/sections.py --cite docs/<doc> <page> \"<quote>\"",
  "values": {
   "target_los_max": {
-   "value": "D", "unit": "LOS",
+   "value": "D",
+   "unit": "LOS",
    "default_of_system": true,
    "note": "Default target for a junction / section in every design year; the project form may override it (Guy 09.12.2026: default here, the form may override, not mandatory). No guideline in the repo fixes a target LOS.",
-   "source": {"decision": "גיא 09.12.2026"}
+   "source": {
+    "decision": "גיא 09.12.2026"
+   }
   },
   "target_vc_max": {
-   "value": 0.95, "unit": "v/c",
+   "value": 0.95,
+   "unit": "v/c",
    "default_of_system": true,
    "note": "Default target degree of saturation; the project form may override it.",
-   "source": {"decision": "גיא 09.12.2026"}
+   "source": {
+    "decision": "גיא 09.12.2026"
+   }
   },
   "rmin_by_design_speed": {
-   "value": {"60": 110, "70": 170, "80": 220, "90": 340, "100": 440, "110": 565, "120": 670}, "unit": "m",
-   "source": {"doc": "8cad3e2cb0f3", "page": 5, "where": "כרך 1 פרק 5, טבלה 5.1 – רדיוס אופקי מזערי Rmin", "quote": "טבלה 5.1"},
+   "value": {
+    "60": 110,
+    "70": 170,
+    "80": 220,
+    "90": 340,
+    "100": 440,
+    "110": 565,
+    "120": 670
+   },
+   "unit": "m",
+   "source": {
+    "doc": "8cad3e2cb0f3",
+    "page": 5,
+    "where": "כרך 1 פרק 5, טבלה 5.1 – רדיוס אופקי מזערי Rmin",
+    "quote": "טבלה 5.1"
+   },
    "verified": "image"
   },
   "design_speed_by_road_type": {
-   "value": {"motorway": [100, 120], "suburban_or_dual_interchanged": [90, 110], "dual_other": [80, 100], "single": [60, 80]}, "unit": "km/h",
+   "value": {
+    "motorway": [
+     100,
+     120
+    ],
+    "suburban_or_dual_interchanged": [
+     90,
+     110
+    ],
+    "dual_other": [
+     80,
+     100
+    ],
+    "single": [
+     60,
+     80
+    ]
+   },
+   "unit": "km/h",
    "note": "Recommended design-speed range per road type; the upper value for flat terrain without sensitivity.",
-   "source": {"doc": "08159f39b56f", "page": 10, "where": "כרך 1 פרק 2, טבלה 2.4", "quote": "טבלה 2.4"},
+   "source": {
+    "doc": "08159f39b56f",
+    "page": 10,
+    "where": "כרך 1 פרק 2, טבלה 2.4",
+    "quote": "טבלה 2.4"
+   },
    "verified": "image"
   },
   "max_grade_by_road_type": {
    "value": {
-    "motorway": {"120": {"flat": 4}, "110": {"rolling": 5}, "100": {"mountain": 6}},
-    "suburban_motorway_or_interchange_main": {"110": {"flat": 5}, "100": {"rolling": 6}, "90": {"mountain": 7}},
-    "dual_main_regional": {"100": {"flat": 6}, "90": {"rolling": 7}, "80": {"mountain": 8}},
-    "single_main_regional": {"80": {"flat": 7}, "70": {"rolling": 8}, "60": {"mountain": 9}},
-    "local_access": {"80": {"flat": 8}, "70": {"rolling": 9}, "60": {"mountain": 10}}
-   }, "unit": "%",
+    "motorway": {
+     "120": {
+      "flat": 4
+     },
+     "110": {
+      "rolling": 5
+     },
+     "100": {
+      "mountain": 6
+     }
+    },
+    "suburban_motorway_or_interchange_main": {
+     "110": {
+      "flat": 5
+     },
+     "100": {
+      "rolling": 6
+     },
+     "90": {
+      "mountain": 7
+     }
+    },
+    "dual_main_regional": {
+     "100": {
+      "flat": 6
+     },
+     "90": {
+      "rolling": 7
+     },
+     "80": {
+      "mountain": 8
+     }
+    },
+    "single_main_regional": {
+     "80": {
+      "flat": 7
+     },
+     "70": {
+      "rolling": 8
+     },
+     "60": {
+      "mountain": 9
+     }
+    },
+    "local_access": {
+     "80": {
+      "flat": 8
+     },
+     "70": {
+      "rolling": 9
+     },
+     "60": {
+      "mountain": 10
+     }
+    }
+   },
+   "unit": "%",
    "note": "Maximum longitudinal grade by road type, design speed and terrain. Notes 1–3 of the table: +1% by landscape sensitivity; +1% on the downhill carriageway of separated carriageways (not a motorway); +2% on a low-traffic road.",
-   "source": {"doc": "4efeb705bd29", "page": 4, "where": "כרך 1 פרק 6, טבלה 6.2", "quote": "טבלה 6.2"},
+   "source": {
+    "doc": "4efeb705bd29",
+    "page": 4,
+    "where": "כרך 1 פרק 6, טבלה 6.2",
+    "quote": "טבלה 6.2"
+   },
    "verified": "image"
   },
   "vertical_clearance_over_interurban_road": {
-   "value": 5.5, "unit": "m",
-   "source": {"doc": "4efeb705bd29", "page": 3, "where": "כרך 1 פרק 6, טבלה 6.1 – סיפי גובה מזעריים", "quote": "סיפי גובה מזעריים"},
+   "value": 5.5,
+   "unit": "m",
+   "source": {
+    "doc": "4efeb705bd29",
+    "page": 3,
+    "where": "כרך 1 פרק 6, טבלה 6.1 – סיפי גובה מזעריים",
+    "quote": "סיפי גובה מזעריים"
+   },
    "verified": "image"
   },
   "junction_min_crossing_angle": {
-   "value": 70, "unit": "deg",
+   "value": 70,
+   "unit": "deg",
    "note": "A junction with a crossing angle below 70° has complex geometry and needs special solutions (recommended 90°).",
-   "source": {"doc": "dc53d94f7028", "page": 78, "where": "כרך 2 – צמתים, 3.2.1 זווית החיתוך", "quote": "צמתים בעלי זווית קטנה מ"},
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 78,
+    "where": "כרך 2 – צמתים, 3.2.1 זווית החיתוך",
+    "quote": "צמתים בעלי זווית קטנה מ"
+   },
    "verified": "text"
   },
   "two_lane_segment_capacity_per_lane": {
-   "value": 1700, "unit": "pc/h/ln",
+   "value": 1700,
+   "unit": "pc/h/ln",
    "note": "Single-carriageway two-lane segment without passing lane, base conditions, up to 5% heavy vehicles.",
-   "source": {"doc": "1053c04a7445", "page": 67, "where": "HCM 7 – יישום בישראל 2026", "quote": "1700 כ\"ר/שעה/נתיב"},
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 67,
+    "where": "HCM 7 – יישום בישראל 2026",
+    "quote": "1700 כ\"ר/שעה/נתיב"
+   },
    "verified": "text"
   },
   "major_max_flow_through": {
-   "value": 1800, "unit": "pc/h",
-   "source": {"doc": "1053c04a7445", "page": 135, "where": "HCM 7 – יישום בישראל 2026, 7.3.10", "quote": "1800 כ\"ר/שעה עבור תנועה ישרה"},
+   "value": 1800,
+   "unit": "pc/h",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 135,
+    "where": "HCM 7 – יישום בישראל 2026, 7.3.10",
+    "quote": "1800 כ\"ר/שעה עבור תנועה ישרה"
+   },
    "verified": "image"
   },
   "major_max_flow_right": {
-   "value": 1500, "unit": "pc/h",
+   "value": 1500,
+   "unit": "pc/h",
    "note": "Maximum flow rate of a right turn (used as the capacity of a free right with no conflicting stream).",
-   "source": {"doc": "1053c04a7445", "page": 135, "where": "HCM 7 – יישום בישראל 2026, 7.3.10", "quote": "עבור תנועה ימינה"},
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 135,
+    "where": "HCM 7 – יישום בישראל 2026, 7.3.10",
+    "quote": "עבור תנועה ימינה"
+   },
    "verified": "image"
   },
   "storage_length_per_vehicle": {
-   "value": {"car": 6, "heavy": 13}, "unit": "m",
+   "value": {
+    "car": 6,
+    "heavy": 13
+   },
+   "unit": "m",
    "note": "Design vehicle length plus 1 m gap; storage tables assume 15% heavy vehicles.",
-   "source": {"doc": "dc53d94f7028", "page": 215, "where": "כרך 2 – צמתים, אורך אחסנה", "quote": "6 מטר לרכב פרטי"},
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 215,
+    "where": "כרך 2 – צמתים, אורך אחסנה",
+    "quote": "6 מטר לרכב פרטי"
+   },
    "verified": "text"
   },
   "roundabout_exit_lanes_by_volume": {
-   "value": [{"max": 750, "lanes": 1}, {"max": 1050, "lanes": "consider 2"}, {"max": 1500, "lanes": 2}], "unit": "pcu/h (ית\"ן)",
-   "source": {"doc": "dc53d94f7028", "page": 307, "where": "כרך 2 – צמתים, פרק 11 מעגלי תנועה, טבלה 11.3", "quote": "טבלה 11.3"},
+   "value": [
+    {
+     "max": 750,
+     "lanes": 1
+    },
+    {
+     "max": 1050,
+     "lanes": "consider 2"
+    },
+    {
+     "max": 1500,
+     "lanes": 2
+    }
+   ],
+   "unit": "pcu/h (ית\"ן)",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 307,
+    "where": "כרך 2 – צמתים, פרק 11 מעגלי תנועה, טבלה 11.3",
+    "quote": "טבלה 11.3"
+   },
+   "verified": "image"
+  },
+  "left_turn_decel_length": {
+   "value": {
+    "50": 35,
+    "60": 50,
+    "70": 70,
+    "80": 95,
+    "90": 115,
+    "100": 140
+   },
+   "unit": "m",
+   "note": "Deceleration to stop in a left-turn lane by the design speed of the main road (grades up to 3%).",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 211,
+    "where": "כרך 2 – צמתים, טבלה 7.1",
+    "quote": "טבלה 7.1"
+   },
+   "verified": "image"
+  },
+  "right_turn_decel_length": {
+   "value": {
+    "50": [
+     36,
+     24
+    ],
+    "60": [
+     50,
+     38
+    ],
+    "70": [
+     69,
+     57
+    ],
+    "80": [
+     95,
+     82
+    ],
+    "90": [
+     114,
+     102
+    ],
+    "100": [
+     139,
+     127
+    ]
+   },
+   "unit": "m",
+   "note": "[to stop, to 25 km/h] by the design speed of the road the driver comes from (grades up to 2.5%); table 6.3 corrects for larger grades.",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 185,
+    "where": "כרך 2 – צמתים, טבלה 6.2",
+    "quote": "טבלה 6.2"
+   },
+   "verified": "image"
+  },
+  "accel_lane_length_after_right": {
+   "value": {
+    "70": 100,
+    "80": 140,
+    "90": 170,
+    "100": 210
+   },
+   "unit": "m",
+   "note": "Full acceleration lane from 25 km/h after a right turn (flat); 70 = single carriageway in hilly terrain.",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 192,
+    "where": "כרך 2 – צמתים, טבלה 6.5",
+    "quote": "נתיב האצה מלא"
+   },
+   "verified": "image"
+  },
+  "junction_spacing_min": {
+   "value": {
+    "dual": {
+     "min": 400
+    },
+    "single_80_90": {
+     "full_overtaking": 500,
+     "restricted_overtaking": 300
+    },
+    "local_access": {
+     "min": 150
+    }
+   },
+   "unit": "m",
+   "note": "Recommended minimum distance between junctions; 'dual' also applies junction → interchange exit ramp and ramp taper end → next exit ramp.",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 48,
+    "where": "כרך 2 – צמתים, טבלה 2.2",
+    "quote": "מרחקים מזעריים מומלצים בין צמתים"
+   },
+   "verified": "image"
+  },
+  "barrier_1plus1_warrant": {
+   "value": {
+    "rigid_80": {
+     "AD_gt": 3.8,
+     "AR_gt": 2.115
+    },
+    "soft_60_70": {
+     "AD_gt": 2.8,
+     "AR_gt": 1.565
+    }
+   },
+   "unit": "AD = injury accidents per km per year; AR = injury accidents per million veh-km (weighted over the last 3 years)",
+   "source": {
+    "doc": "e935584cad44",
+    "page": 48,
+    "where": "כרך 1 פרק 3, טבלה 3.8 – הצדק ליישום חתך ביניים 1+1",
+    "quote": "טבלה 3.8"
+   },
+   "verified": "image"
+  },
+  "lane_width": {
+   "value": {
+    "dual_or_80plus": 3.6,
+    "motorway_120": 3.7,
+    "regional_70": 3.5,
+    "regional_60": 3.3,
+    "local_access": [
+     3.3,
+     3.5
+    ],
+    "low_traffic": 3.0
+   },
+   "unit": "m",
+   "note": "Lane width by road type and design speed (section 3.2.2 a–d; table 3.1 details it).",
+   "source": {
+    "doc": "e935584cad44",
+    "page": 4,
+    "where": "כרך 1 פרק 3, סעיף 3.2.2",
+    "quote": "רוחב הנתיב בדרך ישרה"
+   },
+   "verified": "image"
+  },
+  "roundabout_island_radius": {
+   "value": {
+    "roundabout_1lane": {
+     "initial": 12,
+     "initial_alt": 20,
+     "min": 8,
+     "max": 30
+    },
+    "roundabout_2lane": {
+     "initial": 16,
+     "min": 12,
+     "max": 26
+    }
+   },
+   "unit": "m",
+   "note": "Central island radius – initial value as the starting point of the design (20 for a 1-lane ring kept upgradeable to 2 lanes).",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 312,
+    "where": "כרך 2, פרק 11, טבלה 11.4",
+    "quote": "מדריך לבחירת רדיוס אי מעגלי"
+   },
+   "verified": "image"
+  },
+  "roundabout_ring_width_wb15": {
+   "value": {
+    "roundabout_1lane": {
+     "8": 7.5,
+     "10": 6.9,
+     "12": 6.4,
+     "14": 6.1,
+     "16": 5.8,
+     "18": 5.5,
+     "20": 5.3,
+     "22": 5.1,
+     "24": 5.0,
+     "26": 4.8,
+     "28": 4.8,
+     "30": 4.8
+    },
+    "roundabout_2lane": {
+     "12": 10.0,
+     "14": 9.7,
+     "16": 9.4,
+     "18": 9.1,
+     "20": 8.9,
+     "22": 8.8,
+     "24": 8.6,
+     "26": 8.4
+    }
+   },
+   "unit": "m",
+   "note": "Circulating roadway width by island radius for the design vehicle WB-15 (2-lane: WB-15 beside a passenger car).",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 314,
+    "where": "כרך 2, פרק 11, טבלה 11.5",
+    "quote": "מידות לרוחב המסלול המעגלי"
+   },
    "verified": "image"
   }
  }
