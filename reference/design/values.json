@@ -431,6 +431,334 @@
     "quote": "מידות לרוחב המסלול המעגלי"
    },
    "verified": "image"
+  },
+  "trip_rate_residential_per_dwelling": {
+   "value": {
+    "am": [
+     0.2,
+     0.5
+    ],
+    "pm": [
+     0.5,
+     0.2
+    ]
+   },
+   "unit": "private-car trips per dwelling unit in the peak hour [in, out]",
+   "note": "Residential, all dwelling types: morning in 0.2 / out 0.5, afternoon in 0.5 / out 0.2.",
+   "source": {
+    "doc": "c277380abdcf",
+    "page": 13,
+    "where": "הנחיות לתכנון חנייה פרק ג, טבלה 2.1",
+    "quote": "יחידות דיור - כל הסוגים"
+   },
+   "verified": "image"
+  },
+  "bus_lane_warrant": {
+   "value": {
+    "buses_per_hour_per_direction": 40,
+    "continuing_passengers_per_hour_per_direction": 2000
+   },
+   "unit": "peak hour, per direction",
+   "note": "Bus priority is justified regardless of speed from 40 buses or 2,000 continuing passengers per direction in the peak hour (urban and interurban).",
+   "source": {
+    "doc": "41b970134c5f",
+    "page": 16,
+    "where": "הנחיות לבחינת הצדקה להסדרי העדפה לתח\"צ 2024, סעיף 5.2",
+    "quote": "40 אוטובוסים"
+   },
+   "verified": "text"
+  },
+  "count_growth_fallback": {
+   "value": 0.02,
+   "unit": "per year",
+   "method_parameter": true,
+   "note": "Annual growth for count supplements when the project has no historical/current count pair.",
+   "source": {
+    "decision": "גיא 03.12.2026",
+    "reason": "Annual growth for count supplements when the project has no historical/current count pair."
+   }
+  },
+  "count_hist_near_m": {
+   "value": 150,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "A historical count belongs to a project node within this distance.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "About two junction radii: farther counts belong to another junction."
+   }
+  },
+  "count_hist_min_share": {
+   "value": 0.8,
+   "unit": "share",
+   "method_parameter": true,
+   "note": "Shared movements must carry at least this share of both counts' totals to compare them.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Below 80% the two counts describe different junction layouts."
+   }
+  },
+  "count_idw_min_dist_m": {
+   "value": 100,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Inverse-distance weights use at least this distance.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Keeps the node's own pair from taking all the weight."
+   }
+  },
+  "count_fill_min_veh": {
+   "value": 30,
+   "unit": "veh (06–20)",
+   "method_parameter": true,
+   "note": "A missing movement is filled only when the historical count has at least this many.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Fewer is within count noise."
+   }
+  },
+  "count_fill_min_share": {
+   "value": 0.01,
+   "unit": "share",
+   "method_parameter": true,
+   "note": "... and at least this share of the junction total (a ~0 movement there is a real zero, e.g. a banned turn).",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "... and at least this share of the junction total (a ~0 movement there is a real zero, e.g. a banned turn)."
+   }
+  },
+  "count_section_near_m": {
+   "value": 800,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "A section count belongs to a node leg within this distance.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "No access between leg and count point on interurban sections at this length."
+   }
+  },
+  "count_section_max_days": {
+   "value": 31,
+   "unit": "days",
+   "method_parameter": true,
+   "note": "A section count is used with a junction count of the same period (at most this many days apart).",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "One month keeps the same season."
+   }
+  },
+  "growth_trip_end_radius_m": {
+   "value": 3000,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "A trip end belongs to the nearest locality within this distance.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Interurban settlement spacing."
+   }
+  },
+  "growth_min_population": {
+   "value": 300,
+   "unit": "persons",
+   "method_parameter": true,
+   "note": "Localities smaller than this in the base year are not used for growth.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Growth rates of tiny localities are noise."
+   }
+  },
+  "growth_annual_range": {
+   "value": [
+    -0.01,
+    0.08
+   ],
+   "unit": "per year",
+   "method_parameter": true,
+   "note": "Plausible range of an annual locality growth; outside it the value is clipped.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Israeli localities: high-growth settlements reach ~8%, declining ones ~-1%."
+   }
+  },
+  "growth_area_radius_m": {
+   "value": 10000,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Localities around a node for the model-free growth (before the model exists).",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Catchment of an interurban junction."
+   }
+  },
+  "alt0_realisation_by_year": {
+   "value": {
+    "2030": 0.5,
+    "2050": 1.0
+   },
+   "unit": "share built",
+   "method_parameter": true,
+   "note": "Share of planned plots built by each forecast year (Alternative 0 estimate).",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Half by the opening year, all by the target year; the project form may override."
+   }
+  },
+  "alt0_units_per_plot": {
+   "value": {
+    "מגורים א": 1,
+    "מגורים א מיוחד": 1,
+    "מגורים ב": 2,
+    "מגורים ג": "per_dunam:12"
+   },
+   "unit": "dwelling units",
+   "method_parameter": true,
+   "note": "Dwelling units per residential plot by zoning class when the plan gives none.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Typical zoning densities; plan instructions override."
+   }
+  },
+  "alt0_max_dist_m": {
+   "value": 1500,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Planned plots farther than this from the project nodes are not added to Alternative 0.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Beyond it trips reach the project through the model's existing zones."
+   }
+  },
+  "daily_factor_14h_to_24h": {
+   "value": 1.15,
+   "unit": "factor",
+   "method_parameter": true,
+   "note": "14-hour count (06:00–20:00) to 24 hours when the project gives none.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Night share of interurban traffic ~13%."
+   }
+  },
+  "section_balance_ratio": {
+   "value": 1.5,
+   "unit": "ratio",
+   "method_parameter": true,
+   "note": "Lane balance: lanes on a section vs its arms differ by more than this ratio → flagged.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Lane balance: lanes on a section vs its arms differ by more than this ratio → flagged."
+   }
+  },
+  "section_same_flow": {
+   "value": 0.15,
+   "unit": "share",
+   "method_parameter": true,
+   "note": "Model flows at both ends of a section within this share: one road with no access between.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Model flows at both ends of a section within this share: one road with no access between."
+   }
+  },
+  "section_cons_zone_m": {
+   "value": 60,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "A link this close to an analysed junction centre belongs to that junction's arm.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "A link this close to an analysed junction centre belongs to that junction's arm."
+   }
+  },
+  "section_cons_access_share": {
+   "value": 0.05,
+   "unit": "share",
+   "method_parameter": true,
+   "note": "A counted-only section with more access flow than this share keeps its counts.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "A counted-only section with more access flow than this share keeps its counts."
+   }
+  },
+  "model_node_cluster_m": {
+   "value": 40,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Network nodes within this distance are one junction.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Junction footprint of interurban junctions."
+   }
+  },
+  "model_node_delay_s": {
+   "value": 10,
+   "unit": "s",
+   "method_parameter": true,
+   "note": "Delay per at-grade junction passed, for route choice only.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Average at-grade delay at uncongested interurban junctions."
+   }
+  },
+  "junction_max_lanes": {
+   "value": {
+    "L": 2,
+    "T": 3,
+    "R": 2
+   },
+   "unit": "lanes per approach",
+   "method_parameter": true,
+   "note": "Upper bound of the signal lane search.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Upper bound of the signal lane search."
+   }
+  },
+  "junction_cost_units": {
+   "value": {
+    "roundabout_1lane": 1,
+    "roundabout_2lane": 3,
+    "signal": 3,
+    "lane_level": 1,
+    "free_right": 1,
+    "grade": 12
+   },
+   "unit": "relative units",
+   "method_parameter": true,
+   "note": "Sketch-level relative size of works, for ranking only (not money).",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "A one-movement flyover costs more than any at-grade option."
+   }
+  },
+  "corridor_widen_max_len_m": {
+   "value": 2500,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Longest section widened in one step by the planner.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Longest section widened in one step by the planner."
+   }
+  },
+  "corridor_widen_flow_drop": {
+   "value": 0.3,
+   "unit": "share",
+   "method_parameter": true,
+   "note": "Widening stops where the flow drops below this share of the section's flow.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Widening stops where the flow drops below this share of the section's flow."
+   }
+  },
+  "corridor_widen_junction_snap_m": {
+   "value": 200,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "A widening ending this close to a junction centre is extended to it.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "A widening ending this close to a junction centre is extended to it."
+   }
   }
  }
 }
