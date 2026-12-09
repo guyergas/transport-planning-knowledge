@@ -885,6 +885,40 @@
     "decision": "המערכת, בהסמכת גיא 10.12.2026",
     "reason": "A local bypass spans about two junction spacings; beyond that the alignment needs a statutory plan."
    }
+  },
+  "barrier_containment_levels": {
+   "value": {
+    "single": {
+     "base": "N2",
+     "h1_heavy_per_day": 1500,
+     "h2_heavy_per_day": 3000,
+     "h4_trucks16_per_day": 500
+    },
+    "dual": {
+     "base": "H1",
+     "h2_heavy_per_day": 3000,
+     "h4_median_trucks16_per_day": 1000
+    }
+   },
+   "unit": "heavy = trucks + buses per day; trucks16 = trucks over 16 t per day",
+   "note": "Required containment levels of permanent safety barriers on interurban roads (EN 1317-2): single carriageway N2, raised to H1 / H2 on high embankment or high-risk zone above 1,500 / 3,000 heavy per day, H4 with high third-party risk and trucks over 500; dual / expressway H1, H2 above 3,000 heavy or next to a bus lane, H4 at third-party risk or in a main-axis median with trucks over 1,000.",
+   "source": {
+    "doc": "e6323abc246b",
+    "page": 43,
+    "where": "הנחיות לבחירה והצבה של מעקות בטיחות, מהדורה 3, טבלה 4.11",
+    "quote": "רמות תפקוד נדרשות של מעקות הבטיחות בדרכים הבין-עירוניות"
+   },
+   "verified": "image"
+  },
+  "peak_hour_share_k": {
+   "value": 0.1,
+   "unit": "share of daily volume",
+   "method_parameter": true,
+   "note": "Daily volume from the peak hour (ADT = peak / K) when the project has no 24-hour count or forecast K.",
+   "source": {
+    "decision": "אב-הטיפוס של דוח התנועה (מוקוסאי), פרק נתוני תנועה לתכן מבנה – 10%–15% לפי הלמ\"ס, 10% כשאין נתון",
+    "reason": "Lower end of the CBS range: the larger daily volume is the safe side for pavement and barrier design."
+   }
   }
  }
 }
