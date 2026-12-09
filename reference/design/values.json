@@ -919,6 +919,28 @@
     "decision": "אב-הטיפוס של דוח התנועה (מוקוסאי), פרק נתוני תנועה לתכן מבנה – 10%–15% לפי הלמ\"ס, 10% כשאין נתון",
     "reason": "Lower end of the CBS range: the larger daily volume is the safe side for pavement and barrier design."
    }
+  },
+  "two_lane_method_min_spacing_m": {
+   "value": 3000,
+   "unit": "m",
+   "note": "The HCM 7 ch. 15 two-lane highway method applies only where roundabouts / signalised junctions are about 3 km apart or more; shorter sections between controlled junctions are checked by volume per lane and queues instead.",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 62,
+    "where": "HCM 7 – הנחיות ודגשים ליישום בישראל (2026), פרק 5 – קטע דרך חד-מסלולית",
+    "quote": "בצפיפות העולה על כ"
+   },
+   "verified": "text"
+  },
+  "walk_matrix_max_m": {
+   "value": 3000,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Walking-distance matrix: network distances beyond this are shown as \"over 3 km / not connected\".",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Beyond about 3 km walking is not a realistic access mode to a bus stop."
+   }
   }
  }
 }
