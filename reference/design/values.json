@@ -999,6 +999,30 @@
     "decision": "המערכת, בהסמכת גיא 10.12.2026",
     "reason": "Order of the planner's ladder set by Guy 10.12.2026."
    }
+  },
+  "ramp_capacity_single_lane": {
+   "value": 1900,
+   "unit": "pc/h",
+   "note": "Ramp roadway capacity, single-lane ramp, ramp FFS ≥20–30 mi/h (≈32–48 km/h, a junction directional ramp). Capacity of a grade-separated turn's ramp; the merge / downstream section is checked separately (table note).",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 56,
+    "where": "HCM 7 – יישום בישראל 2026, 4.3.7 טבלה 4.6 קיבולת רמפות (שורה ≥20–30 mi/h)",
+    "quote": "קיבולת רמפות"
+   },
+   "verified": "image"
+  },
+  "ramp_capacity_two_lane": {
+   "value": 3800,
+   "unit": "pc/h",
+   "note": "Ramp roadway capacity, two-lane ramp, ramp FFS ≥20–30 mi/h (≈32–48 km/h). Based on limited data – local calibration advised (4.3.7).",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 56,
+    "where": "HCM 7 – יישום בישראל 2026, 4.3.7 טבלה 4.6 קיבולת רמפות (שורה ≥20–30 mi/h)",
+    "quote": "קיבולת רמפות"
+   },
+   "verified": "image"
   }
  }
 }
