@@ -720,14 +720,14 @@
     "signal": 3,
     "lane_level": 1,
     "free_right": 1,
-    "grade": 12
+    "grade": 30
    },
    "unit": "relative units",
    "method_parameter": true,
    "note": "Sketch-level relative size of works, for ranking only (not money).",
    "source": {
     "decision": "המערכת, בהסמכת גיא 10.12.2026",
-    "reason": "A one-movement flyover costs more than any at-grade option."
+    "reason": "A one-movement flyover costs more than any at-grade option, any widening or relocation and a typical new road (Guy 10.12.2026: ladder order control → free right / lanes → roundabout or signal → widening and relocation → new road → grade separation)."
    }
   },
   "corridor_widen_max_len_m": {
@@ -982,6 +982,23 @@
     "quote": "קריטריונים לתכן שיפועים לאורך בזרועות הצומת"
    },
    "verified": "image"
+  },
+  "network_cost_units": {
+   "value": {
+    "widen_base": 8,
+    "widen_per_km": 6,
+    "move_base": 8,
+    "new_road_base": 10,
+    "new_road_per_km": 15,
+    "bridge": 30
+   },
+   "unit": "relative units",
+   "method_parameter": true,
+   "note": "Network treatments in the same units as junction_cost_units, ranking only (not money): any widening or relocation costs more than any junction form, a new road more than widening, a grade separation (bridge) more than a typical new road.",
+   "source": {
+    "decision": "המערכת, בהסמכת גיא 10.12.2026",
+    "reason": "Order of the planner's ladder set by Guy 10.12.2026."
+   }
   }
  }
 }
