@@ -941,6 +941,47 @@
     "decision": "המערכת, בהסמכת גיא 10.12.2026",
     "reason": "Beyond about 3 km walking is not a realistic access mode to a bus stop."
    }
+  },
+  "junction_approach_grade_by_speed": {
+   "value": {
+    "100": {
+     "max_grade_pct": 4,
+     "min_distance_m": 85
+    },
+    "90": {
+     "max_grade_pct": 4,
+     "min_distance_m": 75
+    },
+    "80": {
+     "max_grade_pct": 4,
+     "min_distance_m": 70
+    },
+    "70": {
+     "max_grade_pct": 6,
+     "min_distance_m": 60
+    },
+    "60": {
+     "max_grade_pct": 6,
+     "min_distance_m": 50
+    },
+    "50": {
+     "max_grade_pct": 6,
+     "min_distance_m": 40
+    },
+    "40": {
+     "max_grade_pct": 6,
+     "min_distance_m": 30
+    }
+   },
+   "unit": "% / m",
+   "note": "Grade along a junction arm: at most max_grade_pct over at least min_distance_m from the junction, by approach design speed (8.2.2: main road arms and signalised secondary arms – the design speed; other secondary arms 40 km/h interurban, 30 local). 50 = ramp or urban street; 40 stands for the table's 30-40 row (secondary arm in a junction). Footnote: in mountainous areas with topographic limits the arm's max grade may be used.",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 235,
+    "where": "כרך 2 – צמתים, פרק 8, טבלה 8.1",
+    "quote": "קריטריונים לתכן שיפועים לאורך בזרועות הצומת"
+   },
+   "verified": "image"
   }
  }
 }
