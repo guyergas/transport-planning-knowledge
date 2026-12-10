@@ -100,14 +100,14 @@
    "id": "turn_ban",
    "rank": 2,
    "at": "junction",
-   "he": "איסור פנייה שמאלה + פרסה בצומת סמוך (צמצום מופעים)",
+   "he": "איסור פנייה (הזרם מנותב מחדש במודל – פרסה או מסלול חלופי)",
    "fixes": [
     "left_heavy",
     "phases_full"
    ],
    "when": [],
    "needs": [],
-   "impl": null
+   "impl": "subarea_model.edit(ban) + planner action ban_turn"
   },
   {
    "id": "form",
