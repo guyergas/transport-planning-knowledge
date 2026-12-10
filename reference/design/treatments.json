@@ -1,5 +1,5 @@
 {
- "_about": "Catalog of treatments for the alternatives planner (spec section 4, 'מתכנן החלופות', Guy 09.12.2026). The planner diagnoses each failing junction / section, then climbs the escalation ladder (rank 1 → 6) and stops at the first treatment that meets the target in every design year. 'when' = the guideline that says when a treatment applies (the engine still checks it by calculation); 'fixes' = the failure causes it answers; 'needs' = design values (values.json) the treatment is designed with. The ladder order and the relative cost rank are the system's (spec), every condition comes from the cited guideline.",
+ "_about": "Catalog of treatments for the alternatives planner (spec section 4, 'מתכנן החלופות', Guy 09.12.2026). The planner diagnoses each failing junction / section, then climbs the escalation ladder (rank 1 → 6) and stops at the first treatment that meets the target in every design year. 'when' = the guideline that says when a treatment applies (the engine still checks it by calculation); 'fixes' = the failure causes it answers; 'needs' = design values (values.json) the treatment is designed with. The ladder order and the relative cost rank are the system's (spec), every condition comes from the cited guideline. 'impl' = the code that applies the treatment (null = not in the code yet: the draft shows it as missing, never as examined) – Guy 10.12.2026. Ladder order (spec 4): control → free right / lanes → roundabout or signal → widening and moving → new road → grade separation (a new one needs the project's approval).",
  "causes": {
   "minor_capacity": "a minor (non-priority) movement over capacity or LOS above target at a stop / give-way junction",
   "lane_group": "one lane group / approach over capacity while the junction as a whole has spare capacity",
@@ -7,35 +7,260 @@
   "junction_capacity": "the junction as a whole over capacity whatever the lanes",
   "movement_dominant": "one heavy movement takes most of the capacity (a turn that could leave the junction)",
   "section_capacity": "a road section (between junctions or leaving one) over its capacity",
-  "network": "no at-grade or grade-separated treatment at the place meets the target"
+  "network": "no at-grade or grade-separated treatment at the place meets the target",
+  "right_heavy": "a right turn governs (a right lane / free right over the target)",
+  "through_heavy": "a through movement governs its approach",
+  "left_heavy": "a left turn governs its approach",
+  "phases_full": "a signal whose critical lanes are all near capacity – no spare green to move between phases",
+  "exit_capacity": "a roundabout exit over capacity (the circle passes the traffic but the leaving lane cannot)"
  },
  "treatments": [
-  {"id": "control", "rank": 1, "at": "junction", "he": "שדרוג בקרה (עצור / תן זכות קדימה → רמזור או כיכר)",
-   "fixes": ["minor_capacity"],
-   "when": [{"doc": "4bb9c8289270", "page": 53, "where": "הנחיות לתכנון רמזורים 2025, טבלה 2.3 – סיכום ההצדקים להצבת רמזור"},
-            {"doc": "dc53d94f7028", "page": 306, "where": "כרך 2, פרק 11, תרשים 11.1 – התאמת סוג מעגל התנועה"}],
-   "needs": []},
-  {"id": "lanes", "rank": 2, "at": "junction|section", "he": "נתיבים ומפרצים (נתיב פנייה, נתיב גישה נוסף, נתיב יציאה, הרחבת קטע לחתך הפרוגרמה)",
-   "fixes": ["lane_group", "queue_spill", "section_capacity"],
-   "when": [{"doc": "dc53d94f7028", "page": 212, "where": "כרך 2, טבלה 7.2 – אחסנה בנתיב ייעודי לפנייה שמאלה"},
-            {"doc": "dc53d94f7028", "page": 215, "where": "כרך 2 – אורך אחסנה"},
-            {"doc": "dc53d94f7028", "page": 307, "where": "כרך 2, טבלה 11.3 – נתיבי יציאה במעגל"}],
-   "needs": ["storage_length_per_vehicle", "roundabout_exit_lanes_by_volume", "two_lane_segment_capacity_per_lane"]},
-  {"id": "form", "rank": 3, "at": "junction", "he": "שינוי צורת הצומת (כיכר חד-נתיבית ↔ דו-נתיבית ↔ רמזור)",
-   "fixes": ["junction_capacity", "lane_group"],
-   "when": [{"doc": "dc53d94f7028", "page": 306, "where": "כרך 2, פרק 11, תרשים 11.1"},
-            {"doc": "dc53d94f7028", "page": 307, "where": "כרך 2, תרשים 11.2 – נפחי כניסה וסובב להצדקת מעגל דו-נתיבי"},
-            {"doc": "4bb9c8289270", "page": 53, "where": "הנחיות לתכנון רמזורים 2025, טבלה 2.3"}],
-   "needs": ["junction_min_crossing_angle"]},
-  {"id": "grade", "rank": 4, "at": "junction", "he": "הפרדה מפלסית (גשר / מעבר לתנועה אחת, או מחלף)",
-   "fixes": ["movement_dominant", "junction_capacity"],
-   "when": [{"doc": "3e306ddd1502", "page": 59, "where": "כרך 3 – מחלפים, 3.1.4 הצדקים לבניית מחלף"}],
-   "needs": ["vertical_clearance_over_interurban_road", "max_grade_by_road_type", "rmin_by_design_speed"],
-   "room": "the ramp up and down is computed from the clearance and the maximum grade of the road type (no fixed distance)"},
-  {"id": "new_road", "rank": 5, "at": "network", "he": "דרך חדשה",
-   "fixes": ["network", "junction_capacity", "section_capacity"],
-   "alignment": ["statutory (iplan / mavat plans in the project inputs or the area query) first",
-                 "else only a known template: a parallel / collector road along an existing corridor, or a short bypass between two existing junctions"],
-   "needs": ["rmin_by_design_speed", "design_speed_by_road_type", "max_grade_by_road_type", "junction_min_crossing_angle", "vertical_clearance_over_interurban_road"]}
+  {
+   "id": "control",
+   "rank": 1,
+   "at": "junction",
+   "he": "שדרוג בקרה (עצור / תן זכות קדימה → רמזור או כיכר)",
+   "fixes": [
+    "minor_capacity"
+   ],
+   "when": [
+    {
+     "doc": "4bb9c8289270",
+     "page": 53,
+     "where": "הנחיות לתכנון רמזורים 2025, טבלה 2.3 – סיכום ההצדקים להצבת רמזור"
+    },
+    {
+     "doc": "dc53d94f7028",
+     "page": 306,
+     "where": "כרך 2, פרק 11, תרשים 11.1 – התאמת סוג מעגל התנועה"
+    }
+   ],
+   "needs": [],
+   "impl": "junction_search (kinds)"
+  },
+  {
+   "id": "free_right",
+   "rank": 2,
+   "at": "junction",
+   "he": "ימינה חופשית (נתיב אחד או שניים)",
+   "fixes": [
+    "right_heavy",
+    "movement_dominant",
+    "exit_capacity"
+   ],
+   "when": [
+    {
+     "doc": "1053c04a7445",
+     "page": 135,
+     "where": "HCM 7 – יישום בישראל 2026, 7.3.10"
+    }
+   ],
+   "needs": [
+    "major_max_flow_right"
+   ],
+   "impl": "junction_search (moves 'free')"
+  },
+  {
+   "id": "lanes",
+   "rank": 2,
+   "at": "junction|section",
+   "he": "נתיבים ומפרצים (נתיב פנייה, נתיב גישה נוסף, נתיב יציאה, הרחבת קטע לחתך הפרוגרמה)",
+   "fixes": [
+    "lane_group",
+    "left_heavy",
+    "queue_spill",
+    "section_capacity",
+    "through_heavy"
+   ],
+   "when": [
+    {
+     "doc": "dc53d94f7028",
+     "page": 212,
+     "where": "כרך 2, טבלה 7.2 – אחסנה בנתיב ייעודי לפנייה שמאלה"
+    },
+    {
+     "doc": "dc53d94f7028",
+     "page": 215,
+     "where": "כרך 2 – אורך אחסנה"
+    },
+    {
+     "doc": "dc53d94f7028",
+     "page": 307,
+     "where": "כרך 2, טבלה 11.3 – נתיבי יציאה במעגל"
+    }
+   ],
+   "needs": [
+    "storage_length_per_vehicle",
+    "roundabout_exit_lanes_by_volume",
+    "two_lane_segment_capacity_per_lane"
+   ],
+   "impl": "junction_search (level, joint widening)"
+  },
+  {
+   "id": "turn_ban",
+   "rank": 2,
+   "at": "junction",
+   "he": "איסור פנייה שמאלה + פרסה בצומת סמוך (צמצום מופעים)",
+   "fixes": [
+    "left_heavy",
+    "phases_full"
+   ],
+   "when": [],
+   "needs": [],
+   "impl": null
+  },
+  {
+   "id": "form",
+   "rank": 3,
+   "at": "junction",
+   "he": "שינוי צורת הצומת (כיכר חד-נתיבית ↔ דו-נתיבית ↔ רמזור)",
+   "fixes": [
+    "exit_capacity",
+    "junction_capacity",
+    "lane_group",
+    "phases_full"
+   ],
+   "when": [
+    {
+     "doc": "dc53d94f7028",
+     "page": 306,
+     "where": "כרך 2, פרק 11, תרשים 11.1"
+    },
+    {
+     "doc": "dc53d94f7028",
+     "page": 307,
+     "where": "כרך 2, תרשים 11.2 – נפחי כניסה וסובב להצדקת מעגל דו-נתיבי"
+    },
+    {
+     "doc": "4bb9c8289270",
+     "page": 53,
+     "where": "הנחיות לתכנון רמזורים 2025, טבלה 2.3"
+    }
+   ],
+   "needs": [
+    "junction_min_crossing_angle"
+   ],
+   "impl": "junction_search (kinds)"
+  },
+  {
+   "id": "pt_priority",
+   "rank": 3,
+   "at": "junction|section",
+   "he": "העדפה לתחבורה ציבורית (נת\"צ, עדיפות ברמזור)",
+   "fixes": [
+    "section_capacity",
+    "phases_full"
+   ],
+   "when": [],
+   "needs": [],
+   "impl": null
+  },
+  {
+   "id": "move_junction",
+   "rank": 4,
+   "at": "junction",
+   "he": "הזזת צומת / יישור זרועות (מיקום, זווית, מרווח)",
+   "fixes": [
+    "queue_spill",
+    "junction_capacity"
+   ],
+   "when": [
+    {
+     "doc": "dc53d94f7028",
+     "page": 48,
+     "where": "כרך 2, טבלה 2.2 – מרווח בין צמתים"
+    }
+   ],
+   "needs": [
+    "junction_min_crossing_angle"
+   ],
+   "impl": "planner (place_free / align_free / review action move_junction)"
+  },
+  {
+   "id": "network_moves",
+   "rank": 4,
+   "at": "network",
+   "he": "מהלכי רשת (סגירת זרוע, סידור צומת כך שהזרם הכבד ישר, איחוד צמתים קרובים)",
+   "fixes": [
+    "left_heavy",
+    "phases_full",
+    "junction_capacity",
+    "network"
+   ],
+   "when": [],
+   "needs": [],
+   "impl": "planner (network_moves)"
+  },
+  {
+   "id": "widen",
+   "rank": 4,
+   "at": "junction|section",
+   "he": "הרחבת דרך (נתיב ישר נוסף בגישה ובקטע המקבל, הרחבת קטע)",
+   "fixes": [
+    "through_heavy",
+    "phases_full",
+    "section_capacity",
+    "exit_capacity"
+   ],
+   "when": [],
+   "needs": [
+    "two_lane_segment_capacity_per_lane"
+   ],
+   "impl": "junction_search (joint widening) + planner (corridor_widen)"
+  },
+  {
+   "id": "new_road",
+   "rank": 5,
+   "at": "network",
+   "he": "דרך חדשה",
+   "fixes": [
+    "exit_capacity",
+    "junction_capacity",
+    "network",
+    "phases_full",
+    "section_capacity",
+    "through_heavy"
+   ],
+   "alignment": [
+    "statutory (iplan / mavat plans in the project inputs or the area query) first",
+    "else only a known template: a parallel / collector road along an existing corridor, or a short bypass between two existing junctions"
+   ],
+   "needs": [
+    "rmin_by_design_speed",
+    "design_speed_by_road_type",
+    "max_grade_by_road_type",
+    "junction_min_crossing_angle",
+    "vertical_clearance_over_interurban_road"
+   ],
+   "impl": "planner (_new_road / _template_road)"
+  },
+  {
+   "id": "grade",
+   "rank": 6,
+   "at": "junction",
+   "he": "הפרדה מפלסית (גשר / מעבר לתנועה אחת, או מחלף)",
+   "fixes": [
+    "junction_capacity",
+    "left_heavy",
+    "movement_dominant",
+    "phases_full",
+    "right_heavy",
+    "through_heavy"
+   ],
+   "when": [
+    {
+     "doc": "3e306ddd1502",
+     "page": 59,
+     "where": "כרך 3 – מחלפים, 3.1.4 הצדקים לבניית מחלף"
+    }
+   ],
+   "needs": [
+    "vertical_clearance_over_interurban_road",
+    "max_grade_by_road_type",
+    "rmin_by_design_speed"
+   ],
+   "room": "the ramp up and down is computed from the clearance and the maximum grade of the road type (no fixed distance)",
+   "impl": "junction_search (grade pass, approvals.new_grade_separation)"
+  }
  ]
 }
