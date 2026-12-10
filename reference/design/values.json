@@ -1023,6 +1023,37 @@
     "quote": "קיבולת רמפות"
    },
    "verified": "image"
+  },
+  "receiving_lane_after_signal": {
+   "value": {
+    "80": {
+     "full_accel": 45,
+     "short_accel": 65,
+     "no_accel": 90,
+     "taper": 40
+    },
+    "90": {
+     "full_accel": 50,
+     "short_accel": 75,
+     "no_accel": 100,
+     "taper": 45
+    },
+    "100": {
+     "full_accel": 55,
+     "short_accel": 85,
+     "no_accel": 110,
+     "taper": 50
+    }
+   },
+   "unit": "m (full-width length after the junction before the closing taper); taper = 1:N lateral shift (length = N × lane width)",
+   "note": "Minimum length of an added through lane past a signalised junction until its taper starts, by design speed of the continuing road (60–70 km/h: use the 80 row, note 1). Columns: after a full acceleration lane (2 s), after a short one (3 s), with no acceleration lane (4 s). The added lane is the rightmost (5.3). Receiving lanes of a junction design end here, not at the next junction.",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 163,
+    "where": "כרך 2 – צמתים, נובמבר 2023, פרק 5, טבלה 5.1",
+    "quote": "אורך מזערי לנתיב ההמשכי"
+   },
+   "verified": "image"
   }
  }
 }
