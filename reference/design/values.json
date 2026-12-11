@@ -720,14 +720,16 @@
     "signal": 3,
     "lane_level": 1,
     "free_right": 1,
-    "grade": 30
+    "grade": 30,
+    "grade_lane": 15
    },
    "unit": "relative units",
    "method_parameter": true,
-   "note": "Sketch-level relative size of works, for ranking only (not money). Signal: 2 for a new signal + 0.5 per approach lane; at an existing signal only the lanes added beyond the existing approach lanes (Guy 11.12.2026: the existing state costs nothing).",
+   "note": "Sketch-level relative size of works, for ranking only (not money). Signal: 2 for a new signal + 0.5 per approach lane; at an existing signal only the lanes added beyond the existing approach lanes (Guy 11.12.2026: the existing state costs nothing). grade_lane: a second lane on a one-movement flyover widens the structure (15, half a flyover); a second free-right lane stays lane_level.",
    "source": {
     "decision": "המערכת, בהסמכת גיא 10.12.2026",
-    "reason": "A one-movement flyover costs more than any at-grade option, any widening or relocation and a typical new road (Guy 10.12.2026: ladder order control → free right / lanes → roundabout or signal → widening and relocation → new road → grade separation)."
+    "reason": "A one-movement flyover costs more than any at-grade option, any widening or relocation and a typical new road (Guy 10.12.2026: ladder order control → free right / lanes → roundabout or signal → widening and relocation → new road → grade separation).",
+    "decision2": "המערכת, בהסמכת גיא 11.12.2026 (גשר לפי נתיבים, נתיב שני על מפלס)"
    }
   },
   "corridor_widen_max_len_m": {
@@ -992,15 +994,17 @@
     "new_road_per_km": 15,
     "bridge": 30,
     "new_junction": 8,
-    "riro": 1
+    "riro": 1,
+    "bridge_per_lane": 15
    },
    "unit": "relative units",
    "method_parameter": true,
-   "note": "Network treatments in the same units as junction_cost_units, ranking only (not money): any widening or relocation costs more than any junction form, a new road more than widening, a grade separation (bridge) more than a typical new road. Quantities, relative to the existing state (Guy 11.12.2026): widen_per_km is per added lane (× add_lane); new_road_per_km is per lane in each direction (× lanes, 15 = one lane each way); new_junction = building an at-grade junction where none exists (as a relocation, move_base), on top of its control form; riro = the median/island that closes the left turns at a junction.",
+   "note": "Network treatments in the same units as junction_cost_units, ranking only (not money): any widening or relocation costs more than any junction form, a new road more than widening, a grade separation (bridge) more than a typical new road. Quantities, relative to the existing state (Guy 11.12.2026): widen_per_km is per added lane (× add_lane); new_road_per_km is per lane in each direction (× lanes, 15 = one lane each way); new_junction = building an at-grade junction where none exists (as a relocation, move_base), on top of its control form; riro = the median/island that closes the left turns at a junction. bridge_per_lane: a bridge is priced by the lanes it carries – a new road's bridge = 15 × lanes in both directions (one lane each way = 30, the former 'bridge'), a widened bridge = 15 per added lane; a system road crossing any existing road (only where a new grade separation is approved) pays one bridge per crossing. 'bridge' (30) is kept for older code.",
    "source": {
     "decision": "המערכת, בהסמכת גיא 10.12.2026",
     "reason": "Order of the planner's ladder set by Guy 10.12.2026.",
-    "decision2": "המערכת, בהסמכת גיא 11.12.2026 (תמחור לפי כמויות: נתיבים, צומת חדש, RIRO)"
+    "decision2": "המערכת, בהסמכת גיא 11.12.2026 (תמחור לפי כמויות: נתיבים, צומת חדש, RIRO)",
+    "decision3": "המערכת, בהסמכת גיא 11.12.2026 (גשר לפי נתיבים, נתיב שני על מפלס)"
    }
   },
   "ramp_capacity_single_lane": {
