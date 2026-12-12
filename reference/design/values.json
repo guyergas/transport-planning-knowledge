@@ -1087,6 +1087,236 @@
     "quote": "זמן זינוק הולכי רגל (שניות)"
    },
    "verified": "image"
+  },
+  "weave_max_length": {
+   "value": {
+    "A": 700,
+    "B": 800,
+    "C": 800
+   },
+   "unit": "m",
+   "note": "Longest weaving segment (merge nose to diverge nose) that requires a weaving analysis, by weaving type (table 8.1: single-lane ramps, one lane change each = A). Beyond it the merge and the diverge are analysed separately.",
+   "source": {
+    "doc": "3e306ddd1502",
+    "page": 365,
+    "where": "כרך 3 – מחלפים, 10/2018, פרק 8, סעיף 8.5.10 ה",
+    "quote": "700 או 800 מטר בהתאם לתצורה"
+   },
+   "verified": "image"
+  },
+  "weave_intensity_constants": {
+   "value": {
+    "A": {
+     "w": {
+      "constrained": [
+       0.15,
+       2.2,
+       0.97,
+       0.8
+      ],
+      "unconstrained": [
+       0.35,
+       2.2,
+       0.97,
+       0.8
+      ]
+     },
+     "nw": {
+      "constrained": [
+       0.0035,
+       4.0,
+       1.3,
+       0.75
+      ],
+      "unconstrained": [
+       0.002,
+       4.0,
+       1.3,
+       0.75
+      ]
+     }
+    },
+    "B": {
+     "w": {
+      "constrained": [
+       0.08,
+       2.2,
+       0.7,
+       0.5
+      ],
+      "unconstrained": [
+       0.15,
+       2.2,
+       0.7,
+       0.5
+      ]
+     },
+     "nw": {
+      "constrained": [
+       0.002,
+       6.0,
+       1.0,
+       0.5
+      ],
+      "unconstrained": [
+       0.001,
+       6.0,
+       1.0,
+       0.5
+      ]
+     }
+    },
+    "C": {
+     "w": {
+      "constrained": [
+       0.08,
+       2.3,
+       0.8,
+       0.6
+      ],
+      "unconstrained": [
+       0.14,
+       2.3,
+       0.8,
+       0.6
+      ]
+     },
+     "nw": {
+      "constrained": [
+       0.002,
+       6.0,
+       1.1,
+       0.6
+      ],
+      "unconstrained": [
+       0.001,
+       6.0,
+       1.1,
+       0.6
+      ]
+     }
+    }
+   },
+   "unit": "[a, b, c, d] of eq. 8.3: Wi = a(1+VR)^b (v/N)^c / (3.28 L)^d",
+   "note": "Weaving intensity factors (HCM 2000 metric, as adopted). w = weaving vehicles (table 8.3א), nw = non-weaving (table 8.3ב).",
+   "source": {
+    "doc": "3e306ddd1502",
+    "page": 361,
+    "where": "כרך 3 – מחלפים, 10/2018, פרק 8, טבלאות 8.3א', 8.3ב'",
+    "quote": "הקבועים לחישוב מקדם עצמת ההשתזרות"
+   },
+   "verified": "image"
+  },
+  "weave_nw_max": {
+   "value": {
+    "A": 1.4,
+    "B": 3.5,
+    "C": 3.0
+   },
+   "unit": "lanes",
+   "note": "Maximum lanes weaving vehicles can occupy; Nw > Nw,max = constrained operation (eq. 8.5–8.7 give Nw).",
+   "source": {
+    "doc": "3e306ddd1502",
+    "page": 363,
+    "where": "כרך 3 – מחלפים, 10/2018, פרק 8, טבלה 8.4",
+    "quote": "חישוב מספר הנתיבים הדרוש לתפעול השתזרות מאוזן"
+   },
+   "verified": "image"
+  },
+  "weave_vw_max": {
+   "value": {
+    "A": 2800,
+    "B": 4000,
+    "C": 3500
+   },
+   "unit": "pc/h",
+   "note": "Maximum weaving flow rate by weaving type.",
+   "source": {
+    "doc": "3e306ddd1502",
+    "page": 364,
+    "where": "כרך 3 – מחלפים, 10/2018, פרק 8, סעיף 8.5.10 ב",
+    "quote": "כ\"ר נוסעים לשעה"
+   },
+   "verified": "image"
+  },
+  "weave_vr_max": {
+   "value": {
+    "A": {
+     "2": 1.0,
+     "3": 0.45,
+     "4": 0.35,
+     "5": 0.2
+    },
+    "B": 0.5,
+    "C": 0.4
+   },
+   "unit": "VR = vw / v",
+   "note": "Maximum volume ratio; type A by lanes in the segment N (incl. auxiliary lane).",
+   "source": {
+    "doc": "3e306ddd1502",
+    "page": 364,
+    "where": "כרך 3 – מחלפים, 10/2018, פרק 8, סעיף 8.5.10 ג",
+    "quote": "VRmax = vw/v"
+   },
+   "verified": "image"
+  },
+  "weave_los_density": {
+   "value": {
+    "freeway": {
+     "A": 6,
+     "B": 12,
+     "C": 17,
+     "D": 22,
+     "E": 27
+    },
+    "multilane": {
+     "A": 8,
+     "B": 15,
+     "C": 20,
+     "D": 23,
+     "E": 25
+    }
+   },
+   "unit": "pc/km/lane (upper bound of each LOS; above E = F)",
+   "note": "Weaving LOS by average density; 'multilane' = C-D road or dual carriageway multilane (partially interchanged) road.",
+   "source": {
+    "doc": "3e306ddd1502",
+    "page": 365,
+    "where": "כרך 3 – מחלפים, 10/2018, פרק 8, טבלה 8.5",
+    "quote": "הקריטריונים לרמות-השירות בקטע ההשתזרות"
+   },
+   "verified": "image"
+  },
+  "weave_heavy_pce": {
+   "value": {
+    "flat": 1.5,
+    "rolling": 2.5,
+    "mountain": 4.5
+   },
+   "unit": "passenger-car equivalent E_T (eq. 8.2, freeways and dual carriageways)",
+   "note": "f_HV = 1 / (1 + P_T (E_T − 1)); v_pc = V / (PHF f_HV f_p), f_p = 1.0 for commuter traffic (eq. 8.1).",
+   "source": {
+    "doc": "3e306ddd1502",
+    "page": 359,
+    "where": "כרך 3 – מחלפים, 10/2018, פרק 8, נוסחאות 8.1–8.2",
+    "quote": "אזור מישורי יתאים לרמת רגישות נמוכה"
+   },
+   "verified": "image"
+  },
+  "signal_coordination_max_distance": {
+   "value": {
+    "urban_street": 300,
+    "urban_or_interurban_road": 500
+   },
+   "unit": "m",
+   "note": "Maximum distance between signalised junctions for green-wave coordination; coordinated junctions run one common cycle (the longest), efficient when the stage counts are equal and the maximum cycles do not differ substantially (7.3.1).",
+   "source": {
+    "doc": "4bb9c8289270",
+    "page": 227,
+    "where": "הנחיות לתכנון רמזורים, יוני 2025, פרק 7, טבלה 7.1",
+    "quote": "עד 500 מ'"
+   },
+   "verified": "image"
   }
  }
 }
