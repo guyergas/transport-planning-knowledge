@@ -1063,6 +1063,30 @@
     "quote": "אורך מזערי לנתיב ההמשכי"
    },
    "verified": "image"
+  },
+  "ped_walk_speed": {
+   "value": 1.2,
+   "unit": "m/s",
+   "note": "Walking speed (15th percentile) for the pedestrian minimum green, HCM eq. 16-2; the Israeli signal practice uses the same 1.2 m/s for pedestrian clearance (0ee9af2c957f p.17). High-demand crossings use 1.0 – not applied (no pedestrian counts).",
+   "source": {
+    "doc": "e8ffd46e8738",
+    "page": 329,
+    "where": "HCM – מדריך הקיבולת, פרק 16 צמתים מרומזרים, משוואה 16-2",
+    "quote": "מהירות ההליכה של האחוזון ה- 15 של הולכי הרגל הוא 1.2 מטרים לשנייה"
+   },
+   "verified": "image"
+  },
+  "ped_startup_time": {
+   "value": 3.2,
+   "unit": "s",
+   "note": "Pedestrian start-up time in the minimum green Gp = 3.2 + L/Sp + 0.27·Nped (We ≤ 3.0 m), HCM eq. 16-2; Nped taken as 0 (no pedestrian counts) – Guy 12.12.2026: pedestrians cross every leg.",
+   "source": {
+    "doc": "e8ffd46e8738",
+    "page": 329,
+    "where": "HCM – מדריך הקיבולת, פרק 16 צמתים מרומזרים, משוואה 16-2",
+    "quote": "זמן זינוק הולכי רגל (שניות)"
+   },
+   "verified": "image"
   }
  }
 }
