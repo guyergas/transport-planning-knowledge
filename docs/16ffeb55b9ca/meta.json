@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/departments/policies/guidelines_planning_signs_interurban_roads",
- "checked": "2026-12-06T09:05:31Z",
+ "checked": "2026-12-13T15:00:38Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/guidelines_planning_signs_interurban_roads",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5213,
- "secs": 0.04455,
+ "bytes": 5210,
+ "secs": 0.044436,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [
@@ -26,10 +26,6 @@
  "title": "הנחיות לתכנון שילוט בדרכים בין-עירוניות משרד התחבורה והבטיחות בדרכים",
  "file_links": [
   {
-   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/planning-%20signage-on-interurban%20roads-guidelines.pdf",
-   "text": "הנחיות לתכנון שילוט בדרכים בין-עירוניות סימון הכוונה משלים על-פני המיסעה מהדורה 1"
-  },
-  {
    "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/שילוט מורי דרך- עדכון הנחיות - מהדורה 1.pdf",
    "text": "הנחיות למורה דרך-מהדורה 1"
   },
@@ -38,8 +34,8 @@
    "text": "עדכון הנחיות לכיתוב בערבית - מהדורה 2"
   },
   {
-   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/עדכונים לתכנון השילוט במחלפים_מהדורה 1_עדכון.pdf",
-   "text": "עדכונים לתכנון השילוט במחלפים_מהדורה 1"
+   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/_עדכונים לתכנון השילוט במחלפים_מהדורה 2.pdf",
+   "text": "הנחיות לתכנון השילוט במחלפים- מהדורה 2"
   },
   {
    "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/a38c3316-070f-4faa-a53b-2178711f7d04.pdf",
@@ -58,17 +54,22 @@
    "text": "'הנחיות שילוט בדרכים ביןעירוניות-פרק שילוט נתיבי העדפה ונתיבים מנוהלים - מהדורה 2.1_ אוקטובר 2024'"
   },
   {
-   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/planning- signage-on-interurban roads-guidelines.pdf",
-   "text": "הנחיות לתכנון שילוט בדרכים בין-עירוניות סימון הכוונה משלים על-פני המיסעה"
+   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/עדכונים לתכנון השילוט במחלפים_מהדורה 2.pdf",
+   "text": "הנחיות לתכנון שילוט בדרכים בין-עירוניות סימון הכוונה משלים על-פני המיסעה.מהדורה 2"
   }
  ],
- "all_links": 55,
- "new_file_links": [],
- "unknown_file_links": [
+ "all_links": 54,
+ "new_file_links": [
   {
-   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/planning-%20signage-on-interurban%20roads-guidelines.pdf",
-   "text": "הנחיות לתכנון שילוט בדרכים בין-עירוניות סימון הכוונה משלים על-פני המיסעה מהדורה 1"
+   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/_עדכונים לתכנון השילוט במחלפים_מהדורה 2.pdf",
+   "text": "הנחיות לתכנון השילוט במחלפים- מהדורה 2"
   },
+  {
+   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/עדכונים לתכנון השילוט במחלפים_מהדורה 2.pdf",
+   "text": "הנחיות לתכנון שילוט בדרכים בין-עירוניות סימון הכוונה משלים על-פני המיסעה.מהדורה 2"
+  }
+ ],
+ "unknown_file_links": [
   {
    "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/שילוט מורי דרך- עדכון הנחיות - מהדורה 1.pdf",
    "text": "הנחיות למורה דרך-מהדורה 1"
@@ -78,8 +79,8 @@
    "text": "עדכון הנחיות לכיתוב בערבית - מהדורה 2"
   },
   {
-   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/עדכונים לתכנון השילוט במחלפים_מהדורה 1_עדכון.pdf",
-   "text": "עדכונים לתכנון השילוט במחלפים_מהדורה 1"
+   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/_עדכונים לתכנון השילוט במחלפים_מהדורה 2.pdf",
+   "text": "הנחיות לתכנון השילוט במחלפים- מהדורה 2"
   },
   {
    "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/הנחיות_לתכנון_שילוט_בדרכים_בין-עירוניות_מהדורה_2016.pdf",
@@ -90,8 +91,8 @@
    "text": "'הנחיות שילוט בדרכים ביןעירוניות-פרק שילוט נתיבי העדפה ונתיבים מנוהלים - מהדורה 2.1_ אוקטובר 2024'"
   },
   {
-   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/planning- signage-on-interurban roads-guidelines.pdf",
-   "text": "הנחיות לתכנון שילוט בדרכים בין-עירוניות סימון הכוונה משלים על-פני המיסעה"
+   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/עדכונים לתכנון השילוט במחלפים_מהדורה 2.pdf",
+   "text": "הנחיות לתכנון שילוט בדרכים בין-עירוניות סימון הכוונה משלים על-פני המיסעה.מהדורה 2"
   }
  ]
 }

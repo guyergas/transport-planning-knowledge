@@ -1,19 +1,36 @@
 {
  "url": "https://apps.land.gov.il/IturTabotData/tabot/Artzi/9606701.pdf",
- "checked": "2026-12-06T08:58:56Z",
+ "checked": "2026-12-13T14:59:32Z",
  "status": 200,
- "final_url": "https://apps.land.gov.il/IturTabotData/tabot/Artzi/9606701.pdf",
+ "final_url": "http://web.archive.org/web/20250424054241id_/https://apps.land.gov.il/IturTabotData/tabot/Artzi/9606701.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 9083579,
- "secs": 27.806179,
+ "secs": 133.1661,
+ "error": " (28) Failed to connect to apps.land.gov.il port 443 after 133402 ms: Couldn't connect to server\ncurl: (28) Failed to connect to apps.land.gov.il port 443 after 134167 ms: Couldn't connect to server\ncurl: (28) Failed to connect to apps.land.gov.il port 443 after 133166 ms: Couldn't connect to server",
+ "http_status": 0,
  "server": "",
  "tries": [
-  200
+  0,
+  0,
+  0
  ],
  "id": "7c36ed724458",
  "kind": "pdf",
- "result": "ok",
+ "result": "ok (archive copy 20250424)",
+ "browser": {
+  "url": "https://apps.land.gov.il/IturTabotData/tabot/Artzi/9606701.pdf",
+  "status": 0,
+  "error": "TimeoutError('Page.goto: Timeout 60000ms exceeded.\\nCall log:\\n  - navigating to \"https://apps.land.gov.il/\", waiting until \"domcontentloaded\"\\n')"
+ },
+ "archive_snapshot": "20250424054241",
+ "archive_url": "http://web.archive.org/web/20250424054241/https://apps.land.gov.il/IturTabotData/tabot/Artzi/9606701.pdf",
+ "via": "wayback",
+ "first_try": {
+  "status": 0,
+  "result": "error 0",
+  "server": ""
+ },
  "pages": 1,
  "pdf_meta": {
   "Title": "9606701",
