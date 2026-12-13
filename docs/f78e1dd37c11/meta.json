@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/202409_shtachim_metim/he/publications_202409_shtachim_metim.pdf",
- "checked": "2026-12-06T09:00:07Z",
+ "checked": "2026-12-13T14:33:05Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/202409_shtachim_metim/he/publications_202409_shtachim_metim.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 688887,
- "secs": 1.402438,
+ "secs": 1.262212,
  "server": "cloudflare",
  "tries": [
   200
