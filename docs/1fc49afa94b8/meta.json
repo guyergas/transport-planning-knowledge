@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/2025_status_accidents/he/publications_2025_status_accidents.pdf",
- "checked": "2026-12-06T09:01:31Z",
+ "checked": "2026-12-13T14:33:55Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/2025_status_accidents/he/publications_2025_status_accidents.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 732922,
- "secs": 2.05685,
+ "secs": 1.461457,
  "server": "cloudflare",
  "tries": [
   200

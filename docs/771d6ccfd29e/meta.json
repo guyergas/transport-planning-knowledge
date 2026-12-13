@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_street_planning_cities/he/tzmatim_2020.pdf",
- "checked": "2026-12-06T08:59:03Z",
+ "checked": "2026-12-13T14:32:02Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_street_planning_cities/he/tzmatim_2020.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 13828090,
- "secs": 56.607326,
+ "secs": 19.331185,
  "server": "cloudflare",
  "tries": [
   200
