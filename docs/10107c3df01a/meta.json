@@ -1,19 +1,28 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/urban-roadwork-sites-traffic-arrangements-guide/he/ayalon_tarshim_tnoa_merchav-ironi_a4_47.1%20%281%29.pdf",
- "checked": "2026-12-06T09:01:29Z",
+ "checked": "2026-12-13T14:36:22Z",
  "status": 200,
- "final_url": "https://www.gov.il/BlobFolder/generalpage/urban-roadwork-sites-traffic-arrangements-guide/he/ayalon_tarshim_tnoa_merchav-ironi_a4_47.1%20%281%29.pdf",
+ "final_url": "http://web.archive.org/web/20261111110301id_/https://www.gov.il/BlobFolder/generalpage/urban-roadwork-sites-traffic-arrangements-guide/he/ayalon_tarshim_tnoa_merchav-ironi_a4_47.1%20(1).pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 21062378,
- "secs": 23.700083,
+ "secs": 0.256777,
+ "body_head": "<!DOCTYPE html> <html dir=\"rtl\" lang=\"he-IL\" class=\"no-js\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width\" /> <meta name=\"viewport\" content=\"initial-scale=1, maximum-scale=1, user-scalable=no\" /> <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"> <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin> <link href=\"https://fonts.googleapis.com/",
  "server": "cloudflare",
  "tries": [
-  200
+  404
  ],
  "id": "10107c3df01a",
  "kind": "pdf",
- "result": "ok",
+ "result": "ok (archive copy 20261111)",
+ "archive_snapshot": "20261111110301",
+ "archive_url": "http://web.archive.org/web/20261111110301/https://www.gov.il/BlobFolder/generalpage/urban-roadwork-sites-traffic-arrangements-guide/he/ayalon_tarshim_tnoa_merchav-ironi_a4_47.1%20(1).pdf",
+ "via": "wayback",
+ "first_try": {
+  "status": 404,
+  "result": "error 404",
+  "server": "cloudflare"
+ },
  "pages": 106,
  "pdf_meta": {
   "Title": "",

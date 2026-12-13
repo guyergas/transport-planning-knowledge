@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/Rep_SignalizedJunctionEconomicalAnalysis.pdf",
- "checked": "2026-12-06T09:01:01Z",
+ "checked": "2026-12-13T14:36:21Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/Rep_SignalizedJunctionEconomicalAnalysis.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 542368,
- "secs": 1.407509,
+ "secs": 5.278806,
  "server": "cloudflare",
  "tries": [
   200
