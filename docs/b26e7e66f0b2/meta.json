@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/2023_template/he/publications_2023_template.pdf",
- "checked": "2026-12-06T09:01:28Z",
+ "checked": "2026-12-13T14:34:17Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/2023_template/he/publications_2023_template.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 682250,
- "secs": 4.576271,
+ "secs": 1.867291,
  "server": "cloudflare",
  "tries": [
   200
