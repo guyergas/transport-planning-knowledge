@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/signage-committee/he/21-5.pdf",
- "checked": "2026-12-06T09:09:36Z",
+ "checked": "2026-12-13T14:45:29Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/signage-committee/he/21-5.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 541407,
- "secs": 1.177878,
+ "secs": 0.928073,
  "server": "cloudflare",
  "tries": [
   200

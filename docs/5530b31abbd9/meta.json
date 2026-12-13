@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/hanhayot_b56/he/HanhayotB56.pdf",
- "checked": "2026-12-06T09:09:49Z",
+ "checked": "2026-12-13T14:45:42Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/hanhayot_b56/he/HanhayotB56.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 845475,
- "secs": 2.671018,
+ "secs": 1.982314,
  "server": "cloudflare",
  "tries": [
   200

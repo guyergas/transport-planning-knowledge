@@ -1,12 +1,12 @@
 {
  "url": "https://www.engineering.org.il/download/files/MOT_CAD_Manual_2021-08-19.pdf",
- "checked": "2026-12-06T09:09:11Z",
+ "checked": "2026-12-13T14:45:01Z",
  "status": 200,
  "final_url": "https://www.engineering.org.il/download/files/MOT_CAD_Manual_2021-08-19.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 9307021,
- "secs": 19.80661,
+ "secs": 5.636303,
  "server": "cloudflare",
  "tries": [
   200
