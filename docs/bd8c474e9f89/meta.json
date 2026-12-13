@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/ar/the-headlight-system-3.2.pdf",
- "checked": "2026-12-06T09:02:00Z",
+ "checked": "2026-12-13T14:34:36Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/ar/the-headlight-system-3.2.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 987882,
- "secs": 0.939341,
+ "secs": 0.674185,
  "server": "cloudflare",
  "tries": [
   200
