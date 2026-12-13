@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_using_software_plan_traffic_lights/he/Unified-format_HE.pdf",
- "checked": "2026-12-06T09:00:39Z",
+ "checked": "2026-12-13T14:33:19Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_using_software_plan_traffic_lights/he/Unified-format_HE.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 643469,
- "secs": 1.50941,
+ "secs": 0.718936,
  "server": "cloudflare",
  "tries": [
   200
