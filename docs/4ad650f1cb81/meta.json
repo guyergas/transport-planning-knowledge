@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_integrating_mass_transit_systems_traffic_lights/he/HasatHamonimRamzorimSafrut.pdf",
- "checked": "2026-12-06T08:59:27Z",
+ "checked": "2026-12-13T14:32:52Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_integrating_mass_transit_systems_traffic_lights/he/HasatHamonimRamzorimSafrut.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3991922,
- "secs": 7.084507,
+ "secs": 5.415691,
  "server": "cloudflare",
  "tries": [
   200
