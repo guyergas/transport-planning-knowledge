@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/departments/general/world_guide_hcm",
- "checked": "2026-12-06T09:04:35Z",
+ "checked": "2026-12-13T14:37:55Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/world_guide_hcm",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5212,
- "secs": 0.088276,
+ "bytes": 5211,
+ "secs": 0.117362,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [
