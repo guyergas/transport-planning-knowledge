@@ -1376,6 +1376,59 @@
     "decision": "התכנון, באישור גיא 17.12.2026",
     "reason": "On project 505 the largest legitimate drop was 3.3% and the fault it must catch was 66%; 20% separates them."
    }
+  },
+  "unsignalized_headways": {
+   "value": {
+    "critical": {
+     "left_major": {
+      "single": 4.3,
+      "dual_4": 4.3,
+      "dual_6": 4.3
+     },
+     "right_minor": {
+      "single": 4.5,
+      "dual_4": 4.5,
+      "dual_6": 4.5
+     },
+     "through_minor": {
+      "single": 5.6,
+      "dual_4": 5.6,
+      "dual_6": 5.6
+     },
+     "left_minor": {
+      "single": 4.8,
+      "dual_4": 5.5,
+      "dual_6": 5.5
+     }
+    },
+    "follow_up": {
+     "left_major": 2.7,
+     "right_minor": 4.3,
+     "through_minor": 4.3,
+     "left_minor": 2.4
+    },
+    "critical_heavy": {
+     "single": 1.0,
+     "dual_4": 2.0,
+     "dual_6": 2.0
+    },
+    "follow_up_heavy": {
+     "single": 0.9,
+     "dual_4": 1.0,
+     "dual_6": 1.0
+    },
+    "critical_t_junction_left_minor": 0.7,
+    "two_stage_reduction": 1.0
+   },
+   "unit": "s",
+   "note": "Base critical headway (table 7.10) and follow-up headway (table 7.12) of unsignalised junctions, calibrated for Israel: by the movement that gives way and by the major road (single carriageway, dual with 4 lanes, dual with 6). Israeli values come before the US ones (tables 7.9, 7.11). critical_heavy / follow_up_heavy: times the share of heavy vehicles; critical_t_junction_left_minor: taken off for a left turn from the minor road of a three-arm junction; two_stage_reduction: through and left from the minor road crossing in two stages.",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 133,
+    "where": "HCM 7 – יישום בישראל 2026, טבלה 7.10 (עמ' 133) וטבלה 7.12 (עמ' 134)",
+    "quote": "ערכי פערים קריטיים בסיסיים לצמתים לא מרומזרים, ישראל"
+   },
+   "verified": "text"
   }
  }
 }
