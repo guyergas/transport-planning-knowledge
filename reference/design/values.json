@@ -1366,6 +1366,16 @@
     "quote": "עד 500 מ'"
    },
    "verified": "image"
+  },
+  "version_volume_drop_share": {
+   "value": 0.2,
+   "unit": "share",
+   "method_parameter": true,
+   "note": "A junction of a derived version that carries less than (1 - share) of the entering volume it has in the alternative the version grew from, on the same roads next to it, is a finding of the volume check (model fault, not a planning result).",
+   "source": {
+    "decision": "התכנון, באישור גיא 17.12.2026",
+    "reason": "On project 505 the largest legitimate drop was 3.3% and the fault it must catch was 66%; 20% separates them."
+   }
   }
  }
 }
