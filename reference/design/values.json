@@ -1439,6 +1439,46 @@
     "quote": "ערכי פערים קריטיים בסיסיים לצמתים לא מרומזרים, ישראל"
    },
    "verified": "text"
+  },
+  "boundary_volume_loss_share": {
+   "value": 0.03,
+   "unit": "share",
+   "method_parameter": true,
+   "note": "A derived version (a network move) whose volume entering and leaving at the outer arms of its junctions is smaller than its base's by this share of the base's total or more, per year and peak, makes demand vanish: a finding of the volume check (planner round and record gate), not a diversion.",
+   "source": {
+    "decision": "התכנון, באישור גיא 18.12.2026 (שלב 6א)",
+    "reason": "Estimate approved by Guy, to be fixed after measuring on project 505: above the noise of the stabilised assignment summed over the outer arms, below the smallest loss found (a terminal of about 300 in and 300 out)."
+   }
+  },
+  "assign_rel_gap": {
+   "value": 0.001,
+   "unit": "share",
+   "method_parameter": true,
+   "note": "The traffic assignment (Frank-Wolfe) stops when its relative gap is at most this.",
+   "source": {
+    "decision": "התכנון, באישור גיא 18.12.2026 (שלב 6א)",
+    "reason": "Moved from the code with Guy's approval; the gap is to be chosen on project 505 by the curve of the largest arm deviation against time (at most 5%)."
+   }
+  },
+  "assign_min_iters": {
+   "value": 2,
+   "unit": "iterations",
+   "method_parameter": true,
+   "note": "Fewest iterations of the traffic assignment.",
+   "source": {
+    "decision": "התכנון, באישור גיא 18.12.2026 (שלב 6א)",
+    "reason": "Moved from the code with Guy's approval; the gap is to be chosen on project 505 by the curve of the largest arm deviation against time (at most 5%)."
+   }
+  },
+  "assign_max_iters": {
+   "value": 100,
+   "unit": "iterations",
+   "method_parameter": true,
+   "note": "Most iterations of the traffic assignment.",
+   "source": {
+    "decision": "התכנון, באישור גיא 18.12.2026 (שלב 6א)",
+    "reason": "Moved from the code with Guy's approval; the gap is to be chosen on project 505 by the curve of the largest arm deviation against time (at most 5%)."
+   }
   }
  }
 }
