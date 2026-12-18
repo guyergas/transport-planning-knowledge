@@ -898,6 +898,16 @@
     "reason": "Bus stops of the project: within this distance of a project junction centre."
    }
   },
+  "project_band_m": {
+   "value": 50,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "The project's band: within this distance of the road axis of a project section (e.g. existing bicycle infrastructure counted as along the project's roads).",
+   "source": {
+    "decision": "הכרעת גיא 18.12.2026",
+    "reason": "הערכה, לא מהנחיה."
+   }
+  },
   "delay_display_cap_s": {
    "value": 300,
    "unit": "s",
