@@ -28,8 +28,7 @@ newer doc in record) · snippet. Then read the hit pages (and the page image whe
 
 ## The map (no Google Sheet any more)
 The Google Sheet Transport_Planning_Records_Index and the guide doc Transport_Planning_Knowledge_Index were retired on 16.11.2026 (Guy).
-This file is the only guide; the repo is the only source of truth. The project spec (Google Doc 1sLjsTAN_ESW3tVmxxfpehCXMSwnOcADuAySq8wXlW4Q,
-sections 1 and 8) points here. When repo logic changes, update this file in the same commit.
+This file is the only guide; the repo is the only source of truth. The project spec (MukoseyEng:docs/spec/drive.md and knowledge.md) points here. When repo logic changes, update this file in the same commit.
 - `sheet/records.jsonl` — 224 records: id ("שורה N" / "מקור נוסף NNN"), title, section, status (+ `status_note`, `status_checked` when reviewed against the repo).
 - `sheet/links.jsonl` — every link of every record (record, desc, url; `replaced` = old URL + decision). Edit THIS file to add/fix links.
 - `sheet/replacements.jsonl` — log of Guy's replacement decisions (old → new, kind, who/when).
@@ -40,6 +39,11 @@ sections 1 and 8) points here. When repo logic changes, update this file in the 
 - `reference/hcm7/` — HCM 7th Edition (full US manual, copyrighted): map only (chapters, sections, 1,118 equations, 1,284 exhibits → location) + `gaps.jsonl` vs the Israeli guidelines (doc 1053c04a7445). The book itself stays PRIVATE in Drive (`HCM7_text_mathml.zip`, id 1yHG49Yv5Ihn_LnN6HUQV8dn26cutJvZM; MathML equations + tables; full EPUB with figures in 6 MB parts in sub-folder id 1Yxx20QEVE3jyxRKWCfRamSt3EJXDcYmG). Read an equation/exhibit: download it, `python3 tools/hcm7.py <zip> "Equation 20-67"`. Never commit book text, equations or tables here. See `reference/hcm7/README.md`.
 - `reference/design/values.json` — every design value the Mokosai generic code uses (Rmin, max grade, clearance, junction angle, lane capacities, storage length, roundabout exit lanes, and the system default target LOS / v/c), one key each with its source (doc id + PDF page + table + quote) and how it was verified (image / text). The code holds no design value of its own; the project form may override any value for one project (optional). A value with no source in this repo is not a value. `reference/design/treatments.json` — the alternatives planner's catalog (escalation ladder: control → lanes → form → grade separation → new road; causes it fixes; guideline that says when; values it needs). Check both after any change: `python3 tools/design_values_check.py` (document exists, not an older edition, page exists, quote on the page). Add a value only after reading it on the page image.
 - `reference/Eshed_Document_Audit.tsv` — audit of the Eshed catalog (id, type, title, publisher, date, edition, filters, record target, open result, pages). Moved from Drive (folder הנחיות תכנון, deleted 18.11.2026).
+
+## Mokosai spec files (spec/)
+- `spec/ttl.md` — national infrastructure plans axis (תת"ל): all rules of the project report. Part of the Mokosai spec; the core Google Doc points here.
+- `spec/consultant.md` — traffic consultant (option 4): instructions and answer format. Read it at the start of a consultant chat.
+- These are spec files, not documents: not fetched, not indexed. Change them only by the spec process (MukoseyEng:docs/spec/spec-process.md).
 
 ## Quality flags
 - OCR pages: `conf=NN` in the page header (mean tesseract word confidence); `lowconf` if <75 → read from the page image.
