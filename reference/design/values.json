@@ -1489,6 +1489,81 @@
     "decision": "הכרעת גיא 19.12.2026",
     "reason": "הערכה, לא מהנחיה: הפרש של 0.01 בעומק הכשל הפך את ההמלצה בין שתי ריצות ב-505, ברעש של המודל"
    }
+  },
+  "bus_pcu_factor": {
+   "value": {
+    "bus": 2,
+    "articulated": 3
+   },
+   "unit": "pcu per bus",
+   "note": "Passenger-car equivalent of a bus at signals: regular or double-decker 2, articulated 3 (stage 8, Dani 16.12.2026: 2). The OCR reads the 3 as 'ג'; the page image shows 3.",
+   "source": {
+    "doc": "c94205ba36db",
+    "page": 54,
+    "where": "הנחיות לתכנון נת\"צ 1998, חלק ב', סעיף 2.6, עמ' 2.12",
+    "quote": "הינו 2 ושל אוטובוס מפרקי"
+   },
+   "verified": "image"
+  },
+  "bus_lane_sat_flow_left": {
+   "value": 1650,
+   "unit": "pcu/h per lane",
+   "note": "Ideal saturation flow of a left turn from a bus lane; a dedicated value, before the general one (stage 8, Guy 16.12.2026).",
+   "source": {
+    "doc": "c94205ba36db",
+    "page": 54,
+    "where": "הנחיות לתכנון נת\"צ 1998, חלק ב', סעיף 2.6, עמ' 2.12",
+    "quote": "בנת\"צ הינה 1650"
+   },
+   "verified": "image"
+  },
+  "bus_lane_setback_sat_flow": {
+   "value": 1600,
+   "unit": "pcu/h",
+   "note": "Saturation flow used only in the bus-lane setback length formula 4.1 (with C = 150 s, X = 0.80).",
+   "source": {
+    "doc": "c94205ba36db",
+    "page": 76,
+    "where": "הנחיות לתכנון נת\"צ 1998, חלק ב', סעיף 4, עמ' 4.7",
+    "quote": "זרימת רוויה של 1600"
+   },
+   "verified": "image"
+  },
+  "bus_lane_sat_flow_through": {
+   "value": 1800,
+   "unit": "pcu/h per lane",
+   "note": "Saturation flow of a through bus lane: the preliminary average for all movements. Not finally decided by Dani (16.12.2026); the assumption until he decides.",
+   "source": {
+    "doc": "4bb9c8289270",
+    "page": 108,
+    "where": "הנחיות לתכנון רמזורים 2025, סעיף 4.5.3.1, עמ' 4-15",
+    "quote": "1800 ית\"ן/שעה/נתיב"
+   },
+   "verified": "image"
+  },
+  "merge_lane_capacity_junction": {
+   "value": 1500,
+   "unit": "pcu/h per lane",
+   "method_parameter": true,
+   "note": "Capacity of a right turn with a full merge (acceleration) lane at a junction, preliminary stage. The same number as major_max_flow_right (1053c04a7445 p135), which the guideline gives for the right turn of the major road; no merge formula for a junction is in the repo.",
+   "source": {
+    "decision": "הכרעת דני 16.12.2026 (שלב 8)",
+    "reason": "בשלב הראשוני בצומת – קיבולת; במחלף ובשלב המוקדם – גם בדיקת התמזגות לפי HCM 7, פרקים 13–14."
+   }
+  },
+  "speed_limit_by_road_type": {
+   "value": {
+    "urban": 50,
+    "interurban_no_built_divider": 80,
+    "interurban_built_divider": 90
+   },
+   "unit": "km/h",
+   "method_parameter": true,
+   "note": "Default speed limit when no sign says otherwise (traffic regulations, regulation 54). Used for the rule on a right turn with no acceleration lane (70 km/h and above on the receiving road needs a signal).",
+   "source": {
+    "decision": "הכרעת גיא 16.12.2026 (שלב 8)",
+    "reason": "לפי תקנות התעבורה, תקנה 54. לא אומת: הערכים נלקחו ממקורות משניים ומסמך ממשלתי, לא מנוסח התקנה; נוסח התקנה אינו במאגר."
+   }
   }
  }
 }
