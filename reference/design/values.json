@@ -1489,6 +1489,86 @@
     "decision": "הכרעת גיא 19.12.2026",
     "reason": "הערכה, לא מהנחיה: הפרש של 0.01 בעומק הכשל הפך את ההמלצה בין שתי ריצות ב-505, ברעש של המודל"
    }
+  },
+  "bus_lane_saturation_flow_through": {
+   "value": 1800,
+   "unit": "pcu/h green",
+   "note": "Saturation flow of a through bus lane at a signal (bus lanes in the engine, stage 8). The guideline gives 1,800 as the average saturation flow for a preliminary check of any movement, not a bus-lane value; applied to the bus lane by decision. Not decided finally: an assumption until decided (לא הוכרע סופית; הנחה עד הכרעה).",
+   "source": {
+    "doc": "4bb9c8289270",
+    "page": 108,
+    "where": "הנחיות לתכנון רמזורים 2025, 4.5.3.1 זרימת רוויה, עמ' 4-15",
+    "quote": "בשלב הבחינה המקדמית מקובל להשתמש בערך של ( 1800 ית\"ן/שעה/נתיב)"
+   },
+   "verified": "text"
+  },
+  "bus_lane_saturation_flow_left": {
+   "value": 1650,
+   "unit": "pcu/h green",
+   "note": "Ideal saturation flow of a left turn from a bus lane. Not decided finally: an assumption until decided (לא הוכרע סופית; הנחה עד הכרעה).",
+   "source": {
+    "doc": "c94205ba36db",
+    "page": 54,
+    "where": "הנחיות לתכנון נת\"צ 1998, חלק ב', 2.6, עמ' 2.12",
+    "quote": "זרימת הרוויה האידיאלית בפניה שמאלה בנת\"צ הינה 1650"
+   },
+   "verified": "image"
+  },
+  "bus_lane_saturation_flow_setback": {
+   "value": 1600,
+   "unit": "pcu/h green",
+   "note": "Saturation flow in the bus-lane setback length formula (4.1) only, with cycle 150 s and X=0.80; not a capacity value of the bus lane. Not decided finally: an assumption until decided (לא הוכרע סופית; הנחה עד הכרעה).",
+   "source": {
+    "doc": "c94205ba36db",
+    "page": 76,
+    "where": "הנחיות לתכנון נת\"צ 1998, חלק ב', נוסחה 4.1, עמ' 4.7",
+    "quote": "זרימת רוויה של 1600 יריימ/שעה ודרגת רוויה X=0.80"
+   },
+   "verified": "image"
+  },
+  "bus_pcu_factor": {
+   "value": {
+    "regular": 2,
+    "articulated": 3
+   },
+   "unit": "pcu per bus",
+   "note": "Passenger-car units of a bus at signals (regular or double-decker 2, articulated 3). Buses in a bus lane come off the general volume by this factor, so they are not counted twice.",
+   "source": {
+    "doc": "c94205ba36db",
+    "page": 54,
+    "where": "הנחיות לתכנון נת\"צ 1998, חלק ב', 2.6 סעיף א, עמ' 2.12",
+    "quote": "מקדם היריימ לשימוש ברמזורים של אוטובוס רגיל או דו-קומתי הינו 2"
+   },
+   "verified": "image"
+  },
+  "speed_limit_by_road_type": {
+   "value": {
+    "urban": 50,
+    "non_urban_undivided": 80,
+    "non_urban_divided": 90
+   },
+   "unit": "km/h",
+   "note": "Speed limit of a motor vehicle (row 1) by road type, unless a sign sets another: urban; non-urban without a built separation; non-urban with a built separation. Used for the free-right rule (70 km/h and up) and the speed of a road with no data. Not verified against the official text of the regulation (לא אומת מול נוסח התקנה): read from the copy of regulation 54 in the traffic-engineering guide, 2022.",
+   "source": {
+    "doc": "2d3fd1ae1cf7",
+    "page": 609,
+    "where": "תקנה 54 לתקנות התעבורה תשכ\"א–1961 (העתק במדריך בהנדסת תנועה – התקני תנועה ובטיחות, מהדורה 4, 2022, עמ' 196)",
+    "quote": "תקנה 54 לתקנות התעבורה"
+   },
+   "verified": "image"
+  },
+  "detailed_counts_refresh_years": {
+   "value": 3,
+   "unit": "years",
+   "method_parameter": true,
+   "note": "Detailed stage: when more than this has passed between review 2 (שיפוט 2) and the kick-off of the detailed design, accidents, counts, forecasts and the micro-simulation are updated, unless the client's guideline says otherwise.",
+   "source": {
+    "doc": "a11df8390339",
+    "page": 20,
+    "where": "מגדירי משימות לתכנון – נתיבי ישראל – פרק 3 תכנון תנועתי, תכנון מפורט",
+    "quote": "תכנון מפורט של מעל 3 שנים"
+   },
+   "verified": "text"
   }
  }
 }
