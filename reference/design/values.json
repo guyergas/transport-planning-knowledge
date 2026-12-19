@@ -1469,6 +1469,16 @@
     "decision": "התכנון, באישור גיא 18.12.2026 (שלב 6א)",
     "reason": "Moved from the code with Guy's approval; the gap is to be chosen on project 505 by the curve of the largest arm deviation against time (at most 5%)."
    }
+  },
+  "rule17_depth_tie": {
+   "value": 0.02,
+   "unit": "v/c",
+   "method_parameter": true,
+   "note": "Rule (17) ranking: two alternatives with equal failures whose depth of failure (worst v/c of the failing elements) differs by less than this are equal in depth, and the cost decides. A difference of exactly this value or more decides by depth.",
+   "source": {
+    "decision": "הכרעת גיא 19.12.2026",
+    "reason": "הערכה, לא מהנחיה: הפרש של 0.01 בעומק הכשל הפך את ההמלצה בין שתי ריצות ב-505, ברעש של המודל"
+   }
   }
  }
 }
