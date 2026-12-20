@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/Departments/policies/02-05-23",
- "checked": "2026-12-13T14:38:26Z",
+ "checked": "2026-12-20T06:38:12Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/02-05-23",
  "content_type": "text/html",
  "redirects": 1,
  "bytes": 5212,
- "secs": 0.035876,
+ "secs": 0.04346,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [

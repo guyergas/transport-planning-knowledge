@@ -1,12 +1,12 @@
 {
  "url": "https://www.magalim.co.il/wp-content/uploads/2024/01/%D7%AA%D7%9E%D7%90_-1_%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA.pdf",
- "checked": "2026-12-13T14:31:33Z",
+ "checked": "2026-12-20T06:30:49Z",
  "status": 200,
  "final_url": "https://www.magalim.co.il/downloads",
  "content_type": "text/html; charset=utf-8",
  "redirects": 1,
  "bytes": 232434,
- "secs": 0.475853,
+ "secs": 0.505488,
  "server": "railway-hikari",
  "tries": [
   200
