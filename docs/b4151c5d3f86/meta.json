@@ -1,22 +1,42 @@
 {
  "url": "https://inbart.net.technion.ac.il/%D7%A2%D7%A0%D7%91%D7%A8-%D7%A2%D7%93%D7%9B%D7%95%D7%A0%D7%99-%D7%92%D7%99%D7%A8%D7%A1%D7%94-16/",
- "checked": "2026-12-13T14:31:30Z",
+ "checked": "2026-12-20T06:57:10Z",
  "status": 200,
- "final_url": "https://inbart.net.technion.ac.il/%D7%A2%D7%A0%D7%91%D7%A8-%D7%A2%D7%93%D7%9B%D7%95%D7%A0%D7%99-%D7%92%D7%99%D7%A8%D7%A1%D7%94-16/",
+ "final_url": "http://web.archive.org/web/20241222215134id_/https://inbart.net.technion.ac.il/%d7%a2%d7%a0%d7%91%d7%a8-%d7%a2%d7%93%d7%9b%d7%95%d7%a0%d7%99-%d7%92%d7%99%d7%a8%d7%a1%d7%94-16/",
  "content_type": "text/html; charset=UTF-8",
  "redirects": 0,
- "bytes": 50177,
- "secs": 1.9834,
+ "bytes": 37240,
+ "secs": 133.164613,
+ "error": "inbart.net.technion.ac.il port 443 after 137330 ms: Couldn't connect to server\ncurl: (28) Failed to connect to inbart.net.technion.ac.il port 443 after 134165 ms: Couldn't connect to server\ncurl: (28) Failed to connect to inbart.net.technion.ac.il port 443 after 133165 ms: Couldn't connect to server",
+ "http_status": 0,
  "server": "",
  "tries": [
-  200
+  0,
+  0,
+  0
  ],
  "id": "b4151c5d3f86",
  "kind": "html",
- "result": "ok",
+ "result": "ok (archive copy 20241222)",
+ "browser": {
+  "url": "https://inbart.net.technion.ac.il/%D7%A2%D7%A0%D7%91%D7%A8-%D7%A2%D7%93%D7%9B%D7%95%D7%A0%D7%99-%D7%92%D7%99%D7%A8%D7%A1%D7%94-16/",
+  "retry_error": "TimeoutError('Page.goto: Timeout 60000ms exceeded.\\nCall log:\\n  - navigating to \"https://inbart.net.technion.ac.il/%D7%A2%D7%A0%D7%91%D7%A8-%D7%A2%D7%93%D7%9B%D7%95%D7%A0%D7%99-%D7%92%D7%99%D7%A8%D7%",
+  "status": 0,
+  "final_url": "chrome-error://chromewebdata/",
+  "content_type": "text/html",
+  "redirects": 1
+ },
+ "archive_snapshot": "20241222215134",
+ "archive_url": "http://web.archive.org/web/20241222215134/https://inbart.net.technion.ac.il/%d7%a2%d7%a0%d7%91%d7%a8-%d7%a2%d7%93%d7%9b%d7%95%d7%a0%d7%99-%d7%92%d7%99%d7%a8%d7%a1%d7%94-16/",
+ "via": "wayback",
+ "first_try": {
+  "status": 0,
+  "result": "error 0",
+  "server": ""
+ },
  "title": "ענבר – עדכוני גירסה 16 – מערכת ענבר – עיצוב וניהול בקרת רמזורים",
  "file_links": [],
- "all_links": 24,
+ "all_links": 23,
  "new_file_links": [],
  "unknown_file_links": []
 }
