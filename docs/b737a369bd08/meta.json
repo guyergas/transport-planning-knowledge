@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/pages/urban-roadwork-sites-traffic-arrangements-guide",
- "checked": "2026-12-13T14:40:01Z",
+ "checked": "2026-12-20T06:39:15Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/urban-roadwork-sites-traffic-arrangements-guide",
  "content_type": "text/html",
  "redirects": 0,
- "bytes": 5212,
- "secs": 0.037258,
+ "bytes": 5213,
+ "secs": 0.069637,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [
@@ -31,12 +31,7 @@
   }
  ],
  "all_links": 44,
- "new_file_links": [
-  {
-   "url": "https://www.gov.il/BlobFolder/generalpage/urban-roadwork-sites-traffic-arrangements-guide/he/ayalon_tarshim_tnoa_merchav-ironi_a4_47.2_PRINT.pdf",
-   "text": "המדריך להסדרי תנועה באתרי עבודה בדרכים עירוניות מהדורה 01 ספטמבר 2026"
-  }
- ],
+ "new_file_links": [],
  "unknown_file_links": [
   {
    "url": "https://www.gov.il/BlobFolder/generalpage/urban-roadwork-sites-traffic-arrangements-guide/he/ayalon_tarshim_tnoa_merchav-ironi_a4_47.2_PRINT.pdf",

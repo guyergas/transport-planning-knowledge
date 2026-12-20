@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/2023_city_plan/he/publications_2023_city_plan.pdf",
- "checked": "2026-12-13T14:34:08Z",
+ "checked": "2026-12-20T06:33:04Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/2023_city_plan/he/publications_2023_city_plan.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 8183997,
- "secs": 11.86152,
+ "secs": 15.699578,
  "server": "cloudflare",
  "tries": [
   200
