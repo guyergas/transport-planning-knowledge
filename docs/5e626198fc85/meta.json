@@ -1,12 +1,12 @@
 {
  "url": "https://data.gov.il/dataset/speed_survey_2022/resource/91b289c0-011b-446f-b3ea-e228a1e86e61/download/-2022-.pdf",
- "checked": "2026-12-13T14:32:18Z",
+ "checked": "2026-12-20T06:31:28Z",
  "status": 200,
  "final_url": "https://data.gov.il/dataset/speed_survey_2022/resource/91b289c0-011b-446f-b3ea-e228a1e86e61/download/-2022-.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 1901944,
- "secs": 1.848091,
+ "secs": 1.371808,
  "server": "",
  "tries": [
   200

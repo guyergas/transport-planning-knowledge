@@ -1,12 +1,12 @@
 {
  "url": "https://apps.land.gov.il/IturTabotData/takanonim/Artzi/9606701.pdf",
- "checked": "2026-12-13T14:31:59Z",
+ "checked": "2026-12-20T06:31:16Z",
  "status": 200,
  "final_url": "https://apps.land.gov.il/IturTabotData/takanonim/Artzi/9606701.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 106170,
- "secs": 1.969615,
+ "secs": 2.548593,
  "server": "",
  "tries": [
   200

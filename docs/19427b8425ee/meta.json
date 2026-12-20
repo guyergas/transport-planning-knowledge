@@ -1,12 +1,12 @@
 {
  "url": "https://apps.land.gov.il/IturTabotData/takanonim/merkaz/4023785.pdf",
- "checked": "2026-12-13T14:31:57Z",
+ "checked": "2026-12-20T06:31:13Z",
  "status": 200,
  "final_url": "https://apps.land.gov.il/IturTabotData/takanonim/merkaz/4023785.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 172564,
- "secs": 2.608846,
+ "secs": 2.908232,
  "server": "",
  "tries": [
   200
