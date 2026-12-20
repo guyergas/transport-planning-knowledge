@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/00017216.pdf",
- "checked": "2026-12-13T14:36:02Z",
+ "checked": "2026-12-20T06:34:05Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/00017216.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2167347,
- "secs": 4.213819,
+ "secs": 1.883546,
  "server": "cloudflare",
  "tries": [
   200

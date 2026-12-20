@@ -1,12 +1,12 @@
 {
  "url": "https://data.gov.il/he/datasets/ministry_of_transport/tma_3/643dc6f9-1f78-4a57-9e84-c4ba8809c044",
- "checked": "2026-12-13T14:33:35Z",
+ "checked": "2026-12-20T06:32:16Z",
  "status": 200,
  "final_url": "https://data.gov.il/he/datasets/ministry_of_transport/tma_3/643dc6f9-1f78-4a57-9e84-c4ba8809c044",
  "content_type": "text/html; charset=utf-8",
  "redirects": 0,
- "bytes": 24016,
- "secs": 1.016894,
+ "bytes": 24017,
+ "secs": 0.421069,
  "server": "",
  "tries": [
   200

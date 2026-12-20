@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/land_transport_development_policy/he/Land%20transport%20development%20policy.pdf",
- "checked": "2026-12-13T14:33:21Z",
+ "checked": "2026-12-20T06:31:54Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/land_transport_development_policy/he/Land%20transport%20development%20policy.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 33798616,
- "secs": 100.66133,
+ "secs": 62.073225,
  "server": "cloudflare",
  "tries": [
   200

@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/master_plans_transportation_local_authorities/he/CombinedTrafficCentersPlanning2.pdf",
- "checked": "2026-12-13T14:35:57Z",
+ "checked": "2026-12-20T06:34:03Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/master_plans_transportation_local_authorities/he/CombinedTrafficCentersPlanning2.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 4130737,
- "secs": 9.829437,
+ "secs": 7.253542,
  "server": "cloudflare",
  "tries": [
   200
@@ -54,8 +54,5 @@
   401,
   404
  ],
- "change": "unchanged",
- "aliases": [
-  "https://www.gov.il/BlobFolder/policy/guidelines_operational_geometric_planning_integrated_transportation_centers/he/CombinedTrafficCentersPlanning.pdf"
- ]
+ "change": "unchanged"
 }
