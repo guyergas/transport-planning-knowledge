@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/iplan_doc2/he/District_planning_institutions_examinees_for_plans_planning_institutions.pdf",
- "checked": "2026-12-13T14:31:48Z",
+ "checked": "2026-12-20T06:30:56Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/iplan_doc2/he/District_planning_institutions_examinees_for_plans_planning_institutions.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2369339,
- "secs": 7.306392,
+ "secs": 2.285405,
  "server": "cloudflare",
  "tries": [
   200

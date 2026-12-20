@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/02-05-23/he/05-09-23.pdf",
- "checked": "2026-12-13T14:32:50Z",
+ "checked": "2026-12-20T06:31:37Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/02-05-23/he/05-09-23.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 1293051,
- "secs": 4.36771,
+ "secs": 1.477157,
  "server": "cloudflare",
  "tries": [
   200
