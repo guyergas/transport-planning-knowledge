@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/KetzdekimLehatzavatRamzor.pdf",
- "checked": "2026-12-13T14:33:17Z",
+ "checked": "2026-12-20T06:32:50Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/KetzdekimLehatzavatRamzor.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 735403,
- "secs": 0.855249,
+ "secs": 1.095493,
  "server": "cloudflare",
  "tries": [
   200

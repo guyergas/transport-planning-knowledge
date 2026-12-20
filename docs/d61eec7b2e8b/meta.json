@@ -1,12 +1,12 @@
 {
  "url": "https://www.eshed-mtl.co.il/uploads/TAKANOT1718.pdf",
- "checked": "2026-12-13T14:31:58Z",
+ "checked": "2026-12-20T06:31:21Z",
  "status": 200,
  "final_url": "https://www.eshed-mtl.co.il/uploads/TAKANOT1718.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 810918,
- "secs": 2.438516,
+ "secs": 2.089288,
  "server": "microsoft-iis/10.0",
  "tries": [
   200
