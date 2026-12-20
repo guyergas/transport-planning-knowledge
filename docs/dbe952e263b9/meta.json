@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/trends_2022/ar/publications_trends_2022.pdf",
- "checked": "2026-12-13T14:34:51Z",
+ "checked": "2026-12-20T06:33:38Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/trends_2022/ar/publications_trends_2022.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2526805,
- "secs": 1.825066,
+ "secs": 18.935735,
  "server": "cloudflare",
  "tries": [
   200
