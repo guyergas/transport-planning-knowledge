@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/hazara_lamerhav_haziburi/he/TRAFFIC_PLANNING_hazara_lamerhav_haziburi.pdf",
- "checked": "2026-12-13T14:38:30Z",
+ "checked": "2026-12-20T06:31:45Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/hazara_lamerhav_haziburi/he/TRAFFIC_PLANNING_hazara_lamerhav_haziburi.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 575660,
- "secs": 3.630013,
+ "secs": 0.734561,
  "server": "cloudflare",
  "tries": [
   200

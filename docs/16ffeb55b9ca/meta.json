@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/departments/policies/guidelines_planning_signs_interurban_roads",
- "checked": "2026-12-13T15:00:38Z",
+ "checked": "2026-12-20T06:38:01Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/guidelines_planning_signs_interurban_roads",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5210,
- "secs": 0.044436,
+ "bytes": 5209,
+ "secs": 0.032869,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [
@@ -59,16 +59,7 @@
   }
  ],
  "all_links": 54,
- "new_file_links": [
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/_עדכונים לתכנון השילוט במחלפים_מהדורה 2.pdf",
-   "text": "הנחיות לתכנון השילוט במחלפים- מהדורה 2"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/עדכונים לתכנון השילוט במחלפים_מהדורה 2.pdf",
-   "text": "הנחיות לתכנון שילוט בדרכים בין-עירוניות סימון הכוונה משלים על-פני המיסעה.מהדורה 2"
-  }
- ],
+ "new_file_links": [],
  "unknown_file_links": [
   {
    "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/שילוט מורי דרך- עדכון הנחיות - מהדורה 1.pdf",

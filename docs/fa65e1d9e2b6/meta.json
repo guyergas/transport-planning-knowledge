@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/master_plans_transportation_local_authorities/he/MifratimTohniyotAv.pdf",
- "checked": "2026-12-13T14:31:40Z",
+ "checked": "2026-12-20T06:31:21Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/master_plans_transportation_local_authorities/he/MifratimTohniyotAv.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 4853709,
- "secs": 11.212346,
+ "secs": 4.197162,
  "server": "cloudflare",
  "tries": [
   200
