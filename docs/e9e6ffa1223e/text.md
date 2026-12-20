@@ -50,6 +50,7 @@
 
                     צור וידאו ותמונה עם AI
                     יוצר גלריות אמנות מקוונות
+                    Convert PPT to Video
                     PDF לסרטון
 
                       כלי משרד
@@ -299,6 +300,8 @@
 צור וידאו ותמונה עם AI
 
 יוצר גלריות אמנות מקוונות
+
+Convert PPT to Video
 
 PDF לסרטון
 
@@ -640,7 +643,7 @@ EMOZIONI Travel Magazine numero 1_2025
 
 屋外に上質な寛ぎを – OHMMコレクション
 
-Meetings November December 2026
+BIBLE LESSONS  Student - 1st Quarter of 2027
 
 College Catalogue
 
@@ -656,41 +659,41 @@ Programa de temporada. OSUG
 
 GOLDENSHIP_2026-web
 
-Food Technology News Annual Edition 2027
+PHOTO 570
 
-CANADIAN BOATING - Winter 2027
+Stance Auto Magazine: The SEMA Show 2026 — Volume 1
 
-Lowrance  - Issue 73
+FlexOffice Product Catalogue and Company Profile
 
-2027 Hape Catalog-NA
+SI333_boneco_digital
 
-Decoding Lexia Magazine
+Platinum Society Magazine ISSUE 20
 
-China & ASEAN Quarterly Q4 2026
+FxNEWS_03_26_ONLINE
 
-Real Asset Insight December 2026
+2026녹색국제금융포럼 자료집
 
-Healthy Food Guide December 2026-January 2027
+2026_DECEMBER_Pullout
 
-Twin Diffs Nov 2026
+KMA Insight December 2026
 
-ELECTRO BITS December 2026
+PetNet Mag Gennaio/Febbraio 2027
 
-DIG Anuário CASACOR Ceará 2026 (1)
+DM 新 完整版
 
-Revista STAB: Inovação e Tecnologia no Setor Sucroenergético
+Hồ sơ Năng lực 2026 - Công ty Cổ phần Dịch vụ và Kỹ thuật SMC (Vận chuyển siêu trọng, Cẩu 25-1.250T & Điện gió)
 
-BGG Winter Ivo's Sportshop
+Revista Radar Noticias
 
-OREN_vol.23
+Enterprise Africa December 2026
 
-AI Business - September 2026
+Clarus syksy 2026
 
-The Battery Magazine December Issue 2026
+På Gränsen nr 4 december 2026
 
-Шинжлэх ухаан сэтгүүл 2026
+18.12.2026
 
-Transportnytt 10-2026
+alcyber news hisyam
 
 																	הכל
 																1234567891011121314151617181920212223242526272829303132333435363738394041424344							
@@ -827,6 +830,7 @@ ROADNUMBERS=layers&4=z?/il.gov.mot.geo://https
               על תנאי השימוש
 
           גלה את המוצרים האחרים שלנו: 
+          Convert PPT to Video,
           PDF to Video,
           צילום מדבר,
           וידאו חילופי פנים,

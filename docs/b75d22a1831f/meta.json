@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/strategic-plan-2050/he/program.pdf",
- "checked": "2026-12-13T14:33:51Z",
+ "checked": "2026-12-20T06:33:12Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/strategic-plan-2050/he/program.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 11835444,
- "secs": 11.877359,
+ "secs": 21.973122,
  "server": "cloudflare",
  "tries": [
   200

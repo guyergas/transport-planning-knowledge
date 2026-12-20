@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/FlickeringMobileBoard.pdf",
- "checked": "2026-12-13T14:33:17Z",
+ "checked": "2026-12-20T06:32:32Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/FlickeringMobileBoard.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 938453,
- "secs": 1.650604,
+ "secs": 9.401168,
  "server": "cloudflare",
  "tries": [
   200

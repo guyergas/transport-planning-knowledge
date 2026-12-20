@@ -1,12 +1,12 @@
 {
  "url": "https://fliphtml5.com/mwkkt/dcrh/31/",
- "checked": "2026-12-13T14:37:47Z",
+ "checked": "2026-12-20T06:36:53Z",
  "status": 200,
  "final_url": "https://fliphtml5.com/mwkkt/dcrh/31/",
  "content_type": "text/html",
  "redirects": 0,
- "bytes": 5331,
- "secs": 0.087238,
+ "bytes": 5390,
+ "secs": 0.049474,
  "body_head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39",
  "server": "cloudflare",
  "tries": [
@@ -25,7 +25,7 @@
  },
  "title": "תנועה ותחבורה 157 | ספטמבר 26 (Page 31) - Flipbook by תירוש הוצאה לאור | עיתונות מקצועית | FlipHTML5",
  "file_links": [],
- "all_links": 397,
+ "all_links": 400,
  "new_file_links": [],
  "unknown_file_links": []
 }
