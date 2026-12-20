@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/safety_for_public_transport_projects/he/Tashtiyot_safety%20for%20public%20transport%20projects%2008.2020.pdf",
- "checked": "2026-12-13T14:32:38Z",
+ "checked": "2026-12-20T06:32:12Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/safety_for_public_transport_projects/he/Tashtiyot_safety%20for%20public%20transport%20projects%2008.2020.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 541857,
- "secs": 1.807971,
+ "secs": 1.141536,
  "server": "cloudflare",
  "tries": [
   200

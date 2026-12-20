@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/klalim_matan_ptor_tamrurim/ar/03-2023.pdf",
- "checked": "2026-12-13T14:32:19Z",
+ "checked": "2026-12-20T06:31:54Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/klalim_matan_ptor_tamrurim/ar/03-2023.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 707047,
- "secs": 0.788552,
+ "secs": 1.599498,
  "server": "cloudflare",
  "tries": [
   200

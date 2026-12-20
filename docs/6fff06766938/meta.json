@@ -1,12 +1,12 @@
 {
  "url": "https://fs.knesset.gov.il/globaldocs/MMM/4abb8d55-f7f7-e411-80c8-00155d010977/2_4abb8d55-f7f7-e411-80c8-00155d010977_11_7744.pdf",
- "checked": "2026-12-13T14:31:36Z",
+ "checked": "2026-12-20T06:30:55Z",
  "status": 200,
  "final_url": "https://fs.knesset.gov.il/globaldocs/MMM/4abb8d55-f7f7-e411-80c8-00155d010977/2_4abb8d55-f7f7-e411-80c8-00155d010977_11_7744.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 131914,
- "secs": 0.931338,
+ "secs": 1.154194,
  "server": "",
  "tries": [
   200
