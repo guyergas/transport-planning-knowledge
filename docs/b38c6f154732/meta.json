@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/31-20-23/he/__Ayalon_Phase2_Report_21.03_(2)%20(2).pdf",
- "checked": "2026-12-13T14:33:41Z",
+ "checked": "2026-12-20T06:33:20Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/31-20-23/he/__Ayalon_Phase2_Report_21.03_(2)%20(2).pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 51763459,
- "secs": 47.653417,
+ "secs": 35.534849,
  "server": "cloudflare",
  "tries": [
   200

@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/he/departments/policies/taffic-arrangements",
- "checked": "2026-12-13T14:38:34Z",
+ "checked": "2026-12-20T06:38:24Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/taffic-arrangements",
  "content_type": "text/html",
  "redirects": 1,
  "bytes": 5210,
- "secs": 0.042326,
+ "secs": 0.029851,
  "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
  "server": "cloudflare",
  "tries": [

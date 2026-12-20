@@ -1,12 +1,12 @@
 {
  "url": "https://ams3.digitaloceanspaces.com/budgetkey-files/government_decisions/techen-geometry-tzmatim.pdf",
- "checked": "2026-12-13T14:31:54Z",
+ "checked": "2026-12-20T06:31:24Z",
  "status": 200,
  "final_url": "https://ams3.digitaloceanspaces.com/budgetkey-files/government_decisions/techen-geometry-tzmatim.pdf",
  "content_type": "",
  "redirects": 0,
  "bytes": 62276841,
- "secs": 3.212136,
+ "secs": 2.014561,
  "server": "",
  "tries": [
   200
