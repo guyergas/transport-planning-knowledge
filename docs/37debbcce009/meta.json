@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_opening.pdf",
- "checked": "2026-12-13T14:33:24Z",
+ "checked": "2026-12-20T06:39:43Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_opening.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 481584,
- "secs": 1.113755,
+ "secs": 0.87622,
  "server": "cloudflare",
  "tries": [
   200

@@ -1,12 +1,12 @@
 {
  "url": "https://ramibox.com/taba/9508072/",
- "checked": "2026-12-13T14:31:35Z",
+ "checked": "2026-12-20T06:31:04Z",
  "status": 200,
  "final_url": "https://ramibox.com/taba/9508072/",
  "content_type": "text/html; charset=UTF-8",
  "redirects": 0,
  "bytes": 61797,
- "secs": 1.411355,
+ "secs": 3.164721,
  "server": "cloudflare",
  "tries": [
   200

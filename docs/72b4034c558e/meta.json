@@ -1,19 +1,39 @@
 {
  "url": "https://inbart.net.technion.ac.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D-%D7%9C%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9/",
- "checked": "2026-12-13T14:32:11Z",
+ "checked": "2026-12-20T06:57:36Z",
  "status": 200,
- "final_url": "https://inbart.net.technion.ac.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D-%D7%9C%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9/",
+ "final_url": "http://web.archive.org/web/20241222215206id_/https://inbart.net.technion.ac.il/%d7%9e%d7%93%d7%a8%d7%99%d7%9b%d7%99%d7%9d-%d7%9c%d7%9e%d7%a9%d7%aa%d7%9e%d7%a9/",
  "content_type": "text/html; charset=UTF-8",
  "redirects": 0,
- "bytes": 47141,
- "secs": 1.93269,
+ "bytes": 34553,
+ "secs": 133.166821,
+ "error": "inbart.net.technion.ac.il port 443 after 136318 ms: Couldn't connect to server\ncurl: (28) Failed to connect to inbart.net.technion.ac.il port 443 after 134168 ms: Couldn't connect to server\ncurl: (28) Failed to connect to inbart.net.technion.ac.il port 443 after 133166 ms: Couldn't connect to server",
+ "http_status": 0,
  "server": "",
  "tries": [
-  200
+  0,
+  0,
+  0
  ],
  "id": "72b4034c558e",
  "kind": "html",
- "result": "ok",
+ "result": "ok (archive copy 20241222)",
+ "browser": {
+  "url": "https://inbart.net.technion.ac.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D-%D7%9C%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9/",
+  "retry_error": "Error('Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://inbart.net.technion.ac.il/%D7%9E%D7%93%D7%A8%D7%99%D7%9B%D7%99%D7%9D-%D7%9C%D7%9E%D7%A9%D7%AA%D7%9E%D7%A9/\\nCall log:\\n  - navigating to \"htt",
+  "status": 0,
+  "final_url": "chrome-error://chromewebdata/",
+  "content_type": "text/html",
+  "redirects": 1
+ },
+ "archive_snapshot": "20241222215206",
+ "archive_url": "http://web.archive.org/web/20241222215206/https://inbart.net.technion.ac.il/%d7%9e%d7%93%d7%a8%d7%99%d7%9b%d7%99%d7%9d-%d7%9c%d7%9e%d7%a9%d7%aa%d7%9e%d7%a9/",
+ "via": "wayback",
+ "first_try": {
+  "status": 0,
+  "result": "error 0",
+  "server": ""
+ },
  "title": "מדריכים למשתמש – מערכת ענבר – עיצוב וניהול בקרת רמזורים",
  "file_links": [],
  "all_links": 23,

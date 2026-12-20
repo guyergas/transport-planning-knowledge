@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/galay_ramzor.pdf",
- "checked": "2026-12-13T14:33:17Z",
+ "checked": "2026-12-20T06:39:36Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/galay_ramzor.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 9953295,
- "secs": 11.472409,
+ "secs": 19.204135,
  "server": "cloudflare",
  "tries": [
   200

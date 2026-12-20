@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/parking_planning_guidelines/he/parkingE.pdf",
- "checked": "2026-12-13T14:31:49Z",
+ "checked": "2026-12-20T06:31:19Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/parking_planning_guidelines/he/parkingE.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 4645617,
- "secs": 12.245222,
+ "secs": 13.37663,
  "server": "cloudflare",
  "tries": [
   200

@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/public_transport_in_traffic_circles/he/Principles-for-integrating-preferred-public-transportation-into-traffic-circles.pdf",
- "checked": "2026-12-13T14:32:48Z",
+ "checked": "2026-12-20T06:38:59Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/public_transport_in_traffic_circles/he/Principles-for-integrating-preferred-public-transportation-into-traffic-circles.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 9846460,
- "secs": 13.123416,
+ "secs": 17.899263,
  "server": "cloudflare",
  "tries": [
   200
