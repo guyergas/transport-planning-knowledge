@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/traffic_circle_planning_guidelines/he/MaagalieTnuaa.pdf",
- "checked": "2026-12-13T14:32:01Z",
+ "checked": "2026-12-20T06:31:33Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/traffic_circle_planning_guidelines/he/MaagalieTnuaa.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 337528,
- "secs": 1.150237,
+ "secs": 0.617232,
  "server": "cloudflare",
  "tries": [
   200

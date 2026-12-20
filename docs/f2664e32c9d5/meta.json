@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/Hanhayot_looping.pdf",
- "checked": "2026-12-13T14:34:05Z",
+ "checked": "2026-12-20T06:34:01Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/Hanhayot_looping.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 802735,
- "secs": 1.321679,
+ "secs": 1.310444,
  "server": "cloudflare",
  "tries": [
   200
