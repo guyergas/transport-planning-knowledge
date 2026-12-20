@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/public_transportation_development_2015/ar/Tashtiyot_public%20transportation%20development%202015.pdf",
- "checked": "2026-12-13T14:31:37Z",
+ "checked": "2026-12-20T06:31:01Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/public_transportation_development_2015/ar/Tashtiyot_public%20transportation%20development%202015.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 10450368,
- "secs": 13.447976,
+ "secs": 8.376616,
  "server": "cloudflare",
  "tries": [
   200
