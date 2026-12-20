@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/public_transportation_development_ashkelon_sub-district/he/hovert_sketch_doch_mesakem_Ashkelon.pdf",
- "checked": "2026-12-13T14:31:44Z",
+ "checked": "2026-12-20T06:31:12Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/public_transportation_development_ashkelon_sub-district/he/hovert_sketch_doch_mesakem_Ashkelon.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 8344456,
- "secs": 13.949289,
+ "secs": 11.502081,
  "server": "cloudflare",
  "tries": [
   200

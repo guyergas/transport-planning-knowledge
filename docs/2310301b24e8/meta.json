@@ -1,12 +1,12 @@
 {
  "url": "https://www.online.mod.gov.il/Online2016/Documents/General/Binuy/Instructions/IdfCampInst.pdf",
- "checked": "2026-12-13T14:31:46Z",
+ "checked": "2026-12-20T06:31:14Z",
  "status": 200,
  "final_url": "https://www.online.mod.gov.il/Online2016/Documents/General/Binuy/Instructions/IdfCampInst.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2480674,
- "secs": 1.23033,
+ "secs": 1.369442,
  "server": "",
  "tries": [
   200

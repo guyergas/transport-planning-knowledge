@@ -1,12 +1,12 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/report_64_65_082016/he/files_maakavim_16.pdf",
- "checked": "2026-12-13T14:33:01Z",
+ "checked": "2026-12-20T06:33:05Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/report_64_65_082016/he/files_maakavim_16.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3993839,
- "secs": 5.348623,
+ "secs": 8.772135,
  "server": "cloudflare",
  "tries": [
   200
