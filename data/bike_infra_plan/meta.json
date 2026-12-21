@@ -4,7 +4,8 @@
  "page": "https://data.gov.il/",
  "ckan": "bph_infra_plan",
  "search": "אופניים",
- "checked": "2026-11-17T05:18:35Z",
+ "refresh_days": 30,
+ "checked": "2026-12-21T09:48:55Z",
  "metadata_modified": "2026-08-12T09:52:35.232394",
  "resources": [
   {

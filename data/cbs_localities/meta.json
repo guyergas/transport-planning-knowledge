@@ -3,10 +3,11 @@
  "title": "קובץ יישובים 2025 – הלמ\"ס (ארצי)",
  "page": "https://www.cbs.gov.il/he/publications/Pages/2019/%D7%99%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D-%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C.aspx",
  "url": "https://www.cbs.gov.il/he/publications/doclib/2019/ishuvim/bycode2025.xlsx",
- "refresh_days": 180,
- "checked": "2026-11-17T04:58:41Z",
+ "refresh_days": 30,
+ "checked": "2026-12-21T09:43:04Z",
  "file": "bycode2025.xlsx",
  "status": 200,
+ "via": "https://www.cbs.gov.il/he/publications/doclib/2019/ishuvim/bycode2025.xlsx",
  "bytes": 314028,
  "sha256": "f7b3409af6631baaf40020aa1530c3dab2bea73ffb49fc86877d9d32ef68ca8c",
  "files": [

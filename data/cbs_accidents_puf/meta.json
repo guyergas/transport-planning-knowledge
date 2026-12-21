@@ -4,9 +4,8 @@
  "page": "https://data.gov.il/",
  "ckan": "2023-puf",
  "search": "תאונות דרכים נפגעים",
- "refresh_days": 90,
- "force": true,
- "checked": "2026-11-17T05:05:29Z",
+ "refresh_days": 30,
+ "checked": "2026-12-21T09:42:13Z",
  "metadata_modified": "2026-03-16T10:44:55.593047",
  "resources": [
   {

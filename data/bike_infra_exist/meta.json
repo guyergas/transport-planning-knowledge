@@ -3,8 +3,9 @@
  "title": "שבילי אופניים – תשתית רכיבה קיימת, משרד התחבורה (ארצי)",
  "page": "https://data.gov.il/",
  "ckan": "bph_infra_exist",
- "checked": "2026-11-17T05:20:23Z",
- "metadata_modified": "2026-10-22T06:24:06.897674",
+ "refresh_days": 30,
+ "checked": "2026-12-21T09:49:09Z",
+ "metadata_modified": "2026-12-07T10:04:02.633689",
  "resources": [
   {
    "name": "BPH_INFRA_EXIST_SHP",
@@ -12,28 +13,24 @@
    "file": "abb1f19f_BPH_INFRA_EXIST_SHP.zip",
    "status": 200,
    "via": "https://e.data.gov.il/dataset/c425e549-60b4-4523-badd-de6886d81306/resource/abb1f19f-4482-40df-9da8-bf0bf126bf9e/download/bph_infra_exist.zip",
-   "bytes": 3002432,
-   "sha256": "a51e5d21f75a434e02f9056fba6d64e051f389c7efef1bc610cb167648ce70bb",
+   "bytes": 3131077,
+   "sha256": "02c31ce6e61f50321616d0d1bfcfd22c98232c4ff0b654626fb5e9010aafd524",
    "files": [
     {
-     "name": "BPH_Infra_Exist.dbf",
-     "bytes": 76213182
-    },
-    {
      "name": "BPH_Infra_Exist.sbn",
-     "bytes": 131700
+     "bytes": 139012
     },
     {
      "name": "BPH_Infra_Exist.sbx",
-     "bytes": 2564
+     "bytes": 2764
     },
     {
      "name": "BPH_Infra_Exist.shp",
-     "bytes": 2498100
+     "bytes": 2623804
     },
     {
      "name": "BPH_Infra_Exist.shx",
-     "bytes": 113300
+     "bytes": 120412
     },
     {
      "name": "BPH_Infra_Exist.lyr",
@@ -46,6 +43,10 @@
     {
      "name": "BPH_Infra_Exist.cpg",
      "bytes": 5
+    },
+    {
+     "name": "BPH_Infra_Exist.dbf",
+     "bytes": 75692569
     }
    ],
    "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-bike_infra_exist/abb1f19f_BPH_INFRA_EXIST_SHP.zip"
@@ -56,12 +57,12 @@
    "file": "eaa9f579_BPH_INFRA_EXIST_KMZ.zip",
    "status": 200,
    "via": "https://e.data.gov.il/dataset/c425e549-60b4-4523-badd-de6886d81306/resource/eaa9f579-05c9-435f-b5af-a25be63b91ba/download/bph_infra_exist_kmz.zip",
-   "bytes": 3034188,
-   "sha256": "7cad22631b2ec824212976ecf73e4b28966f06c5788b24516fe78767c0e30f76",
+   "bytes": 3142852,
+   "sha256": "99aebbf73f8a6058ff7e1103b6739304026c14590376390f737749bed622e58d",
    "files": [
     {
      "name": "BPH_Infra_Exist.kmz",
-     "bytes": 3067577
+     "bytes": 3183316
     }
    ],
    "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-bike_infra_exist/eaa9f579_BPH_INFRA_EXIST_KMZ.zip"
@@ -72,8 +73,8 @@
    "file": "6c6f191a_BPH_INFRA_EXIST_CSV.csv",
    "status": 200,
    "via": "https://e.data.gov.il/dataset/c425e549-60b4-4523-badd-de6886d81306/resource/6c6f191a-0839-411d-ac4f-59abe36a3593/download/bph_infra_exist.csv",
-   "bytes": 8503874,
-   "sha256": "5c588e90d9ba3f7a72e71b81e7b02483b2f0854d0d9084987d1d02d44f115a14",
+   "bytes": 9164824,
+   "sha256": "c08e3349bbb72f255d4e82ce5653493985065c57cd9f2492ef1817c540f63768",
    "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-bike_infra_exist/6c6f191a_BPH_INFRA_EXIST_CSV.csv"
   },
   {
@@ -82,24 +83,24 @@
    "file": "9a975431_מטאדאטה.xlsx",
    "status": 200,
    "via": "https://e.data.gov.il/dataset/c425e549-60b4-4523-badd-de6886d81306/resource/9a975431-705b-4f22-9f0d-a483c718da67/download/bph_infra_exist_metadata.xlsx",
-   "bytes": 10514,
-   "sha256": "54f380bd4a6fa0d0a6ea451c37e74da695c3bda07a09fc615db52ab8db13199f",
+   "bytes": 20014,
+   "sha256": "b0f35aae73aa77a6f99dddfdf820b50053184e25cb210cd3b5950b801b5436ca",
    "files": [
     {
-     "name": "[Content_Types].xml",
-     "bytes": 1168
+     "name": "[trash]/0000.dat",
+     "bytes": 340
     },
     {
-     "name": "_rels/.rels",
-     "bytes": 588
+     "name": "[trash]/0002.dat",
+     "bytes": 229
     },
     {
-     "name": "xl/_rels/workbook.xml.rels",
-     "bytes": 698
+     "name": "[trash]/0001.dat",
+     "bytes": 244
     },
     {
      "name": "xl/worksheets/sheet1.xml",
-     "bytes": 17048
+     "bytes": 17262
     },
     {
      "name": "xl/workbook.xml",
@@ -107,7 +108,7 @@
     },
     {
      "name": "xl/sharedStrings.xml",
-     "bytes": 10009
+     "bytes": 10016
     },
     {
      "name": "xl/styles.xml",
@@ -122,12 +123,72 @@
      "bytes": 756
     },
     {
-     "name": "docProps/core.xml",
-     "bytes": 593
+     "name": "[trash]/0003.dat",
+     "bytes": 297
     },
     {
      "name": "docProps/app.xml",
      "bytes": 785
+    },
+    {
+     "name": "customXml/item1.xml",
+     "bytes": 14922
+    },
+    {
+     "name": "customXml/itemProps1.xml",
+     "bytes": 201
+    },
+    {
+     "name": "customXml/item2.xml",
+     "bytes": 219
+    },
+    {
+     "name": "customXml/itemProps2.xml",
+     "bytes": 201
+    },
+    {
+     "name": "customXml/_rels/item1.xml.rels",
+     "bytes": 296
+    },
+    {
+     "name": "customXml/_rels/item2.xml.rels",
+     "bytes": 296
+    },
+    {
+     "name": "[trash]/0004.dat",
+     "bytes": 368
+    },
+    {
+     "name": "xl/_rels/workbook.xml.rels",
+     "bytes": 1124
+    },
+    {
+     "name": "customXml/item3.xml",
+     "bytes": 587
+    },
+    {
+     "name": "customXml/itemProps3.xml",
+     "bytes": 201
+    },
+    {
+     "name": "docProps/custom.xml",
+     "bytes": 402
+    },
+    {
+     "name": "customXml/_rels/item3.xml.rels",
+     "bytes": 296
+    },
+    {
+     "name": "_rels/.rels",
+     "bytes": 735
+    },
+    {
+     "name": "docProps/core.xml",
+     "bytes": 593
+    },
+    {
+     "name": "[Content_Types].xml",
+     "bytes": 1689
     }
    ],
    "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-bike_infra_exist/9a975431_מטאדאטה.xlsx"
