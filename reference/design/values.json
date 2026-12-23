@@ -1004,6 +1004,16 @@
     "reason": "Beyond about 3 km walking is not a realistic access mode to a bus stop."
    }
   },
+  "ped_settlement_walk_max_m": {
+   "value": 400,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Walking distance along the network from a stop to a settlement centre: beyond it the report asks for a site check of the pedestrian access.",
+   "source": {
+    "decision": "אושר – גיא האציל את ההחלטה לשיחת התכנון (23.12.2026)",
+    "reason": "הערך שהיה כתוב בנוסח הדוח; הערכה, לא מהנחיה."
+   }
+  },
   "junction_approach_grade_by_speed": {
    "value": {
     "100": {
