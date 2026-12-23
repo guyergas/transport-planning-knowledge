@@ -1598,6 +1598,16 @@
     "reason": "Half the distance between the target v/c (0.95) and a failing element at 1.05; above the noise of the assignment."
    }
   },
+  "screen_hybrids_max": {
+   "value": 4,
+   "unit": "versions",
+   "method_parameter": true,
+   "note": "Alternatives planner, screening: the hybrids of the versions found that are tried in one round (by the gain expected at the junction they take over). Another round runs only after one that found a better version.",
+   "source": {
+    "decision": "הערכה, שלב 6ב, 23.12.2026 – ממתין לאישור גיא",
+    "reason": "On one real project 12 hybrids gave no version better than the ones they were made of, at a third of the time of the search."
+   }
+  },
   "screen_full_max": {
    "value": 15,
    "unit": "assignments",
