@@ -1577,6 +1577,36 @@
     "quote": "תכנון מפורט של מעל 3 שנים"
    },
    "verified": "image"
+  },
+  "screen_assign_iters": {
+   "value": 3,
+   "unit": "iterations",
+   "method_parameter": true,
+   "note": "Alternatives planner, screening only: the iterations of the short assignment of a network whose roads changed. It starts from the link costs of the nearest fully assigned network. Never a reported result.",
+   "source": {
+    "decision": "הערכה, שלב 6ב, 23.12.2026 – ממתין לאישור גיא",
+    "reason": "Measured on one real project (a new road, a banned turn, both peaks): mean deviation 1-2% and at most 21% on the arms of the junctions against the converged assignment; a fourth iteration did not improve it."
+   }
+  },
+  "screen_recheck_dx": {
+   "value": 0.05,
+   "unit": "v/c",
+   "method_parameter": true,
+   "note": "Alternatives planner: when the full result of a final version differs from its screening by more than this in the v/c of any junction or section, the version climbs the ladder again on its own full flows.",
+   "source": {
+    "decision": "הערכה, שלב 6ב, 23.12.2026 – ממתין לאישור גיא",
+    "reason": "Half the distance between the target v/c (0.95) and a failing element at 1.05; above the noise of the assignment."
+   }
+  },
+  "screen_full_max": {
+   "value": 15,
+   "unit": "assignments",
+   "method_parameter": true,
+   "note": "Alternatives planner: the most full assignments (morning and evening together) in one search, the initial alternatives included.",
+   "source": {
+    "decision": "תוכנית העבודה, שלב 6 (הקבלה)",
+    "reason": "The acceptance criterion of stage 6; the number of final versions follows from it."
+   }
   }
  }
 }
