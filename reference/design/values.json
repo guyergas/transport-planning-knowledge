@@ -1618,6 +1618,16 @@
     "reason": "On one real project 12 hybrids gave no version better than the ones they were made of, at a third of the time of the search."
    }
   },
+  "curve_step_deg": {
+   "value": 5,
+   "unit": "deg",
+   "method_parameter": true,
+   "note": "A curve of a road the planner draws is written as a polygon around its arc, one vertex every 5 degrees at the most; a sharper vertex on such a road is a break.",
+   "source": {
+    "decision": "המערכת, 24.12.2026 (הערכה, לאישור גיא)",
+    "reason": "הערכה: ב-R=220 מ' המרחק בין הקשת למצולע הוא עד 0.2 מ', פחות מדיוק הציור."
+   }
+  },
   "screen_full_max": {
    "value": 15,
    "unit": "assignments",
