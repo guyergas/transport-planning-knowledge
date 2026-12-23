@@ -963,7 +963,7 @@
     }
    },
    "unit": "heavy = trucks + buses per day; trucks16 = trucks over 16 t per day",
-   "note": "Required containment levels of permanent safety barriers on interurban roads (EN 1317-2): single carriageway N2, raised to H1 / H2 on high embankment or high-risk zone above 1,500 / 3,000 heavy per day, H4 with high third-party risk and trucks over 500; dual / expressway H1, H2 above 3,000 heavy or next to a bus lane, H4 at third-party risk or in a main-axis median with trucks over 1,000.",
+   "note": "Required containment levels of permanent safety barriers on interurban roads (EN 1317-2): single carriageway N2, raised to H1 / H2 on high embankment or high-risk zone above 1,500 / 3,000 heavy per day, H4 with high third-party risk and trucks over 500; dual / expressway H1, H2 above 3,000 heavy or next to a bus lane, H4 at third-party risk or in a main-axis median with trucks over 1,000. Traffic volume for the calculation (notes to table 4.11, \"נפח התנועה לחישוב\", same page): single carriageway – both directions together; dual carriageway – the roadside barrier and a separate median barrier by the volume of their own carriageway, a median barrier shared by both carriageways by the whole road. The guideline gives no directional split: a carriageway taken as half of both directions is an estimate.",
    "source": {
     "doc": "e6323abc246b",
     "page": 43,
