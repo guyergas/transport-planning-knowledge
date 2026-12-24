@@ -1737,6 +1737,48 @@
     "decision": "המערכת, 24.12.2026 (הערכה, לאישור גיא)",
     "reason": "הערכה: שול ימני מלא הוא עד כ-3 מ'; מטר אחד מרווח. לא נקרא מדף של הנחיה."
    }
+  },
+  "plan_layer_roles": {
+   "value": {
+    "ציר": [
+     "HW-ALGN(-\\d+)?",
+     "HW-SRVC-ALGN",
+     "HW-AGRC-ALGN"
+    ],
+    "שפת מיסעה": [
+     "HW-TRWY"
+    ],
+    "שפת שול": [
+     "HW-SHLD"
+    ],
+    "קו נתיב": [
+     "TR-MARK-80[1269]-[0-9.]+-[0-9.]+",
+     "TR-MARK-803-\\d+",
+     "TR-MARK-808-[0-9.]+-[0-9.]+",
+     "TR-MARK-WHT-(HH|1H|11|12|21|22|24|31H|312|33)"
+    ],
+    "קו עצירה": [
+     "TR-MARK-WHT-810"
+    ],
+    "אי": [
+     "(HW|TR)-CURB-ILND"
+    ],
+    "חץ": [
+     "TR-MARK-ARW-BL"
+    ],
+    "שם": [
+     "HW-ALGN-NAME(-\\d+)?",
+     "HW-SRVC-NAME",
+     "HW-AGRC-NAME"
+    ]
+   },
+   "unit": "regular expressions on a layer's whole name",
+   "method_parameter": true,
+   "note": "Reading a designer's plan (DWG): the role the reader proposes for a layer that carries a name of the MOT CAD spec's standard layer list. A proposal only: a person approves the layer map. Not proposed on purpose: HW-EOP (edge of pavement: beside HW-TRWY it would be a second edge on each side), HW-CURB (a kerb is the carriageway's edge only where no traveled-way line is drawn), TR-MARK-WHT-815 (the painted lines of a channelizing island, not its outline), the orange 9xx markings and TR-MARK-ORG-815 (temporary arrangements, drawn over the permanent ones), TR-MARK-503 (yellow), TR-MARK-WHT / TR-MARK-YLW with no pattern (any continuous line), 804 (cycle), 811 (crossing), AB- layers (as built).",
+   "source": {
+    "decision": "המערכת, 24.12.2026 (הערכה, לאישור גיא)",
+    "reason": "לפי התיאורים ברשימת השכבות של מפרט תיב\"מ (CAD), טיוטה 2021 (שורה 169; reference/cad/Layer-List_DRAFT_210609.xlsx, הטקסט ב-reference/cad/layers.tsv): HW-ALGN 'קו מרכזי לכביש (ציר כביש)', HW-TRWY 'קו חיצוני של מיסעה (קצה מיסעה)', HW-SHLD 'שוליים', TR-MARK-801-1-2 'סימוני צבע 801 - דרך עירונית נתיב המשכי בקטע', TR-MARK-808-1-1 'מלבנים קצרים בנתיבים המשנים את יעודם', TR-MARK-WHT-810 'סימוני צבע - קו עצירה', HW-CURB-ILND 'אבן אי תנועה', TR-MARK-ARW-BL 'שכבה להכנסת בלוקים - חיצי תנועה', HW-ALGN-NAME 'שם או מספר כביש'. משמעות מספרי הסימון (801, 802, 803, 806, 809) נלקחה מתיאורי הרשימה בלבד, ולא נבדקה מול לוח התמרורים. הרשימה מסומנת DRAFT."
+   }
   }
  }
 }

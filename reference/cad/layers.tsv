@@ -1,0 +1,2209 @@
+# Layer-List_DRAFT_210609.xlsx: 2207 rows
+sheet	layer	he	en	linetype	color
+General	0-XREF	הצמדת Xref	Xref's Attachment	Continuous	7
+General	0-IMAGE	הצמדה Image	image Attachment	Continuous	7
+General	0-NOTE	הערות וכיתובים כלליים	General Notes	Continuous	7
+General	0-NOTE-13	הערות וכיתובים	Notes	Continuous	7
+General	0-NOTE-BLU	הערות וכיתובים	Notes	Continuous	7
+General	0-NOTE-CYN	הערות וכיתובים	Notes	Continuous	7
+General	0-NOTE-GRN	הערות וכיתובים	Notes	Continuous	7
+General	0-NOTE-RED	הערות וכיתובים	Notes	Continuous	7
+General	0-NOTE-YLW	הערות וכיתובים	Notes	Continuous	7
+General	0-FRM-8	מסגרת בלתי נראית להדפסת גיליון	Invisible frame for plotting sheet	Continuous	8
+General	0-FRM-A0	מסגרת גיליון A0	Standard A0 paper size	Continuous	7
+General	0-FRM-A1	מסגרת גיליון A1	Standard A1 paper size	Continuous	7
+General	0-FRM-A2	מסגרת גיליון A2	Standard A2 paper size	Continuous	7
+General	0-FRM-A3	מסגרת גיליון A3	Standard A3 paper size	Continuous	7
+General	0-FRM-A4	מסגרת גיליון A4	Standard A4 paper size	Continuous	7
+General	0-FRM-BLU	גבולות מסגרת	Frame borders	Continuous	7
+General	0-FRM-CYN	גבולות מסגרת	Frame borders	Continuous	7
+General	0-FRM-MGN	גבולות מסגרת	Frame borders	Continuous	7
+General	0-FRM-YLW	גבולות מסגרת	Frame borders	Continuous	7
+General	0-FRM-GRN	גבולות מסגרת	Frame borders	Continuous	7
+General	0-FRM-RED	גבולות מסגרת	Frame borders	Continuous	7
+General	0-GRID	רשת	Grid	Continuous	7
+General	0-NORT-BL	שכבת הכנסת סמל חץ צפון	Standard North Arrow Insert Layer	Continuous	7
+General	0-KEY-BL	שכבת הכנסת בלוק מפתח גיליונות	Key Plan Block Insert Layer	Continuous	7
+General	0-KEY-PLAN	רקע כללית למפתח גיליונות	General Background for Key Plan	Continuous	7
+General	0-KEY-FRM	מסגרות למפתח גיליונות בהתאם לחלוקת גיליונות	Key Plan Frames	Continuous	7
+General	0-KEY-N	כיתובים של מפתח גיליונות (מספר גיליון ....)	Key Plan Notes (Sheet Number …)	Continuous	7
+General	0-KEY-FRM-CRNT	מסגרת של גיליון נוכחי במפתח גיליונות	Key Plan Current Sheet Frame	Continuous	253
+General	0-LGND-BL	שכבת הכנסת מקרא	Legend Insert Layer	Continuous	7
+General	0-LGND-T	כיתובים במקרא	Legend Text	Continuous	7
+General	0-LOGO-BL	שכבת הכנסת לוגו	Logo Insert Layer	Continuous	7
+General	0-SHET-BL	שכבת הכנסת בלוקים לגיליון	Sheet Blocks Insert Layer	Continuous	7
+General	0-TTL-BL	שכבת הכנסת בלוק שדה הכותרת לגיליון	Title Block Insert Layer	Continuous	7
+General	0-VIEW	Viewports	Viewports	Continuous	7
+General	0-UPDT-?	סימון עדכונים בתכנית (עננים ומשולש עם מספר מהדורה)	Marking updates in the program (clouds and triangle with edition number)	Continuous	7
+General	0-HELP	שכבת עזר לא להדפסה לשימוש הכנת מפרט בלבד	Non-printed auxiliary layer for use only in Manual CAD	Continuous	6
+General	??-????-BL	שכבת הכנסת סמל	Block Insert Layer	Continuous	
+General	??-????-BND	גבול	Boundary	Continuous	
+General	??-????-CNCL	ביטול (פנוי , פירוק , העתקה ..) של אלמנט	Cancel	Continuous	
+General	??-????-CT	מרכז	Center	Continuous	
+General	??-????-D	מידות	Dimensioning	Continuous	
+General	??-????-DT	פרטים	Details	Continuous	
+General	??-????-ELEV	גבהים	Elevations	Continuous	
+General	??-????-EQ	ציוד	Equipment	Continuous	
+General	??-????-EX	קיים	Existing	Continuous	
+General	??-????-F	רהיט	Furniture	Continuous	
+General	??-????-GB	על הקרקע	Ground-based	Continuous	
+General	??-????-H	מילויים	Hatch	Continuous	
+General	??-????-HD	קו נסתר	Hidden Line	Hidden	
+General	??-????-IC	בתקרה	In Ceiling	Continuous	
+General	??-????-IF	תשתית	Infrastructure	Continuous	
+General	??-????-LF	שמאל	Left	Continuous	
+General	??-????-N	הערות	Notes	Continuous	
+General	??-????-OH	מעל הקרקע	Overhead	Continuous	
+General	??-????-OW	על הקיר	On Wall	Continuous	
+General	??-????-RM	פינוי , פירוק	Removal , Demolition	Continuous	
+General	??-????-RT	ימן	Right	Continuous	
+General	??-????-SL	שרוול	Sleeve	Continuous	
+General	??-????-T	כיתובים	Text	Continuous	
+General	??-????-UF	מתחת לריצפה	Under Floor	Continuous	
+General	??-????-UG	מתחת לקרקע	Under Ground	Continuous	
+AR	AR-CAVE	מערה	Сave	Continuous	
+AR	AR-DIM	מידות וקואורדינאטות	Archeological Dimensioning and Coordinate Locations	Continuous	
+AR	AR-GRAV	קבר	Grave	Continuous	
+AR	AR-NOTE	הערות כלליות	General Notes	Continuous	
+AR	AR-SITE	אתר ארכיאולוגי	Archeological Site	Dashed2	
+AR	AR-SITE-H	אתר ארכיאולוגי- מילוי	Archeological Site - Hatch	Continuous	
+AR	AR-SITE-BND	אתר ארכיאולוגי- גבול (עבור מילוי Hatch )	Archeological Site -Boubdary	Continuous	
+AR	AR-STRC	מבנים ארכיאולוגיים	Archeological Structures & Components	Continuous	
+AR	AR-TEXT	כיתובים	Text	Continuous	
+AR	AR-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+AT	AT-CT	קו מרכזי (ציר)	Center Line	Center	
+AT	AT-DIM	מידות	Dimensioning	Continuous	
+AT	AT-GRID	רשת צירים	Grid	Dashed	
+AT	AT-VIEW-LINE	קו מבט	View Line	Continuous	
+AT	AT-HD	קו ניסתר	Hidden Line	Hidden	
+AT	AT-HTCH	מילוי	Hatch	Continuous	
+AT	AT-TEXT	כיתובים	Text	Continuous	
+AT	AT-OPEN	פתחים	Opening	Continuous	
+AT	AT-CEIL	מפלס תקרה (מדריגות, רמפות)	Ceiling Level	Continuous	
+AT	AT-CEIL-T	מפלס תקרה - כיתובים	Ceiling Level - Text	Continuous	
+AT	AT-CEIL-D	מפלס תקרה - מידות	Ceiling Level - Dimensions	Continuous	
+AT	AT-CEIL-HD	מפלס תקרה (מדריגות, רמפות) - קו ניסתר	Ceiling Level - Hidden	Hidden	
+AT	AT-CEIL-OPEN	מפלס תקרה פתח	Ceiling Level - Open	Hidden	
+AT	AT-CEIL-EL-CHNL	מפלס תקרה - תעלת חשמל	Ceiling Level - Electrical Channel	Hidden	
+AT	AT-CEIL-TC-CHNL	מפלס תקרה - תעלת תקשורת	Ceiling Level - Telecommunication Channel	Hidden	
+AT	AT-CEIL-AC-CHNL	מפלס תקרה - תעלת מזוג אוויר	Ceiling Level - Air Conditioning Channel	Hidden	
+AT	AT-FLOR	מפלס רצפה (מדריגות, רמפות)	Floor Level	Continuous	
+AT	AT-FLOR-T	מפלס רצפה - כיתובים	Floor Level - Text	Continuous	
+AT	AT-FLOR-OPEN	מפלס רצפה פתח	Floor Level - Open	Continuous	
+AT	AT-FLOR-HD	מפלס רצפה (מדריגות, רמפות) - קו ניסתר	Floor Level - Hidden	Hidden	
+AT	AT-DOOR-BL	שכבת הכנסת בלוקים של דלתות	Doors Blocks Insert Layer	Continuous	8
+AT	AT-WIND-BL	שכבת הכנסת בלוקים של חלונות	Windows Blocks Insert Layer	Continuous	252
+AT	AT-MTRL-BL	שכבת הכנסת בלוקים של סוג חומר (נגרות, מסגרות, אלומיניאום)	Material Type Blocks Insert Layer	Continuous	252
+AT	AT-F-FIX	רהיט קבוע	Furniture Fixed	Continuous	
+AT	AT-F-FIX-BL	שכבת הכנסת בלוקים של רהיט קבוע	Furniture Fixed Blocks Insert Layer	Continuous	
+AT	AT-F-BL	שכבת הכנסת בלוקים של רהיט	Furniture Blocks Insert Layer	Continuous	
+AT	AT-F-PRDC	רהיט לייצור	Furniture for Production	Continuous	
+AT	AT-F-ACQR	רהיט קנוי	Acquired Furniture	Continuous	
+AT	AT-F-EXTR	רהיט חוץ	Exterior Furniture	Continuous	
+AT	AT-ROOF	גג	Roof	Continuous	
+AT	AT-ROOF-TYPE-1	סוג 1 של גג	Roof Type 1	Continuous	
+AT	AT-ROOF-TYPE-2	סוג 2 של גג	Roof Type 2	Continuous	
+AT	AT-ROOF-TYPE-1-H	סוג 1 של גג -מילוי	Roof Type 1 - Hatch	Continuous	
+AT	AT-ROOF-TYPE-2-H	סוג 2 של גג -מילוי	Roof Type 2 - Hatch	Continuous	
+AT	AT-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+AT	AT-FLOW-DRCT	קו זרימת מים	Flow Line	Continuous	
+AT	AT-FLOW-DRCT-BL	שכבה להכנסת בלוק -חץ כיוון זרימת מים (שיפוע)	Flow Direction Arrow Insert Layer	Continuous	
+AT	AT-PAVM	ריצוף חוץ	Pavement	Continuous	
+AT	AT-PAVM-D	ריצוף חוץ - מידות	Pavement - Dimensioning	Continuous	
+AT	AT-PAVM-1	ריצוף חוץ	Pavement	Continuous	
+AT	AT-PAVM-2	ריצוף חוץ	Pavement	Continuous	
+AT	AT-PAVM-3	ריצוף חוץ	Pavement	Continuous	
+AT	AT-PAVM-H	ריצוף חוץ -מילוי	Pavement - Hatch	Continuous	
+AT	AT-PAVM-1-H	ריצוף חוץ -מילוי	Pavement - Hatch	Continuous	
+AT	AT-PAVM-2-H	ריצוף חוץ -מילוי	Pavement - Hatch	Continuous	
+AT	AT-PAVM-3-H	ריצוף חוץ -מילוי	Pavement - Hatch	Continuous	
+AT	AT-PAVM-1-D	ריצוף חוץ - מידות	Pavement - Dimensions	Continuous	
+AT	AT-PAVM-INTR	ריצוף פנים	Pavement	Continuous	
+AT	AT-PAVM-INTR-1	ריצוף פנים	Pavement	Continuous	
+AT	AT-PAVM-INTR-2	ריצוף פנים	Pavement	Continuous	
+AT	AT-PAVM-INTR-3	ריצוף פנים	Pavement	Continuous	
+AT	AT-PAVM-INTR-H	ריצוף פנים -מילוי	Pavement - Hatch	Continuous	
+AT	AT-PAVM-INTR-1-H	ריצוף פנים -מילוי	Pavement - Hatch	Continuous	
+AT	AT-PAVM-INTR-2-H	ריצוף פנים -מילוי	Pavement - Hatch	Continuous	
+AT	AT-PAVM-INTR-3-H	ריצוף פנים -מילוי	Pavement - Hatch	Continuous	
+AT	AT-TREE-BL	שכבה להכנסת בלוק - עצים הצללה	Block Insert Layer - Trees	Continuous	
+AT	AT-TREE-MARK	סימון עצים	Tree Marking	Continuous	
+AT	AT-VEGT	צמחיה	Landscaping Vegetation	Continuous	
+AT	AT-VEGT-AREA	תיחום שטחי צמחיה	Vegetation Areas Boundary Line	Continuous	
+AT	AT-VEGT-BL	שכבה להכנסת בלוק - צמחיה	Landscaping Vegetation - Block Insert Layer	Continuous	
+AT	AT-VEGT-H	שטחי צמחיה - מילוי	Vegetation Areas - Hatch	Continuous	
+AT	AT-VEGT-N	צמחיה - הערות	Vegetation - Notes	Continuous	
+AT	AT-VEGT-T	צמחיה - כיתובים	Vegetation - Text	Continuous	
+AT	AT-PLNT	גבול שטחי נטיעה	Planting Boundary	Continuous	
+AT	AT-FENC	גדר	Fence	Hidden	
+AT	AT-FENC-CONC	גדר בטון	Concrete Fence	Hidden	
+AT	AT-WALL	קיר	Wall	Continuous	
+AT	AT-WALL-CONC	קיר בטון	Concrete Wall	Continuous	
+AT	AT-WALL-CONC-20	קיר בטון	Concrete Wall	Continuous	
+AT	AT-WALL-CONC-15	קיר בטון	Concrete Wall	Continuous	
+AT	AT-WALL-BLOK	קיר בלוקים	Masonry Wall	Continuous	
+AT	AT-WALL-BLOK-20	קיר בלוקים	Masonry Wall	Continuous	
+AT	AT-WALL-GPSM	קיר גבס	Gypsum Wall	Continuous	
+AT	AT-WALL-H	קיר-מילוי	Wall - Hatch	Continuous	
+AT	AT-WALL-T	קיר - כתיבה	Wall - Text	Continuous	
+AT	AT-LA-D	פיתוח - מידות	Landscape Dimensions	Continuous	
+AT	AT-PLMB	אינסטלציה	Plumbing	Continuous	
+AT	AT-PLMB-EQ-BL	שכבת הכנסת בלוקים של ציוד לאינסטלציה	Plumbing Equipment Blocks Insert Layer	Continuous	175
+AT	AT-PLMB-HD	קו מקווקו לאינסטלציה	Plumbing Hidden Line	Hidden	
+AT	AT-PLMB-D	אינסטלציה - מידות	Plumbing Dimensions	Continuous	
+AT	AT-PLMB-T	אינסטלציה - כיתובים	Plumbing Text	Continuous	
+AT	AT-CONC	בטון	Concrete	Continuous	
+AT	AT-CONC-H	בטון -מילוי	Concrete - Hatch	Continuous	
+AT	AT-STEL	קונסטרוקציה פלדה	Structural Steel	Continuous	
+AT	AT-STEL-H	קונסטרוקציה פלדה - מילוי	Structural Steel - Hatch	Continuous	
+AU	AU-BERM	סוללה אקוסטית	Acoustic Earth Berms	Continuous	
+AU	AU-BERM-ELEV	גבהים לברמות אקוסטיות	Acoustic Berm Elevations	Continuous	
+AU	AU-DIM	מידות	Acoustic Dimensioning	Continuous	
+AU	AU-NOTE	הערות כלליות	General Notes	Continuous	
+AU	AU-TEXT	כיתובים	Text	Continuous	
+AU	AU-STRC	מבנים אקוסטיים	Acoustic Structures & Components	Continuous	
+AU	AU-WALL-ABSR	קיר אקוסטי	Absorbent Thin Acoustic Walls	Continuous	
+AU	AU-WALL-ABSR-ELEV	גבהים לקיר אקוסטי	Absorbent Thin Acoustic Walls Elevations	Continuous	
+AU	AU-WALL-RFLC	קיר רפלקטיבי	Reflective Thin Acoustic Walls	Continuous	
+AU	AU-WALL-RFLC-ELEV	גבהים לקיר רפלקטיבי	Reflective Thin Acoustic Walls Elevations	Continuous	
+AU	AU-WEDG	קצה מיגון אקוסטי	Barrier Edges	Dashed	
+AU	AU-HGHT	גובה סוללה או קיר אקוסטי ביחס לכביש	Heights of Acoustic Barrier Relative to Road	Continuous	
+AU	AU-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+DR	DR-DIM	ניקוז - מידות	Drainage Dimensioning	Continuous	
+DR	DR-DETL	פירטי ניקוז	Drainage Details	Continuous	
+DR	DR-DETL-N	פירטי ניקוז - הערות	Drainage Details Notes	Continuous	
+DR	DR-DETL-T	פירטי ניקוז - כיתובים	Drainage Details Text	Continuous	
+DR	DR-BDLN	קו אפיק	Bed Line	Dashed	
+DR	DR-BLDR	אבנים	Boulders	Continuous	
+DR	DR-BLDR-H	אבנים - מילוי	Boulders - Hatch	Continuous	
+DR	DR-FLOW-DRCT	ניקוז - חץ כיוון זרימת מים	Drainage Flow Directions Arrow	Continuous	
+DR	DR-GABN	גביונים	Location of Gabion	Continuous	
+DR	DR-GABN-CONC	גביונים עם ציפוי בטון	Gabion with a Concrete Covering	Continuous	
+DR	DR-GWEB	כוורות פלסטיק (גיאווב)	Geoweb Lining	Continuous	
+DR	DR-GWEB-H	כוורות פלסטיק (גיאווב) - מילוי	Geoweb Lining - Hatch	Continuous	
+DR	DR-GWEB-CONC	כוורות פלסטיק (גיאווב) ממולאות בטון	Geoweb Lining with Concrete Fill	Continuous	
+DR	DR-GWEB-CONC-H	כוורות פלסטיק (גיאווב) ממולאות בטון - מילוי	Geoweb Lining with Concrete Fill - Hatch	Continuous	
+DR	DR-GPVR	מרבדי דשא	Pre-Grown Grass(Turf) Pavers	Continuous	
+DR	DR-GPVR-H	מרבדי דשא - מילוי	Hatch for Grass Pavers	Continuous	
+DR	DR-PIPE-CONC	צינור בטון	Drainage Concrete Pipe	Continuous	
+DR	DR-PIPE-STEL-GB	צינור פלדה על קרקעי	Drainage Steel Pipe Ground-based	Continuous	
+DR	DR-PIPE-STEL-UG	צינור פלדה תת קרקעי	Drainage Steel Pipe Under Ground	Dashed	
+DR	DR-PIPE-PVC-GB	צינור PVC על קרקעי	Drainage PVC Pipe Ground-based	Continuous	
+DR	DR-PIPE-PVC-UG	צינור PVC תת קרקעי	Drainage PVC Pipe Under Ground	Dashed	
+DR	DR-PIPE-CNTR	ציר צינור ניקוז	Drainage Pipe Center Line	Center	
+DR	DR-PIPE-PERF	צינור שרשרי	Perforated pipe	Dashed	
+DR	DR-CLTR	מובל	Drainage Collector	Dashed	
+DR	DR-PIPE-T	צינור - הערות וכיתובים	Drainage Pipe Text	Continuous	
+DR	DR-PIPE-IL	IL צינור	Drainage Pipe Invert Level	Continuous	
+DR	DR-PIPE-TL	TL צינור	Drainage Pipe Top Level	Continuous	
+DR	DR-MNHL	שוחת ניקוז	Drainage Manhole	Continuous	
+DR	DR-MNHL-BL	שכבת להכנסת בלוק - שוחת ניקוז	Drainage Manhole Insert Layer for Block	Continuous	
+DR	DR-MNHL-T	שוחת ניקוז - הערות וכיתובים	Manhole Text	Continuous	
+DR	DR-MNHL-IL	IL שוחת ניקוז	Manhole Invert Level	Continuous	
+DR	DR-MNHL-TL	TL שוחת ניקוז	Manhole Top Level	Continuous	
+DR	DR-INLT-BL	שכבה להכנסת בלוק - קולטן	Drainage Inlet Insert Layer for Block	Continuous	
+DR	DR-INLT	קולטן	Drainage Inlet	Continuous	
+DR	DR-INLT-IL	IL קולטן	Drainage Inlet Invert Level	Continuous	
+DR	DR-INLT-TL	TL קולטן	Drainage Inlet Top Level	Continuous	
+DR	DR-DTCH	תעלה	Drain Ditch	Continuous	
+DR	DR-DTCH-HD	תעלה (קו ניסתר)	Drain Ditch Hidden	Hidden	
+DR	DR-DTCH-T	תעלה - הערות וכיתובים	Drain Ditch Text	Continuous	
+DR	DR-DTCH-IL	תעלה IL	Drain Ditch Invert Level	Continuous	
+DR	DR-DTCH-TL	תעלה TL	Drain Ditch Top Level	Continuous	
+DR	DR-DTCH-DRCT	חץ כיוון זרימת מים בתעלת ניקוז	Drain Ditch Line Flow Direction Arrow	Continuous	
+DR	DR-DTCH-DRCT-BL	שכבה להכנסת בלוק - חץ כיוון זרימת מים בתעלת ניקוז	Drain Ditch Line Flow Direction Arrow Insert Layer for Block	Continuous	
+DR	DR-DTCH-SLOP	סימון מדרון תעלה	Ditch Slope	Continuous	
+DR	DR-CULV	מעביר מים	Culvert	Continuous	
+DR	DR-CULV-T	מעביר מים - הערות וכיתובים	Culvert Text	Continuous	
+DR	DR-CULV-IL	מעביר מים IL	Culvert Invert Level	Continuous	
+DR	DR-CULV-TL	מעביר מים TL	Culvert Top Level	Continuous	
+DR	DR-CULV-CNTR	ציר מעביר מים	Culvert Culvert Center Line	Continuous	
+DR	DR-CULV-EX	מעביר מים קיים	Culvert Existing	Hidden	
+DR	DR-CULV-EX-T	מעביר מים קיים- הערות וכיתובים	Culvert Existing Text	Continuous	
+DR	DR-CULV-CNTR-EX	ציר מעביר מים קיים	Culvert Culvert Center Line Existing	Center2	
+DR	DR-HTCH	ניקוז - מילויים	Drainage Hatches	Continuous	
+DR	DR-HTCH-1	ניקוז - מילויים	Drainage Hatches	Continuous	
+DR	DR-HTCH-2	ניקוז - מילויים	Drainage Hatches	Continuous	
+DR	DR-HTCH-3	ניקוז - מילויים	Drainage Hatches	Continuous	
+DR	DR-JK	הגבה נגד ארוזיה ע''י JK	JK Lining	Continuous	
+DR	DR-JK-H	הגבה נגד ארוזיה ע''י JK - מילוי	JK Lining - Hatch	Continuous	
+DR	DR-NOTE	הערות כלליים	General Notes	Continuous	
+DR	DR-RPRP	ריפ-ראפ	Location of Riprap	Continuous	
+DR	DR-RPRP-H	ריפ-ראפ מילוי	Hatch of Riprap	Continuous	
+DR	DR-SDRY	ריפ-ראפ יבש	Dry Laid Rip Rap (Fragmented Stone)	Continuous	
+DR	DR-SDRY-H	ריפ-ראפ יבש מילוי	Hatch for Dry Laid Rip Rap (Fragmented Stone)	Continuous	
+DR	DR-SLOT	אלמנט ניקוז מחורץ	Slot Drain Element	Continuous	
+DR	DR-SLOT-BL	שכבה להכנסת בלוק - אלמנט ניקוז מחורץ	Slot Drain Element Insert Layer for Block	Continuous	
+DR	DR-SLOT-IL	אלמנט ניקוז מחורץ - IL	Slot Drain Element Invert Level	Continuous	
+DR	DR-SLOT-TL	אלמנט ניקוז מחורץ - TL	Slot Drain Element Top Level	Continuous	
+DR	DR-SLOT-DRCT	חץ כיוון זרימת מים באלמנט ניקוז מחורץ	Slot Drain Element Line Flow Direction Arrow	Continuous	
+DR	DR-SLOT-T	אלמנט ניקוז מחורץ - כיתובים	Slot Drain Element - Text	Continuous	
+DR	DR-SPLW	מגלש	Spillway	Continuous	
+DR	DR-STRC	מבני ניקוז	Drainage Structures & Components	Continuous	
+DR	DR-WSHD	קו פרשת המים	Watershed	Dashed	
+DR	DR-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+DR	BL-DR-MNHL-120	שכבת לבניית בלוק-שוחה (120-מס' עט בפלוטר)	Layer for Drainage Manhole creation (120-Plot Pen number)	Continuous	120
+DR	BL-DR-MNHL-130	שכבת לבניית בלוק-שוחה (130-מס' עט בפלוטר)	Layer for Drainage Manhole creation (130-Plot Pen number)	Dashed	130
+DR	DR-PR	חתך לאורך מתוכנן	Design Profile	Continuous	
+DR	DR-PR-ELEV	גבהים מתכננים בחתך לאורך	Design Elevations On Profiles	Continuous	
+DR	DR-PR-T	חתך לאורך מתוכנן - כיתובים	Design Profile - Text	Continuous	
+DR	DR-PR-CULV	מעביר מים בחתך לאורך	Culvert on Profile	Continuous	
+DR	DR-PR-CULV-ELEV	גבהים בחתך לאורך של מעביר מים	Culvert Elevations on Profile	Continuous	
+DR	DR-PR-CULV-T	מעביר מים בחתך לאורך- כיתובים	Culvert on Profile- Text	Continuous	
+DR	DR-PR-CONC-H	בטון בחתל לאורל - מילוי	Concrete - Hatch (on Profile)	Continuous	
+DR	DR-PR-CONC-BND	בטון בחתל לאורל - גבול למילוי	Concrete - Boundary (on Profile)	Continuous	
+DR	DR-PR-EX	פרופיל מצב קיים (קרקע)	Existing Ground Profile	Dashed	
+DR	DR-PR-EX-ELEV	גבהים קיימים בחתך לאורך	Existing Ground Profile Elevations	Continuous	
+DR	DR-PR-EX-T	פרופיל מצב קיים (קרקע)-כיתובים	Existing Ground Profile Text	Continuous	
+DR	DR-CS-CULV	מעביר מים בחתך לרוחב	Culvert on Cross Sections	Continuous	
+DR	DR-CS-CULV-ELEV	גבהים בחתך לרוחב של מעביר מים	Culvert Elevations on Cross Sections	Continuous	
+DR	DR-CS-CULV-T	מעביר מים בחתך לרוחב - כיתובים	Culvert on Cross Sections - Text	Continuous	
+DR	DR-CS-CULV	מעביר מים בחתך לרוחב	Culvert on Cross Sections	Continuous	
+DR	DR-CS-CULV-ELEV	גבהים בחתך לרוחב של מעביר מים	Culvert Elevations on Cross Sections	Continuous	
+DR	DR-CS-CULV-T	מעביר מים בחתך לרוחב - כיתובים	Culvert on Cross Sections - Text	Continuous	
+EL	EL-CABL	כבלי חשמל	Electrical Cables	Continuous	
+EL	EL-CABL-D	כבלי חשמל - מידות	Electrical Cables - Dimensioning	Continuous	
+EL	EL-CABL-DT	כבלי חשמל - פרטים	Electrical Cables - Details	Continuous	
+EL	EL-CABL-EQ	כבלי חשמל - ציוד	Cable Equipment	Continuous	
+EL	EL-CABL-HV	כבלי חשמל מתח גבוה (12.6-33KV)	Cable HV - High Voltage (12.6-33KV)	Continuous	
+EL	EL-CABL-LV	כבלי חשמל מתח נמוך (230/400V)	Cable LV - Low Voltage (230/400V)	Continuous	
+EL	EL-CABL-N	כבלי חשמל - הערות	Electrical Cables - Notes	Continuous	
+EL	EL-CABL-UPS	קווי אל-פסק UPS	Cable UPS	Continuous	
+EL	EL-COND	צינורות לכבלי חשמל	Electrical Conduits	Continuous	
+EL	EL-COND-HD	צינורות לכבלי חשמל - קו נסתר	Electrical Conduits- Hidden Line	Hidden	
+EL	EL-C	פרוזדור לקווי חשמל	Electric Main Corridor	Continuous	
+EL	EL-C-H	פרוזדור לקווי חשמל - מילוי	Electric Main Corridor - Hatch (Solid)	Continuous	
+EL	EL-C-T	פרוזדור לקווי חשמל - כיתובים	Electric Main Corridor - Text	Continuous	
+EL	EL-DIM	מידות הקשורות לחשמל	Electrical Dimensioning	Continuous	
+EL	EL-EQIP	ציוד חשמל	Electrical Equipment	Continuous	
+EL	EL-EQIP-BL	שכבה להכנסת בלוק - ציוד חשמל	Electrical Equipment- Insert Layer for Block	Continuous	
+EL	EL-EQIP-D	ציוד חשמל - מידות	Electrical Equipment - Dimensioning	Continuous	
+EL	EL-EQIP-DT	ציוד חשמל - פרטים	Electrical Equipment - Details	Continuous	
+EL	EL-EQIP-IC	ציוד חשמל בתקרה	Equipment - In Ceiling	Continuous	
+EL	EL-EQIP-N	ציוד חשמל - הערות	Electrical Equipment - Notes	Continuous	
+EL	EL-EQIP-OW	ציוד חשמל - על הקיר	Equipment - On Wall	Continuous	
+EL	EL-EQIP-T	ציוד חשמל - כיתובים	Electrical Equipment - Text	Continuous	
+EL	EL-EQIP-UF	ציוד חשמל - מתחת לרצפה	Equipment - Under Floor	Continuous	
+EL	EL-GRND	הארקה	Grounding	Continuous	
+EL	EL-GRND-D	הארקה - מידות	Grounding - Dimensioning	Continuous	
+EL	EL-GRND-DT	הארקה - פרטים	Grounding - Details	Continuous	
+EL	EL-GRND-N	הארקה - הערות	Grounding - Notes	Continuous	
+EL	EL-INFR	תשתיות חשמל	Electrical Infrastructure	Continuous	
+EL	EL-INFR-1	תשתיות חשמל	Electrical Infrastructure	Dashed2	
+EL	EL-INFR-2	תשתיות חשמל	Electrical Infrastructure	Dot2	
+EL	EL-INFR-D	תשתיות (שרוולים, תעלות, שוחות) חשמל - מידות	Infrastructure (Conduits, Manholes) - Dimensioning	Continuous	
+EL	EL-INFR-N	תשתית חשמל - הערות	Electrical Infrastructure - Notes	Continuous	
+EL	EL-INFR-T	תשתיות חשמל - כיתובים	Electrical Infrastructure - Text	Continuous	
+EL	EL-LT-AREA-A	חלוקת רמות התאורה-שטח A - גבול	Lighting Level Area A-Perimeter Line	Continuous	
+EL	EL-LT-AREA-A-H	חלוקת רמות התאורה-שטח A - מילוי	Lighting Level Area A-Hatch	Continuous	
+EL	EL-LT-AREA-B	חלוקת רמות התאורה-שטח B - גבול	Lighting Level Area B-Perimeter Line	Continuous	
+EL	EL-LT-AREA-B-H	חלוקת רמות התאורה-שטח B - מילוי	Lighting Level Area B-Hatch	Continuous	
+EL	EL-LT-AREA-C	חלוקת רמות התאורה-שטח C - גבול	Lighting Level Area C-Perimeter Line	Continuous	
+EL	EL-LT-AREA-C-H	חלוקת רמות התאורה-שטח C - מילוי	Lighting Level Area C-Hatch	Continuous	
+EL	EL-LT-AREA-D	חלוקת רמות התאורה-שטח D - גבול	Lighting Level Area D-Perimeter Line	Continuous	
+EL	EL-LT-AREA-D-H	חלוקת רמות התאורה-שטח D - מילוי	Lighting Level Area D-Hatch	Continuous	
+EL	EL-LT-CABL	כבל תאורה	Lighting Cable	Continuous	
+EL	EL-LT-CABL-UG	כבל תאורה תת קרקעי	Lighting Cable Underground	Dashed	
+EL	EL-LT-CABL-T	כבל תאורה - כיתובים	Lighting Cable - Text	Continuous	
+EL	EL-LT	תאורה	Lighting	Continuous	
+EL	EL-LT-1	תאורה	Lighting	Continuous	
+EL	EL-LT-D	תאורה - מידות	Lighting - Dimensioning	Continuous	
+EL	EL-LT-DAY	תאורה - יום	Day Lighting	Continuous	
+EL	EL-LT-DAY-1	תאורה - יום	Day Lighting	Continuous	
+EL	EL-LT-DAY-2	תאורה - יום	Day Lighting	Continuous	
+EL	EL-LT-DAY-3	תאורה - יום	Day Lighting	Continuous	
+EL	EL-LT-DT	תאורה - פרטים	Lighting - Details	Continuous	
+EL	EL-LT-EMRG	תאורת חירום ומילוט	Emergency Lighting	Continuous	
+EL	EL-LT-EQ	תאורה - ציוד	Lighting Equipment	Continuous	
+EL	EL-LT-N	תאורה - הערות	Lighting - Notes	Continuous	
+EL	EL-LT-NGHT	תאורה - לילה	Night Lighting	Continuous	
+EL	EL-LT-POLE	עמוד תאורה	Lighting Pole	Continuous	
+EL	EL-LT-POLE-BL	שכבה להכנסת בלוק - עמוד תאורה	Lighting Pole Block Insert Layer	Continuous	
+EL	EL-LT-POLE-EX-BL	שכבה להכנסת בלוק - עמוד תאורה קיים	Lighting Existing Pole Block Insert Layer	Continuous	
+EL	EL-LT-POLE-TEMP-BL	שכבה להכנסת בלוק - עמוד תאורה זמני	Lighting Temporary Pole Block Insert Layer	Continuous	
+EL	EL-LT-SL	שרוולי תאורה	Lighting Sleeve	Hidden	
+EL	EL-LT-MNHL	שוחת תאורה	Lighting Manhole	Continuous	
+EL	EL-LT-MNHL-BL	שכבת להכנסת בלוק - שוחת תאורה	Lighting Manhole Insert Layer	Continuous	
+EL	EL-LT-MNHL-T	שוחת תאורה - כיתובים	Lighting Manhole - Text	Continuous	
+EL	EL-MNHL	שוחת חשמל	Electrical Manhole	Continuous	
+EL	EL-MNHL-T	שוחת חשמל - כיתובים	Electrical Manhole - Text	Continuous	
+EL	EL-NOTE	הערות כלליים	General Notes	Continuous	
+EL	EL-OPEN	נישה או פתח בקיר	Niches & Openings thru Walls	Continuous	
+EL	EL-OPEN-CONC	פתח בקיר בטון	Openings through Concrete - Plan	Continuous	
+EL	EL-OPEN-CONC-D	פתח בקיר בטון - מידות	Openings through Concrete - Dimensioning	Continuous	
+EL	EL-OPEN-CONC-N	פתח בקיר בטון - הערות	Openings through Concrete - Notes	Continuous	
+EL	EL-OPEN-D	נישה או פתח בקיר- מידות	Niches & Openings thru Walls - Dimensioning	Continuous	
+EL	EL-OPEN-N	נישה או פתח בקיר- הערות	Niches & Openings thru Walls - Notes	Continuous	
+EL	EL-POLE-HV	עמוד חשמל מתח גבוה	Pole High Voltage (12.6-33KV)	Continuous	
+EL	EL-POLE-HV-BL	שכבה להכנסת בלוקים - עמוד חשמל מתח גבוה	Pole High Voltage (12.6-33KV) Insert Layer for blocks	Continuous	
+EL	EL-POLE	עמוד חשמל	Pole	Continuous	
+EL	EL-POLE-EX	עמוד חשמל קיים	Existing Pole	Continuous	
+EL	EL-POLE-RM	עמוד חשמל קיים לפירוק	Existing Pole for Demolition	Continuous	
+EL	EL-POLE-BL	שכבה להכנסת בלוקים - עמוד חשמל מתח נמוך	Pole Hyper High Voltage (400KV) Insert Layer for blocks	Continuous	
+EL	EL-POLE-HHV	עמוד חשמל מתח נמוך	Pole Hyper High Voltage (400KV)	Continuous	
+EL	EL-POLE-HHV-EX	עמוד חשמל מתח נמוך קיים	Pole Hyper High Voltage (400KV) - Existing	Continuous	
+EL	EL-POLE-HHV-RM	עמוד חשמל מתח נמוך קיים לפירוק	Pole Hyper High Voltage (400KV) for Demolition	Continuous	
+EL	EL-POLE-HHV-BL	שכבה להכנסת בלוקים - עמוד חשמל מתח נמוך	Pole Hyper High Voltage (400KV) Insert Layer for blocks	Continuous	
+EL	EL-POLE-LV	עמוד חשמל מתח נמוך	Pole Low Voltage (230/400V)	Continuous	
+EL	EL-POLE-LV-EX	עמוד חשמל מתח נמוך קיים	Pole Low Voltage (230/400V) - Existing	Continuous	
+EL	EL-POLE-LV-RM	עמוד חשמל מתח נמוך קיים	Pole Low Voltage (230/400V) for Demolition	Continuous	
+EL	EL-POLE-LV-BL	שכבה להכנסת בלוקים - עמוד חשמל מתח נמוך	Pole Low Voltage (230/400V) Insert Layer for blocks	Continuous	
+EL	EL-SCHM	תרשים (דיאגרמה) חשמלי סכמתי	Schematic Diagram	Continuous	
+EL	EL-SCHM-D	תרשים (דיאגרמה) חשמלי סכמתי - מידות	Schematic Diagram - Dimension	Continuous	
+EL	EL-SCHM-EQ	תרשים (דיאגרמה) חשמלי סכמתי - ציוד	Schematic Diagram - Equipment	Continuous	
+EL	EL-SCHM-GRND	תרשים (דיאגרמה) חשמלי סכמתי - הארכה	Schematic Diagram - Grounding	Continuous	
+EL	EL-SCHM-LT	תרשים (דיאגרמה) חשמלי סכמתי - תאורה	Schematic Diagram -Lighting	Continuous	
+EL	EL-SCHM-N	תרשים (דיאגרמה) חשמלי סכמתי - הערות	Schematic Diagram - Notes	Continuous	
+EL	EL-SCHM-T	תרשים (דיאגרמה) חשמלי סכמתי - כיתובים	Schematic Diagram - Text	Continuous	
+EL	EL-SAFE-CABL	כבלי בטיחות ומתח נמוך	Safety & Low Voltage Cables	Continuous	
+EL	EL-SAFE-CABL-D	כבלי בטיחות ומתח נמוך- מידות	Safety & Low Voltage Cables - Dimensioning	Continuous	
+EL	EL-SAFE-CABL-DT	כבלי בטיחות ומתח נמוך - פרטים	Safety & Low Voltage Cables - Details	Continuous	
+EL	EL-SAFE-CABL-N	כבלי בטיחות ומתח נמוך- הערות	Safety & Low Voltage Cables - Notes	Continuous	
+EL	EL-SAFE-EQ	ציוד בטיחות ומתח נמוך	Safety & Low Voltage Equipment	Continuous	
+EL	EL-SAFE-EQ-D	ציוד בטיחות ומתח נמוך - מידות	Safety & Low Voltage Equipment - Dimensioning	Continuous	
+EL	EL-SAFE-EQ-DT	ציוד בטיחות ומתח נמוך - פרטים	Safety & Low Voltage Equipment - Details	Continuous	
+EL	EL-SAFE-EQ-N	בטיחות ומתח נמוך - ציוד - הערות	Safety & Low Voltage Equipment - Notes	Continuous	
+EL	EL-SAFE-IF	תשתיות בטיחות ומתח נמוך	Safety & Low Voltage Infrastructure	Continuous	
+EL	EL-SAFE-IF-D	בטיחות ומתח נמוך - מידות	Safety & Low Voltage - Dimensioning	Continuous	
+EL	EL-SAFE-IF-DT	תשתיות בטיחות ומתח נמוך - פרטים	Safety & Low Voltage - Details	Continuous	
+EL	EL-SAFE-IF-N	בטיחות ומתח נמוך - הערות וכיתובים	Safety & Low Voltage - Notes	Continuous	
+EL	EL-SAFE-N	בטיחות - הערות וכיתובים כלליים	Safety & Low Voltage General - Notes	Continuous	
+EL	EL-SL	שרוולי חשמל	Electric Sleeve	Hidden	
+EL	EL-TS	תחנת טרנספורמציה	Transformation Station	Continuous	
+EL	EL-TS-EX	תחנת טרנספורמציה קיימת	Transformation Station - Existing	Dashed	
+EL	EL-TRAY	מגשים (תעלות)	Trays	Continuous	
+EL	EL-TRAY-D	מגשים (תעלות) - מידות	Trays - Dimensioning	Continuous	
+EL	EL-TRAY-IC	מגשים (תעלות) בתקרה	Trays - In Ceiling	Continuous	
+EL	EL-TRAY-N	מגשים (תעלות) - הערות	Trays - Notes	Continuous	
+EL	EL-TRAY-OW	מגשים (תעלות) - על הקיר	Trays - On Wall	Continuous	
+EL	EL-TRAY-UF	מגשים (תעלות) - מתחת לרצפה	Trays - Under Floor	Continuous	
+EL	EL-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+EL	BL-EL-LT-POLE-7	שכבה לבניית בלוק -עמוד תאורה (7 -מס' צבע על הנייר)	Layer for Lighting Pole-Block Creation (7-Plot Pen Number)	Continuous	
+EL	BL-EL-LT-POLE-GRND	שכבה עבור אטריבוט "הארקה"- עמוד תאורה	Layer for Attribute "GROUNDING" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-CCUT	שכבה עבור אטריבוט "חתך כבל"- עמוד תאורה	Layer for Attribute "CABLE_CUT" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-LINE	שכבה עבור אטריבוט "מספר קו מרכזיה"- עמוד תאורה	Layer for Attribute "NUMB_LINE" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-HIGT	שכבה עבור אטריבוט "גובה עמוד תאורה"- עמוד תאורה	Layer for Attribute "HEIGHT" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-BASE	שכבה עבור אטריבוט "סוג בסיס עמוד תאורה"- עמוד תאורה	Layer for Attribute "BASE" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-ARM	שכבה עבור אטריבוט "סוג זרוע"- עמוד תאורה	Layer for Attribute "ARM" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-CABL	שכבה עבור אטריבוט "סוג כבל"- עמוד תאורה	Layer for Attribute "CABLE" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-POLE	שכבה עבור אטריבוט "סוג עמוד תאורה"- עמוד תאורה	Layer for Attribute "POLE" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-LAMP	שכבה עבור אטריבוט "סוג פנס"- עמוד תאורה	Layer for Attribute "LAMP" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-WHIP	שכבה עבור אטריבוט "שוט"- עמוד תאורה	Layer for Attribute "WHIP" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-PWER	שכבה עבור אטריבוט "הספק"- עמוד תאורה	Layer for Attribute "POWER" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-SCRW	שכבה עבור אטריבוט "סוג ברגים"- עמוד תאורה	Layer for Attribute "SCREW_TYPE" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-ROAD	שכבה עבור אטריבוט "מספר כביש"- עמוד תאורה	Layer for Attribute "ROAD_NUMB" for Lighting Pole	Continuous	
+EL	BL-EL-LT-POLE-NLMP	שכבה עבור אטריבוט "מספר נורות"- עמוד תאורה	Layer for Attribute "NUMB_LAMP" for Lighting Pole HM	Continuous	
+EL	BL-EL-LT-POLE-3	שכבה לבניית בלוק -עמוד תאורה HM(7 -מס' צבע על הנייר)	Layer for Lighting Pole HM-Block Creation (7-Plot Pen Number)	Continuous	
+EL	BL-EL-LT-POLE-15	שכבה לבניית בלוק -עמוד תאורה TM(7 -מס' צבע על הנייר)	Layer for Lighting Pole TM-Block Creation (7-Plot Pen Number)	Continuous	
+EL	BL-EL-LT-POLE-PWIN	שכבה עבור אטריבוט "סוג הזנה"- עמוד תאורה TM	Layer for Attribute "POWER_INPUT" for Lighting Pole TM	Continuous	
+EL	BL-EL-LT-EQIP-7	שכבה לבניית בלוק-מרכזיה לתאורה (7 -מס' צבע על הנייר)	Layer for Lighting Central Cell-Block Creation (7-Plot Pen Number)	Continuous	
+EL	BL-EL-LT-EQIP-CLNT	שכבה עבור אטריבוט "מספר צרכן"- מרכזיה לתאורה	Layer for Attribute "CLIENT" for Lighting Central Cell	Continuous	
+EL	BL-EL-LT-EQIP-CNTR	שכבה עבור אטריבוט "מספר חוזה"- מרכזיה לתאורה	Layer for Attribute "CONTRACT" for Lighting Central Cell	Continuous	
+EL	BL-EL-LT-EQIP-CROS	שכבה עבור אטריבוט "חתך כבל הזנת עמודים"- מרכזיה לתאורה	Layer for Attribute "CROS_CABLE" for Lighting Central Cell	Continuous	
+EL	BL-EL-LT-EQIP-DATE	שכבה עבור אטריבוט "תאריך התחלת אחזקה"- מרכזיה לתאורה	Layer for Attribute "DATE" for Lighting Central Cell	Continuous	
+EL	BL-EL-LT-EQIP-EQIP	שכבה עבור אטריבוט "ציוד חשמל"- מרכזיה לתאורה	Layer for Attribute "EQUIPPING" for Lighting Central Cell	Continuous	
+EL	BL-EL-LT-EQIP-FLHT	שכבה עבור אטריבוט "כמות פנסים"- מרכזיה לתאורה	Layer for Attribute "QUANT_FLASHLIGHT" for Lighting Central Cell	Continuous	
+EL	BL-EL-LT-EQIP-GAUG	שכבה עבור אטריבוט "מספר מונה"- מרכזיה לתאורה	Layer for Attribute "GAUGE" for Lighting Central Cell	Continuous	
+EL	BL-EL-LT-EQIP-NPOL	שכבה עבור אטריבוט "מספר עמוד חח"י"- מרכזיה לתאורה	Layer for Attribute "NUMB_POLE" for Lighting Central Cell	Continuous	
+EL	BL-EL-LT-EQIP-ROAD	שכבה עבור אטריבוט "מספר כביש"- מרכזיה לתאורה	Layer for Attribute "ROAD_NUMB" for Lighting Central Cell	Continuous	
+EL	BL-EL-LT-EQIP-TRLT	שכבה עבור אטריבוט "הזנת רמזורים"- מרכזיה לתאורה	Layer for Attribute "TRAFFIC_LIGHT" for Lighting Central Cell	Continuous	
+EN	EN-AREA	שטחים סביבתיים	Environmental Areas	Dashed2	
+EN	EN-AREA-H	שטחים סביבתיים - מילוי	Environmental Areas - Hatch	Continuous	
+EN	EN-AREA-A	שטח סביבתי A	Environmental Area A	Dashed2	
+EN	EN-AREA-A-H	שטח סביבתי A - מילוי	Environmental Area A - Hatch	Continuous	
+EN	EN-DIM	מיקום קואורדינאטות ומידות	Environmental Dimensioning and Coordinate Locations	Continuous	
+EN	EN-NOTE	הערות כלליים	General Notes	Continuous	
+EN	EN-STRC	מבנים סביבתיים	Environmental Structures & Components	Continuous	
+EN	EN-TEXT	כיתובים	Text	Continuous	
+EN	EN-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+ER	ER-CABL	כבלי חישמל	Electrical Cables	Continuous	
+ER	ER-CABL-D	כבלי חישמל - מידות	Electrical Cables - Dimensioning	Continuous	
+ER	ER-CABL-DT	כבלי חישמל - פרטים	Electrical Cables - Details	Continuous	
+ER	ER-CABL-EQ	כבלי חישמל - ציוד	Cable Equipment	Continuous	
+ER	ER-POLE	עמוד חשמל	Pole	Continuous	
+ER	ER-POLE-EX	עמוד חשמל קיים	Existing Pole	Continuous	
+ER	ER-POLE-RM	עמוד חשמל קיים לפירוק	Existing Pole for Demolition	Continuous	
+ER	ER-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+GE	GE-AREA	שטחים סביבתיים	Geotechnical area	Phantom	
+GE	GE-AREA-H	שטחים סביבתיים - מילוי	Geotechnical area - Hatch	Continuous	
+GE	GE-DIM	מידות וקואורדינאטות	Geo./Foundation Dimensioning or Coordinate Locations	Continuous	
+GE	GE-NOTE	הערות כלליים	General Notes	Continuous	
+GE	GE-STRC	מבנים	Geo./Foundation Structures & Components	Continuous	
+GE	GE-TEXT	כיתובים	Text	Continuous	
+GE	GE-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+HW	HW-ACSP	קצה מרווח פעיל	Active Space	Continuous	
+HW	HW-AGRC	דרכים חקלאיות	Agricultural Roads	Continuous	
+HW	HW-AGRC-ALGN	קו מרכזי לדרך חקלאית (ציר )	Agricultural Road Alignment (Centerline)	Center	
+HW	HW-AGRC-D	דרכים חקלאיות - מידות	Agricultural Road Dimensioning	Continuous	
+HW	HW-AGRC-EX	דרך חקלאית קיימת	Agricultural Existing Road	Continuous	
+HW	HW-AGRC-INFO	דרכים חקלאיות - מידע	Agricultural Road Information	Continuous	
+HW	HW-AGRC-IP	דרכים חקלאיות - ציר - IP	Agricultural Road Alignment IP	Continuous	
+HW	HW-AGRC-IP-INFO	דרך חקלאית - מידע ופרמטרים של IP	Agricultural Road IP Information & Parameters	Continuous	
+HW	HW-AGRC-IP-NAME	דרך חקלאית - שם IP	Agricultural Road IP Name	Continuous	
+HW	HW-AGRC-IP-TANG	משקים אופקיות לקשתות של ציר דרך חקלאית	Horizontal Curve Tangents On Agricultural Road Alignment	Continuous	
+HW	HW-AGRC-IP-TANG-TICK	סימון נקודות התחברות קשתות למשקים של ציר דרך חקלאית	Agricultural R. Horizontal Curve Tangents Marking	Continuous	
+HW	HW-AGRC-NAME	דרכים חקלאיות - שם או מספר	Agricultural Road Name or Number	Continuous	
+HW	HW-AGRC-SEC-ELEV	גובה מתכנן בחתך של דרך חקלאית	Agricultural R. Alignment Station Design Elevation	Continuous	
+HW	HW-AGRC-SEC-NAME	מספר חתך של ציר דרך חקלאית	Agricultural Road Alignment Station(Section) Number	Continuous	
+HW	HW-AGRC-SEC-TICK	סימון חתך של ציר דרך חקלאית	Agricultural Road Alignment Station Marking	Continuous	
+HW	HW-ALGN	קו מרכזי לכביש (ציר כביש)	Highway / Roadway Alignment (Centerline)	Center	
+HW	HW-ALGN-01	קו מרכזי לכביש (ציר כביש) - 01	Highway / Roadway Alignment (Centerline) -01	Center	
+HW	HW-ALGN-02	קו מרכזי לכביש (ציר כביש) - 02	Highway / Roadway Alignment (Centerline) -02	Center	
+HW	HW-ALGN-INFO	ציר כביש - מידע	Highway Alignment Information	Continuous	
+HW	HW-ALGN-IP	ציר כביש - IP	Highway Alignment IP	Continuous	
+HW	HW-ALGN-IP-INFO	מידע ופרמטרים של IP	IP Information & Parameters	Continuous	
+HW	HW-ALGN-IP-NAME	שם IP	IP Name	Continuous	
+HW	HW-ALGN-IP-TANG	משקים אופקיות לקשתות של ציר כביש	Horizontal Curve Tangents On Alignment	Continuous	
+HW	HW-ALGN-IP-TANG-TICK	סימון נקודות התחברות קשתות למשקים של ציר כביש	Horizontal Curve Tangents Marking	Continuous	
+HW	HW-ALGN-NAME	שם או מספר כביש	Highway Name or Number	Continuous	
+HW	HW-ALGN-NAME-01	שם או מספר כביש נוסף 01	Highway Name or Number 01	Continuous	
+HW	HW-ALGN-NAME-BL	שכבה להכנסת בלוק מספר כביש	Layer for Block Highway Number	Continuous	
+HW	HW-ALGN-SEC-ELEV	גובה מתכנן בציר כביש	Highway Alignment Station Design Elevation	Continuous	
+HW	HW-ALGN-SEC-NAME	מספר חתך של ציר כביש	Highway Alignment Station(Section) Number	Continuous	
+HW	HW-ALGN-5-SEC-NAME	מספר חתך של ציר כביש במרווחים 5 ס"מ	Highway Alignment Station(Section) Number at 5cm interval	Continuous	
+HW	HW-ALGN-5-SEC-ELEV	גובה מתכנן בציר כביש במרווחים 5 ס"מ	Highway Alignment Station Design Elevation at 5cm interval	Continuous	
+HW	HW-ALGN-SEC-TICK	סימון חתך של ציר כביש	Highway Alignment Station Marking	Continuous	
+HW	HW-ASPH-H	אספלט-מילוי (Hatch)	Asfalt -Hatch	Continuous	
+HW	HW-ASPH-BND	אספלט גבול עבור מילוי (Hatch)	Asfalt -Boundary	Continuous	
+HW	HW-BERM	ברמות	Roadway Mid-Height Berms	Continuous	
+HW	HW-BERM-ELEV	ברמות - גבהים	Roadway Mid-Height Berm Elevations	Continuous	
+HW	HW-BLND	אבן לעיוורים	Stone blind	Continuous	
+HW	HW-BLND-H	אבן לעיוורים מילוי (HATCH)	Stone blind HATCH	Continuous	
+HW	HW-BLND-BND	אבן לעיוורים גבול למילוי	Stone blind boundary for hatch	Continuous	
+HW	HW-BLVR	שדירה	Boulevard	Continuous	
+HW	HW-BIKE	שבילים, מסלולים ונתיבי אופניים	Bike Lanes	Continuous	
+HW	HW-BRIG	גשרים	Bridges	Continuous	
+HW	HW-BRIG-H	גשרים - מילוי (Hatch)	Bridges - Hatch	Continuous	
+HW	HW-BRIG-COLN	עמודי גשר	Bridge Columns	Continuous	
+HW	HW-BRIG-ELEV	גבהי גשר	Bridge Elevations	Continuous	
+HW	HW-BRIG-FOND	יסוד גשר	Bridge Foundation	Continuous	
+HW	HW-BRIG-NAME	שם גשר	Bridges Name	Continuous	
+HW	HW-BRIG-SLOP	קו דיקור של גשר	Bridges Slop	Continuous	
+HW	HW-CLAY	חומר מילוי	Clay Core	Continuous	
+HW	HW-CLAY-H	מילוי (Hatch) לחומר	Hatch for Clay Core	Continuous	
+HW	HW-CONT-100	קווי גובה וכיתובים במרווחים של 100 ס"מ	Design Elevation Contours and text at 100cm Intervals	Continuous	
+HW	HW-CONT-50	קווי גובה וכיתובים במרווחים של 50 ס"מ	Design Elevation Contours and text at 50cm Intervals	Continuous	
+HW	HW-CONT-25	קווי גובה וכיתובים במרווחים של 25 ס"מ	Design Elevation Contours and text at 25cm Intervals	Continuous	
+HW	HW-CONT-20	קווי גובה וכיתובים במרווחים של 20 ס"מ	Design Elevation Contours and text at 20cm Intervals	Continuous	
+HW	HW-CONT-10	קווי גובה וכיתובים במרווחים של 10 ס"מ	Design Elevation Contours and text at 10cm Intervals	Continuous	
+HW	HW-CRCH	סופג אנרגיה	Crash Cushion	Continuous	
+HW	HW-CRCH-T	סופג אנרגיה - כיתובים	Crash Cushion-Text	Continuous	
+HW	HW-CRCH-BL	שכבה להכנסת בלוק - סופג אנרגיה	Crash Cushion-Insert Layer	Continuous	
+HW	HW-CULV	מעבירי מים	Culverts	Continuous	
+HW	HW-CULV-CNTR	ציר של מעביר מים	Culvert Center Line	Center	
+HW	HW-CULV-ELEV	גבהי מעביר מים	Culvert Elevations	Continuous	
+HW	HW-CURB	אבן שפה	Roadway Curbstone	Continuous	
+HW	HW-CURB-T	אבן שפה כתובים	Roadway Curbstone Text	Continuous	
+HW	HW-CURB-BRDR	אבן תיחום	Border Curbstone	Continuous	
+HW	HW-CURB-GRDN	אבן גן	Garden Curbstone	Continuous	
+HW	HW-CURB-GUTR	אבן תעלה	Gutter (Outside Parallel Line)	Continuous	
+HW	HW-CURB-ILND	אבן אי תנועה	Roadway Island Curbstone	Continuous	
+HW	HW-CURB-IN	אבן שפה ( קו מקביל פנימי)	Roadway Curbstone (Inside Parallel Line)	Continuous	
+HW	HW-CURB-LOW	אבן שפה מונמכת	Lowered Curbstone for Passage	Hidden	
+HW	HW-CURB-FLAT	אבן שפה שטוחה	Flat Curbstone	Hidden	
+HW	HW-CURB-SDWK	אבן שפה למדרכה	Sidewalk Curbstone	Continuous	
+HW	HW-CURB-SHLD	אבן שפה לניקוז שוליים	Shoulder Curbstone	Continuous	
+HW	HW-DETR	מעקף	Detours	Continuous	
+HW	HW-DIM	מידות לכבישים	Highway and Roadway Dimensioning	Continuous	
+HW	HW-DTCH	תחתית תעלה	Ditch	Continuous	
+HW	HW-DTCH-ALGN	ציר תעלה	Ditch Center Line	Center	
+HW	HW-DTCH-CONC	תעלות בטון	Concrete Ditches	Continuous	
+HW	HW-DTCH-CONC-T	תעלות בטון - כיתובים	Concrete Ditches - Text	Continuous	
+HW	HW-DTCH-DRCT	חץ כיוון זרימת מים בתעלה	Ditch Line Flow Direction Arrow	Continuous	
+HW	HW-DTCH-DRCT-BL	שכבה להכנסת בלוק -חץ כיוון זרימהת מים בתעלה	Ditch Line Flow Direction Arrow Insert Layer	Continuous	
+HW	HW-DTCH-ELEV	גבהי תעלות	Ditch Elevations	Continuous	
+HW	HW-EOP	קצה אספלט או בטון	Edge of Pavement (Asphalt or Concrete)	Continuous	
+HW	HW-EOP-BND	קצה אספלט או בטון - גבול (עבור מילוי -Hatch)	Edge of Pavement - Boundary (for Hatch)	Continuous	
+HW	HW-EOP-H	קצה אספלט או בטון - מילוי (Hatch)	Edge of Pavement (Asphalt or Concrete)- Hatch	Continuous	
+HW	HW-EMBN	סוללה	Embankment	Continuous	
+HW	HW-EMBN-ELEV	גבהי סוללה	Embankment - Elevations	Continuous	
+HW	HW-EMBN-T	סוללה- כיתובים	Embankment -Text	Continuous	
+HW	HW-EW	עבודות עפר	Earth Works	Continuous	
+HW	HW-EW-DIFR	הפרש בין גובהי עבודות עפר קיים ומתוכנן (ערך +/-)	Earthworks Difference (+/- Value)	Continuous	
+HW	HW-EW-ELEV	גובה עבודות עפר מתוכנן	Earthworks Design Elevation	Continuous	
+HW	HW-EW-EX	גובה קיים (לפני תחילת עבודות עפר)	Earthworks Existing Elevation	Continuous	
+HW	HW-EW-TICK	סימון רשת ונקודות עבודות עפר	Earthworks Grid & Point Marking	Continuous	
+HW	HW-EW-VOLM-CUT	כמויות עבודות עפר בחפירה	Earthworks Cut Volume	Continuous	
+HW	HW-EW-VOLM-FILL	כמויות עבודות עפר במילוי	Earthworks Fill Volume	Continuous	
+HW	HW-EW-ZERO	קו "0" בין חפירה ומילוי	Earthworks Zero Line	Continuous	
+HW	HW-EXST-BND	גבול שטח דרך קיימת	Existing Road Area - Boundary	Continuous	
+HW	HW-EXST-H	שטח דרך קיימת - מילוי (Hatch)	Existing Road Area - Hatch	Continuous	
+HW	HW-EXST-CNCL	גבול שטח דרך קיימת לביטול	Cancelled Existing Road Area - Boundary	Continuous	
+HW	HW-EXST-CNCL-H	שטח דרך קיימת לביטול - מילוי (Hatch)	Cancelled Existing Road Area - Hatch	Continuous	
+HW	HW-FENC	גדר	Fence	Hidden	
+HW	HW-FENC-CONC	קיר בטון	Fence Concrete	Hidden	
+HW	HW-FENC-POST	עמוד גדר	Fence Post	Hidden	
+HW	HW-FENC-SCUR	גדר ביטחון	Security Fence	Hidden	
+HW	HW-FENC-TEMP	גדר זמנית	Temporary Fence	Hidden	
+HW	HW-FENC-A	גדר סוג A	Fence Type A	Hidden	
+HW	HW-FENC-B	גדר סוג B	Fence Type B	Hidden	
+HW	HW-GATE	שער	Gate	Continuous	
+HW	HW-GATE-1	שער סוג 1	Gate Type 1	Continuous	
+HW	HW-GATE-2	שער סוג 2	Gate Type 2	Continuous	
+HW	HW-GWEB	כוורות פלסטיק (גיאווב)	Geoweb Lining	Continuous	
+HW	HW-GWEB-H	כוורות פלסטיק (גיאווב) - מילוי	Geoweb Lining - Hatch	Continuous	
+HW	HW-GWEB-CONC	כוורות פלסטיק (גיאווב) ממולאות בטון	Geoweb Lining with Concrete Fill	Continuous	
+HW	HW-GWEB-CONC-H	כוורות פלסטיק (גיאווב) ממולאות בטון - מילוי (Hatch)	Geoweb Lining with Concrete Fill - Hatch	Continuous	
+HW	HW-HTCH	מילויים (Hatch)	Hatch	Continuous	
+HW	HW-HTCH-01	מילויים (Hatch)	Hatch	Continuous	
+HW	HW-HTCH-02	מילויים (Hatch)	Hatch	Continuous	
+HW	HW-HTCH-03	מילויים (Hatch)	Hatch	Continuous	
+HW	HW-HTCH-04	מילויים (Hatch)	Hatch	Continuous	
+HW	HW-HTCH-01-BND	גבול למילויים שטח 01	Boundary for Hatch 01	Continuous	
+HW	HW-HTCH-02-BND	גבול למילויים שטח 02	Boundary for Hatch 02	Continuous	
+HW	HW-HTCH-03-BND	גבול למילויים שטח 03	Boundary for Hatch 03	Continuous	
+HW	HW-HTCH-04-BND	גבול למילויים שטח 03	Boundary for Hatch 04	Continuous	
+HW	HW-KMST-BL	שכבת להכנסת בלוק-אבן קלומטר	Km Stone Insert Layer	Continuous	
+HW	AB-HW-KMST-BL	שכבת להכנסת בלוק-אבן קלומטר As Build	As Build Km Stone Insert Layer	Continuous	
+HW	HW-JK-H	הגבה נגד ארוזיה ע''י JK - מילוי (Hatch)	JK Lining - Hatch	Continuous	
+HW	HW-LANE	ניתוב	Design Lane Separate Marking	Dashed	
+HW	HW-LOT	קווי מגרש	Lot Lines	Continuous	
+HW	HW-LOT-BND	גבול מגרש	Lot Boundary	Continuous	
+HW	HW-LOT-NAME	שם או מספר מגרש	Lot Name or Number	Continuous	
+HW	HW-LOT-PNT-ELEV	גובה מתכנן של נקודת מגרש	Lot Point Design Elevation	Continuous	
+HW	HW-LOT-PNT-NAME	מספר נקודת מגרש	Lot Point Name or Number	Continuous	
+HW	HW-LOT-PNT-TICK	סימון נקודת מגרש	Lot Point Marking	Continuous	
+HW	HW-MARK	צביעה	Pavement Markings	Continuous	
+HW	HW-MEMB-BITM	יריעות ביטומניות	Sheet-Bitumen (Membrane)	Continuous	
+HW	HW-MEMB-BITM-H	יריעות ביטומניות (Hatch)	Sheet-Bitumen (Membrane) Hatch	Continuous	
+HW	HW-MEMB-G-TXTL	יריעות גיאוטקסטיל	Sheet-Geotextile (Membrane)	Continuous	
+HW	HW-MEMB-G-TXTL-H	יריעות גיאוטקסטיל (Hatch)	Sheet-Geotextile (Membrane) Hatch	Continuous	
+HW	HW-MEMB-HDPE	HDPE יריעות	HDPE Sheet (Membrane)	Dashdot	
+HW	HW-MEMB-HDPE-H	(Hatch) HDPE יריעות	HDPE Sheet (Membrane) Hatch	Continuous	
+HW	HW-MISC	שונות	Miscellaneous Items Not Mentioned Above	Continuous	
+HW	HW-MISC-DT	שונות - פרטים	Miscellaneous Details Not Mentioned	Continuous	
+HW	HW-MISC-DT-BL	שכבת להכנסת בלוקים - שונות פרטים	Miscellaneous Details Not Mentioned Insert Layer	Continuous	
+HW	HW-MISC-T	שונות -כיתובים	Miscellaneous Items Not Mentioned Above Text	Continuous	
+HW	HW-NOTE	הערות כלליים	General Notes	Continuous	
+HW	HW-PARK	מגרש חניה	Parking Lot	Continuous	
+HW	HW-PATH	שביל	Path	Continuous	
+HW	HW-PNT-ELEV	גבהי כביש מתכננים נקודתיים	Highway Spot Point Design Elevations	Continuous	
+HW	HW-PNT-NAME	מספר או שם נקודת גובה כביש	Highway Spot Point Name	Continuous	
+HW	HW-POLE	עמוד	Pole	Continuous	
+HW	HW-ROAD-EX	כביש קיים	Existing Road	Continuous	
+HW	HW-ROAD-EX-BND	כביש קיים - גבול (עבור מילוי - Hatch )	Existing Road - Boundary	Continuous	
+HW	HW-ROAD-EX-H	כביש קיים - מילוי (Hatch )	Existing Road - Hatch	Continuous	
+HW	HW-ROAD-FTR	דרך עתידית	Road Future True	Continuous	
+HW	HW-ROW	קו זכות הדרך (הצעה)	Right of Way (Proposed)	Continuous	
+HW	HW-RPRP	גבול ריפ-ראפ	Rip-Rap Boundary	Continuous	
+HW	HW-RPRP-H	ריפ-ראפ - מילוי (Hatch)	Rip-Rap Hatch	Continuous	
+HW	HW-SDWK	מדרכה	Sidewalk	Continuous	
+HW	HW-SDWK-BND	מדרכה - גבול (עבור מילוי -Hatch)	Sidewalk - Boundary (for Hatch)	Continuous	
+HW	HW-SDWK-H	מדרכה - מילוי (Hatch)	Sidewalk Hatch	Continuous	
+HW	HW-SEC-ELEV	גובה מתכנן בחתך של ציר כביש	Highway Station Design Elevation	Continuous	
+HW	HW-SRVC	דרך שירות , דרך ביטחון	Service Road , Security Road	Continuous	
+HW	HW-SRVC-ALGN	קו מרכזי לדרך שירות (ציר )	Service Road Alignment (Centerline)	Center	
+HW	HW-SRVC-D	דרך שירות - מידות	Service Road Dimensioning	Continuous	
+HW	HW-SRVC-EX	דרך שירות קיימת	Service Existing Road	Continuous	
+HW	HW-SRVC-H	דרך שירות -מילוי	Service Road Hatch	Continuous	
+HW	HW-SRVC-INFO	דרך שירות - מידע	Service Road Information	Continuous	
+HW	HW-SRVC-IP	דרך שירות - ציר - IP	Service Road Alignment IP	Continuous	
+HW	HW-SRVC-IP-INFO	דרך שירות - מידע ופרמטרים של IP	Service Road IP Information & Parameters	Continuous	
+HW	HW-SRVC-IP-NAME	דרך שירות - שם IP	Service Road IP Name	Continuous	
+HW	HW-SRVC-IP-TANG	משקים אופקיות לקשתות של ציר דרך שירות	Horizontal Curve Tangents On Service Road Alignment	Continuous	
+HW	HW-SRVC-IP-TANG-TICK	סימון נקודות התחברות קשתות למשקים של ציר דרך שירות	Service R. Horizontal Curve Tangents Marking	Continuous	
+HW	HW-SRVC-NAME	דרך שירות - שם או מספר	Service Road Name or Number	Continuous	
+HW	HW-SRVC-SEC-ELEV	גובה מתכנן בחתך של דרך שירות	Service R. Alignment Station Design Elevation	Continuous	
+HW	HW-SRVC-SEC-NAME	מספר חתך של ציר דרך שירות	Service Road Alignment Station Number	Continuous	
+HW	HW-SRVC-SEC-TICK	סימון חתך של ציר דרך שירות	Service Road Alignment Station Marking	Continuous	
+HW	HW-SHLD	שוליים	Edges of Shoulders	Continuous	
+HW	HW-SLOP	קו מדרון	Slope Grading Line	Continuous	
+HW	HW-SLOP-CUT	קו מדרון בחפירה	Cut Slope Grading Line	Continuous	
+HW	HW-SLOP-FILL	קו מדרון במילוי	Fill Slope Grading Line	Continuous	
+HW	HW-SLOP-DRCT	כוון דיקור	Slope Direction	Continuous	
+HW	HW-SLOT	אלמנט ניקוז מחורץ	Slot Drain Element	Continuous	
+HW	HW-STAG-A-BARI-FLEX	מעקה בטיחות גמיש בשלב א'	Safety Barriers Flexible at Stage A	Dashed2	
+HW	HW-STAG-A-BARI-RIGD	מעקה בטיחות קשיח בשלב א'	Safety Barriers Rigid at Stage A	Fenceline1	
+HW	HW-STAG-A-DRIV	גבול שטח מיועד לנסיעה בשלב א'	Driving Area at Stage A - Boundary	Continuous	
+HW	HW-STAG-A-DRIV-H	שטח מיועד לנסיעה בשלב א' - מילוי	Driving Area at Stage A - Hatch	Continuous	
+HW	HW-STAG-B-DRIV	גבול שטח מיועד לנסיעה בשלב ב'	Driving Area at Stage B - Boundary	Continuous	
+HW	HW-STAG-B-DRIV-H	שטח מיועד לנסיעה בשלב ב' - מילוי	Driving Area at Stage B - Hatch	Continuous	
+HW	HW-STAG-C-DRIV	גבול שטח מיועד לנסיעה בשלב ג'	Driving Area at Stage C - Boundary	Continuous	
+HW	HW-STAG-C-DRIV-H	שטח מיועד לנסיעה בשלב ג'- מילוי	Driving Area at Stage C - Hatch	Continuous	
+HW	HW-STAG-D-DRIV	גבול שטח מיועד לנסיעה בשלב ד'	Driving Area at Stage D - Boundary	Continuous	
+HW	HW-STAG-D-DRIV-H	שטח מיועד לנסיעה בשלב ד'- מילוי	Driving Area at Stage D - Hatch	Continuous	
+HW	HW-STAG-A-WORK	גבול שטח עבודה בשלב א'	Working Area - Stage A - Boundary	Continuous	
+HW	HW-STAG-A-WORK-H	שטח עבודה בשלב א'- מילוי	Working Area - Stage A - Hatch	Continuous	
+HW	HW-STAG-B-WORK	גבול שטח עבודה בשלב ב'	Working Area - Stage B - Boundary	Continuous	
+HW	HW-STAG-B-WORK-H	שטח עבודה בשלב ב'- מילוי	Working Area - Stage B - Hatch	Continuous	
+HW	HW-STAG-C-WORK	גבול שטח עבודה בשלב ג'	Working Area - Stage C - Boundary	Continuous	
+HW	HW-STAG-C-WORK-H	שטח עבודה בשלב ג'- מילוי	Working Area - Stage C - Hatch	Continuous	
+HW	HW-STAG-D-WORK	גבול שטח עבודה בשלב ד'	Working Area - Stage D - Boundary	Continuous	
+HW	HW-STAG-D-WORK-H	שטח עבודה בשלב ד'- מילוי	Working Area - Stage D - Hatch	Continuous	
+HW	HW-STAG-T	כיתובים לשלבי ביצוע	Text for Stage	Continuous	
+HW	HW-STDS	קו מרחק ראות	Sight Distance	Continuous	
+HW	HW-STDS-STOP	קו מרחק ראות לעצירה	Stopping Sight Distance	Continuous	
+HW	HW-STDS-DCSN	קו מרחק ראות להחלטה	Decision Sight Distance	Continuous	
+HW	HW-STDS-RCTN	קו מרחק ראות לעקיפה דחוקה	Reaction/Perception Distance	Continuous	
+HW	HW-STDS-PSNG	קו מרחק ראות לעקיפה מלאה	Passing Sight Distance	Continuous	
+HW	HW-STDS-BND	גבול מילוי תחום ראות	Sight Distance - Boundary	Continuous	
+HW	HW-STDS-H	מילוי תחום ראות	Sight Distance - Hatch	Continuous	
+HW	HW-STDS-T	מרחק ראות - כתובים	Sight Distance - Text	Continuous	
+HW	HW-STRC-MISC	מבנים שונים	Miscellaneous Structures	Continuous	
+HW	HW-STRC-MISC-ELEV	מבנים שונים - גבהים	Miscellaneous Structures Elevations	Continuous	
+HW	HW-SUPR-ELEV	שיפוע צידי	SuperElevation	Continuous	
+HW	HW-TERM	אלמנט קצה מעקה	Terminal	Continuous	
+HW	HW-TEMP	דרך זמנית	Temporary Road	Continuous	
+HW	HW-TOS	רגל סוללה	Toe of Slope	Continuous	
+HW	HW-TPSL	קו חיפוי באדמה	Topsoil Location	Continuous	
+HW	HW-TRWY	קו חיצוני של מיסעה (קצה מיסעה)	Traveled Way	Continuous	
+HW	HW-TRWY-BND	קו חיצוני של מיסעה (קצה מיסעה) - גבול (עבור מילוי)	Traveled Way - Boundary (for Hatch)	Continuous	
+HW	HW-TRWY-H	קו חיצוני של מיסעה (קצה מיסעה) - מילוי	Traveled Way - Hatch	Continuous	
+HW	HW-TUNL	מנהרה	Tunnel	Continuous	
+HW	HW-TUNL-H	מילוי מנהרה (Solid)	Tunnel Hatch (Solid)	Continuous	
+HW	HW-UPC	תחום חציות כביש ע"י מערכות תשתית	Indication of UPC (Under Pavement Crossing)	Continuous	
+HW	HW-WALL	קירות תומכים	Retaining Walls	Continuous	
+HW	HW-WALL-T	קירות תומכים כיתובים	Retaining Walls- Text	Continuous	
+HW	HW-WALL-HD	קירות תומכים ( קו נסתר)	Retaining Walls Hidden Line	Hidden	
+HW	HW-WALL-ELEV	גובה קיר	Wall Elevation	Continuous	
+HW	HW-WALL-NAME	שם קיר	Wall Name	Continuous	
+HW	HW-WORK-LIMT	גבול עבודה	Limit of Works	Continuous	
+HW	HW-WSHD	קו פרשת המים	Watershed	Dashed	
+HW	HW-BRT	מערכת אוטובוסים מהירה	Bus Rapid Transit	Center2	
+HW	HW-LRT	תחבורה ציבורית מחירה או רכבת קלה	Light Rapid Transit or Light Rail Transit	Center2	
+HW	HW-RR	מסילת רכבת	Rail Road	Center2	
+HW	HW-RR-BND	מסילת רכבת גבול (עבור מילוי)	Rail Road Boundary (for Hatch)	Center2	
+HW	HW-RR-H	מסילת רכבת מילוי	Rail Road Hatch (Solid)	Center2	
+HW	HW-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+HW	HW-CNCL-T	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט כיתובים	Cancel Text	Continuous	
+HW	HW-ASPH-RM-BND	גבול שטח אספלט לפירוק , פינוי	Asphalt Removal Area - Boundary	Continuous	
+HW	HW-ASPH-RM-H	שטח אספלט לפירוק , פינוי (ומילוי Hatch)	Asphalt Removal Area - Hatch	Continuous	
+HW	HW-ASPH-MLNG-BND	גבול שטח אספלט לקרצוף	Asphalt Milling Area - Boundary	Continuous	
+HW	HW-ASPH-MLNG-H	שטח אספלט לקרצוף (ומילוי Hatch)	Asphalt Milling Area - Hatch	Continuous	
+HW	HW-CONC-RM-BND	גבול שטח בטון לפירוק , פינוי	Concrete Removal Area - Boundary	Continuous	
+HW	HW-CONC-RM-H	שטח בטון לפירוק , פינוי (ומילוי Hatch)	Concrete Removal Area - Hatch	Continuous	
+HW	HW-RMOV	פינוי שונות	Miscellaneous Removals	Continuous	
+HW	BL-HW-ALGN-02	שכבה לבניית בלוק - מספר כביש (2-מס' עט בפלוטר) שחור	Layer for Highway Number creation (2-Plot Pen number)	Continuous	7
+HW	BL-HW-ALGN-NUMB	שכבה עבור אטריבוט	Layer for Attribute " Number"	Continuous	7
+HW	BL-HW-SLOP-3	שכבה לבניית בלוק חץ שיפוע	Slop Direction Arrow	Continuous	7
+HW	BL-HW-SLOP-PER	שכבה עבור אטריבוט	Layer for Attribute " Percent"	Continuous	
+HW	BL-HW-BARI-2	שכבה לבניית בלוק מעקה בטיחות (2-מס' עט בפלוטר)	Layer for Safety Barriers creation (2-Plot Pen number)	Continuous	7
+HW	BL-HW-HTCH-252	שכבה לבניית מילוי בבלוק (252-מס' עט בפלוטר)	Layer for Hatch creation (252-Plot Pen number)	Continuous	252
+HW	BL-HW-POLE-212	שכבה לבניית בלוק עמוד תאורה (212-מס' עט בפלוטר)	Layer for Pole creation (212-Plot Pen number)	Continuous	212
+HW	BL-HW-KMST-7	שכבת לבניית בלוק אבן קלומטר (7	Layer fot Km Stone Creation (7-Plot Pen Number)	Continuous	
+HW	BL-HW-KMST-DRCT	שכבה עבור אטריבוט "כיוון"	Layer for Attribute " DIRECTION"	Continuous	
+HW	BL-HW-KMST-NUMB	שכבה עבור אטריבוט "מספר קילומטר"	Layer for Attribute " NUMB_KM"	Continuous	
+HW	BL-HW-KMST-ROAD	שכבה עבור אטריבוט "מספר כביש"	Layer for Attribute " ROAD_NUMB"	Continuous	
+HW	BL-HW-KMST-TYPE	שכבה עבור אטריבוט "סוג דרך"	Layer for Attribute " TYPE_ROAD"	Continuous	
+HW	BL-HW-BARI-LNGT	שכבה עבור אטריבוט "אורך" של מעקה בטיחות	Layer for Attribute " LENGHT" of Safety Barriers	Continuous	
+HW	BL-HW-BARI-7	שכבה לבניית בלוק מעקה בטיחות (7-מס' עט בפלוטר)	Layer for Safety Barriers creation (7-Plot Pen number)	Continuous	
+HW	BL-HW-BARI-ILOC	שכבה עבור אטריבוט "מיקום התקנה" של מעקה בטיחות	Layer for Attribute "INST_LOCATION" of Safety Barriers	Continuous	
+HW	BL-HW-BARI-HGHT	שכבה עבור אטריבוט "גובה" של מעקה בטיחות	Layer for Attribute "HEIGHT" of Safety Barriers	Continuous	
+HW	BL-HW-BARI-TYPE	שכבה עבור אטריבוט "סוג מעקה" של מעקה בטיחות	Layer for Attribute "TYPE" of Safety Barriers	Continuous	
+HW	BL-HW-BARI-FORM	שכבה עבור אטריבוט "צורה" של מעקה בטיחות	Layer for Attribute "FORM" of Safety Barriers	Continuous	
+HW	BL-HW-BARI-SLNT	שכבה עבור אטריבוט "אורך מקטע" של מעקה בטיחות	Layer for Attribute "LENGHT_SECTION" of Safety Barriers	Continuous	
+HW	BL-HW-BARI-RESN	שכבה עבור אטריבוט "סיבה התקנה" של מעקה פלדה	Layer for Attribute "REASON" of Safety Barriers	Continuous	
+HW	BL-HW-BARI-FUNC	שכבה עבור אטריבוט "רמת תפקוד בטון"- מעקה בטיחות	Layer for Attribute "FUNCTION" for Safety Barries flexible	Continuous	
+HW	BL-HW-BARI-NAME	שכבה עבור אטריבוט "שם מעקה"- מעקה בטיחות	Layer for Attribute "NAME" for Safety Barries flexible	Continuous	
+HW	BL-HW-BARI-ROAD	שכבה עבור אטריבוט "מספר כביש"- מעקה בטיחות	Layer for Attribute "ROAD_NUMB" for Safety Barries flexible	Continuous	
+HW	BL-HW-BARI-SIGN	שכבה עבור אטריבוט "ו-6"- מעקה בטיחות	Layer for Attribute "V-6" for Safety Barries flexible	Continuous	
+HW	BL-HW-BARI-ROWS	שכבה עבור אטריבוט "מספר שורות"- מעקה בטיחות	Layer for Attribute "NUMB_ROWS" for Safety Barries flexible	Continuous	
+HW	BL-HW-BARI-END	שכבה עבור אטריבוט "סיום קטע"- מעקה בטיחות	Layer for Attribute "END_SECTION" for Safety Barries flexible	Continuous	
+HW	BL-HW-BARI-STRT	שכבה עבור אטריבוט "תחילת קטע"- מעקה בטיחות	Layer for Attribute "START_SECTION" for Safety Barries flexible	Continuous	
+HW	BL-HW-BARI-SCRC	שכבה עבור אטריבוט "סוג סופג אנרגיה התחלה"- מעקה בטיחות	Layer for Attribute "START_CRASH_CUSHION" for Safety Barries flexible	Continuous	
+HW	BL-HW-BARI-ECRC	שכבה עבור אטריבוט "סוג סופג אנרגיה סוף"- מעקה בטיחות	Layer for Attribute "END_CRASH_CUSHION" for Safety Barries flexible	Continuous	
+HW	BL-HW-BARI-DVIC	שכבה עבור אטריבוט "סוג התקן קצה התחלה"- מעקה בטיחות	Layer for Attribute "DEVICE_TYPE" for Safety Barries flexible	Continuous	
+HW	BL-HW-CRCH-TYPE	שכבה עבור אטריבוט "סוג " של סופג אנרגיה	Layer for Attribute "TYPE" of Crash Cushion	Continuous	
+HW	HW-PR-01	חתך לאורך 01 מתוכנן (קו אדום)	Design Profile 01 (Red Line )	Continuous	
+HW	HW-PR-01-ELEV	גבהים מתכננים בחתך לאורך 01 (כיתוב בטבלה)	Design Elevations On Profiles 01 (Table-Text)	Continuous	
+HW	HW-PR-01-SLOP-N	אורך שיפוע בחתך לאורך 01 (כיתוב בטבלה)	Slope Length (Table-Text) On Profiles 01	Continuous	
+HW	HW-PR-01-SLOP	ערך שיפוע בחתך לאורך 01 (כיתוב)	Slope On Profiles 01 (Text)	Continuous	
+HW	HW-PR-SLOP-N	שיפוע (כיתוב בטבלה)	Slope (Table-Text)	Continuous	
+HW	HW-PR-01-TANG	טנגנטות של תווי אנכי בחתך לאורך 01	Tangents of Vertical Alignment on Profile 01	Continuous	
+HW	HW-PR-01-TANG-T	מידע על IP אנכי בחתך לאורך 01 (כיתוב)	Vertical IP Data On Profiles 01	Continuous	
+HW	HW-PR-01-CURV	עקומה אנכית בחתך לאורך 01 (קווים למידע)	Vertical Curvature Note Lines On Profile 01	Continuous	
+HW	HW-PR-01-CURV-T	מידע על עקומה אנכית בחתך לאורך 01 (כיתוב)	Vertical Curvature Data\Text (Prof. 01)	Continuous	
+HW	HW-PR-02	חתך לאורך 02 מתוכנן (קו אדום)	Design Profile 02 (Red Line )	Continuous	
+HW	HW-PR-02-ELEV	גבהים מתכננים בחתך לאורך 02 (כיתוב בטבלה)	Design Elevations On Profiles 02 (Table-Text)	Continuous	
+HW	HW-PR-02-SLOP-N	אורך שיפוע בחתך לאורך 02 (כיתוב בטבלה)	Slope Length (Table-Text) On Profiles 02	Continuous	
+HW	HW-PR-02-SLOP	ערך שיפוע בחתך לאורך 02 (כיתוב)	Slope On Profiles 02 (Text)	Continuous	
+HW	HW-PR-02-TANG	טנגנטות של תווי אנכי בחתך לאורך 02	Tangents of Vertical Alignment on Profile 02	Continuous	
+HW	HW-PR-02-TANG-T	מידע של IP אנכי בחתך לאורך 02 (כיתוב)	Vertical IP Data On Profiles 02	Continuous	
+HW	HW-PR-02-CURV	עקומה אנכית בחתך לאורך 02 (קווים למידע)	Vertical Curvature Note Lines On Profile 02	Continuous	
+HW	HW-PR-02-CURV-T	מידע של עקומה אנכית בחתך לאורך 02 (כיתוב)	Vertical Curvature Data\Text (Prof. 02)	Continuous	
+HW	HW-PR-03	חתך לאורך 03 מתוכנן (קו אדום)	Design Profile 03 (Red Line )	Continuous	
+HW	HW-PR-03-ELEV	גבהים מתכננים בחתך לאורך 03 (כיתוב בטבלה)	Design Elevations On Profile 03 (Table-Text)	Continuous	
+HW	HW-PR-03-SLOP-N	אורך שיפוע בחתך לאורך 03 (כיתוב בטבלה)	Slope Length (Table-Text) On Profile 03	Continuous	
+HW	HW-PR-03-SLOP	ערך שיפוע בחתך לאורך 03 (כיתוב)	Slope On Profile 03 (Text)	Continuous	
+HW	HW-PR-03-TANG	טנגנטות של תווי אנכי בחתך לאורך 03	Tangents of Vertical Alignment on Profile 03	Continuous	
+HW	HW-PR-03-TANG-T	מידע של IP אנכי בחתך לאורך 03 (כיתוב)	Vertical IP Data On Profiles 03	Continuous	
+HW	HW-PR-03-CURV	עקומה אנכית בחתך לאורך 03 (קווים למידע)	Vertical Curvature Note Lines On Profile 03	Continuous	
+HW	HW-PR-03-CURV-T	מידע של עקומה אנכית בחתך לאורך 03 (כיתוב)	Vertical Curvature Data\Text (Prof. 03)	Continuous	
+HW	HW-PR-EX	פרופיל מצב קיים (קרקע)	Existing Ground Profile	Dashed	
+HW	HW-PR-EX-ELEV	גבהים קיימים בחתך לאורך (כיתוב בטבלה)	Existing Ground Profile Elevations (Table-Text)	Continuous	
+HW	HW-PR-CROS-ELEV	רום כביש מצטלב	Cross Road Elevations (Table-Text)	Continuous	
+HW	HW-PR-SEC-DIST	מרחק בין חתכים	Distance Between Sections	Continuous	
+HW	HW-PR-ALGN-HORZ	תוואי אופקי (כיתוב-טבלה)	Horizontal Alignment On Profile (Table-Text)	Continuous	
+HW	HW-PR-CUML-DIST	מרחק מצטבר (כיתוב-טבלה)	Cumulative Distance On Profile (Table-Text)	Continuous	
+HW	HW-PR-SEC-NAME	מספר חתך בציר הכביש (כיתוב-טבלה)	Station(Section) Number On Profile (Table-Text)	Continuous	
+HW	HW-PR-ALGN-NAME	שם או מספר תוואי	Alignment Name or Number	Continuous	
+HW	HW-PR-TABL	קווים ואלאמנטים של טבלת חתך לאורך	Profile Table Lines & Elements	Continuous	
+HW	HW-PR-GRID	רשת לפרופיל	Profile Grid	Continuous	
+HW	HW-PR-DTUM	סימן קו בסיס עם גובה	Profile Datum	Continuous	
+HW	HW-PR-IS	סימן צומת בחתך לאורך	Intersection On Profile	Continuous	
+HW	HW-PR-DTCH-LF	חתך של תעלה שמאלית	Profile Ditch Left	Phantom2	
+HW	HW-PR-DTCH-LT-ELEV	גבהים בחתך לאורך של תעלה שמאלית (כיתוב בטבלה)	Profile Ditch Left Elevations (Table-Text)	Continuous	
+HW	HW-PR-DITCH-CT	חתך של תעלה מרכזית	Profile Ditch Center	Dashed2	
+HW	HW-PR-DTCH-CT-ELEV	גבהים בחתך לאורך של תעלה מרכזית (כיתוב בטבלה)	Profile Ditch Center Elevations (Table-Text)	Continuous	
+HW	HW-PR-DTCH-RT	חתך של תעלה ימנית	Profile Ditch Right	Center2	
+HW	HW-PR-DTCH-RT-ELEV	גבהים בחתך לאורך של תעלה ימנית (כיתוב בטבלה)	Profile Ditch Right Elevations (Table-Text)	Continuous	
+HW	HW-PR-R2	חתך לאורך מתוכנן (קו אדום) של כביש משני ברקע	Design Profile (Red Line ) of Secondary Road	DashedX2	
+HW	HW-PR-R2-ELEV	גבהים מתכננים בחתך לאורך של כביש שני	Design Elevations of Secondary Road	Continuous	
+HW	HW-PR-R3	חתך לאורך מתוכנן (קו אדום) של כביש משני נוסף ברקע	Design Prof. of Additional Secondary Road	Center	
+HW	HW-PR-R3-ELEV	גבהים מתכננים בחתך לאורך של כביש משני נוסף ברקע	Design Elevations of Additional Secondary Road	Continuous	
+HW	HW-PR-MERG	סימון הסתעפות באפים פיזים של רמפות וכבישים	Merge Symbol for Entrances	Continuous	
+HW	HW-PR-DVRG	סימון התפצלות באפים פיזים של רמפות וכבישים	Diverge Symbol for Exits	Continuous	
+HW	HW-PR-SBGR	חתך שתית	Profile Subgrade	Dashed	
+HW	HW-PR-BRIG	גשר (בחתך לאורך)	Bridge (On Profile)	Continuous	
+HW	HW-PR-BRIG-H	גשר (בחתך לאורך) - מילוי	Bridge (On Profile) - Hatch	Continuous	
+HW	HW-PR-TUNL	מנהרה (בחתך לאורך)	Tunnel (On Profile)	Continuous	
+HW	HW-PR-TUNL-H	מנהרה (בחתך לאורך) - מילוי	Tunnel (On Profile) Hatch	Continuous	
+HW	HW-PR-GRAV	קבר (בחתך לאורך)	Grave (On Profile)	Continuous	
+HW	HW-PR-GRAV-H	קבר (בחתך לאורך) - מילוי	Grave (On Profile) - Hatch	Continuous	
+HW	HW-PR-CULV	מעבירי מים (בחתך לאורך)	Culverts (On Profile)	Continuous	
+HW	HW-CS	מפלס עילי - חתך לרוחב	Cross Sections Top Level	Continuous	
+HW	HW-CS-ELEV	גבהים של מפלס עילי	Cross Sections Top Level Elevations	Continuous	
+HW	HW-CS-D	מפלס עילי - מידות	Cross Sections Top Level Dimensioning	Continuous	
+HW	HW-CS-DT	פרטים בחתך לרוחב	Details on Cross Sections	Continuous	
+HW	HW-CS-DT-BL	שכבה להכנסת סמפולים של פרטים בחתך לרוחב	Details Blocks on Cross Sections Insert Layer	Continuous	
+HW	HW-CS-DTCH-BL	שכבה להכנסת סמפולים תחתית תעלה בחתך לרוחב	Ditch in Cross Sections Insert Layer	Continuous	
+HW	HW-CS-SBGR	שתית מבנה בחתך לרוחב	Subgrade on Cross Sections	Continuous	
+HW	HW-CS-SBGR-ELEV	גבהים של שתית מבנה בחתך לרוחב	Subgrade Elevations on Cross Sections	Continuous	
+HW	HW-CS-SBGR-D	מידות של שתית מבנה בחתך לרוחב	Subgrade Dimensioning on Cross Sections	Continuous	
+HW	HW-CS-EOP	קצה אספלט או בטון - חתך לרוחב	Edge of Pavement - Asphalt or Concrete on (CS)	Continuous	
+HW	HW-CS-BARI	מעקה בחתך לרוחב	Barrier on Cross Sections	Continuous	
+HW	HW-CS-BARI-BL	שכבה להכנסת בלוק מעקה בחתך לרוחב	Barrier on Cross Sections Insert Layer for Blocks	Continuous	
+HW	HW-CS-BARI-FLEX	מעקה בטיחות גמיש (עם סטייה דינאמית) בחתך לרוחב	Safety Barriers Flexible on Cross Sections	Continuous	
+HW	HW-CS-BARI-FLEX-BL	מעקה בטיחות גמיש שכבת להכנסת בלוקים בחתך לרוחב	Safety Barriers Flexible on Cross Sections Insert Layer	Continuous	
+HW	HW-CS-BARI-PDST	מעקה להולכי רגל בחתך לרוחב	Pedestrian Barriers on Cross Sections	Continuous	
+HW	HW-CS-BARI-RIGD	מעקה בטיחות קשיח (ללא סטייה דינאמית) בחתך לרוחב	Safety Barriers Rigid on Cross Sections	Continuous	
+HW	HW-CS-CURB	אבן שפה בחתך לרוחב	Roadway Curbstone on Cross Sections	Continuous	
+HW	HW-CS-EX	מצב קיים (קרקע) - חתך לרוחב	Existing Ground (Cross Sections)	Dashed	
+HW	HW-CS-EX-ELEV	גבהים של מצב קיים (קרקע) - חתך לרוחב	Existing Ground Elevations (Cross Sections)	Continuous	
+HW	HW-CS-FENC	שכבה לגדרות בחתכים לרוחב	Fence	Continuous	
+HW	HW-CS-GWEB	כוורות פלסטיק (גיאווב) - חתך לרוחב	Geoweb Lining (Cross Sections)	Continuous	
+HW	HW-CS-GWEB-H	כוורות פלסטיק (גיאווב) - מילוי - חתך לרוחב	Geoweb Lining - Hatch (Cross Sections)	Continuous	
+HW	HW-CS-GWEB-CONC	כוורות פלסטיק (גיאווב) ממולאות בטון - חתך לרוחב	Geoweb Lining with Concrete Fill (CS)	Continuous	
+HW	HW-CS-GWEB-CONC-H	כוורות פלסטיק (גיאווב) ממולאות בטון - מילוי (Hatch)	Geoweb Lining with Concrete Fill - Hatch (CS)	Continuous	
+HW	HW-CS-TABL	קווים ואלאמנטים של טבלת חתך לרוחב	Cross Section Table Lines & Elements	Continuous	
+HW	HW-CS-ALGN-NAME	שם או מספר כביש - בחתך לרוחב	Alignment Name or Number (Cross Sections)	Continuous	
+HW	HW-CS-ALGN-SEC-NAME	מספר חתך בתוואי	Alignment Station Number (Cross Sections)	Continuous	
+HW	HW-CS-SLOP	קו מדרון - חתך לרוחב	Slope Grading Line	Continuous	
+HW	HW-CS-SLOP-T	קו מדרון - חתך לרוחב - כיתובים	Slope Notes (Cross sections) - Text	Continuous	
+HW	HW-CS-SLOP-BL	שכבה להכנסת בלוק כיוון שיפוע- חתך לרוחב	Slope Direction Insert Block	Continuous	
+HW	HW-CS-ALGN	תוואי כביש (ציר כביש)	Highway / Roadway Alignment (Centerline)	Center	
+HW	HW-CS-DTCH	תעלה בחתך לרוחב	Ditch (Cross Sections)	Continuous	
+HW	HW-CS-DTCH-D	מידות של תעלה בחתך לרוחב	Ditch Dimensioning	Continuous	
+HW	HW-CS-DTCH-ELEV	גבהים של תעלה בחתך לרוחב	Ditch Elevations	Continuous	
+HW	HW-CS-STRC	מבנים שונים בחתך לרוחב	Structures	Continuous	
+HW	HW-CS-STRC-D	מידות של מבנים בחתך לרוחב	Structues Dimensioning	Continuous	
+HW	HW-CS-STRC-ELEV	גבהים של מבנים בחתך לרוחב	Structure Elevations	Continuous	
+HW	HW-CS-WALL	קירות	Walls	Continuous	
+HW	HW-CS-WALL-ELEV	גבהים של קירות	Walls Elevations	Continuous	
+HW	HW-CS-WALL-D	מידות של קירות	Walls Dimensioning	Continuous	
+HW	HW-CS-WALL-T	קירות - כיתובים	Walls - Text	Continuous	
+HW	HW-CS-SF	קו סניקה - תת-קרקעי	Sewage Force Main - (UG) UnderGround	Continuous	
+HW	HW-CS-SF-T	קו סניקה - כיתובים	Sewage Force Main - Text	Continuous	
+HW	HW-CS-ROW	קו זכות הדרך (הצעה)	Right of Way (Proposed)	Continuous	
+HW	HW-CS-ROW-T	קו זכות הדרך (הצעה) - כיתובים	Right of Way (Proposed) - Text	Continuous	
+HW	HW-CS-RPRP	גבול ריפ-ראפ - חתך לרוחב	Rip-Rap Boundary (Cross Sections)	Continuous	
+HW	HW-CS-RPRP-H	ריפ-ראפ - מילוי (Hatch) - חתך לרוחב	Rip-Rap Hatch (Cross Sections)	Continuous	
+HW	HW-CS-SHLD	שוליים - חתך לרוחב	Edges of Shoulders (Cross Sections)	Continuous	
+HW	HW-CS-HTCH	מילויים (Hatch) - חתך לרוחב	Hatch (Cross Sections)	Continuous	
+HW	HW-CS-HTCH-1	מילויים (Hatch) - חתך לרוחב	Hatch (Cross Sections)	Continuous	
+HW	HW-CS-HTCH-2	מילויים (Hatch) - חתך לרוחב	Hatch (Cross Sections)	Continuous	
+HW	HW-CS-HTCH-3	מילויים (Hatch) - חתך לרוחב	Hatch (Cross Sections)	Continuous	
+HW	HW-CS-HTCH-4	מילויים (Hatch) - חתך לרוחב	Hatch (Cross Sections)	Continuous	
+HW	HW-CS-CAB-H	אגו"מ מילוי (Hatch ) חתך לרוחב	Crushed aggregate base-Hatch (Cross Sections)	Continuous	
+HW	HW-CS-CAB-H1	אגו"מ מילוי (Hatch ) חתך לרוחב	Crushed aggregate base-Hatch (Cross Sections)	Continuous	
+HW	HW-CS-CAB-BND	אגו"מ גבול עבור מילוי - (Hatch ) חתל לרוחב	Crushed aggregate base-Boundary (Cross Sections)	Continuous	
+HW	HW-CS-SUBB-A-H	מצע סוג א' מילוי (Hatch) חתך לרוחב	Subbase - Type A - Hatch (Cross Sections)	Continuous	
+HW	HW-CS-SUBB-B-H	מצע סוג ב' מילוי (Hatch) חתך לרוחב	Subbase - Type B - Hatch (Cross Sections)	Continuous	
+HW	HW-CS-SUBB-BND	מצע גבול עבור מילוי (Hatch ) חתך לרוחב	Subbase - Boundary (Cross Sections)	Continuous	
+HW	HW-CS-ASPH-H	שטח אספלט (מילוי Hatch) חתך לרוחב	Asphalt - Hatch (Cross Sections)	Continuous	
+HW	HW-CS-ASPH-H1	שטח אספלט (מילוי Hatch) חתך לרוחב	Asphalt - Hatch (Cross Sections)	Continuous	
+HW	HW-CS-ASPH-BND	אספלט גבול עבור מילוי (Hatch) חתך לרוחב	Asphalt - Boundary (Cross Sections)	Continuous	
+HW	HW-CS-CONC-H	שטח בטון (מילוי HATCH ) חתך לרוחב	Concrete - Hatch (Cross Sections)	Continuous	
+HW	HW-CS-CONC-BND	שטח בטון - גבול עבור מילוי (Hatch) חתך לרוחב	Concrete Area - Boundary (Cross Sections)	Continuous	
+HW	HW-CS-CT	קו מרכזי לפרטים - חתך לרוחב	Center Line For Details (Cross Sections)	Center	
+HW	HW-CS-N	הערות - חתך לרוחב	Notes (Cross Sections)	Continuous	
+HW	HW-CS-T	כיתובים - חתך לרוחב	Text (Cross Sections)	Continuous	
+HW	HW-CS-T-BL	שכבה להכנסת בלוק כיתובים - חתך לרוחב	Text (Cross Sections) Insert Block	Continuous	
+HW	HW-CS-TPSL	חיפוי באדמה גננית בחתכים לרוחב	Topsoil Location (Cross Sections)	Continuous	
+HW	HW-CS-STRP	קו חשוף - נקוי אתר מצמחיה ועפר תחוח-חתך לרוחב	Stripping	Hidden	
+IR	IR-AREA	שטחי השקיה	Areas of irrigation	Continuous	
+IR	IR-AREA-H	שטחי השקיה - מילוי	Areas of irrigation - Hatch	Continuous	
+IR	IR-AVLV	אביזרי השקיה - שסתום אויר בשטח	Irrigation Air valve	Continuous	
+IR	IR-MVLV	אביזרי השקיה - ברז בשטח	Irrigation Manual valve	Continuous	
+IR	IR-PIPE-POL-16	צינורות השקיה פוליאתילן - 16 מ"מ	Irrigation Polyethylene Pipes - 16 mm	Continuous	
+IR	IR-PIPE-POL-20	צינורות השקיה פוליאתילן - 20 מ"מ	Irrigation Polyethylene Pipes - 20 mm	Continuous	
+IR	IR-PIPE-POL-25	צינורות השקיה פוליאתילן - 25 מ"מ	Irrigation Polyethylene Pipes - 25 mm	Continuous	
+IR	IR-PIPE-POL-32	צינורות השקיה פוליאתילן - 32 מ"מ	Irrigation Polyethylene Pipes - 32 mm	Continuous	
+IR	IR-PIPE-POL-40	צינורות השקיה פוליאתילן - 40 מ"מ	Irrigation Polyethylene Pipes - 40 mm	Continuous	
+IR	IR-PIPE-POL-50	צינורות השקיה פוליאתילן - 50 מ"מ	Irrigation Polyethylene Pipes - 50 mm	Continuous	
+IR	IR-PIPE-POL-63	צינורות השקיה פוליאתילן - 63 מ"מ	Irrigation Polyethylene Pipes - 63 mm	Continuous	
+IR	IR-PIPE-POL-75	צינורות השקיה פוליאתילן - 75 מ"מ	Irrigation Polyethylene Pipes - 75 mm	Continuous	
+IR	IR-PIPE-POL-90	צינורות השקיה פוליאתילן - 90 מ"מ	Irrigation Polyethylene Pipes - 90 mm	Continuous	
+IR	IR-PIPE-POL-110	צינורות השקיה פוליאתילן - 110 מ"מ	Irrigation Polyethylene Pipes - 110 mm	Continuous	
+IR	IR-PIPE-POL-T	כיתובים לצינורות השקיה פוליאתילן	Irrigation Polyethylene Pipes Text	Continuous	
+IR	IR-PIPE-DRP	צנרת טיפטוף	Irrigation Drippers	Continuous	
+IR	IR-PIPE-DRP-T	כיתובים לצברת טיפטוף	Irrigation Drippers Text	Continuous	
+IR	IR-SL-POL	שרוול פוליאתילן	Polyethylen Irrigation Sleeves	Hidden	
+IR	IR-SL-STEL	שרוול פלדה	Steel Irrigation Sleeves	Dashdot	
+IR	IR-SL-PVC	שרוול PVC	PVC Irrigation Sleeves	Dashed2	
+IR	IR-SL-T	כיתובים לשרוולים	Irrigation Sleeves Text	Continuous	
+IR	IR-MNHL	שוחת ביקורת	Irrigation Control Manhole	Continuous	
+IR	IR-MNHL-BL	שכבת להכנסת בלוקים - שוחות ביקורת	Irrigation Control Manhole Blocks Insert Layer	Continuous	
+IR	IR-MNHL-T	כיתובים לשוחת ביקורת	Irrigation Control Manhole Text	Continuous	
+IR	IR-PRDC	אביזרי השקיה - מקטין לחץ בשטח	Irrigation Pressure reduce	Continuous	
+IR	IR-CCC	ראש בקרה ממוחשבת של השקיה	Irrigation Computerized Control Centre	Continuous	
+IR	IR-CCC-EQ	אביזרי ראש בקרה ממוחשבת	Irrigation Computerized Control Centre Equipment	Continuous	
+IR	IR-CCC-T	כיתובים לנקודת בקרה מרכזית ממוחשבת	Irrigation Computerized Control Centre Text	Continuous	
+IR	IR-CC-EQ	אביזרי ראש בקרה	Irrigation Control Centre Equipment	Continuous	
+IR	IR-CCC-AREA	שטח תחת בקר ממוחשבת	Area under CCC Control	Border2	
+IR	IR-CCC-AREA-H	שטח תחת בקר ממוחשבת - מילוי	Area under CCC Control - Hatch	Continuous	
+IR	IR-CC	ראש בקרה	Irrigation Control Centre	Continuous	
+IR	IR-SPRN	ממטרות השקיה	Irrigation Sprinklers	Continuous	
+IR	IR-SPRN-T	כיתובים לממטרות השקיה	Irrigation Sprinklers Text	Continuous	
+IR	IR-TRED	אביזרי השקיה - טבעת השקיה לעץ	Tree Irrigation Drippers	Continuous	
+IR	IR-ELEC	הספקת חשמל להשקיה	Electric Supply to Irrigation	Continuous	
+IR	IR-WATR	הספקת מים להשקיה	Water Supply to Irrigation	Continuous	
+IR	IR-EQIP	אביזרי מערכת השקיה	Irrigation Equipments	Continuous	
+IR	IR-EQIP-T	כיתובים לאביזרי השקיה	Irrigation Equipments Text	Continuous	
+IR	IR-TEXT	כיתובים להשקיה	Irrigation Text	Continuous	
+IR	IR-PART	שטח השקיה חלקית	Area of Partial Irrigation	Continuous	
+IR	IR-PART-H	שטח השקיה חלקית - מילוי	Area of Partial Irrigation	Continuous	
+IR	IR-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+IR	IR-WS2	צינורות PVC	PVC Pipe	Continuous	
+IR	IR-WS2-T	צינורות PVC הערות וכיתובים	Text for PVC Pipe	Continuous	
+IR	IR-WS3	שרוול פלדה בעובי דופן 3/16	3/16" Thick Metal Pipe	Hidden	
+IR	IR-WS5	מגופי בקרה	Control Valve	Continuous	
+IR	IR-WS5-T	מגופי בקרה - הערות וכיתובים	Text for Control Valve	Continuous	
+IR	BL-IR-MNHL	שכבה לבניית בלוק-שוחת ביקורת	Layer for Irrigation Control Manhole Block Creation	Continuous	7
+LA	LA-ACCS	ניקודת גישה - שער של גדר	Access Point for Fence (Gate)	Continuous	
+LA	LA-AGRC-ROAD	דרכים חקלאיות	Agricultural Roads	Continuous	
+LA	LA-AGRC-DIR	כיוון שורות שתילות חקלאיות	Direction of Agricultural Plant Rows	Continuous	
+LA	LA-ARCH-SITE	אתר ארכיאולוגי	Archeological Site	Continuous	
+LA	LA-ARCH-SITE-H	אתר ארכיאולוגי- מילוי	Archeological Site - Hatch	Continuous	
+LA	LA-AREA-A	שטח A - גבול	Area A - Perimeter Line	Hidden2	
+LA	LA-AREA-A-H	שטח A -- מילוי (Hatch)	Area A - Hatch	Continuous	
+LA	LA-AREA-B	שטח B - גבול	Area B - Perimeter Line	DIVIDE2	
+LA	LA-AREA-B-H	שטח B -- מילוי (Hatch)	Area B - Hatch	Continuous	
+LA	LA-AREA-C	שטח C - גבול	Area C - Perimeter Line	Center2	
+LA	LA-AREA-C-H	שטח C -- מילוי (Hatch)	Area C - Hatch	Continuous	
+LA	LA-AREA-D	שטח D - גבול	Area D - Perimeter Line	Border2	
+LA	LA-AREA-D-H	שטח D - מילוי (Hatch)	Area D - Hatch	Continuous	
+LA	LA-AREA-E	שטח E - גבול	Area E - Perimeter Line	Dot2	
+LA	LA-AREA-E-H	שטח E - מילוי (Hatch)	Area E - Hatch	Continuous	
+LA	LA-AREA-F	שטח F - גבול	Area F - Perimeter Line	Border	
+LA	LA-AREA-F-H	שטח F - מילוי (Hatch)	Area F - Hatch	Continuous	
+LA	LA-AREA-G	שטח G - גבול	Area G - Perimeter Line	Dashedx2	
+LA	LA-AREA-G-H	שטח G - מילוי (Hatch)	Area G - Hatch	Continuous	
+LA	LA-AREA-H	שטח H - גבול	Area H - Perimeter Line	Continuous	
+LA	LA-AREA-H-H	שטח H - מילוי (Hatch)	Area H - Hatch	Continuous	
+LA	LA-AREA-HI	שטח HI - גבול	Area HI - Perimeter Line	Continuous	
+LA	LA-AREA-HI-H	שטח HI - מילוי (Hatch)	Area HI - Hatch	Continuous	
+LA	LA-AREA-I	שטח I - גבול	Area I - Perimeter Line	Border2	
+LA	LA-AREA-I-H	שטח I - מילוי (Hatch)	Area I - Hatch	Continuous	
+LA	LA-AREA-II	שטח II - גבול	Area II - Perimeter Line	Border2	
+LA	LA-AREA-II-H	שטח II - מילוי (Hatch)	Area II - Hatch	Continuous	
+LA	LA-AREA-J	שטח J - גבול	Area J - Perimeter Line	Divide2	
+LA	LA-AREA-J-H	שטח J - מילוי (Hatch)	Area J - Hatch	Continuous	
+LA	LA-AREA-JI	שטח JI - גבול	Area JI - Perimeter Line	Divide2	
+LA	LA-AREA-JI-H	שטח JI - מילוי (Hatch)	Area JI - Hatch	Continuous	
+LA	LA-AREA-K	שטח K - גבול	Area K - Perimeter Line	Center2	
+LA	LA-AREA-K-H	שטח K - מילוי (Hatch)	Area K - Hatch	Continuous	
+LA	LA-AREA-KI	שטח KI - גבול	Area KI - Perimeter Line	Center2	
+LA	LA-AREA-KI-H	שטח KI - מילוי (Hatch)	Area KI - Hatch	Continuous	
+LA	LA-AREA-L	שטח L	Area L	Continuous	
+LA	LA-AREA-L-100	שטח L - גבול	Perimeter Line of Area L, Class 100	Dashdot	
+LA	LA-AREA-L-100-H	שטח L - מילוי (Hatch)	Hatch for Area L, Class 100	Continuous	
+LA	LA-AREA-L-100-SPLM	שטח L - מתחת לסוגי צמחיה אחרים	Area L Under Other Landscape Vegetation Types	Continuous	
+LA	LA-AREA-L-100-SPLM-H	שטח L - מתחת לסוגי צמחיה אחרים - מילוי	Area L Under Other LA Vegetation Types - Hatch	Continuous	
+LA	LA-AREA-M	שטח M	Area M	Continuous	
+LA	LA-AREA-M-200	שטח M - גבול	Area M, Class 200 - Perimeter Line	Dot2	
+LA	LA-AREA-M-200-H	שטח M - מילוי (Hatch)	Hatch for Area M, Class 200	Continuous	
+LA	LA-AREA-N	שטח N	Area N	Continuous	
+LA	LA-AREA-N-300	שטח N - גבול	Area N, Class 300 - Perimeter Line	Phantom2	
+LA	LA-AREA-N-300-H	שטח N - מילוי (Hatch)	Hatch for Area N, Class 300	Continuous	
+LA	LA-AREA-O	שטח O - גבול	Area O - Perimeter Line	Continuous	
+LA	LA-AREA-O-H	שטח O - מילוי (Hatch)	Area O	Continuous	
+LA	LA-AREA-ASPH	שטח אספלט חדש - גבול	Area Asphalt	Continuous	
+LA	LA-AREA-ASPH-H	שטח אספלט חדש - מילוי (Hatch )	Area Asphalt -Hatch	Continuous	
+LA	LA-AREA-ASPH-EX	שטח אספלט קיים - גבול	Area Asphalt Existing	Continuous	
+LA	LA-AREA-ASPH-EX-H	שטח אספלט קיים - מילוי (Hatch )	Area Asphalt Existing-Hatch	Continuous	
+LA	LA-AREA-ASPH-CNCL	שטח אספלט לפירוק,ביטול - גבול	Area Asphalt Cancel	Continuous	
+LA	LA-AREA-ASPH-CNCL-H	שטח אספלט לפירוק,ביטול -מילוי (Hatch )	Area Asphalt Cancel - Hatch	Continuous	
+LA	LA-AREA-ASPH-EXN	שטח אספלט קיים מתוכנן מחדש - גבול	Area Asphalt Existing + New	Continuous	
+LA	LA-AREA-ASPH-EXN-H	שטח אספלט קיים מתוכנן מחדש - מילוי (Hatch )	Area Asphalt Existing + New- Hatch	Continuous	
+LA	LA-AUXL-FLWR	פרחי בר	Enhanced Auxiliary Wildflower	Continuous	
+LA	LA-AUXL-FLWR-H	פרחי בר - מילוי	Enhanced Auxiliary Wildflower - Hatch	Continuous	
+LA	LA-AUXL-FLWR-SPLM	פרחי בר - מתחת לסוגי צמחיה אחרים	AUXL-FLWR Under Other Landscape Vegetation Types	Continuous	
+LA	LA-AUXL-FLWR-SPLM-H	פרחי בר - מתחת לסוגי צמחיה אחרים - מילוי	AUXL-FLWR-Under Other LA Vegetation Types - Hatch	Continuous	
+LA	LA-AUXL-SEED	קו היקפי של אזור זריעה	Auxiliary Seed- Perimeter Line	Dashed	
+LA	LA-AUXL-SEED-H	שטח זריעה - מילוי	Auxiliary Seed Area - Hatch	Continuous	
+LA	LA-BARI	מעקה	Barrier	Fenceline1	
+LA	LA-BARI-PDST	מעקה להולכי רגל	Pedestrian Barrier	Dashed	
+LA	LA-BDLN	קו אפיק	Bed Line	Dashed	
+LA	LA-BERM	ברמות	Berms	Continuous	
+LA	LA-BIKE	שבילים, מסלולים ונתיבי אופניים	Bike Lanes	Continuous	
+LA	LA-BLDR	מיקום סלעים בודדים	Location for Boulders (Relocated)	Continuous	
+LA	LA-BLDR-BL	שכבה להכנסת סמלים - סלעים	Boulders -Block-Insert Layer	Continuous	
+LA	LA-BLDR-BTRY	מסלעה	Boulder Battery	Continuous	
+LA	LA-BLDR-BTRY-ELEV	מסלעה - גבהים	Boulder Battery Elevations	Continuous	
+LA	LA-BLDR-BTRY-H	מסלעה - מילוי	Boulder Battery Hatch	Continuous	
+LA	LA-BLDR-QARY	מחצבת מסלעות	Boulders Quarry	Continuous	
+LA	LA-BRIG	גשר - קונטור ככלי	Bridge - General Contour	Continuous	
+LA	LA-BRIG-H	גשר - מילוי	Bridge - Hatch	Continuous	
+LA	LA-BRIG-COLN	עמודי גשר	Bridge Columns	Continuous	
+LA	LA-BRIG-ELEV	גבהי גשר	Bridge Elevations	Continuous	
+LA	LA-BRIG-FOND	יסוד גשר	Bridge Foundation	Continuous	
+LA	LA-BRIG-NAME	שם גשר	Bridges Name	Continuous	
+LA	LA-BRIG-SLOP	קו דיקור של גשר	Bridges Slop	Continuous	
+LA	LA-BRDR	גבול ביצוע שלב נוכחי	Border Lines of Current Phase	Continuous	
+LA	LA-SCLT	סוקולנטים	Succulents	Continuous	
+LA	LA-CLMN	עמודים של מבנים	Structure-Columns	Continuous	
+LA	LA-CONT-010	עבודות עפר - קווי גובה כל 0.10 מ'	Earth Works - Contours each 0.10 m.	Dashdot	
+LA	LA-CONT-025	עבודות עפר - קווי גובה כל 0.25 מ'	Earth Works - Contours each 0.25 m.	Dashdot	
+LA	LA-CONT-050	עבודות עפר - קווי גובה כל 0.50 מ'	Earth Works - Contours each 0.50 m.	Hidden	
+LA	LA-CONT-1	עבודות עפר - קווי גובה כל 1.0 מ'	Earth Works - Contours each 1.0 m.	Continuous	
+LA	LA-CONT-5	עבודות עפר - קווי גובה כל 5.0 מ'	Earth Works - Contours each 5.0 m.	Continuous	
+LA	LA-CONT-10	עבודות עפר - קווי גובה כל 10.0 מ'	Earth Works - Contours each 10.0 m.	Continuous	
+LA	LA-CULT-EX	שטח מעובד לשימור	Cultivated Area to Remain	Continuous	
+LA	LA-CULV	מעביר מים	Culvert	Continuous	
+LA	LA-CURB	אבן שפה	Curbstone	Continuous	
+LA	LA-CURB-BRDR	אבן תיחום	Border Curbstone	Continuous	
+LA	LA-CURB-GRDN	אבן גן	Garden Curbstone	Continuous	
+LA	LA-DIM	מידות לשיקום נופי	Landscaping Dimensioning	Continuous	
+LA	LA-DTCH	תחתית תעלה	Ditch	Continuous	
+LA	LA-DTCH-ALGN	ציר תעלה	Ditch Center Line	Center	
+LA	LA-DTCH-CONC	תעלות בטון	Concrete Ditches	Continuous	
+LA	LA-DTCH-DRCT	חץ כיוון זרימת מים בתעלה	Ditch Line Flow Direction Arrow	Continuous	
+LA	LA-DTCH-ELEV	גבהי תעלות	Ditch Elevations	Continuous	
+LA	LA-ELEV	גבהים	Elevations	Continuous	
+LA	LA-EW	עבודות עפר המיועדות לשיקום נוף	Earthworks needed in Landscaping (Earthworks Plan)	Continuous	
+LA	LA-EW-ELEV	גובה עבודות עפר מתוכנן	Earthworks Design Elevation	Continuous	
+LA	LA-EW-H	עבודות עפר המיועדות לשיקום נוף - מילוי	Hatch of Earthworks Areas (Earthworks Plan)	Continuous	
+LA	LA-EW-N	עבודות עפר המיועדות לשיקום נוף - הערות	Earthworks Notes & Comments (Earthworks Plan)	Continuous	
+LA	LA-EW-ZERO	קו "0" בין חפירה ומילוי	Earthworks Zero Line	Continuous	
+LA	LA-FENC	גדר	Fence	Hidden	
+LA	LA-FENC-CONC	קיר בטון	Fence Concrete	Hidden	
+LA	LA-FENC-POST	עמוד גדר	Fence Post	Hidden	
+LA	LA-FENC-SCUR	גדר ביטחון	Security Fence	Hidden	
+LA	LA-FENC-TEMP	גדר זמנית	Temporary Fence	Hidden	
+LA	LA-FENC-A	גדר סוג A	Fence Type A	Hidden	
+LA	LA-FENC-B	גדר סוג B	Fence Type B	Hidden	
+LA	LA-FLOW-DRCT	ניקוז - חץ כיוון זרימת מים	Drainage Flow Directions Arrow	Continuous	
+LA	LA-FOND	יסודות	Foundations	Continuous	
+LA	LA-FOND-HD	יסודות (קו נסתר)	Foundations Hidden	Hidden	
+LA	LA-FURN	רהיט אתר	Site Furniture	Continuous	
+LA	LA-GATE	שער	Gate	Continuous	
+LA	LA-GATE-1	שער סוג 1	Gate Type 1	Continuous	
+LA	LA-GATE-2	שער סוג 2	Gate Type 2	Continuous	
+LA	LA-GCVG-1	צמחי כיסוי	Ground Cover Vegetation	Continuous	
+LA	LA-GCVG-1-H	צמחי כיסוי - מילוי	Ground Cover Vegetation - Hatch	Continuous	
+LA	LA-GCVG-2	צמחי כיסוי	Ground Cover Vegetation	Continuous	
+LA	LA-GCVG-2-H	צמחי כיסוי - מילוי	Ground Cover Vegetation - Hatch	Continuous	
+LA	LA-GCVG-3	צמחי כיסוי	Ground Cover Vegetation	Continuous	
+LA	LA-GCVG-3-H	צמחי כיסוי - מילוי	Ground Cover Vegetation - Hatch	Continuous	
+LA	LA-GCVG-4	צמחי כיסוי	Ground Cover Vegetation	Continuous	
+LA	LA-GCVG-4-H	צמחי כיסוי - מילוי	Ground Cover Vegetation - Hatch	Continuous	
+LA	LA-GCVG-5	צמחי כיסוי	Ground Cover Vegetation	Continuous	
+LA	LA-GCVG-5-H	צמחי כיסוי - מילוי	Ground Cover Vegetation - Hatch	Continuous	
+LA	LA-GCVG-6	צמחי כיסוי	Ground Cover Vegetation	Continuous	
+LA	LA-GCVG-6-H	צמחי כיסוי - מילוי	Ground Cover Vegetation - Hatch	Continuous	
+LA	LA-STRM-PLNT	צמחי נחלים	Stream Plantings	Continuous	
+LA	LA-STRM-PLNT-H	צמחי נחלים - מילוי	Stream Plantings - Hatch	Continuous	
+LA	LA-GRDR	קורות מבנים	Girders	Continuous	
+LA	LA-GRDR-HD	קורות מבנים (קו נסתר)	Girders Hidden	Hidden	
+LA	LA-GRAV	קבר	Grave	Continuous	
+LA	LA-GROV	חורשה	Grove	Continuous	
+LA	LA-GWEB	כוורות פלסטיק (גיאווב)	Geoweb Lining	Continuous	
+LA	LA-GWEB-H	כוורות פלסטיק (גיאווב) - מילוי	Geoweb Lining - Hatch	Continuous	
+LA	LA-GWEB-CONC	כוורות פלסטיק (גיאווב) ממולאות בטון	Geoweb Lining with Concrete Fill	Continuous	
+LA	LA-GWEB-CONC-H	כוורות פלסטיק (גיאווב) ממולאות בטון - מילוי (Hatch)	Geoweb Lining with Concrete Fill - Hatch	Continuous	
+LA	LA-HTCH	מילוי (Hatch)	Hatch	Continuous	
+LA	LA-HTCH-1	מילוי (Hatch)	Hatch	Continuous	
+LA	LA-MISC	שונות	Miscellaneous Items Not Mentioned Above	Continuous	
+LA	LA-ORCH	מטע, פרדס	Orchard	Continuous	
+LA	LA-PATH	שביל	Path	Continuous	
+LA	LA-PATH-H	שביל - מילוי	Path - Hatch	Continuous	
+LA	LA-PAVM	ריצוף	Pavement	Continuous	
+LA	LA-PAVM-1	ריצוף	Pavement	Continuous	
+LA	LA-PAVM-2	ריצוף	Pavement	Continuous	
+LA	LA-PAVM-3	ריצוף	Pavement	Continuous	
+LA	LA-PAVM-H	ריצוף-מילוי	Pavement - Hatch	Continuous	
+LA	LA-PAVM-1-H	ריצוף-מילוי	Pavement - Hatch	Continuous	
+LA	LA-PAVM-2-H	ריצוף-מילוי	Pavement - Hatch	Continuous	
+LA	LA-PAVM-3-H	ריצוף-מילוי	Pavement - Hatch	Continuous	
+LA	LA-PIER	נציבים של גשר	Piers & Abutments	Continuous	
+LA	LA-PIER-HD	נציבים של גשר (קו ניסתר)	Piers & Abutments Hidden	Hidden	
+LA	LA-PLNT	גבול שטחי נטיעה	Planted Area	Continuous	
+LA	LA-PRSR	שמורת תבע	Preserved Areas - Perimeter Line	Continuous	
+LA	LA-PRSR-H	שמורת תבע - מילוי	Preserved Area - Hatch	Continuous	
+LA	LA-PSRV-PLNT	צמחים לשימור	Preserved Plants	Continuous	
+LA	LA-PSRV-PLNT-BL	שכבת להכנסת סמל - צמחים לשימור	Preserved Plants Block Insert Layer	Continuous	
+LA	LA-ROAD-EX	כביש קיים	Existing Road	Continuous	
+LA	LA-SCHD	קווים של טבלה	Planting Schedule (Lines for the Table)	Continuous	
+LA	LA-SCLP	פסל או בסיס לפסל	Sculpture or Sculpture Foundation	Continuous	
+LA	LA-SESN-1	גאופיטים ועונתיים	Geophytes and Seasonal1	Continuous	
+LA	LA-SESN-1-H	גאופיטים ועונתיים - מילוי	Geophytes and Seasonal1 - Hatch	Continuous	
+LA	LA-SESN-2	גאופיטים ועונתיים	Geophytes and Seasonal2	Continuous	
+LA	LA-SESN-2-H	גאופיטים ועונתיים - מילוי	Geophytes and Seasonal2 - Hatch	Continuous	
+LA	LA-SESN-3	גאופיטים ועונתיים	Geophytes and Seasonal3	Continuous	
+LA	LA-SESN-3-H	גאופיטים ועונתיים - מילוי	Geophytes and Seasonal3 - Hatch	Continuous	
+LA	LA-SESN-4	גאופיטים ועונתיים	Geophytes and Seasonal4	Continuous	
+LA	LA-SESN-4-H	גאופיטים ועונתיים - מילוי	Geophytes and Seasonal4 -Hatch	Continuous	
+LA	LA-SESN-5	גאופיטים ועונתיים	Geophytes and Seasonal5	Continuous	
+LA	LA-SESN-5-H	גאופיטים ועונתיים - מילוי	Geophytes and Seasonal5 - Hatch	Continuous	
+LA	LA-SESN-6	גאופיטים ועונתיים	Geophytes and Seasonal6	Continuous	
+LA	LA-SESN-6-H	גאופיטים ועונתיים - מילוי	Geophytes and Seasonal6 - Hatch	Continuous	
+LA	LA-SESN-7	גאופיטים ועונתיים	Geophytes and Seasonal7	Continuous	
+LA	LA-SESN-7-H	גאופיטים ועונתיים - מילוי	Geophytes and Seasonal7 - Hatch	Continuous	
+LA	LA-SESN-8	גאופיטים ועונתיים	Geophytes and Seasonal8	Continuous	
+LA	LA-SESN-8-H	גאופיטים ועונתיים - מילוי	Geophytes and Seasonal8 - Hatch	Continuous	
+LA	LA-SESN-9	גאופיטים ועונתיים	Geophytes and Seasonal9	Continuous	
+LA	LA-SESN-9-H	גאופיטים ועונתיים - מילוי	Geophytes and Seasonal9 - Hatch	Continuous	
+LA	LA-SL	שרוול	Sleeve	Continuous	
+LA	LA-SL-T	שרוול - כיתובים	Sleeve - Text	Continuous	
+LA	LA-SL-POL	שרוולי פוליאתילן	Polyethylene Sleeve	Hidden	
+LA	LA-SL-POL-T	שרוולי פוליאתילן - כיתובים	Polyethylene Sleeve - Text	Continuous	
+LA	LA-SL-PVC	שרוולי PVC	PVC Sleeve	Dashed2	
+LA	LA-SL-PVC-T	שרוולי PVC - הערות וכיתובים	Text for PVC Sleeve	Continuous	
+LA	LA-SL-STEL	שרוול פלדה	Steel Sleeves	Dashdot	
+LA	LA-SLOP	עבודות עפר - מדרון משופע	Earth Works -Slope	Continuous	
+LA	LA-SLOP-CUT	קו מדרון בחפירה	Cut Slope Grading Line	Continuous	
+LA	LA-SLOP-FILL	קו מדרון במילוי	Fill Slope Grading Line	Continuous	
+LA	LA-SLOP-DRCT	כוון דיקור	Slope Direction	Continuous	
+LA	LA-SRUB-200	שיחים 2X2 מ'	Shrub Spacing at 2 meters x 2 meters	Continuous	
+LA	LA-SRUB-200-H	שיחים 2X2 מ' - מילוי	Shrub Spacing at 2 meters x 2 meters - Hatch	Continuous	
+LA	LA-SRUB-3	שיחים	Area - Groupings of Shrubs at Class 3	Continuous	
+LA	LA-SRUB-3-H	שיחים - מילוי	Area - Groupings of Shrubs at Class 3 - Hatch	Continuous	
+LA	LA-SRUB-4	שיחים	Area - Groupings of Shrubs at Class 4	Continuous	
+LA	LA-SRUB-4-H	שיחים - מילוי	Area - Groupings of Shrubs Class 4 - Hatch	Continuous	
+LA	LA-SRUB-5	שיחים	Area - Groupings of Shrubs at Class 5	Continuous	
+LA	LA-SRUB-5-H	שיחים - מילוי	Area - Groupings of Shrubs at Class 5 - Hatch	Continuous	
+LA	LA-SRUB-6	שיחים	Area - Groupings of Shrubs at Class 6	Continuous	
+LA	LA-SRUB-6-H	שיחים - מילוי	Area - Groupings of Shrubs at Class 6 - Hatch	Continuous	
+LA	LA-SRUB-7	שיחים	Area - Groupings of Shrubs at Class 7	Continuous	
+LA	LA-SRUB-7-H	שיחים - מילוי	Area - Groupings of Shrubs at Class 7 - Hatch	Continuous	
+LA	LA-SRUB-8	שיחים	Area - Groupings of Shrubs at Class 8	Continuous	
+LA	LA-SRUB-8-H	שיחים - מילוי	Area - Groupings of Shrubs at Class 8 - Hatch	Continuous	
+LA	LA-SRUB-9	שיחים	Area - Groupings of Shrubs at Class 9	Continuous	
+LA	LA-SRUB-9-H	שיחים - מילוי	Area - Groupings of Shrubs at Class 9 - Hatch	Continuous	
+LA	LA-SRUB-BL	שכבה להכנסת שיחים (bloks )	Shrubs - Blocks - Insert Layer	Continuous	
+LA	LA-SRUB-DIR	שורת שיחים	Direction Line for Shrubs Planted in Row	Dashed	
+LA	LA-STTN	תחנה	Station	Continuous	
+LA	LA-STKP	עירום עפר	Earth Stockpile Site	Continuous	
+LA	LA-STRC	מבנים ורכיבים הקשורים לשיקום נופי	Landscaping Structures & Components	Continuous	
+LA	LA-STRM	ערוץ	Stream	Continuous	
+LA	LA-STRS	מדרגות	Stairs	Continuous	
+LA	LA-TERС	טרסה	Terrace	Continuous	
+LA	LA-TEXT	כיתובים	Text	Continuous	
+LA	LA-TILL-AREA	שטח מעובד	Tilled Area Perimeter Line	Continuous	
+LA	LA-TILL-AREA-H	שטח מעובד - מילוי	Tilled Area Perimeter Line - Hatch	Continuous	
+LA	LA-TPSL	מיקום לאדמה גננית	Topsoil Location	Continuous	
+LA	LA-TREE-1	עצים מסוג מסוים	Trees Class 1	Continuous	
+LA	LA-TREE-2	עצים מסוג מסוים	Trees Class 2	Continuous	
+LA	LA-TREE-3	עצים מסוג מסוים	Trees Class 3	Continuous	
+LA	LA-TREE-4	עצים מסוג מסוים	Trees Class 4	Continuous	
+LA	LA-TREE-5	עצים מסוג מסוים	Trees Class 5	Continuous	
+LA	LA-TREE-6	עצים מסוג מסוים	Trees Class 6	Continuous	
+LA	LA-TREE-7	עצים מסוג מסוים	Trees Class 7	Continuous	
+LA	LA-TREE-8	עצים מסוג מסוים	Trees Class 8	Continuous	
+LA	LA-TREE-BL	שכבה להכנסת בלוק - עצים הצללה	Block Insert Layer - Trees	Continuous	
+LA	LA-TREE-9	עצים מסוג מסוים	Trees Class 9	Continuous	
+LA	LA-TREE-DT	שתילת עצים - פרטים	Planting Tree Details	Continuous	
+LA	LA-TREE-MARK	סימון עצים	Tree Marking	Continuous	
+LA	LA-TREE-RLC	עצים להעתקה	Trees for Relocation	Continuous	
+LA	LA-TREE-RPL	עצים לשתילה מהעתקה	Trees for Replanting	Continuous	
+LA	LA-TREE-UPR	עצים לעקירה	Trees for Uprooting	Continuous	
+LA	LA-TREE-RLC-BL	שכבת להכנסת סמל - עצים להעתקה	Trees for Relocation Block Insert Layer	Continuous	
+LA	LA-TREE-RPL-BL	שכבת להכנסת סמל - עצים לשתילה מהעתקה	Trees for Replanting Block Insert Layer	Continuous	
+LA	LA-TREE-UPR-BL	שכבת להכנסת סמל - עצים לעקירה	Trees for Uprooting Block Insert Layer	Continuous	
+LA	LA-UPLN-BND	קו גבול לשטחים ללא שתילה	Perimeter Line for Areas that Remain Unplanted	Continuous	
+LA	LA-VEGT	צמחיה	Landscaping Vegetation	Continuous	
+LA	LA-VEGT-AREA	תיחום שטחי צמחיה	Vegetation Areas Perimeter Line	Continuous	
+LA	LA-VEGT-BL	שכבה להכנסת בלוק - צמחיה	Landscaping Vegetation - Block Insert Layer	Continuous	
+LA	LA-VEGT-H	שטחי צמחיה - מילוי	Vegetation Areas - Hatch	Continuous	
+LA	LA-VEGT-N	צמחיה - הערות	Vegetation - Notes	Continuous	
+LA	LA-VEGT-T	צמחיה - כיתובים	Vegetation - Text	Continuous	
+LA	LA-VINE-1	צמחים מטפסים	Vines	Continuous	
+LA	LA-VINE-2	צמחים מטפסים	Vines	Continuous	
+LA	LA-VINE-3	צמחים מטפסים	Vines	Continuous	
+LA	LA-VINE-4	צמחים מטפסים	Vines	Continuous	
+LA	LA-VINE-5	צמחים מטפסים	Vines	Continuous	
+LA	LA-VINE-6	צמחים מטפסים	Vines	Continuous	
+LA	LA-VINE-7	צמחים מטפסים	Vines	Continuous	
+LA	LA-VINE-8	צמחים מטפסים	Vines	Continuous	
+LA	LA-VINE-9	צמחים מטפסים	Vines	Continuous	
+LA	LA-WALL	קיר	Wall	Continuous	
+LA	LA-WALL-1	קיר	Wall	Continuous	
+LA	LA-WALL-2	קיר	Wall	Continuous	
+LA	LA-WALL-3	קיר	Wall	Continuous	
+LA	LA-WALL-ELEV	קיר - גבהים	Wall - Elevations	Continuous	
+LA	LA-WALL-FOND	יסוד קיר	Wall Foundation	Continuous	
+LA	LA-WALL-H	קיר-מילוי	Wall - Hatch	Continuous	
+LA	LA-WALL-T	קיר - כתיבה	Wall - Text	Continuous	
+LA	LA-WALL-TOP	ראש קיר	Top of Wall	Continuous	
+LA	LA-WALL-TOP-ELEV	גובה ראש קיר	Top Elevation of Wall	Continuous	
+LA	LA-AW-H	קירות אקוסטי - מילוי (חיפוי)	Acoustic Walls - Hatch	Continuous	
+LA	LA-AW-H-BL	שכבה להכנסת בלוק סוג חיפוי לקיר אקוסטי	Acoustic Walls - Hatch Block Insert Layer	Continuous	
+LA	LA-AW-ABSR	קיר אקוסטי	Absorbent Thin Acoustic Walls	Continuous	
+LA	LA-AW-ABSR-BND	קו גבול לגובה מינימאלי המצריך מיגון אקוסטי אל קיר אקוסטי	Perimeter Line for Hights that need acoustic protection	Continuous	
+LA	LA-AW-ABSR-ELEV	גבהים לקיר אקוסטי	Absorbent Thin Acoustic Walls Elevations	Continuous	
+LA	LA-AW-RFLC	קיר רפלקטיבי	Reflective Thin Acoustic Walls	Continuous	
+LA	LA-AW-RFLC-ELEV	גבהים לקיר רפלקטיבי	Reflective Thin Acoustic Walls Elevations	Continuous	
+LA	LA-RW	קיר תומך	Retaining Wall	Continuous	
+LA	LA-RW-GRND-EX	קיר-קו קרקע קיימת	Existing Ground Level	Dashed	
+LA	LA-RW-GRND	קיר-קו קרקע מתוכננת	Wall-Designed Ground Level	Continuous	
+LA	LA-RW-GRND-HD	קיר-קו קרקע מתוכננת מאחורי קיר	Wall-Designed Ground Level behind wall	HIDDEN	
+LA	LA-PW	קיר הגנה	Protecting Wall	Continuous	
+LA	LA-PW-ELEV	קיר הגנה - גבהים	Protecting Wall - Elevations	Continuous	
+LA	LA-SYMB-BL	שכבה להכנסת סימבולים (נשים,רכבים ....)	Symbols -Blocks - Insert Layer	Continuous	
+LA	LA-SW	קיר נקיון	Separating Wall	Continuous	
+LA	LA-WFAL	מפל	Waterfall	Continuous	
+LA	LA-WSHD	קו פרשת המים	Watershed	Dashed	
+LA	LA-WORK-LIMT	גבול עבודה	Limit of Works	Continuous	
+LA	LA-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+LA	LA-CS	מפלס עילי - חתך לרוחב	Cross Sections Top Level	Continuous	
+LA	LA-CS-BL	שכבת הכנסת סמל - חתך	Block Insert Layer on (CS)	Continuous	
+LA	LA-CS-ELEV	גבהים של מפלס עילי	Cross Sections Top Level Elevations	Continuous	
+LA	LA-CS-D	מפלס עילי - מידות	Cross Sections Top Level Dimensioning	Continuous	
+LA	LA-CS-SBGR	שתית מבנה בחתך לרוחב	Subgrade on Cross Sections	Continuous	
+LA	LA-CS-SBGR-ELEV	גבהים של שתית מבנה בחתך לרוחב	Subgrade Elevations on Cross Sections	Continuous	
+LA	LA-CS-SBGR-D	מידות של שתית מבנה בחתך לרוחב	Subgrade Dimensioning on Cross Sections	Continuous	
+LA	LA-CS-EOP	קצה אספלט או בטון - חתך לרוחב	Edge of Pavement - Asphalt or Concrete on (CS)	Continuous	
+LA	LA-CS-BARI	מעקה בחתך לרוחב	Barrier on Cross Sections	Continuous	
+LA	LA-CS-BARI-BL	שכבה להכנסת בלוק - מעקה בחתך לרוחב	Barrier on Cross Sections- Insert Layer	Continuous	
+LA	LA-CS-BARI-FLEX	מעקה בטיחות גמיש (עם סטייה דינאמית) בחתך לרוחב	Safety Barriers Flexible on Cross Sections	Continuous	
+LA	LA-CS-BARI-PDST	מעקה להולכי רגל בחתך לרוחב	Pedestrian Barriers on Cross Sections	Continuous	
+LA	LA-CS-BARI-RIGD	מעקה בטיחות קשיח (ללא סטייה דינאמית) בחתך לרוחב	Safety Barriers Rigid on Cross Sections	Continuous	
+LA	LA-CS-CURB	אבן שפה בחתך לרוחב	Roadway Curbstone on Cross Sections	Continuous	
+LA	LA-CS-EX	מצב קיים (קרקע) - חתך לרוחב	Existing Ground (Cross Sections)	Dashed	
+LA	LA-CS-EX-ELEV	גבהים של מצב קיים (קרקע) - חתך לרוחב	Existing Ground Elevations (Cross Sections)	Continuous	
+LA	LA-CS-GRND	קו קרקע מתוכננת - חתך לרוחב	Design Ground Level (Cross Sections)	Continuous	
+LA	LA-CS-GRND-ELEV	גבהים של קרקע מתוכננת - חתך לרוחב	Design Ground Level Elevations (Cross Sections)	Continuous	
+LA	LA-CS-GWEB	כוורות פלסטיק (גיאווב) - חתך לרוחב	Geoweb Lining (Cross Sections)	Continuous	
+LA	LA-CS-GWEB-H	כוורות פלסטיק (גיאווב) - מילוי - חתך לרוחב	Geoweb Lining - Hatch (Cross Sections)	Continuous	
+LA	LA-CS-GWEB-CONC	כוורות פלסטיק (גיאווב) ממולאות בטון - חתך לרוחב	Geoweb Lining with Concrete Fill (CS)	Continuous	
+LA	LA-CS-GWEB-CONC-H	כוורות פלסטיק (גיאווב) ממולאות בטון - מילוי (Hatch)	Geoweb Lining with Concrete Fill - Hatch (CS)	Continuous	
+LA	LA-CS-TABL	קווים ואלאמנטים של טבלת חתך לרוחב	Cross Section Table Lines & Elements	Continuous	
+LA	LA-CS-ALGN-NAME	שם או מספר תוואי	Alignment Name or Number (Cross Sections)	Continuous	
+LA	LA-CS-ALGN-SEC-NAME	מספר חתך בתוואי	Alignment Station Number (Cross Sections)	Continuous	
+LA	LA-CS-SLOP	שיפוע רוחבי - חתך לרוחב	Slope Notes (Cross sections)	Continuous	
+LA	LA-CS-ALGN	תוואי כביש (ציר כביש)	Highway / Roadway Alignment (Centerline)	Center	
+LA	LA-CS-DTCH	תעלה בחתך לרוחב	Ditch (Cross Sections)	Continuous	
+LA	LA-CS-DTCH-D	מידות של תעלה בחתך לרוחב	Ditch Dimensioning	Continuous	
+LA	LA-CS-DTCH-ELEV	גבהים של תעלה בחתך לרוחב	Ditch Elevations	Continuous	
+LA	LA-CS-SRUB-BL	שכבה להכנסת בלוק - שיח בחתך לרוחב	Shrubs in Cross Sections - Insert Block	Continuous	
+LA	LA-CS-STRC	מבנים שונים בחתך לרוחב	Structures	Continuous	
+LA	LA-CS-STRC-D	מידות של מבנים בחתך לרוחב	Structues Dimensioning	Continuous	
+LA	LA-CS-STRC-ELEV	גבהים של מבנים בחתך לרוחב	Structure Elevations	Continuous	
+LA	LA-CS-WALL	קירות	Walls	Continuous	
+LA	LA-CS-WALL-ELEV	גבהים של קירות	Walls Elevations	Continuous	
+LA	LA-CS-WALL-D	מידות של קירות	Walls Dimensioning	Continuous	
+LA	LA-CS-WALL-T	קירות - כיתובים	Walls - Text	Continuous	
+LA	LA-CS-SF	קו סניקה - תת-קרקעי	Sewage Force Main - (UG) UnderGround	Continuous	
+LA	LA-CS-SF-T	קו סניקה - כיתובים	Sewage Force Main - Text	Continuous	
+LA	LA-CS-ROW	קו זכות הדרך (הצעה)	Right of Way (Proposed)	Continuous	
+LA	LA-CS-ROW-T	קו זכות הדרך (הצעה) - כיתובים	Right of Way (Proposed) - Text	Continuous	
+LA	LA-CS-RPRP	גבול ריפ-ראפ - חתך לרוחב	Rip-Rap Boundary (Cross Sections)	Continuous	
+LA	LA-CS-RPRP-H	ריפ-ראפ - מילוי (Hatch) - חתך לרוחב	Rip-Rap Hatch (Cross Sections)	Continuous	
+LA	LA-CS-SHLD	שוליים - חתך לרוחב	Edges of Shoulders (Cross Sections)	Continuous	
+LA	LA-CS-HTCH	מילויים (Hatch) - חתך לרוחב	Hatch (Cross Sections)	Continuous	
+LA	LA-CS-HTCH-1	מילויים (Hatch) - חתך לרוחב	Hatch (Cross Sections)	Continuous	
+LA	LA-CS-HTCH-2	מילויים (Hatch) - חתך לרוחב	Hatch (Cross Sections)	Continuous	
+LA	LA-CS-HTCH-3	מילויים (Hatch) - חתך לרוחב	Hatch (Cross Sections)	Continuous	
+LA	LA-CS-N	הערות - חתך לרוחב	Notes (Cross Sections)	Continuous	
+LA	LA-CS-T	כיתובים - חתך לרוחב	Text (Cross Sections)	Continuous	
+LA	LA-CS-TREE-BL	שכבה להכנסת בלוקים -עצ - חתך לרוחב	Tree(Cross Sections) Insert Layer	Continuous	
+LA	LA-CS-VEGT	צמחיה - חתכים	Landscaping Vegetation (Cross Sections)	Continuous	
+LA	LA-CS-VEGT-BL	שכבה להכנסת בלוקים -צמחיה - חתך לרוחב	Landscaping Vegetation (Cross Sections) Insert Layer	Continuous	
+LA	BL-LA-TREE-3	שכבה לבניית בלוק-עץ הצללה (3-מס' עט בפלוט)- ירוק	Layer for trees creation (3-Plot Pen Number)	Continuous	
+LA	BL-LA-TREE-24	שכבה לבניית בלוק-עץ הצללה (24-מס' עט בפלוט)- ירוק	Layer for trees creation (24-Plot Pen Number)	Continuous	
+LA	BL-LA-TREE-96	שכבה לבניית בלוק-עץ הצללה (96-מס' עט בפלוט)- ירוק	Layer for trees creation (96-Plot Pen Number)	Continuous	
+LA	BL-LA-TREE-102	שכבה לבניית בלוק-עץ הצללה (102-מס' עט בפלוט)- ירוק	Layer for trees creation (102-Plot Pen Number)	Continuous	
+LA	BL-LA-TREE-105	שכבה לבניית בלוק-עץ הצללה (105-מס' עט בפלוט)- ירוק	Layer for trees creation (105-Plot Pen Number)	Continuous	
+LA	BL-LA-TREE-107	שכבה לבניית בלוק-עץ הצללה (107-מס' עט בפלוט)- ירוק	Layer for trees creation (107-Plot Pen Number)	Continuous	
+LA	BL-LA-TREE-221	שכבה לבניית בלוק-עץ הצללה (221-מס' עט בפלוט)- ירוק	Layer for trees creation (221-Plot Pen Number)	Continuous	
+LA	BL-LA-TREE-251	שכבה לבניית בלוק-עץ הצללה (251-מס' עט בפלוט)- אפור	Layer for trees creation (251-Plot Pen Number)	Continuous	
+LA	BL-LA-SRUB-48	שכבה לבניית בלוק -שיח (48-מס' עט בפלוט)	Layer for shrub creation (48-Plot Pen Number)	Continuous	
+LA	BL-LA-SRUB-107	שכבה לבניית בלוק -שיח (107-מס' עט בפלוט)	Layer for shrub creation (107-Plot Pen Number)	Continuous	
+LA	BL-LA-SRUB-123	שכבה לבניית בלוק -שיח (123-מס' עט בפלוט)	Layer for shrub creation (123-Plot Pen Number)	Continuous	
+LA	BL-LA-SRUB-146	שכבה לבניית בלוק -שיח (146-מס' עט בפלוט)	Layer for shrub creation (146-Plot Pen Number)	Continuous	
+LA	BL-LA-SRUB-210	שכבה לבניית בלוק -שיח (210-מס' עט בפלוט)	Layer for shrub creation (210-Plot Pen Number)	Continuous	
+LA	BL-LA-SYMB-02	שכבה לבניית בלוק-סמבולים (2-מס' עט בפלוט)	Layer for symbols creation (2-Plot Pen Number)	Continuous	
+LA	BL-LA-TREE-26	שכבה לבניית בלוק-עץ הצללה (26-מס' עט בפלוט)- אפור	Layer for trees creation (26-Plot Pen Number)	Continuous	
+LA	BL-LA-SHDW-250	שכבה לבניית בלוק-סמבולים-צל (250-מס' עט בפלוט)- אפור	Layer for symbols creation (250-Plot Pen Number)	Continuous	
+LA	BL-LA-TREE-112	שכבה לבניית בלוק-עץ הצללה (112-מס' עט בפלוט)- אפור	Layer for trees creation (112-Plot Pen Number)	Continuous	
+LA	BL-LA-TREE-146	שכבה לבניית בלוק-עץ הצללה (146-מס' עט בפלוט)- חום	Layer for trees creation (146-Plot Pen Number)	Continuous	
+LA	BL-LA-TREE-116	שכבה לבניית בלוק-עץ הצללה (116-מס' עט בפלוט)-ירוק	Layer for trees creation (116-Plot Pen Number)	Continuous	
+LA	BL-LA-VEGT-48	שכבה לבניית בלוק-צמחיה (48-מס' עט בפלוט)	Layer for Vegetation creation (48-Plot Pen Number)	Continuous	
+LA	BL-LA-VEGT-116	שכבה לבניית בלוק-צמחיה (116-מס' עט בפלוט)	Layer for Vegetation creation (116-Plot Pen Number)	Continuous	
+LA	BL-LA-VEGT-136	שכבה לבניית בלוק-צמחיה (136-מס' עט בפלוט)	Layer for Vegetation creation (136-Plot Pen Number)	Continuous	
+LA	BL-LA-VEGT-4	שכבה לבניית בלוק-צמחיה (4-מס' עט בפלוט)	Layer for Vegetation creation (4-Plot Pen Number)	Continuous	
+LA	BL-LA-VEGT-30	שכבה לבניית בלוק-צמחיה (30-מס' עט בפלוט)	Layer for Vegetation creation (30-Plot Pen Number)	Continuous	
+LA	BL-LA-VEGT-90	שכבה לבניית בלוק-צמחיה (90-מס' עט בפלוט)	Layer for Vegetation creation (90-Plot Pen Number)	Continuous	
+LA	BL-LA-VEGT-160	שכבה לבניית בלוק-צמחיה (160-מס' עט בפלוט)	Layer for Vegetation creation (160-Plot Pen Number)	Continuous	
+LA	BL-LA-VEGT-54	שכבה לבניית בלוק-צמחיה (54-מס' עט בפלוט)	Layer for Vegetation creation (54-Plot Pen Number)	Continuous	
+LA	BL-LA-VEGT-78	שכבה לבניית בלוק-צמחיה (78-מס' עט בפלוט)	Layer for Vegetation creation (78-Plot Pen Number)	Continuous	
+LA	BL-LA-VEGT-114	שכבה לבניית בלוק-צמחיה (114-מס' עט בפלוט)	Layer for Vegetation creation (114-Plot Pen Number)	Continuous	
+LA	BL-LA-LEVL-7	שכבה לבניית בלוק-מפלס (7-מס' עט בפלוט) - שחור	Layer for LA Level Creation (7-Plot Pen Number)	Continuous	
+LA	BL-LA-HTCH-7	שכבה לבניית בלוק-מפלס (7-מס' עט בפלוט) - שחור	Layer for LA Level Creation Hatch (7-Plot Pen Number)	Continuous	
+LA	BL-LA-LEVL-HGHT	שכבה עבור אטריבוט "גובה מפלס"	Layer for Attribute "Height"	Continuous	
+LA	BL-LA-LEVL-NOTE	שכבה עבור אטריבוט "הערות מפלס"	Layer for Attribute "Note"	Continuous	
+RR	RR-ALGN-INFO	ציר מסילה - מידע	Railroads Information	Continuous	
+RR	RR-ALGN-IP	ציר מסילה - IP	Railroads IP	Continuous	
+RR	RR-ALGN-NAME	שם או מספר מסילה	Name or track Number	Continuous	
+RR	RR-ALGN-NAME-01	שם או מספר מסילה נוסף 01	Name or track Number 01	Continuous	
+RR	RR-HTCH-01	מילויים (Hatch)	Hatch	Continuous	
+RR	RR-HTCH-02	מילויים (Hatch)	Hatch	Continuous	
+RR	RR-HTCH-03	מילויים (Hatch)	Hatch	Continuous	
+RR	RR-HTCH-04	מילויים (Hatch)	Hatch	Continuous	
+RR	RR-HTCH-01-BND	גבול למילויים שטח 01	Boundary for Hatch 01	Continuous	
+RR	RR-HTCH-02-BND	גבול למילויים שטח 02	Boundary for Hatch 02	Continuous	
+RR	RR-HTCH-03-BND	גבול למילויים שטח 03	Boundary for Hatch 03	Continuous	
+RR	RR-HTCH-04-BND	גבול למילויים שטח 03	Boundary for Hatch 04	Continuous	
+RR	RR-NOTE	הערות כלליים	General Notes	Continuous	
+RR	RR-TEXT	כיתובים	Text	Continuous	
+RR	RR-POLE	עמוד	Pole	Continuous	
+RR	RR-DIM	מידות למסילה	Dimensions for the track	Continuous	
+RR	RR-PLAT	רציף	Platform	Continuous	
+SA	SA-BARI-VI	מעקה בטיחות - חדירת רכב	Safety Barriers - Vehicle Intrusion		
+SA	SA-BARI-WW	מעקה בטיחות - רוחב פעיל	Safety Barriers - Working Width	Dashed1-1	
+SA	SA-BARI-EX	מעקה בטיחות קיים	Existing Safety Barriers	Continuous	
+SA	SA-BARI-BRIG	מעקה בטיחות על גשר	Safety Barriers - Bridge	Tracks	
+SA	SA-BARI-FLEX	מעקה בטיחות גמיש (עם סטייה דינאמית)	Safety Barriers - Flexible	Fenceline1	
+SA	SA-BARI-FLEX-T	מעקה בטיחות נייד לרמה T3	Safety Barriers - Temporary "T3"	Fenceline1	
+SA	SA-BARI-FLEX-N	מעקה בטיחות גמיש לרמה N	Safety Barriers - Flexible "N"	Fenceline1	
+SA	SA-BARI-FLEX-H-01	מעקה בטיחות גמיש לרמה H - סוגים שונים	Safety Barriers - Flexible "H" - Different types	Fenceline1	
+SA	SA-BARI-FLEX-H-02	מעקה בטיחות גמיש לרמה H - סוגים שונים	Safety Barriers - Flexible "H" - Different types	Fenceline1	
+SA	SA-BARI-FLEX-H-03	מעקה בטיחות גמיש לרמה H - סוגים שונים	Safety Barriers - Flexible "H" - Different types	Fenceline1	
+SA	SA-BARI-FLEX-H-04	מעקה בטיחות גמיש לרמה H - סוגים שונים	Safety Barriers - Flexible "H" - Different types	Fenceline1	
+SA	SA-BARI-FLEX-H-05	מעקה בטיחות גמיש לרמה H - סוגים שונים	Safety Barriers - Flexible "H" - Different types	Fenceline1	
+SA	SA-BARI-FLEX-BL	שכבה להכנסת בלוק -מעקה בטיחות גמיש	Safety Barriers - Flexible Insert Layer for Block	Continuous	
+SA	SA-BARI-T	מעקה בטיחות -כיתובים	Safety Barriers - Text	Continuous	
+SA	SA-BARI-EQ-BL	שכבה להכנסת בלוק -ציוד למעקה בטיחות (התקן קצה, סופג אנרגיה וכוי)	Safety Barriers Insert Layer for Block ( Crach Cushion, End Treatment Approach, Exit Terminal)	Continuous	
+SA	SA-BARI-PDST	מעקה להולכי רגל	Pedestrian Guardrails	Dashed	
+SA	SA-BARI-RIGD	מעקה בטיחות קשיח (ללא סטייה דינאמית)	Safety Barriers - Rigid	Fenceline2	
+SA	SA-BARI-RIGD-H-01	מעקה בטיחות קשיח לרמה H - סוגים שונים	Safety Barriers - Rigid "H" - Different types	Fenceline2	
+SA	SA-BARI-RIGD-H-02	מעקה בטיחות קשיח לרמה H - סוגים שונים	Safety Barriers - Rigid "H" - Different types	Fenceline2	
+SA	SA-BARI-RIGD-BL	שכבה להכנסת בלוק -מעקה בטיחות קשיח	Safety Barriers Rigid Insert Layer for Block	Continuous	
+SA	SA-BARI-RMOV	מעקה בטיחות - פינוי,ביטול	Safety Barriers to Demolish	Continuous	
+SA	SA-CRCH	סופג אנרגיה	Crash Cushion	Continuous	
+SA	SA-CRCH-T	סופג אנרגיה - כיתובים	Crash Cushion-Text	Continuous	
+SP	SP-DCLR	קו הכרזה	Declaration Line	Continuous	
+SP	SP-DCLR-EX	קו הכרזה קיים	Existing Declaration Line	Dashed	
+SP	SP-DCLR-H	שטח הכרזה - מילוי	Declaration Area - Hatch	Continuous	
+SP	SP-DCLR-EX-H	שטח הכרזה קיים - מילוי	Existing Declaration Area - Hatch	Continuous	
+SP	SP-DCLR-CNCL	שטח הכרזה לביטול	Cancelled Declaration Area	Continuous	
+SP	SP-DCLR-CNCL-H	שטח הכרזה לביטול-מילוי	Cancelled Declaration Area - Hatch	Continuous	
+SP	SP-UBND-LAND	קו גבול ייעודי דרך בפרוייקט מתכנית 0000	Use Boundary Land	Continuous	
+ST	ST-BEAM	קורת רוחב יצוקה	Beams	Continuous	
+ST	ST-BEAM-HD	קורת רוחב יצוקה (קו נסתר)	Beams Hidden	Hidden	
+ST	ST-BRAC	רצועות תומכות (מחזק - עבור קונסטרוקציות פלדה)	Structural Bracing for Steel Structures	Continuous	
+ST	ST-BRNG	סמכים	Bearings	Continuous	
+ST	ST-BRNG-HD	סמכים (קו נסתר)	Bearings - Hidden Line	Hidden	
+ST	ST-BND-1	רשת - קווי גבול 1	Gridlines - Boundary 1	Border	
+ST	ST-BND-2	רשת - קווי גבול 2	Gridlines - Boundary 2	Border2	
+ST	ST-CJ	הפסקות יציקה (חיבורים)	Construction Joint	Zigzag	
+ST	ST-CL-1	רשת - קווי ציר 1	Gridlines - Center Line 1	Dashdot	
+ST	ST-CL-2	רשת - קווי ציר 2	Gridlines - Center Line 2	Dashdot	
+ST	ST-CL-3	רשת - קווי ציר 3	Gridlines - Center Line 3	Dashdot	
+ST	ST-COLN-CONC	עמוד בטון	Structural Concrete Columns	Continuous	
+ST	ST-COLN-CONC-HD	עמוד בטון (קו ניסתר)	Structural Concrete Columns Hidden	Hidden	
+ST	ST-DIM	מידות למבנים	Structure Dimensioning	Continuous	
+ST	ST-DIM-1	מידות למבנים	Structure Dimensioning	Dot2	
+ST	ST-DUCT	תעלה/צנרת תשתיות	Ducts	Continuous	
+ST	ST-FOND	יסודות	Foundations	Continuous	
+ST	ST-FOND-HD	יסודות (קו נסתר)	Foundations Hidden	Hidden	
+ST	ST-FOND-BL	שכבה להכנסת סימבולים יסודות	Foundations Insert Layer	Continuous	
+ST	ST-GRDR	קורות בטון	Concrete Girders	Continuous	
+ST	ST-GRDR-HD	קורות בטון (קו נסתר)	Concrete Girders Hidden	Hidden	
+ST	ST-GRDR-STEL	קורת פלדה	Steel Girders	Continuous	
+ST	ST-GRDR-STEL-HD	קורת פלדה (קו ניסתר)	Steel Girders	Hidden	
+ST	ST-GRND	קו קרקע מתוכננת	Design Ground Level	Continuous	
+ST	ST-GRND-EX	קו קרקע קיימת	Existing Ground level	Dashed	
+ST	ST-GRND-EX-1	קו קרקע קיימת - 01	Existing Ground level - 01	Divide	
+ST	ST-GRND-HD	קו קרקע מתוכננת (קו נסתר)	Design Ground Level Hidden	Hidden	
+ST	ST-HTCH	מילויים למבנים (Hatch)	Structural Hatches	Continuous	
+ST	ST-HTCH-1	מילויים למבנים (Hatch)	Structural Hatches	Continuous	
+ST	ST-HTCH-2	מילויים למבנים (Hatch)	Structural Hatches	Continuous	
+ST	ST-HTCH-3	מילויים למבנים (Hatch)	Structural Hatches	Continuous	
+ST	ST-HTCH-4	מילויים למבנים (Hatch)	Structural Hatches	Continuous	
+ST	ST-IRON	פלדת זיון	Reinforcement	Continuous	
+ST	ST-IRON-HD	פלדת זיון (קו ניסתר)	Reinforcement Hidden	Hidden	
+ST	ST-IRON-1	פלדת זיון	Reinforcement	Continuous	
+ST	ST-IRON-1-HD	פלדת זיון (קו ניסתר)	Reinforcement Hidden	Hidden	
+ST	ST-IRON-2	פלדת זיון	Reinforcement	Continuous	
+ST	ST-IRON-2-HD	פלדת זיון (קו ניסתר)	Reinforcement Hidden	Hidden	
+ST	ST-IRON-T	פלדת זיון כיתוב	Reinforcement Text	Continuous	
+ST	ST-IRON-BL	שכבה להכנסת פלדת זיון	Reinforcement Insert Layer for block	Continuous	
+ST	ST-MISK	שונות	Miscellaneous Items Not Mentioned Above	Continuous	
+ST	ST-MISK-1	שונות-01	Miscellaneous Items Not Mentioned Above-01	Hidden	
+ST	ST-MISK-2	שונות-02	Miscellaneous Items Not Mentioned Above-02	Hidden	
+ST	ST-MISK-3	שונות-03	Miscellaneous Items Not Mentioned Above-03	Hidden	
+ST	ST-MISK-4	שונות-04	Miscellaneous Items Not Mentioned Above-04	Hidden	
+ST	ST-MISK-5	שונות-05	Miscellaneous Items Not Mentioned Above-05	Hidden	
+ST	ST-NOTE-1	הערות	Notes	Continuous	
+ST	ST-NOTE-2	הערות	Notes	Continuous	
+ST	ST-NOTE-3	הערות	Notes	Continuous	
+ST	ST-PANL	פאנל פריקסט	Precast Panel	Continuous	
+ST	ST-PANL-HD	פאנל פריקסט (קו ניסתר)	Precast Panel Hidden	Hidden	
+ST	ST-PANL-T	פאנל פריקסט - כיתובים	Precast Panel - Text	Continuous	
+ST	ST-PANL-1	פאנל פריקסט	Precast Panel	Continuous	
+ST	ST-PANL-2	פאנל פריקסט	Precast Panel	Continuous	
+ST	ST-PAVM	אספלט או בטון - (מפלס עילי בחתך)	Pavement - Asphalt or Concrete (Sections - Top Level)	Continuous	
+ST	ST-PAVM-HD	אספלט או בטון - (מפלס עילי בחתך) (קו ניסתר)	Pavement - Asphalt or Concrete (Sections - Top Level)	Hidden	
+ST	ST-PIER	נציבים	Piers & Abutments	Continuous	
+ST	ST-PIER-HD	נציבים (קו ניסתר)	Piers & Abutments Hidden	Hidden	
+ST	ST-PILE	כלונסאות	Piles	Continuous	
+ST	ST-PILE-HD	כלונסאות (קו ניסתר)	Pile Hidden	Hidden	
+ST	ST-PILE-TL	כלונסאות ראש	Piles Top Level	Continuous	
+ST	ST-PLNK-HD	קורות נסתרות	Plank Hidden	Hidden	
+ST	ST-RAIL	מעקים	Railing	Divide	
+ST	ST-SEAL	איטום	Sealing	Divide	
+ST	ST-SLAB	מרצף	Slab	Continuous	
+ST	ST-CONC-1	פרטי בטון מזוין	Reinforced Concrete Detail	Continuous	
+ST	ST-CONC-2	פרטי בטון מזוין	Reinforced Concrete Detail	Continuous	
+ST	ST-CONC-3	פרטי בטון מזוין	Reinforced Concrete Detail	Dashed	
+ST	ST-CONC-4	פרטי בטון מזוין	Reinforced Concrete Detail	Continuous	
+ST	ST-CONC-5	פרטי בטון מזוין	Reinforced Concrete Detail	Continuous	
+ST	ST-CONC-HD	פרטי בטון מזוין (קו ניסתר)	Reinforced Concrete Detail Hidden	Hidden	
+ST	ST-CONC-HD-1	פרטי בטון מזוין (קו ניסתר)	Reinforced Concrete Detail Hidden	Hidden	
+ST	ST-CONC-HD-2	פרטי בטון מזוין (קו נסתר)	Reinforced Concrete Detail Hidden	Hidden	
+ST	ST-CONC-HD-3	פרטי בטון מזוין (קו נסתר)	Reinforced Concrete Detail Hidden	Hidden	
+ST	ST-CONC-HD-4	פרטי בטון מזוין (קו נסתר)	Reinforced Concrete Detail Hidden	Hidden	
+ST	ST-CONC-HD-5	פרטי בטון מזוין (קו נסתר)	Reinforced Concrete Detail Hidden	Hidden	
+ST	ST-CONC-BL	שכבה להכנסת סימבולים פרטי בטון מזוין	Reinforced Concrete Detail- Insert Layer	Continuous	
+ST	ST-SLOP	קו מדרון	Slope Grading Line	Continuous	
+ST	ST-STEL-1	מבנה פלדה - פרטים	Structural Steel Details	Continuous	
+ST	ST-STEL-2	מבנה פלדה - פרטים	Structural Steel Details	Continuous	
+ST	ST-STEL-3	מבנה פלדה - פרטים	Structural Steel Details	Dashed	
+ST	ST-STEL-4	מבנה פלדה - פרטים	Structural Steel Details	Continuous	
+ST	ST-STEL-5	מבנה פלדה - פרטים	Structural Steel Details	Continuous	
+ST	ST-STEL-HD	מבנה פלדה - פרטים (קו ניסתר)	Structural Steel Details Hidden	Hidden	
+ST	ST-STEL-1-HD	מבנה פלדה - פרטים (קו ניסתר)	Structural Steel Details Hidden	Hidden	
+ST	ST-STEL-BL	שכבה להכנסת מבנה פלדה סימבולים	Structural Steel Details- Insert Layer	Continuous	
+ST	ST-STEL-2-HD	מבנה פלדה - פרטים (קו ניסתר)	Structural Steel Details Hidden	Hidden	
+ST	ST-SBDR	ניקוז יסודות	Subdrain	Phantom2	
+ST	ST-SPST	מיסעת הגשר	Deck Superstructure	Continuous	
+ST	ST-SPST-HD	מיסעת הגשר (קו ניסתר)	Deck Superstructure Hidden	Hidden	
+ST	ST-SYMB-BL	שכבה להכנסת סימבולים (נשים,רכבים ,חצים....)	Symbols -Blocks - Insert Layer	Continuous	
+ST	ST-TEXT	כיתובים	Text	Continuous	
+ST	ST-TRUS	קישור	Structural Truss	Continuous	
+ST	ST-WELD	ריתוך	Weld	Weld	
+ST	ST-WELD-1	ריתוך	Weld	Continuous	
+ST	ST-BLDG	מבנה (בנין) - קונטור כללי	Building - General Contour	Continuous	
+ST	ST-BRIG	גשר - קונטור כללי	Bridge - General Contour	Continuous	
+ST	ST-BRIG-PNT	גשר -נקודות הצבה	Bridge - Placing Points	Continuous	
+ST	ST-CULV	מעביר מים - קונטור כללי	Culvert - General Contour	Continuous	
+ST	ST-DTCH	תעלה - קונטור כללי	Structural Ditch - General Contour	Continuous	
+ST	ST-FENC	גדר - קונטור כללי	Fence - General Contour	Hidden	
+ST	ST-STRS	מדרגות	Structural Stairs	Continuous	
+ST	ST-TUNL	מנהרה - קונטור כללי	Tunnel - General Contour	Continuous	
+ST	ST-WALL	קיר - קונטור כללי	Wall - General Contour	Continuous	
+ST	ST-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+ST	BL-ST-LEVL-7	שכבה לבניית בלוק-מפלס (7-מס' עט בפלוט) - שחור	Layer for ST Level Creation (7-Plot Pen Number)	Continuous	
+ST	BL-ST-HTCH-7	שכבה לבניית בלוק-מפלס (7-מס' עט בפלוט) - שחור	Layer for ST Level Creation Hatch (7-Plot Pen Number)	Continuous	
+ST	BL-ST-LEVL-HGHT	שכבה עבור אטריבוט "גובה מפלס"	Layer for Attribute "Height"	Continuous	
+ST	BL-ST-LEVL-NOTE	שכבה עבור אטריבוט "הערות מפלס"	Layer for Attribute "Note"	Continuous	
+ST	BL-ST-AXIS-3	שכבה לבניית בלוק-מספר ציר (3-מס' עט בפלוט) - שחור	Layer for Axis (3-Plot Pen Number)	Continuous	
+ST	BL-ST-AXIS-NUMB	שכבה עבור אטריבוט "מספר ציר"	Layer fo r Attribute " Number"	Continuous	
+ST	BL-ST-IRON-7	שכבה לבניית בלוק-פלדה זיון (7-מס' עט בפלוט) - שחור	Layer for ST Iron Creation (7-Plot Pen Number)	Continuous	
+ST	BL-ST-IRON-NUMB	שכבה עבור אטריבוט "מספר פלדה זיון"	Layer fo r Attribute " Number"	Continuous	
+ST	BL-ST-IRON-TEXT	שכבה עבור אטריבוט "כיתוב פלדה זיון"	Layer fo r Attribute " Text"	Continuous	
+ST	BL-ST-IRON-LBAR	שכבה עבור אטריבוט "Lbar"	Layer fo r Attribute "Lbar"	Continuous	
+ST	BL-ST-SYMB-NUMB	שכבה עבור אטריבוט "מספר חתך"	Layer fo r Attribute "Number of section"	Continuous	
+ST	BL-ST-SYMB-2	שכבה לבניית בלוק -סימבולים (2-מס' עט בפלוט)-green	Layer fo Creation Symbols (2-Plot Pen Number)	Continuous	
+ST	BL-ST-SYMB-3	שכבה לבניית בלוק -סימבולים (3-מס' עט בפלוט)-green	Layer fo Creation Symbols (3-Plot Pen Number)	Continuous	
+ST	BL-ST-SYMB-4	שכבה לבניית בלוק -סימבולים (4-מס' עט בפלוט)-cyan	Layer fo Creation Symbols (4-Plot Pen Number)	Continuous	
+ST	BL-ST-SYMB-7	שכבה לבניית בלוק -סימבולים (7-מס' עט בפלוט)-שחור	Layer fo Creation Symbols (7-Plot Pen Number)	Continuous	
+TC	ST-BEAM	קורת רוחב יצוקה	Beams	Continuous	
+TC	ST-BEAM-HD	קורת רוחב יצוקה (קו נסתר)	Beams Hidden	Hidden	
+TC	ST-BRAC	רצועות תומכות (מחזק - עבור קונסטרוקציות פלדה)	Structural Bracing for Steel Structures	Continuous	
+TC	ST-BRNG	סמכים	Bearings	Continuous	
+TC	ST-BRNG-HD	סמכים (קו נסתר)	Bearings - Hidden Line	Hidden	
+TC	ST-BND-1	רשת - קווי גבול 1	Gridlines - Boundary 1	Border	
+TC	ST-BND-2	רשת - קווי גבול 2	Gridlines - Boundary 2	Border2	
+TC	ST-CJ	הפסקות יציקה (חיבורים)	Construction Joint	Zigzag	
+TC	ST-CL-1	רשת - קווי ציר 1	Gridlines - Center Line 1	Dashdot	
+TC	ST-CL-2	רשת - קווי ציר 2	Gridlines - Center Line 2	Dashdot	
+TC	ST-CL-3	רשת - קווי ציר 3	Gridlines - Center Line 3	Dashdot	
+TC	ST-COLN-CONC	עמוד בטון	Structural Concrete Columns	Continuous	
+TC	ST-COLN-CONC-HD	עמוד בטון (קו ניסתר)	Structural Concrete Columns Hidden	Hidden	
+TC	ST-DIM	מידות למבנים	Structure Dimensioning	Continuous	
+TC	ST-DIM-1	מידות למבנים	Structure Dimensioning	Dot2	
+TC	ST-DUCT	תעלה/צנרת תשתיות	Ducts	Continuous	
+TC	ST-FOND	יסודות	Foundations	Continuous	
+TC	ST-FOND-HD	יסודות (קו נסתר)	Foundations Hidden	Hidden	
+TC	ST-FOND-BL	שכבה להכנסת סימבולים יסודות	Foundations Insert Layer	Continuous	
+TC	ST-GRDR	קורות בטון	Concrete Girders	Continuous	
+TC	ST-GRDR-HD	קורות בטון (קו נסתר)	Concrete Girders Hidden	Hidden	
+TC	ST-GRDR-STEL	קורת פלדה	Steel Girders	Continuous	
+TC	ST-GRDR-STEL-HD	קורת פלדה (קו ניסתר)	Steel Girders	Hidden	
+TC	ST-GRND	קו קרקע מתוכננת	Design Ground Level	Continuous	
+TC	ST-GRND-EX	קו קרקע קיימת	Existing Ground level	Dashed	
+TC	ST-GRND-EX-1	קו קרקע קיימת - 01	Existing Ground level - 01	Divide	
+TC	ST-GRND-HD	קו קרקע מתוכננת (קו נסתר)	Design Ground Level Hidden	Hidden	
+TC	ST-HTCH	מילויים למבנים (Hatch)	Structural Hatches	Continuous	
+TC	ST-HTCH-1	מילויים למבנים (Hatch)	Structural Hatches	Continuous	
+TC	ST-HTCH-2	מילויים למבנים (Hatch)	Structural Hatches	Continuous	
+TC	ST-HTCH-3	מילויים למבנים (Hatch)	Structural Hatches	Continuous	
+TC	ST-HTCH-4	מילויים למבנים (Hatch)	Structural Hatches	Continuous	
+TC	ST-IRON	פלדת זיון	Reinforcement	Continuous	
+TC	ST-IRON-HD	פלדת זיון (קו ניסתר)	Reinforcement Hidden	Hidden	
+TC	ST-IRON-1	פלדת זיון	Reinforcement	Continuous	
+TC	ST-IRON-1-HD	פלדת זיון (קו ניסתר)	Reinforcement Hidden	Hidden	
+TC	ST-IRON-2	פלדת זיון	Reinforcement	Continuous	
+TC	ST-IRON-2-HD	פלדת זיון (קו ניסתר)	Reinforcement Hidden	Hidden	
+TC	ST-IRON-T	פלדת זיון כיתוב	Reinforcement Text	Continuous	
+TC	ST-IRON-BL	שכבה להכנסת פלדת זיון	Reinforcement Insert Layer for block	Continuous	
+TC	ST-MISK	שונות	Miscellaneous Items Not Mentioned Above	Continuous	
+TC	ST-MISK-1	שונות-01	Miscellaneous Items Not Mentioned Above-01	Hidden	
+TC	ST-MISK-2	שונות-02	Miscellaneous Items Not Mentioned Above-02	Hidden	
+TC	ST-MISK-3	שונות-03	Miscellaneous Items Not Mentioned Above-03	Hidden	
+TC	ST-MISK-4	שונות-04	Miscellaneous Items Not Mentioned Above-04	Hidden	
+TC	ST-MISK-5	שונות-05	Miscellaneous Items Not Mentioned Above-05	Hidden	
+TC	ST-NOTE-1	הערות	Notes	Continuous	
+TC	ST-NOTE-2	הערות	Notes	Continuous	
+TC	ST-NOTE-3	הערות	Notes	Continuous	
+TC	ST-PANL	פאנל פריקסט	Precast Panel	Continuous	
+TC	ST-PANL-HD	פאנל פריקסט (קו ניסתר)	Precast Panel Hidden	Hidden	
+TC	ST-PANL-T	פאנל פריקסט - כיתובים	Precast Panel - Text	Continuous	
+TC	ST-PANL-1	פאנל פריקסט	Precast Panel	Continuous	
+TC	ST-PANL-2	פאנל פריקסט	Precast Panel	Continuous	
+TC	ST-PAVM	אספלט או בטון - (מפלס עילי בחתך)	Pavement - Asphalt or Concrete (Sections - Top Level)	Continuous	
+TC	ST-PAVM-HD	אספלט או בטון - (מפלס עילי בחתך) (קו ניסתר)	Pavement - Asphalt or Concrete (Sections - Top Level)	Hidden	
+TC	ST-PIER	נציבים	Piers & Abutments	Continuous	
+TC	ST-PIER-HD	נציבים (קו ניסתר)	Piers & Abutments Hidden	Hidden	
+TC	ST-PILE	כלונסאות	Piles	Continuous	
+TC	ST-PILE-HD	כלונסאות (קו ניסתר)	Pile Hidden	Hidden	
+TC	ST-PILE-TL	כלונסאות ראש	Piles Top Level	Continuous	
+TC	ST-PLNK-HD	קורות נסתרות	Plank Hidden	Hidden	
+TC	ST-RAIL	מעקים	Railing	Divide	
+TC	ST-SEAL	איטום	Sealing	Divide	
+TC	ST-SLAB	מרצף	Slab	Continuous	
+TC	ST-CONC-1	פרטי בטון מזוין	Reinforced Concrete Detail	Continuous	
+TC	ST-CONC-2	פרטי בטון מזוין	Reinforced Concrete Detail	Continuous	
+TC	ST-CONC-3	פרטי בטון מזוין	Reinforced Concrete Detail	Dashed	
+TC	ST-CONC-4	פרטי בטון מזוין	Reinforced Concrete Detail	Continuous	
+TC	ST-CONC-5	פרטי בטון מזוין	Reinforced Concrete Detail	Continuous	
+TC	ST-CONC-HD	פרטי בטון מזוין (קו ניסתר)	Reinforced Concrete Detail Hidden	Hidden	
+TC	ST-CONC-HD-1	פרטי בטון מזוין (קו ניסתר)	Reinforced Concrete Detail Hidden	Hidden	
+TC	ST-CONC-HD-2	פרטי בטון מזוין (קו נסתר)	Reinforced Concrete Detail Hidden	Hidden	
+TC	ST-CONC-HD-3	פרטי בטון מזוין (קו נסתר)	Reinforced Concrete Detail Hidden	Hidden	
+TC	ST-CONC-HD-4	פרטי בטון מזוין (קו נסתר)	Reinforced Concrete Detail Hidden	Hidden	
+TC	ST-CONC-HD-5	פרטי בטון מזוין (קו נסתר)	Reinforced Concrete Detail Hidden	Hidden	
+TC	ST-CONC-BL	שכבה להכנסת סימבולים פרטי בטון מזוין	Reinforced Concrete Detail- Insert Layer	Continuous	
+TC	ST-SLOP	קו מדרון	Slope Grading Line	Continuous	
+TC	ST-STEL-1	מבנה פלדה - פרטים	Structural Steel Details	Continuous	
+TC	ST-STEL-2	מבנה פלדה - פרטים	Structural Steel Details	Continuous	
+TC	ST-STEL-3	מבנה פלדה - פרטים	Structural Steel Details	Dashed	
+TC	ST-STEL-4	מבנה פלדה - פרטים	Structural Steel Details	Continuous	
+TC	ST-STEL-5	מבנה פלדה - פרטים	Structural Steel Details	Continuous	
+TC	ST-STEL-HD	מבנה פלדה - פרטים (קו ניסתר)	Structural Steel Details Hidden	Hidden	
+TC	ST-STEL-1-HD	מבנה פלדה - פרטים (קו ניסתר)	Structural Steel Details Hidden	Hidden	
+TC	ST-STEL-BL	שכבה להכנסת מבנה פלדה סימבולים	Structural Steel Details- Insert Layer	Continuous	
+TC	ST-STEL-2-HD	מבנה פלדה - פרטים (קו ניסתר)	Structural Steel Details Hidden	Hidden	
+TC	ST-SBDR	ניקוז יסודות	Subdrain	Phantom2	
+TC	ST-SPST	מיסעת הגשר	Deck Superstructure	Continuous	
+TC	ST-SPST-HD	מיסעת הגשר (קו ניסתר)	Deck Superstructure Hidden	Hidden	
+TC	ST-SYMB-BL	שכבה להכנסת סימבולים (נשים,רכבים ,חצים....)	Symbols -Blocks - Insert Layer	Continuous	
+TC	ST-TEXT	כיתובים	Text	Continuous	
+TC	ST-TRUS	קישור	Structural Truss	Continuous	
+TC	ST-WELD	ריתוך	Weld	Weld	
+TC	ST-WELD-1	ריתוך	Weld	Continuous	
+TC	ST-BLDG	מבנה (בנין) - קונטור כללי	Building - General Contour	Continuous	
+TC	ST-BRIG	גשר - קונטור כללי	Bridge - General Contour	Continuous	
+TC	ST-BRIG-PNT	גשר -נקודות הצבה	Bridge - Placing Points	Continuous	
+TC	ST-CULV	מעביר מים - קונטור כללי	Culvert - General Contour	Continuous	
+TC	ST-DTCH	תעלה - קונטור כללי	Structural Ditch - General Contour	Continuous	
+TC	ST-FENC	גדר - קונטור כללי	Fence - General Contour	Hidden	
+TC	ST-STRS	מדרגות	Structural Stairs	Continuous	
+TC	ST-TUNL	מנהרה - קונטור כללי	Tunnel - General Contour	Continuous	
+TC	ST-WALL	קיר - קונטור כללי	Wall - General Contour	Continuous	
+TC	ST-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+TC	BL-ST-LEVL-7	שכבה לבניית בלוק-מפלס (7-מס' עט בפלוט) - שחור	Layer for ST Level Creation (7-Plot Pen Number)	Continuous	
+TC	BL-ST-HTCH-7	שכבה לבניית בלוק-מפלס (7-מס' עט בפלוט) - שחור	Layer for ST Level Creation Hatch (7-Plot Pen Number)	Continuous	
+TC	BL-ST-LEVL-HGHT	שכבה עבור אטריבוט "גובה מפלס"	Layer for Attribute "Height"	Continuous	
+TC	BL-ST-LEVL-NOTE	שכבה עבור אטריבוט "הערות מפלס"	Layer for Attribute "Note"	Continuous	
+TC	BL-ST-AXIS-3	שכבה לבניית בלוק-מספר ציר (3-מס' עט בפלוט) - שחור	Layer for Axis (3-Plot Pen Number)	Continuous	
+TC	BL-ST-AXIS-NUMB	שכבה עבור אטריבוט "מספר ציר"	Layer fo r Attribute " Number"	Continuous	
+TC	BL-ST-IRON-7	שכבה לבניית בלוק-פלדה זיון (7-מס' עט בפלוט) - שחור	Layer for ST Iron Creation (7-Plot Pen Number)	Continuous	
+TC	BL-ST-IRON-NUMB	שכבה עבור אטריבוט "מספר פלדה זיון"	Layer fo r Attribute " Number"	Continuous	
+TC	BL-ST-IRON-TEXT	שכבה עבור אטריבוט "כיתוב פלדה זיון"	Layer fo r Attribute " Text"	Continuous	
+TC	BL-ST-IRON-LBAR	שכבה עבור אטריבוט "Lbar"	Layer fo r Attribute "Lbar"	Continuous	
+TC	BL-ST-SYMB-NUMB	שכבה עבור אטריבוט "מספר חתך"	Layer fo r Attribute "Number of section"	Continuous	
+TC	BL-ST-SYMB-2	שכבה לבניית בלוק -סימבולים (2-מס' עט בפלוט)-green	Layer fo Creation Symbols (2-Plot Pen Number)	Continuous	
+TC	BL-ST-SYMB-3	שכבה לבניית בלוק -סימבולים (3-מס' עט בפלוט)-green	Layer fo Creation Symbols (3-Plot Pen Number)	Continuous	
+TC	BL-ST-SYMB-4	שכבה לבניית בלוק -סימבולים (4-מס' עט בפלוט)-cyan	Layer fo Creation Symbols (4-Plot Pen Number)	Continuous	
+TC	BL-ST-SYMB-7	שכבה לבניית בלוק -סימבולים (7-מס' עט בפלוט)-שחור	Layer fo Creation Symbols (7-Plot Pen Number)	Continuous	
+TC	TC-CABL	כבלי תקשורת	TeleCommunication Cables	Continuous	
+TC	TC-CABL-D	כבלי תקשורת - מידות	TeleCommunication Cables - Dimensioning	Continuous	
+TC	TC-CABL-DT	כבלי תקשורת - פרטים	TeleCommunication Cables - Details	Continuous	
+TC	TC-C	פרוזדור לקווי תקשורת	TeleCommunication Main Corridor	Continuous	
+TC	TC-C-H	פרוזדור לקווי תקשורת - מילוי	TeleCommunication Main Corridor - Hatch (Solid)	Continuous	
+TC	TC-C-T	פרוזדור לקווי תקשורת - כיתובים	TeleCommunication Main Corridor - Text	Continuous	
+TC	TC-DIM	מידות הקשורות לתקשורת	TeleCommunication Dimensioning	Continuous	
+TC	TC-EQIP	ציוד תקשורת	TeleCommunication Equipment	Continuous	
+TC	TC-EQIP-BL	שכבה להכנסת בלוק - ציוד תקשורת	TeleCommunication Equipment- Insert Layer for Block	Continuous	
+TC	TC-EQIP-D	ציוד תקשורת - מידות	TeleCommunication Equipment - Dimensioning	Continuous	
+TC	TC-EQIP-DT	ציוד תקשורת - פרטים	TeleCommunication Equipment - Details	Continuous	
+TC	TC-EQIP-IC	ציוד תקשורת בתקרה	TeleCommunication - In Ceiling	Continuous	
+TC	TC-EQIP-N	ציוד תקשורת - הערות	TeleCommunication Equipment - Notes	Continuous	
+TC	TC-EQIP-OW	ציוד תקשורת - על הקיר	TeleCommunication Equipment - On Wall	Continuous	
+TC	TC-EQIP-T	ציוד תקשורת - כיתובים	TeleCommunication Equipment - Text	Continuous	
+TC	TC-EQIP-UF	ציוד תקשורת - מתחת לרצפה	TeleCommunication Equipment - Under Floor	Continuous	
+TC	TC-MNHL	שוחת תקשורת	TeleCommunication Manhole	Continuous	
+TC	TC-MNHL-T	שוחת תקשורת - כיתובים	TeleCommunication Manhole - Text	Continuous	
+TC	TC-NOTE	הערות כלליים	General Notes	Continuous	
+TC	TC-OPEN	נישה או פתח בקיר	Niches & Openings thru Walls	Continuous	
+TC	TC-POLE	עמוד תקשורת	Pole	Continuous	
+TC	TC-SL	שרוולי תקשורת	Sleeve	Hidden	
+TC	TC-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+TR	TR-BLND	אבן שפה לעוורים	Curb Stone Blind	Continuous	
+TR	TR-BLND-DMRK	פס תיחום לעוורים	Demarcation Line Blind	Continuous	
+TR	TR-BLND-H	אבן שפה לעיוורים מילוי (HATCH)	Curb Stone Blind HATCH	Continuous	
+TR	TR-BLND-BND	אבן לעיוורים גבול למילוי	Stone Blind Boundary for Hatch	Continuous	
+TR	TR-BIKE	שבילים, מסלולים ונתיבי אופניים	Bike Lanes	Continuous	
+TR	TR-BIKE-BND	גבול נתיבי אופניים - (עבור מילוי)	Bike Lanes - Boundary (for Hatch)	Continuous	70
+TR	TR-BIKE-H	נתיבי אופניים - מילוי	Bike Lanes - Hatch	Continuous	70
+TR	TR-BRIG-COLN	עמוד גשר	Bridge Columns	Continuous	
+TR	TR-CURB	אבן שפה	Curb Stone	Continuous	
+TR	TR-CURB-T	אבן שפה כתובים	Roadway Curbstone Text	Continuous	
+TR	TR-CURB-BRDR	אבן תיחום	Border Curbstone	Continuous	
+TR	TR-CURB-GRDN	אבן גן	Garden Curbstone	Continuous	
+TR	TR-CURB-ILND	אבן שפה אי תנועה	Roadway Island Curbstone	Continuous	
+TR	TR-CURB-IN	אבן שפה - קצה פנימי ( קו מקביל פנימי)	Roadway Curbstone - Inner Edge (Inside Parallel Line)	Continuous	
+TR	TR-CURB-LOW	אבן שפה מונמכת	Lowered Curb Stone for Passage	Hidden	
+TR	TR-CURB-SDWK	אבן שפה למדרכה	Sidewalk Curb Stone	Continuous	
+TR	TR-CURB-FLAT	אבן שפה שטוחה	Flat Curbstone	Hidden	
+TR	TR-CURB-GUTR	אבן תעלה	Gutter (Outside Parallel Line)	Continuous	
+TR	TR-CURB-SHLD	אבן שפה לניקוז שוליים	Shoulder Curbstone	Continuous	
+TR	TR-CURB-BLK	אבן שפה - שחור-לבן	Curb Stone - Black & White	Dashed1-1	
+TR	TR-CURB-BLU	אבן שפה - כחול-לבן	Curb Stone - Blue & White	Dashed1-1	
+TR	TR-CURB-RED	אבן שפה - אדום-לבן	Curb Stone - Red & White	Dashed1-1	
+TR	TR-CURB-YLW	אבן שפה - אדום - צהוב (בתוספת TR-CURB-RED)	Curb - Red & Yellow (with the addition TR-CURB-RED)	Dashed1-1	
+TR	TR-DETL	פרטים	Details	Continuous	
+TR	TR-DETL-BL	שכבת להכנסת בלוקים-פרטים	Details - Blocks Insert Layer	Continuous	
+TR	TR-DIM	מידות	Dimensioning	Continuous	
+TR	TR-DIM-1	מידות	Dimensioning	Continuous	
+TR	TR-EOP	קצה אספלט	Edge of Pavement	Continuous	
+TR	TR-FENC	גדר	Fence	Fence	
+TR	TR-HOVL-230-1	נתיב אגרה תמרור 230-1	Toll Lane Sign 230-1	Continuous	
+TR	TR-HOVL-230-2	נתיב אגרה תמרור 230-2	Toll Lane Sign 230-2	Continuous	
+TR	TR-HOVL-230-3	נתיב אגרה תמרור 230-3	Toll Lane Sign 230-3	Continuous	
+TR	TR-HOVL-230-4	נתיב אגרה תמרור 230-4	Toll Lane Sign 230-4	Continuous	
+TR	TR-HOVL-501-1	נתיב תחבורה ציבורית (נת"צ) - נתיב רב תפוסה (נר"ת) תמרור 501-1	Toll Lane Sign 501-1	Continuous	
+TR	TR-HOVL-501-2	נתיב תחבורה ציבורית (נת"צ) - נתיב רב תפוסה (נר"ת) תמרור 501-2	High Occupancy Vehicle Lane Sign 501-2	Continuous	
+TR	TR-HOVL-501-3	נתיב תחבורה ציבורית (נת"צ) - נתיב רב תפוסה (נר"ת) תמרור 501-3	High Occupancy Vehicle Lane Sign 501-3	Continuous	
+TR	TR-HOVL-501-4	נתיב תחבורה ציבורית (נת"צ) - נתיב רב תפוסה (נר"ת) תמרור 501-4	High Occupancy Vehicle Lane Sign 501-4	Continuous	
+TR	TR-HOVL-501-5	נתיב תחבורה ציבורית (נת"צ) - נתיב רב תפוסה (נר"ת) תמרור 501-5	High Occupancy Vehicle Lane Sign 501-5	Continuous	
+TR	TR-HOVL-501-6	נתיב תחבורה ציבורית (נת"צ) - נתיב רב תפוסה (נר"ת) תמרור 501-6	High Occupancy Vehicle Lane Sign 501-6	Continuous	
+TR	TR-GATE	שערים ומחסומים	Gate, Barrier	Continuous	
+TR	TR-LIGT	רמזורים	Traffic Lights/Signals	Continuous	
+TR	TR-LIGT-BL	שכבת להכנסת בלוקים-רמזורים	Traffic Lights/Signals - Blocks Insert Layer	Continuous	
+TR	TR-LIGT-POLE-BL	שכבת להכנסת בלוקים-רמזורים - עמודים	Traffic Lights/Signals - Pole-Blocks Insert Layer	Continuous	
+TR	TR-LIGT-POLE	רמזורים - עמודים	Traffic Lights/Signals - Pole	Continuous	
+TR	TR-LIGT-T	רמזורים - הערות וכיתובים	Traffic Lights/Signals - Text	Continuous	
+TR	TR-LOOP	גלאים	Loop Detectors	Dashed	
+TR	TR-LOOP-DIM	גלאים מידות	Loop Detectors Dimension	Hidden	
+TR	TR-LOOP-DT	גלאים פרטים	Loop Detectors Details	Continuous	
+TR	TR-LOOP-T	גלאים ,כיתובים	Loop Detectors Text	Continuous	
+TR	TR-MARK	סימוני צבע - צביעת שטחים	Area Marking	Continuous	
+TR	TR-MARK-503-1-2	סימוני צבע 503 - דרך עירונית נתיב המשכי בקטע	Lane Marking 503 - Continuous Lane Urban Carriageway	DASHED1-2	2
+TR	TR-MARK-503-2-4	סימוני צבע 503 - דרך לא עירונית חד מסלולית נתיב המשכי בקטע	Lane Marking 503 - Continuous Lane Rural Single Carriageway	DASHED2-4	2
+TR	TR-MARK-503-3-12	סימוני צבע 503 - דרך לא עירונית דו מסלולית נתיב המשכי בקטע	Lane Marking 503 - Continuous Lane Rural Single Carriageway	DASHED3-12	2
+TR	TR-MARK-503-1-1	סימוני צבע 503 - דרך עירונית נתיב המשכי בצומת	Lane Marking 503 - Continuous Lane Urban Junction	DASHED1-1	2
+TR	TR-MARK-503-2-2	סימוני צבע 503 - דרך לא עירונית חד מסלולית נתיב המשכי בצומת	Lane Marking 503 - Continuous Lane Rural Single Carriageway Junction	DASHED2-2	2
+TR	TR-MARK-503-3-3	סימוני צבע 503 - דרך לא עירונית דו מסלולית נתיב המשכי בצומת	Lane Marking 503 - Continuous Lane Rural Dual Carriageway Junction	DASHED3-3	2
+TR	TR-MARK-503-2-1	סימוני צבע 503 - דרך עירונית/ לא עירונית חד מסלולית נתיב פניה בצומת	Lane Marking 503 - Turning Lane Single Carriageway Urban/Rural Junction	DASHED2-1	2
+TR	TR-MARK-503-3-1.5	סימוני צבע 503 - דרך לא עירונית דו מסלולית נתיב פניה בצומת	Lane Marking 503- Turning Lane Dual Carriageway Rural Junction	DASHED3-1H	2
+TR	TR-MARK-801-1-2	סימוני צבע 801 - דרך עירונית נתיב המשכי בקטע	Lane Marking 801 - Continuous Lane Urban Carriageway	DASHED1-2	255
+TR	TR-MARK-801-2-4	סימוני צבע 801 - דרך לא עירונית חד מסלולית נתיב המשכי בקטע	Lane Marking 801 - Continuous Lane Rural Single Carriageway	DASHED2-4	255
+TR	TR-MARK-801-3-12	סימוני צבע 801 - דרך לא עירונית דו מסלולית נתיב המשכי בקטע	Lane Marking 801 - Continuous Lane Rural Dual Carriageway	DASHED3-12	255
+TR	TR-MARK-801-1-1	סימוני צבע 801 - דרך עירונית נתיב המשכי בצומת	Lane Marking 801 - Continuous Lane Urban Junction	DASHED1-1	255
+TR	TR-MARK-801-2-2	סימוני צבע 801 - דרך לא עירונית חד מסלולית נתיב המשכי בצומת	Lane Marking 801 - Continuous Lane Rural Single Carriageway Junction	DASHED2-2	255
+TR	TR-MARK-801-3-3	סימוני צבע 801 - דרך לא עירונית דו מסלולית נתיב המשכי בצומת	Lane Marking 801 - Continuous Lane Rural Dual Carriageway Junction	DASHED3-3	255
+TR	TR-MARK-801-2-1	סימוני צבע 801 - דרך עירונית נתיב פניה בצומת	Lane Marking 801 - Turning Lane Urban Junction	DASHED2-1	255
+TR	TR-MARK-801-2-1.5	סימוני צבע 801 - דרך לא עירונית חד מסלולית נתיב פניה בצומת	Lane Marking 801 - Turning Lane Single Carriageway Rural Junction	DASHED2-1H	255
+TR	TR-MARK-801-3-1.5	סימוני צבע 801 - דרך לא עירונית דו מסלולית נתיב פניה בצומת	Lane Marking 801- Turning Lane Double Carriageway Rural Junction	DASHED3-1H	255
+TR	TR-MARK-802-1-2	סימוני צבע 802 - דרך עירונית נתיב המשכי בקטע	Lane Marking 802 - Continuous Lane Urban Carriageway	DASHED1-2	255
+TR	TR-MARK-802-2-4	סימוני צבע 802- דרך לא עירונית חד מסלולית נתיב המשכי בקטע	Lane Marking 802 - Continuous Lane Rural Single Carriageway	DASHED2-4	255
+TR	TR-MARK-802-3-12	סימוני צבע 802 - דרך לא עירונית דו מסלולית נתיב המשכי בקטע	Lane Marking 802 - Continuous Lane Rural Dual Carriageway	DASHED3-12	255
+TR	TR-MARK-802-1-1	סימוני צבע 802 - דרך עירונית נתיב המשכי בצומת	Lane Marking 802 - Continuous Lane Urban Junction	DASHED1-1	255
+TR	TR-MARK-802-2-2	סימוני צבע 802 - דרך לא עירונית חד מסלולית נתיב המשכי בצומת	Lane Marking 802 - Continuous Lane Rural Single Carriageway Junction	DASHED2-2	255
+TR	TR-MARK-802-3-3	סימוני צבע 802 - דרך לא עירונית דו מסלולית נתיב המשכי בצומת	Lane Marking 802- Continuous Lane Rural Dual Carriageway Junction	DASHED3-3	255
+TR	TR-MARK-802-2-1	סימוני צבע 802 - דרך עירונית נתיב פניה בצומת	Lane Marking 802 - Turning Lane Urban Junction	DASHED2-1	255
+TR	TR-MARK-802-2-1.5	סימוני צבע 802 - דרך לא עירונית חד מסלולית נתיב פניה בצומת	Lane Marking 802 - Turning Lane Single Carriageway Rural Junction	DASHED2-1H	255
+TR	TR-MARK-802-3-1.5	סימוני צבע 802 - דרך לא עירונית דו מסלולית נתיב פניה בצומת	Lane Marking 802 - Turning Lane Double Carriageway Rural Junction	DASHED3-1H	255
+TR	TR-MARK-803-10	סימוני צבע 803 - דרך עירונית/דרך לא עירונית חד מסלולית/ דו מסלולית	Lane Marking 803 - Single/Dual Carriageway Urban/Rural	Continuous	255
+TR	TR-MARK-804-10	סימוני צבע 804 - שביל או נתיב מיועד לאופניים בלבד דרך עירונית	Lane Marking 804- Cycle Lane/Track Urban Carriageway	DASHED1-1	255
+TR	TR-MARK-804-15	סימוני צבע 804 - שביל מיועד לאופניים בלבד דרך לא עירונית	Lane Marking 804 - Cycle Track Rural Carriageway	DASHED1-1	255
+TR	TR-MARK-806-1-2	סימוני צבע - 806 דרך עירונית נתיב המשכי בקטע	Lane Marking 806 - Continuous Lane Urban	DASHED1-2	255
+TR	TR-MARK-806-2-4	סימוני צבע - 806 דרך לא עירונית חד מסלולית נתיב המשכי בקטע	Lane Marking 806 - Continuous Lane Rural Single Carriageway	DASHED2-4	255
+TR	TR-MARK-806-3-12	סימוני צבע - 806 דרך לא עירונית דו מסלולית נתיב המשכי בקטע	Lane Marking 806 - Continuous Lane Rural Dual Carriageway	DASHED3-12	255
+TR	TR-MARK-806-1-1	סימוני צבע 806 - דרך עירונית נתיב המשכי בצומת	Lane Marking 806	DASHED1-1	255
+TR	TR-MARK-806-2-2	סימוני צבע 806 - דרך לא עירונית חד מסלולית נתיב המשכי בצומת	Lane Marking 806	DASHED2-2	255
+TR	TR-MARK-806-3-3	סימוני צבע 806 - דרך לא עירונית דו מסלולית נתיב המשכי בצומת	Lane Marking 806	DASHED3-3	255
+TR	TR-MARK-806-2-1	סימוני צבע 806 - דרך עירונית נתיב פניה בצומת	Lane Marking 806	DASHED2-1	255
+TR	TR-MARK-806-2-1.5	סימוני צבע 806 - דרך לא עירונית חד מסלולית נתיב פניה בצומת	Lane Marking 806	DASHED2-1H	255
+TR	TR-MARK-806-3-1.5	סימוני צבע 806 - דרך לא עירונית דו מסלולית נתיב פניה בצומת	Lane Marking 806	DASHED3-1H	255
+TR	TR-MARK-807-10	סימוני צבע 807 - דרך עירונית	Lane Marking 807 - Urban Carriageway	Continuous	2
+TR	TR-MARK-807-15	סימוני צבע 807 -דרך לא עירונית חד מסלולית	Lane Marking 807 - Rural Single Carriageway	Continuous	2
+TR	TR-MARK-807-15	סימוני צבע 807 - דרך לא עירונית דו מסלולית	Lane Marking 807 - Rural Dual Carriageway	Continuous	2
+TR	TR-MARK-808-1-1	סימוני צבע 808 - מלבנים קצרים בנתיבים המשנים את יעודם דרך עירונית/דרך לא עירונית חד מסלולית/דרך לא עירונית דו מסלולית	Lane Marking - Short Blocks in Developing Turning Lanes	DASHED1-1	255
+TR	TR-MARK-808-3-1.5	סימוני צבע 808- מלבנים ארוכים בנתיבי האטה או האצה דרך עירונית/דרך לא עירונית חד מסלולית/דרך לא עירונית דו מסלולית	Lane Marking - Long Blocks in Speed-Change Lanes	DASHED3-1H	255
+TR	TR-MARK-809-1-2	סימוני צבע 809 - דרך עירונית נתיב המשכי בקטע	Lane Marking 809	DASHED1-2	255
+TR	TR-MARK-809-2-4	סימוני צבע 809 - דרך לא עירונית חד מסלולית נתיב המשכי בקטע	Lane Marking 809	DASHED2-4	255
+TR	TR-MARK-809-3-12	סימוני צבע 809 - דרך לא עירונית דו מסלולית נתיב המשכי בקטע	Lane Marking 809	DASHED3-12	255
+TR	TR-MARK-809-1-1	סימוני צבע 809 -דרך עירונית נתיב המשכי בצומת	Lane Marking 809	DASHED1-1	255
+TR	TR-MARK-809-2-2	סימוני צבע 809 - דרך לא עירונית חד מסלולית נתיב המשכי בצומת	Lane Marking 809	DASHED2-2	255
+TR	TR-MARK-809-3-3	סימוני צבע 809 -דרך לא עירונית דו מסלולית נתיב המשכי בצומת	Lane Marking 809	DASHED3-3	255
+TR	TR-MARK-809-2-1	סימוני צבע 809 - דרך עירונית נתיב פניה בצומת	Lane Marking 809 - Turning Lane Urban Junction	DASHED2-1	255
+TR	TR-MARK-809-2-1.5	סימוני צבע 809 - דרך לא עירונית חד מסלולית נתיב פניה בצומת	Lane Marking 809 - Turning Lane Single Carriageway Rural Junction	DASHED2-1H	255
+TR	TR-MARK-809-3-1.5	סימוני צבע 809 - דרך לא עירונית דו מסלולית נתיב פניה בצומת	Lane Marking 809 - Turning Lane Double Carriageway Rural Junction	DASHED3-1H	255
+TR	TR-MARK-918-1-2	סימוני צבע 918 - דרך עירונית נתיב המשכי בקטע	Lane Marking 918 - Continuous Lane Urban Carriageway	DASHED1-2	30
+TR	TR-MARK-918-2-4	סימוני צבע 918 - דרך לא עירונית חד מסלולית נתיב המשכי בקטע	Lane Marking 918 - Continuous Lane Rural Single Carriageway	DASHED2-4	30
+TR	TR-MARK-918-3-12	סימוני צבע918 - דרך לא עירונית דו מסלולית נתיב המשכי בקטע	Lane Marking 918 - Continuous Lane Rural Single Carriageway	DASHED3-12	30
+TR	TR-MARK-918-1-1	סימוני צבע 918 -דרך עירונית נתיב המשכי בצומת	Lane Marking 918 - Continuous Lane Urban Junction	DASHED1-1	30
+TR	TR-MARK-918-2-2	סימוני צבע918 - דרך לא עירונית חד מסלולית נתיב המשכי בצומת	Lane Marking 918 - Continuous Lane Rural Single Carriageway Junction	DASHED2-2	30
+TR	TR-MARK-918-3-3	סימוני צבע 918 - דרך לא עירונית דו מסלולית נתיב המשכי בצומת	Lane Marking 918 - Continuous Lane Rural Dual Carriageway Junction	DASHED3-3	30
+TR	TR-MARK-919-1-2	סימוני צבע 919 - דרך עירונית נתיב המשכי בקטע	Lane Marking 919 - Continuous Lane Urban Carriageway	DASHED1-2	30
+TR	TR-MARK-919-2-4	סימוני צבע 919 - דרך לא עירונית חד מסלולית נתיב המשכי בקטע	Lane Marking 919 - Continuous Lane Rural Single Carriageway	DASHED2-4	30
+TR	TR-MARK-919-3-12	סימוני צבע 919 - דרך לא עירונית דו מסלולית נתיב המשכי בקטע	Lane Marking 919 - Continuous Lane Rural Single Carriageway	DASHED3-12	30
+TR	TR-MARK-919-1-1	סימוני צבע 919 - דרך עירונית נתיב המשכי בצומת	Lane Marking 919 - Continuous Lane Urban Junction	DASHED1-1	30
+TR	TR-MARK-919-2-2	סימוני צבע 919 - דרך לא עירונית חד מסלולית נתיב המשכי בצומת	Lane Marking 919 - Continuous Lane Rural Single Carriageway Junction	DASHED2-2	30
+TR	TR-MARK-919-3-3	סימוני צבע 919 - דרך לא עירונית דו מסלולית נתיב המשכי בצומת	Lane Marking 919 - Continuous Lane Rural Dual Carriageway Junction	DASHED3-3	30
+TR	TR-MARK-919-2-1	סימוני צבע 919 - דרך עירונית נתיב פניה בצומת	Lane Marking 919 - Turning Lane Urban Junction	DASHED2-1	30
+TR	TR-MARK-919-2-1.5	סימוני צבע 919 - דרך לא עירונית חד מסלולית נתיב פניה בצומת	Lane Marking 919 - Turning Lane Single Carriageway Rural Junction	DASHED2-1H	30
+TR	TR-MARK-919-3-1.5	סימוני צבע 919 - דרך לא עירונית דו מסלולית נתיב פניה בצומת	Lane Marking 919 - Turning Lane Double Carriageway Rural Junction	DASHED3-1H	30
+TR	TR-MARK-920-10	סימוני צבע 920 -דרך עירונית/דרך לא עירונית חד מסלולית/דרך לא עירונית דו מסלולית	Lane Marking 920 - All Carriageways	Continuous	30
+TR	TR-MARK-921-1-0.5	סימוני צבע 921 - דרך עירונית	Lane Marking 921 - Urban Carriageway	DASHED1-H	30
+TR	TR-MARK-921-2-1	סימוני צבע 921 - דרך לא עירונית חד מסלולית	Lane Marking 921 - Rural Single Carriageway	DASHED2-1	30
+TR	TR-MARK-921-3-1.5	סימוני צבע 921 -דרך לא עירונית דו מסלולית	Lane Marking 921 - Rural Dual Carriageway	DASHED3-1H	30
+TR	TR-MARK-922-1-2	סימוני צבע 922 -דרך עירונית נתיב המשכי בקטע	Lane Marking 922 - Continuous Lane Urban Carriageway	DASHED1-2	30
+TR	TR-MARK-922-2-4	סימוני צבע 922 -דרך לא עירונית חד מסלולית נתיב המשכי בקטע	Lane Marking 922 - Continuous Lane Rural Single Carriageway	DASHED2-4	30
+TR	TR-MARK-922-3-12	סימוני צבע 922 - דרך לא עירונית דו מסלולית נתיב המשכי בקטע	Lane Marking 922 - Turning Lane Double Carriageway Rural Junction	DASHED3-12	30
+TR	TR-MARK-922-1-1	סימוני צבע 922 - דרך עירונית נתיב המשכי בצומת	Lane Marking 922	DASHED1-1	30
+TR	TR-MARK-922-2-2	סימוני צבע 922 - דרך לא עירונית חד מסלולית נתיב המשכי בצומת	Lane Marking 922	DASHED2-2	30
+TR	TR-MARK-922-3-3	סימוני צבע 922 - דרך לא עירונית דו מסלולית נתיב המשכי בצומת	Lane Marking 922	DASHED3-3	30
+TR	TR-MARK-922-2-1	סימוני צבע 922 - דרך עירונית נתיב פניה בצומת	Lane Marking 922	DASHED2-1	30
+TR	TR-MARK-922-2-1.5	סימוני צבע 922 - דרך לא עירונית חד מסלולית נתיב פניה בצומת	Lane Marking 922	DASHED2-1H	30
+TR	TR-MARK-922-3-1.5	סימוני צבע 922 - דרך לא עירונית דו מסלולית נתיב פניה בצומת	Lane Marking 922	DASHED3-1H	30
+TR	TR-MARK-923-1-1	סימוני צבע 923 - מלבנים קצרים בנתיבים המשנים את יעודם דרך עירונית/דרך לא עירונית חד מסלולית/דרך לא עירונית דו מסלולית	Lane Marking 923 -Short Blocks in Developing Turning Lanes	DASHED1-1	30
+TR	TR-MARK-923-3-1.5	סימוני צבע 923 - מלבנים ארוכים בנתיבי האטה או האצה דרך עירונית/דרך לא עירונית חד מסלולית/דרך לא עירונית דו מסלולית	Lane Marking 923 - Long Blocks in Speed-Change Lanes	DASHED3-1H	30
+TR	TR-MARK-924-1-2	סימוני צבע 924 - דרך עירונית נתיב המשכי בקטע	Lane Marking 924	DASHED1-2	
+TR	TR-MARK-924-2-4	סימוני צבע 924 - דרך לא עירונית חד מסלולית נתיב המשכי בקטע	Lane Marking 924	DASHED2-4	
+TR	TR-MARK-924-3-12	סימוני צבע 924 - דרך לא עירונית דו מסלולית נתיב המשכי בקטע	Lane Marking 924	DASHED3-12	
+TR	TR-MARK-924-1-1	סימוני צבע 924 - דרך עירונית נתיב המשכי בצומת	Lane Marking 924	DASHED1-1	
+TR	TR-MARK-924-2-2	סימוני צבע 924 - דרך לא עירונית חד מסלולית נתיב המשכי בצומת	Lane Marking 924	DASHED2-2	
+TR	TR-MARK-924-3-3	סימוני צבע 924 - דרך לא עירונית חד מסלולית נתיב המשכי בצומת	Lane Marking 924	DASHED3-3	
+TR	TR-MARK-ARW	חיצי תנועה	Traffic Arrows	Continuous	
+TR	TR-MARK-ARW-BL	שכבה להכנסת בלוקים - חיצי תנועה	Traffic Arrows-Blocks Insert Layer	Continuous	
+TR	TR-MARK-ARW-STAG-BL	שכבה להכנסת בלוקים - חיצי תנועה בשלבי ביצוע	Temporary Arrows for Staging - Blocks Insert Layer	Continuous	
+TR	TR-MARK-WHT	סימוני צבע - קווים לבנים רציפים	Road Marking - White Lines-Continuous	Continuous	
+TR	TR-MARK-WHT-810	סימוני צבע - קו עצירה	Road Marking - White Lines-810	Continuous	
+TR	TR-MARK-WHT-811	סימוני צבע - מעבר חציה להולכי רגל	Road Marking - White Lines-811	Continuous	
+TR	TR-MARK-WHT-815	סימוני איי תנועה - 815	White Chanalization Marking	Continuous	
+TR	TR-MARK-WHT-HH	סימוני צבע - קווי ניתוב לבנים 812 (0.5:0.5 )	White Lane Marking - Lines ( 0.5:0.5)	DashedH-H	
+TR	TR-MARK-WHT-1H	סימוני צבע - קווי ניתוב לבנים (1:0.5 )	White Lane Marking - Lines ( 1:0.5)	Dashed1-H	
+TR	TR-MARK-WHT-11	סימוני צבע - קווי ניתוב לבנים (1:1 )	White Lane Marking - Lines ( 1:1)	Dashed1-1	
+TR	TR-MARK-WHT-12	סימוני צבע - קווי ניתוב לבנים (1:2 )	White Lane Marking - Lines ( 1:2)	Dashed1-2	
+TR	TR-MARK-WHT-21	סימוני צבע - קווי ניתוב לבנים (2:1 )	White Lane Marking - Lines ( 2:1)	Dashed2-1	
+TR	TR-MARK-WHT-22	סימוני צבע - קווי ניתוב לבנים (2:2 )	Lane Marking - Lines (2:2)	Dashed2-2	
+TR	TR-MARK-WHT-24	סימוני צבע - קווי ניתוב לבנים (2:4 )	Lane Marking - Lines (2:4)	Dashed2-4	
+TR	TR-MARK-WHT-31H	סימוני צבע - קווי ניתוב לבנים (3:1.5 )	Lane Marking - Lines (3:1.5)	Dashed3-1H	
+TR	TR-MARK-WHT-312	סימוני צבע - קווי ניתוב לבנים (3:12 )	Lane Marking - Lines (3:12)	Dashed3-12	
+TR	TR-MARK-WHT-33	סימוני צבע - קווי ניתוב לבנים (3:3 )	Lane Marking - Lines (3:3)	Dashed3-3	
+TR	TR-MARK-YLW	סימוני צבע - קווים צהובים רציפים - 807	Road Marking - Yellow Lines - Continuous	Continuous	2
+TR	TR-MARK-YLW-1H	סימוני צבע - קווי ניתוב צהובים (1:0.5 )	Yellow Lane Marking - Lines (1:0.5)	Dashed1-H	2
+TR	TR-MARK-YLW-11	סימוני צבע - קווי ניתוב צהובים (1:1 )	Yellow Lane Marking - Lines (1:1)	Dashed1-1	2
+TR	TR-MARK-YLW-12	סימוני צבע - קווי ניתוב צהובים (1:2 )	Yellow Lane Marking - Lines (1:2)	Dashed1-2	2
+TR	TR-MARK-YLW-21	סימוני צבע - קווי ניתוב צהובים (2:1 )	Yellow Lane Marking - Lines (2:1)	Dashed2-1	2
+TR	TR-MARK-YLW-22	סימוני צבע - קווי ניתוב צהובים (2:2 )	Yellow Lane Marking - Lines (2:2)	Dashed2-2	2
+TR	TR-MARK-YLW-24	סימוני צבע - קווי ניתוב צהובים (2:4 )	Yellow Lane Marking - Lines (2:4)	Dashed2-4	2
+TR	TR-MARK-YLW-31H	סימוני צבע - קווי ניתוב צהובים (3:1.5 )	Yellow Lane Marking - Lines (3:1.5)	Dashed3-1H	2
+TR	TR-MARK-YLW-33	סימוני צבע - קווי ניתוב צהובים (3:3 )	Yellow Lane Marking - Lines (3:3)	Dashed3-3	2
+TR	TR-MARK-YLW-312	סימוני צבע - קווי ניתוב צהובים (3:12 )	Yellow Lane Marking - Lines (3:12)	Dashed3-12	2
+TR	TR-MARK-ORG	סימון צבע לשלבי בצוע- קווי ניתוב כתומים	Road Marking - Orange Lines-Continuous	Continuous	30
+TR	TR-MARK-ORG-815	סימוני איי תנועה כתומים 815	Orange Channelization Marking	Continuous	30
+TR	TR-MARK-ORG-1H	סימוני צבע - קווי ניתוב כתומים (1:0.5 )	Orange Lane Marking - Lines ( 1:0.5)	Dashed1-H	30
+TR	TR-MARK-ORG-11	סימוני צבע - קווי ניתוב כתומים (1:1 )	Orange Lane Marking - Lines ( 1:1)	Dashed1-1	30
+TR	TR-MARK-ORG-12	סימוני צבע - קווי ניתוב כתומים (1:2 )	Orange Lane Marking - Lines ( 1:2)	Dashed1-2	30
+TR	TR-MARK-ORG-21	סימוני צבע - קווי ניתוב כתומים (2:1 )	Orange Lane Marking - Lines ( 2:1)	Dashed2-1	30
+TR	TR-MARK-ORG-22	סימוני צבע - קווי ניתוב כתומים (2:2 )	Orange Lane Marking - Lines ( 2:2)	Dashed2-2	30
+TR	TR-MARK-ORG-24	סימוני צבע - קווי ניתוב כתומים (2:4 )	Orange Lane Marking - Lines ( 2:4)	Dashed2-4	30
+TR	TR-MARK-ORG-31H	סימוני צבע - קווי ניתוב כתומים (3:1.5 )	Orange Lane Marking - Lines ( 3:1.5)	Dashed3-1H	30
+TR	TR-MARK-ORG-33	סימוני צבע - קווי ניתוב כתומים (3:3 )	Orange Lane Marking - Lines ( 3:3)	Dashed3-3	30
+TR	TR-MARK-ORG-312	סימוני צבע - קווי ניתוב כתומים (3:12 )	Orange Lane Marking - Lines ( 3:12)	Dashed3-12	30
+TR	TR-MARK-PARK	סימוני צבע - חניה	Lane Marking - Parking	Continuous	
+TR	TR-MARK-PARK-N	סימוני צבע - מספור חניה	Lane Marking - Parking Numbering	Continuous	
+TR	TR-MARK-T	סימוני צבע - כיתובים	Marking - Text	Continuous	
+TR	TR-NOTE	הערות וכיתובים כלליים	General Notes	Continuous	
+TR	TR-MARK-SIGN-BL	שכבת להכנסת בלוקים - סימני דרך	Traffic Mark Signs Blocks Insert Layer	Continuous	
+TR	TR-SDWK	מדרכה	Sidewalk	Continuous	
+TR	TR-SDWK-BND	מדרכה - גבול (עבור מילוי -Hatch)	Sidewalk - Boundary (for Hatch)	Continuous	
+TR	TR-SDWK-H	מדרכה - מילוי (Hatch)	Sidewalk Hatch	Continuous	
+TR	TR-SIGN-POLE	עמודים לשילוט	Traffic Poles	Continuous	
+TR	TR-SIGN-POLE-BL	שכבת להכנסת בלוקים-עמודים לתמרורים	Sign Poles Blocks Insert Layer	Continuous	
+TR	TR-SHLD	קצה שוליים	Edge of Shoulder	Continuous	
+TR	TR-SIGN-BL	שכבת להכנסת בלוקים-תמרורים	Traffic Signs Blocks Insert Layer	Continuous	
+TR	TR-SIGN-T	תמרורים - כיתובים	Traffic Signs - Text	Continuous	
+TR	TR-SIGN-DIR	שילוט הכוונה	Directional Signage	Continuous	
+TR	TR-SIGN-DIR-1	שילוט הכוונה	Directional Signage	Continuous	
+TR	TR-SIGN-DIR-T	שילוט הכוונה - כיתובים	Directional Signage - Text	Continuous	
+TR	TR-SIGN-LDR	תמרורים קווי קישור	Traffic Signs Leader	DotX2	
+TR	TR-SIGN-STAG	תמרורים זמניים לשלבי ביצוע	Temporary Signs for Staging	Continuous	
+TR	TR-SIGN-STAG-POLE-BL	תמרורים זמניים - עמודים - בלוקים	Temporary Signs - Poles - Blocks	Continuous	
+TR	TR-SIGN-STAG-BL	שכבת להכנסת בלוקים - תמרורים בשלבי ביצוע	Temporary Signs for Staging - Blocks Insert Layer	Continuous	
+TR	TR-SIGN-STAG-LDR	תמרורים זמניים - קווי קישור	Temporary Signs - Leaders	DotX2	
+TR	TR-SIGN-STAG-T	תמרורים זמניים לשלבי ביצוע - כיתובים	Temporary Signs for Staging - Text	Continuous	
+TR	TR-PATH	שביל	Path	Continuous	
+TR	TR-TT-TRVL-BND	גבול תחום נסיעה - (עבור מילוי)	Traveled Area - Boundary (for Hatch)	Continuous	252
+TR	TR-TT-TRVL-H	גבול תחום נסיעה - מילוי	HW-PATH	Continuous	252
+TR	TR-TT-PDST-BND	גבול תחום תנועת הולכי רגל - (עבור מילוי)	Pedestrian Traffic Area	Continuous	254
+TR	TR-TT-PDST-H	גבול תחום תנועת הולכי רגל - מילוי	Pedestrian Traffic Area - Hatch	Continuous	254
+TR	TR-TT-WORK-BND	גבול תחום עבודה - (עבור מילוי)	Working Area - Boundary (for Hatch)	Continuous	51
+TR	TR-TT-WORK-H	תחום עבודה - מילוי	Working Area - Hatch	Continuous	51
+TR	TR-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+TR	TR-WALL	קיר	Wall	Continuous	
+TR	TR-WALL-HD	קיר (קו ניסתר)	Wall Hidden	Hidden	
+TR	AB-TR-LIGT-POLE-BL	שכבת להכנסת בלוקים-רמזורים - עמודיas made	As Built Traffic Lights/Signals - Pole-Blocks Insert Layer	Continuous	
+TR	AB-TR-LIGT-BL	שכבת להכנסת בלוקים-רמזורים -as made	As built Traffic Lights/Signals - Blocks Insert Layer	Continuous	
+TR	AB-TR-SIGN-POLE-BL	שכבת להכנסת בלוקים-עמודים לתמרורים as made	As built Sign Poles Blocks Insert Layer	Continuous	
+TR	BL-TR-ARRW-7	שכבה לבניית בלוק - חץ (2 - מס' עט בפלוט-שחור)	Layer for Traffic Arrows-Block Creation (2-Plot Pen Number)	Continuous	7
+TR	BL-TR-MARK-2	שכבה לבניית בלוק - חץ (2 - מס' עט בפלוט- צהוב)	Layer for Traffic Arrows-Block Creation (2-Plot Pen Number)	Continuous	2
+TR	BL-TR-ARRW-30	שכבה לבניית בלוק - חץ (30 - מס' עט בפלוט-כתום)	Layer for Traffic Arrows-Block Creation (30-Plot Pen Number)	Continuous	30
+TR	BL-TR-MARK-30	שכבה לבניית בלוק - חץ (30 - מס' עט בפלוט-כתום)	Layer for Traffic Arrows-Block Creation (30-Plot Pen Number)	Continuous	30
+TR	BL-TR-LIGT-7	שכבה לבניית בלוק-רמזור/הערות (7-מס' עט בפלוט)	Layer for Traffic Lights-Block Creation (7-Plot Pen Number)	Continuous	7
+TR	BL-TR-LIGT-252	שכבה לבניית בלוק-רמזור/הערות (251-מס' עט בפלוט)	Layer for Traffic Lights-Block Creation(251-Plot Pen Number)	Continuous	252
+TR	BL-TR-LIGT-255	שכבה לבניית בלוק-רמזור/הערות (255-מס' עט בפלוט)	Layer for Traffic Lights-Block Creation(255-Plot Pen Number)	Continuous	255
+TR	BL-TR-SING-160	שכבה לבניית בלוק-תמרור (160-מס' עט בפלוט)- כחול	Layer for Sign-Block Creation (160-Plot Pen Number)	Continuous	160
+TR	BL-TR-SING-T-160	שכבה עבור אטריבוט "מספר כביש"	Layer for Attribute "RN"	Continuous	160
+TR	BL-TR-SING-T-1	שכבה עבור אטריבוט "מספר כביש"	Layer for Attribute "RN"	Continuous	1
+TR	BL-TR-SING-T-84	שכבה עבור אטריבוט "מספר כביש"	Layer for Attribute "RN"	Continuous	84
+TR	BL-TR-SING-252	שכבה לבניית בלוק-תמרור (250-מס' עט בפלוט)- כחול	Layer for Sign-Block Creation (250-Plot Pen Number)	Continuous	252
+TR	BL-TR-SING-T-252	שכבה עבור אטריבוט "מספר כביש"	Layer for Attribute "RN"	Continuous	252
+TR	BL-TR-SIGN-1	שכבה לבניית בלוק-תמרור (1-מס' עט בפלוט)- אדום	Layer for Sign-Block Creation (1-Plot Pen Number)	Continuous	1
+TR	BL-TR-SIGN-2	שכבה לבניית בלוק-תמרור (2-מס' עט בפלוט) - צהוב	Layer for Sign-Block Creation (2-Plot Pen Number)	Continuous	2
+TR	BL-TR-SIGN-84	שכבה לבניית בלוק-תמרור (84-מס' עט בפלוט) -ירוק	Layer for Sign-Block Creation (84-Plot Pen Number)	Continuous	84
+TR	BL-TR-SIGN-5	שכבה לבניית בלוק-תמרור (5-מס' עט בפלוט) - כחול	Layer for Sign-Block Creation (5-Plot Pen Number)	Continuous	5
+TR	BL-TR-SIGN-7	שכבה לבניית בלוק-תמרור (7-מס' עט בפלוט) - שחור	Layer for Sign-Block Creation (7-Plot Pen Number)	Continuous	7
+TR	BL-TR-SIGN-7-D	שכבה לבניית בלוק-תמרור (7-מס' עט בפלוט) - שחור	Layer for Sign-Block Creation (7-Plot Pen Number)	Continuous	7
+TR	BL-TR-SIGN-30	שכבה לבניית בלוק-תמרור (30-מס' עט בפלוט) - כתום	Layer for Sign-Block Creation (30-Plot Pen Number)	Continuous	30
+TR	BL-TR-SIGN-36	שכבה לבניית בלוק-תמרור (34-מס' עט בפלוט) - חום	Layer for Sign-Block Creation (34-Plot Pen Number)	Continuous	36
+TR	BL-TR-SIGN-255	שכבה לבניית בלוק-תמרור (255-מס' עט בפלוט) - לבן	Layer for Sign-Block Creation (255-Plot Pen Number)	Continuous	255
+TR	BL-TR-SIGN-22	שכבה לבניית בלוק-תמרור 251-מס' עט בפלוט) - עפור	Layer for Sign-Block Creation (251-Plot Pen Number)	Continuous	252
+TR	BL-TR-SIGN-T	אטריבוט בתוך תמרור,לדוגמה מהירות (7-מס' עט בפלוט) - שחור	Attribute in Sign,for example:Speed (7-Plot Pen Number)	Continuous	7
+TR	BL-TR-LIGT-SG	שכבה עבור אטריבוט רמזור עם הולכי רגל	Layer for Traffic Lights-Attribute "Adjacent SG"	Continuous	7
+TR	BL-TR-LIGT-POLE-HIGT	שכבה עבור אטריבוט "גבוה"	Layer for Attribute "High" for Traffic Lighting Pole	Continuous	7
+TR	BL-TR-LIGT-POLE-DIST	שכבה עבור אטריבוט "מרחק"	Layer for Attribute "Dist" for Traffic Lighting Pole	Continuous	7
+TR	BL-TR-LIGT-POLE-7	שכבה לבניית בלוק -עמוד רמזור (7 -מס' צבע על הנייר)	Layer for Traffic Light Pole -Block Creation (7-Plot Pen Number)	Continuous	
+TR	BL-TR-LIGT-POLE-BUTN	שכבת עבור אטריבוט "לחצן"-עמוד רמזור	Layer for Attribute "Button"for Traffic Lighting Pole	Continuous	
+TR	BL-TR-LIGT-POLE-ROAD	שכבת עבור אטריבוט "מספר כביש"-עמוד רמזור	Layer for Attribute "Road_Num"for Traffic Lighting Pole	Continuous	
+TR	BL-TR-LIGT-HGHT	אטריבוט "גובה" -רמזור	Layer for Attribute "Height" for Traffic Lights	Continuous	
+TR	BL-TR-LIGT-HIGT	אטריבוט "גובה" -רמזור	Layer for Attribute "Height" for Traffic Lights	Continuous	
+TR	BL-TR-LIGT-INST	שכבת עבור אטריבוט "צורת התקנה" -רמזור	Layer for Attribute "Install_Type" for Traffic Lights	Continuous	
+TR	BL-TR-LIGT-POLE	שכבת עבור אטריבוט "מספר עמוד" -רמזור numb שונה ל num	Layer for Attribute "Pole_Num" for Traffic Lights	Continuous	
+TR	BL-TR-LIGT-DIST	שכבת עבור אטריבוט "מרחק" -עמוד רמזור	Layer for Attribute "DIST" for Traffic Lights	Continuous	
+TR	BL-TR-LIGT-ROAD	שכבת עבור אטריבוט "מספר כביש" -רמזור	Layer for Attribute "Road_Num" for Traffic Lights	Continuous	
+TR	BL-TR-LIGT-SIGN	שכבת עבור אטריבוט "סמל תמרור" -רמזור	Layer for Attribute "Sign" for Traffic Lights	Continuous	
+TR	BL-TR-LIGT-TYPE	שכבת עבור אטריבוט "סוג פנס" -רמזור	Layer for Attribute "Type" for Traffic Lights	Continuous	
+TR	BL-TR-LIGT-BNDB	שכבת עבור אטריבוט "זמזם לעיוורים" -רמזור	Layer for Attribute "Blind_Buzz" for Traffic Lights	Continuous	
+TR	BL-TR-LIGT-BUTN	שכבת עבור אטריבוט "לחצן" -רמזור	Layer for Attribute "BUTTON" for Traffic Lights	Continuous	
+TR	BL-TR-SIGN-POLE-7	שכבת לבניית בלוק -עמוד תמרור (7-מס' צבע על הנייר)	Layer for Sign Pole-Block Creation (7-Plot Pen Number)	Continuous	
+TR	BL-TR-SIGN-POLE-ROAD	שכבה עבור אטריבוט "מספר כביש" - עמוד תמרור	Layer for Attribute "Road_Num" for Sign Pole	Continuous	
+TR	BL-TR-SIGN-POLE	שכבת עבור אטריבוט "מספר עמוד" - תמרור	Layer for Attribute "Pole_Num" for Sign	Continuous	
+TR	BL-TR-SIGN-RFLM	שכבת עבור אטריבוט "חומר מחזיר אור" - תמרור	Layer for Attribute "Reflect_Mater" for Sign	Continuous	
+TR	BL-TR-SIGN-ROAD	שכבת עבור אטריבוט "מספר כביש" - תמרור	Layer for Attribute "Road_Num" for Sign	Continuous	
+TR	BL-TR-SIGN-SINC	שכבת עבור אטריבוט "כיוון" - תמרור	Layer for Attribute "Since" for Sign	Continuous	
+TR	BL-TR-SIGN-SIZE	שכבת עבור אטריבוט "גודל" - תמרור	Layer for Attribute "Size" for Sign	Continuous	
+TR	BL-TR-SIGN-SPED	שכבת עבור אטריבוט "מספר תמרור" - תמרור	Layer for Attribute "Speed" for Sign	Continuous	
+TR	BL-TR-SIGN-RFLT	שכבת עבור אטריבוט "חומר מחזיר אור" - תמרור	Layer for Attribute "REFLECT_MAT" for Sign	Continuous	
+TR	BL-TR-SIGN-254	שכבה לבניית בלוק-תמרור (254-מס' עט בפלוט) - לבן	Layer for Sign-Block Creation (254-Plot Pen Number)	Continuous	254
+TR	BL-TR-SIGN-DATE	שכבת עבור אטריבוט "תאריך" -תמרור	Layer for Attribute "DATE" for Sign	Continuous	
+TR	BL-TR-SIGN-HOUR	שכבת עבור אטריבוט "שעה" -תמרור	Layer for Attribute "HOUR" for Sign	Continuous	
+TR	BL-TR-MARK-7	שכבה לבניית בלוק -תמרור-סימני דרך	Layer for Sign for Road Markings Block Creation	Continuous	
+TR	BL-TR-MARK-TYPE	שכבת עבור אטריבוט "סוג צבע" -תמרור סימני דרך	Layer for Attribute "COLOR_TYPE" for Marking	Continuous	
+TR	BL-TR-MARK-SIGN	שכבת עבור אטריבוט "קוד תמרור סמני דרך" -תמרור סימני דרך	Layer for Attribute "SIGNE" for Marking	Continuous	
+TR	BL-TR-MARK-WDTH	שכבת עבור אטריבוט "רוחב פס" -תמרור סימני דרך	Layer for Attribute "WIDTH_STRIPE" for Marking	Continuous	
+TR	BL-TR-MARK-PRPT	שכבת עבור אטריבוט "יחס אורך צבע" -תמרור סימני דרך	Layer for Attribute "PROPORTION" for Marking	Continuous	
+TR	BL-TR-MARK-ROAD	שכבת עבור אטריבוט "ימספר כביש" -תמרור סימני דרך	Layer for Attribute "ROAD_Num" for Marking	Continuous	
+TR	BL-TR-LIGT-UPS	שכבת עבור אטריבוט "חיבורUPS" -רמזור 3 צבעים	Layer for Attribute "UPS_CONNECTION" for Traffic Lights	Continuous	
+TR	BL-TR-LIGT-JUNC	שכבת עבור אטריבוט "סוג צומת" -רמזור 3 צבעים	Layer for Attribute "JUNCTION_TYPE" for Traffic Lights	Continuous	
+TM	TM-CAB	כבל תשתית ניהול תנועה	Traffic Management Cable	Divide2	
+TM	TM-CAB-D	כבל תשתית ניהול תנועה- מידות	Traffic Management Cable - Dimensioning	Divide2	
+TM	TM-CAB-DT	כבל תשתית ניהול תנועה - פרטים וחתכים	Traffic Management Cable - Details	Divide3	
+TM	TM-MNHL-BL	שכבה להכנסת בלוק שוחת ניהול תנועה	Traffic Management Manhole Insert Layer for Block	Continuous	
+TM	TM-CAB-N	כבל תשתית ניהול תנועה - הערות וכיתובים	Traffic Management Cable - Notes	Divide4	
+TM	TM-CAB-COND	צינורות לכבלים תשתית ניהול תנועה	Traffic Management Conduits	Dashed2	
+TM	TM-DIM	מידות הקשורות לתשתית ניהול תנועה	Traffic Management - Dimensioning	Continuous	
+TM	TM-EQIP	ציוד הקשור לניהול תנועה	Traffic Management Equipment	Continuous	
+TM	TM-EQIP-D	ציוד הקשור לניהול תנועה - מידות	Traffic Management Equipment - Dimensioning	Continuous	
+TM	TM-EQIP-DT	ציוד הקשור לניהול תנועה - חתכים ופרטים	Traffic Management Equipment - Details	Continuous	
+TM	TM-EQIP-N	ציוד הקשור לניהול תנועה - הערות וכיתובים	Traffic Management Equipment - Notes	Continuous	
+TM	TM-INFR	תשתיות לניהול תנועה	Traffic Management Infrastructure	Dot2	
+TM	TM-INFR-DT	תשתיות לניהול תנועה - חתכים ופרטים	Traffic Management Infrastructure - Details	Dot2	
+TM	TM-NOTE	תשתיות לניהול תנועה - הערות וכיתובים כלליים	Traffic Management - General Notes	Continuous	
+TM	TM-CO	כבלים מסחריים	Commercial Cables	Dashed2	
+TM	TM-CO-N	כבלים מסחריים - הערות וכיתובים	Commercial Cables	Dashed2	
+TM	TM-CO-COND	צינורות לכבלים מסחריים	Commercial Conduits	Dashed2	
+TM	TM-CO-COND-N	צינורות לכבלים מסחריים - הערות וכיתובים	Commercial Conduits Notes	Continuous	
+TM	TM-CO-EQIP	ציוד לכבלים מסחריים	Commercial Equipment	Continuous	
+TM	TM-CO-EQIP-N	ציוד לכבלים מסחריים - הערות וכיתובים	Commercial Equipment - Notes	Continuous	
+TM	TM-ET-CAB	כבלי תשתית אגרה	Tolling Cables	Continuous	
+TM	TM-ET-CAB-D	כבלי תשתית אגרה - מידות	Tolling Cables - Dimensioning	Continuous	
+TM	TM-ET-CAB-DT	כבלי תשתית אגרה - חתכים ופרטים	Tolling Cables - Details & Sections	Continuous	
+TM	TM-ET-CAB-N	כבלי תשתית אגרה - הערות וכיתובים	Tolling Cables - Notes	Continuous	
+TM	TM-ET-COND	צינורות לתשתית אגרה	Tolling Conduits	Divide2	
+TM	TM-ET-COND-N	צינורות לתשתית אגרה - הערות כלליות	Tolling Conduits - Notes	Continuous	
+TM	TM-ET-COND-T	צינורות לתשתית אגרה- הערות וכיתובים	Tolling Conduits - Text	Continuous	
+TM	TM-ET-D	מידות הקשורות לתשתית אגרה	Tolling Dimensioning	Continuous	
+TM	TM-ET-EQIP	ציוד הקשור לתשתית אגרה	Tolling Equipment	Continuous	
+TM	TM-ET-EQIP-D	ציוד הקשור לתשתית אגרה - מידות	Tolling Equipment - Dimensioning	Continuous	
+TM	TM-ET-EQIP-DT	ציוד הקשור לתשתית אגרה - פרטים וחתכים	Tolling Equipment - Details & Sections	Continuous	
+TM	TM-ET-EQIP-N	ציוד הקשור לתשתית אגרה - הערות וכיתובים	Tolling Equipment - Notes	Continuous	
+TM	TM-ET-INFR	תשתית אגרה	ETTM Infrastructure	Continuous	
+TM	TM-ET-INFR-D	תשתית אגרה - מידות	Tolling Infrastructure - Dimensioning	Continuous	
+TM	TM-ET-INFR-DT	תשתית אגרה - פרטים וחתכים	Tolling Infrastructure - Details & Sections	Continuous	
+TM	TM-ET-INFR-N	תשתית אגרה - הערות כלליות	Tolling Infrastructure - Notes	Continuous	
+TM	TM-ET-INFR-T	תשתית אגרה - הערות וכיתובים	Tolling Infrastructure - Text	Continuous	
+TM	TM-ET-NOTE	תשתית אגרה - הערות וכיתובים כלליים	Tolling - General Notes	Continuous	
+TM	TM-ET-STRC	מבנים למערכת אגרה ואלמנטים אחרים	Tolling Structures & Components	Continuous	
+TM	TM-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+UT	UT-EL-OH-EX	קווי חשמל - עילי	Electric Main - OverHead (OH)	UT-OH-EX	240
+UT	UT-EL-OH-EX -T	קווי חשמל - עילי - כיתובים	Electric Main - OverHead (OH) - Text	Continuous	240
+UT	UT-EL-UG-EX	קווי חשמל - תת-קרקעי	Electric Main - UnderGround (UG)	Continuous	240
+UT	UT-EL-UG-EX-T	קווי חשמל - תת-קרקעי - כיתובים	Electric Main - UnderGround (UG) - Text	Continuous	240
+UT	UT-EL-HHV-EX	קו מתח על (400KV) - עילי	HHV - Hyper High Voltage (400KV) - (OH) OverHead	UT-EL-HHV-EX	240
+UT	UT-EL-HHV-EX-T	קו מתח על (400KV) - עילי - כיתובים	HHV - Hyper High Voltage (400KV) - (OH) OverHead - Text	Continuous	240
+UT	UT-EL-HHV-UG-EX	קו מתח על (400KV) - תת-קרקעי	HHV - Hyper High Voltage (400KV) - (UG) UnderGround	Continuous	240
+UT	UT-EL-HHV-UG-EX-T	קו מתח על (400KV) - תת-קרקעי- כיתובים	HHV - Hyper High Voltage (400KV) - (UG) UnderGround - Text	Continuous	240
+UT	UT-EL-SHV-EX	קו מתח עליון (110/161KV) - עילי	SHV - Super High Voltage (110/161KV) - (OH) OverHead	UT-EL-SHV-EX	240
+UT	UT-EL-SHV-EX-T	קו מתח עליון (110/161KV) - עילי - כיתובים	SHV - Super High Voltage (110/161KV) - (OH) OverHead - Text	Continuous	240
+UT	UT-EL-SHV-UG-EX	קו מתח עליון (110/161KV) - תת-קרקעי	SHV - Super High Voltage (110/161KV) - (UG) UnderGround	Continuous	240
+UT	UT-EL-SHV-UG-EX-T	קו מתח עליון (110/161KV) - תת-קרקעי - כיתובים	SHV - Super High Voltage (110/161KV) - (UG) UnderGround -Text	Continuous	240
+UT	UT-EL-HV-EX	קו מתח גבוה (12.6-33KV) - עילי	HV - High Voltage (12.6-33KV) - (OH) OverHead	UT-EL-HV-EX	240
+UT	UT-EL-HV-EX-T	קו מתח גבוה (12.6-33KV) - עילי - כיתובים	HV - High Voltage (12.6-33KV) - (OH) OverHead - Text	Continuous	240
+UT	UT-EL-HV-UG-EX	קו מתח גבוה (12.6-33KV) - תת-קרקעי	HV - High Voltage (12.6-33KV) - (UG) UnderGround	Continuous	240
+UT	UT-EL-HV-UG-EX-T	קו מתח גבוה (12.6-33KV) - תת-קרקעי - כיתובים	HV - High Voltage (12.6-33KV) - (UG) UnderGround - Text	Continuous	240
+UT	UT-EL-LV-EX	קו מתח נמוך (230/400V) - עילי	LV - Low Voltage (230/400V) - (OH) OverHead	UT-EL-LV-EX	240
+UT	UT-EL-LV-EX-T	קו מתח נמוך (230/400V) - עילי - כיתובים	LV - Low Voltage (230/400V) - (OH) OverHead - Text	Continuous	240
+UT	UT-EL-LV-UG-EX	קו מתח נמוך (230/400V) - תת-קרקעי	LV - Low Voltage (230/400V) - (UG) UnderGround	Continuous	240
+UT	UT-EL-LV-UG-EX-T	קו מתח נמוך (230/400V) - תת-קרקעי - כיתובים	LV - Low Voltage (230/400V) - (UG) UnderGround - Text	Continuous	240
+UT	UT-EL-SL-EX	שרוולי חשמל	Electric Sleeve	Continuous	240
+UT	UT-EL-SL-EX-T	שרוולי חשמל - כיתובים	Electric Sleeve- Text	Continuous	240
+UT	UT-EL-C-EX	פרוזדור לקווי חשמל	Electric Main Corridor	Continuous	240
+UT	UT-EL-C-EX-H	פרוזדור לקווי חשמל - מילוי	Electric Main Corridor - Hatch (Solid)	Continuous	21
+UT	UT-EL-C-EX-T	פרוזדור לקווי חשמל - כיתובים	Electric Main Corridor - Text	Continuous	240
+UT	UT-EL-EQ-EX	ציוד חשמל (עמודים,מרכזיות חשמל וכו')	Electric Equipment (Poles, Electric Distribution Cabinets(EDC) etc.,)	Continuous	240
+UT	UT-EL-EQ-EX-T	ציוד חשמל (עמודים,מרכזיות חשמל וכו') - כיתובים	Electric Equipment (Poles, Electric Distribution Cabinets(EDC) etc.,)- Text	Continuous	240
+UT	UT-EL-IF-EX	תשתית חשמל (תעלות,שוחות,יסודות,מבנים)	Electric Infrastructure (Ducts,Manholes,Foundations,Structures)	Continuous	240
+UT	UT-LT-CABL-EX	כבל תאורה	Lighting Cable	Continuous	30
+UT	UT-LT-EQ-EX	תאורה - ציוד	Lighting Equipment	Continuous	30
+UT	UT-LT-EQ-EX-T	תאורה - ציוד - כיתובים	Lighting Equipment -Text	Continuous	30
+UT	UT-LT-CABL-EX-T	כבל תאורה - כיתובים	Lighting Cable - Text	Continuous	30
+UT	UT-TM-EX	קו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - תת-קרקעי	Traffic Management / Electronic Tolling / Commercial Line - (UG) UnderGround	Continuous	232
+UT	UT-TM-EX- T	קו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - תת-קרקעי - כיתובים	Traffic Management / Electronic Tolling / Commercial Line - (UG) UnderGround	Continuous	232
+UT	UT-TM-COM-EX	קו מסחרי - תת-קרקעי	CO - Commercial Line - (UG) UnderGround -	Continuous	232
+UT	UT-TM-COM-EX-T	קו מסחרי - תת-קרקעי - כיתובים	CO - Commercial Line - (UG) UnderGround - Text	Continuous	232
+UT	UT-TM-ET-EX	קו אגרה - תת-קרקעי	ET - Electronic Tolling - (UG) UnderGround	Continuous	232
+UT	UT-TM-ET-EX-T	קו אגרה - תת-קרקעי - כיתובים	ET - Electronic Tolling - (UG) UnderGround - Text	Continuous	232
+UT	UT-TM-OH-EX	קו נהול ובקרת תנועה/ קו אגרה/ קו מסחרי-עילי	Traffic Management/ Electronic Tolling/ Commerical Line- Over Head (OH)	UT-OH-EX	232
+UT	UT-TM-OH-EX-T	קו נהול ובקרת תנועה/ קו אגרה/ קו מסחרי-עילי - כיתובים	Traffic Management/ Electronic Tolling/ Commerical Line- Over Head (OH)- Text	Continuous	232
+UT	UT-TM-SL-EX	שרוול לקו ניהול ובקרת התנועה / קו אגרה / קו מסחרי	TM / ET / Commercial Line - Sleeve	Continuous	232
+UT	UT-TM-SL-EX-T	שרוול לקו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - כיתובים	TM / ET / Commercial Line - Sleeve - Text	Continuous	232
+UT	UT-TM-EQ-EX	ציוד לקו ניהול ובקרת התנועה / קו אגרה / קו מסחרי	TM / ET / Commercial Line Equipment	Continuous	232
+UT	UT-TM-EQ-EX-T	ציוד לקו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - כיתובים	TM / ET / Commercial Line Equipment - Text	Continuous	232
+UT	UT-TM-IF-EX	תשתית לקו ניהול ובקרת התנועה / קו אגרה / קו מסחרי	TM / ET / Commercial Line Infrastructure	Continuous	232
+UT	UT-TM-ET-EQ-EX	ציוד לקו אגרה	ET - Electronic Tolling Equipment	Continuous	232
+UT	UT-TM-CO-EQ-EX	ציוד לקו מסחרי	Commercial Line Equipment	Continuous	232
+UT	UT-TC-OH-EX	קו תקשורת - עילי	TeleCommunication - (OH) OverHead	UT-OH-EX	214
+UT	UT-TC-EX	קו תקשורת - תת-קרקעי	TeleCommunication - (UG) UnderGround	Continuous	214
+UT	UT-TC-EX-T	קו תקשורת - תת-קרקעי - כיתובים	TeleCommunication - (UG) UnderGround - Text	Continuous	214
+UT	UT-TC-BZ-EX	קו תקשורת - תת-קרקעי - בזק	TeleCommunication - Bezeg	Continuous	202
+UT	UT-TC-BZ-EX-T	קו תקשורת - תת-קרקעי - בזק - כיתובים	TeleCommunication - Bezeg - Text	Continuous	202
+UT	UT-TC-CL-EX	קו תקשורת - תת-קרקעי - סלקום	TeleCommunication - Cellcom	Continuous	190
+UT	UT-TC-CL-EX-T	קו תקשורת - תת-קרקעי - סלקום - כיתובים	TeleCommunication - Cellcom - Text	Continuous	190
+UT	UT-TC-HOT-EX	קו תקשורת - תת-קרקעי - הוט	TeleCommunication - HOT	Continuous	222
+UT	UT-TC-HOT-EX-T	קו תקשורת - תת-קרקעי - הוט - כיתובים	TeleCommunication - HOT - Text	Continuous	222
+UT	UT-TC-PR-EX	קו תקשורת - תת-קרקעי - פרטנר	TeleCommunication - Prtner	Continuous	222
+UT	UT-TC-PR-EX-T	קו תקשורת - תת-קרקעי - פרטנר - כיתובים	TeleCommunication - Prtner - Text	Continuous	222
+UT	UT-TC-SL-EX	שרוול לקו תקשורת	TeleCommunication - Sleeve	Continuous	214
+UT	UT-TC-01-EX	קו תקשורת - תת-קרקעי - נוסף	TeleCommunication - (UG) UnderGround - Additional	Continuous	214
+UT	UT-TC-01-EX-T	קו תקשורת - תת-קרקעי - נוסף - כיתובים	TeleCommunication - (UG) - Additional - Text	Continuous	214
+UT	UT-TC-02-EX	קו תקשורת - תת-קרקעי - נוסף	TeleCommunication - (UG) UnderGround - Additional	Continuous	214
+UT	UT-TC-02-EX-T	קו תקשורת - תת-קרקעי - נוסף - כיתובים	TeleCommunication - (UG) - Additional - Text	Continuous	214
+UT	UT-TC-03-EX	קו תקשורת - תת-קרקעי - נוסף	TeleCommunication - (UG) UnderGround - Additional	Continuous	214
+UT	UT-TC-03-EX-T	קו תקשורת - תת-קרקעי - נוסף - כיתובים - כיתובים	TeleCommunication - (UG) - Additional - Text	Continuous	214
+UT	UT-TC-EQ-EX	ציוד תקשורת (עמודים,מרכזיות וכו')	TeleCommunication Equipment (Poles,Distribution Cabinets etc.,)	Continuous	214
+UT	UT-TC-IF-EX	תשתית תקשורת (תעלות,שוחות,יסודות,מבנים)	TeleCommunication Infrastructure (Ducts,Manholes,Foundations,Structures)	Continuous	214
+UT	UT-S-OH-EX	קו ביוב - עילי	Sewage Main - (OH) OverHead	UT-OH-EX	36
+UT	UT-S-OH-EX-T	קו ביוב - עילי - כיתובים	Sewage Main - (OH) OverHead - Text	Continuous	36
+UT	UT-S-EX	קו ביוב - תת-קרקעי	Sewage Main - (UG) UnderGround	Continuous	36
+UT	UT-S-EX-T	קו ביוב - תת-קרקעי - כיתובים	Sewage Main - (UG) UnderGround - Text	Continuous	36
+UT	UT-S-EQ-EX	ציוד ביוב	Sewage Main Equipment	Continuous	36
+UT	UT-S-EQ-EX-T	ציוד ביוב - כיתובים	Sewage Main Equipment - Text	Continuous	36
+UT	UT-S-SL-EX	שרוול לקו ביוב	Sewage Main - Sleeve	Continuous	36
+UT	UT-SF-OH-EX	קו סניקה - עילי	Sewage Force Main - (OH) OverHead	UT-OH-EX	36
+UT	UT-SF-OH-EX-T	קו סניקה - עילי - כיתובים	Sewage Force Main - (OH) OverHead - Text	Continuous	36
+UT	UT-SF-EX	קו סניקה - תת-קרקעי	Sewage Force Main - (UG) UnderGround	Continuous	36
+UT	UT-SF-EX-T	קו סניקה - תת-קרקעי - כיתובים	Sewage Force Main - (UG) UnderGround - Text	Continuous	36
+UT	UT-SF-EQ-EX	ציוד סניקה	Sewage Force Main Equipment	Continuous	36
+UT	UT-W-OH-EX	קו מים - עילי	Water Main - (OH) OverHead	UT-OH-EX	144
+UT	UT-W-OH-EX-T	קו מים - עילי - כיתובים	Water Main - (OH) OverHead - Text	Continuous	144
+UT	UT-W-EX	קו מים - תת-קרקעי	Water Main - (UG) UnderGround	Continuous	144
+UT	UT-W-EX-T	קו מים - תת-קרקעי - כיתובים	Water Main - (UG) UnderGround - Text	Continuous	144
+UT	UT-W-01-EX	קו מים - תת-קרקעי - נוסף	Water Main - (UG) UnderGround - Additional	Continuous	144
+UT	UT-W-01-EX-T	קו מים - תת-קרקעי - נוסף - כיתובים	Water Main - (UG) UnderGround - Additional - Text	Continuous	144
+UT	UT-W-SL-EX	שרווילי מים	Water sleeve	Continuous	144
+UT	UT-W-SL-EX-T	שרווילי מים - כיתובים	Water sleeve- Text	Continuous	144
+UT	UT-W-EQ-EX	ציוד מים	Water Main Equipment	Continuous	144
+UT	UT-IR-OH-EX	קו השקייה - עילי	Irrigation - (OH) OverHead	UT-OH-EX	144
+UT	UT-IR-OH-EX-T	קו השקייה - עילי - כיתובים	Irrigation - (OH) OverHead - Text	Continuous	144
+UT	UT-IR-EX	קו השקייה - תת-קרקעי	Irrigation - (UG) UnderGround	Continuous	144
+UT	UT-IR-EX-T	קו השקייה - תת-קרקעי - כיתובים	Irrigation - (UG) UnderGround - Text	Continuous	144
+UT	UT-IR-SL-EX	שרוולי השקייה	Irrigation Sleeve	Continuous	144
+UT	UT-IR-SL-EX-T	שרוולי השקייה כיתובים	Irrigation Sleeve Text	Continuous	144
+UT	UT-IR-EQ-EX	ציוד השקייה	Irrigation Equipment	Continuous	144
+UT	UT-DR-OH-EX	קו ניקוז - עילי	Drainage - (OH) OverHead	UT-OH-EX	150
+UT	UT-DR-OH-EX-T	קו ניקוז - עילי - כיתובים	Drainage - (OH) OverHead - Text	Continuous	150
+UT	UT-DR-EX	קו ניקוז - תת-קרקעי	Drainage - (UG) UnderGround	Continuous	150
+UT	UT-DR-EX-T	קו ניקוז - תת-קרקעי - כיתובים	Drainage - (UG) UnderGround - Text	Continuous	150
+UT	UT-DR-EQ-EX	ציוד ניקוז	Drainage Equipment	Continuous	150
+UT	UT-G-OH-EX	קו גז - עילי	Gas Main - (OH) OverHead	UT-OH-EX	90
+UT	UT-G-OH-EX-T	קו גז - עילי - כיתובים	Gas Main - (OH) OverHead - Text	Continuous	90
+UT	UT-G-EX	קו גז - תת-קרקעי	Gas Main - (UG) UnderGround	Continuous	90
+UT	UT-G-EX-T	קו גז - תת-קרקעי - כיתובים	Gas Main - (UG) UnderGround - Text	Continuous	90
+UT	UT-G-EQ-EX	ציוד גז	Gas Main Equipment	Continuous	90
+UT	UT-F-OH-EX	קו דלק - עילי	Fuel - (OH) OverHead	UT-OH-EX	210
+UT	UT-F-OH-EX-T	קו דלק - עילי - כיתובים	Fuel - (OH) OverHead - Text	Continuous	210
+UT	UT-F-EX	קו דלק - תת-קרקעי	Fuel - (UG) UnderGround	Continuous	210
+UT	UT-F-EX-T	קו דלק - תת-קרקעי כיתובים	Fuel - (UG) UnderGround - Text	Continuous	210
+UT	UT-F-EQ-EX	ציוד דלק	Fuel Equipment	Continuous	210
+UT	UT-HM-OH-EX	חומרים מסוכנים - עילי	Hazardous Materials Main - (OH) OverHead	UT-OH-EX	123
+UT	UT-HM-OH-EX-T	חומרים מסוכנים - עילי - כיתובים	Hazardous Materials Main - (OH) OverHead - Text	Continuous	123
+UT	UT-HM-EX	חומרים מסוכנים - תת-קרקעי	Hazardous Materials Main - (UG) UnderGround	Continuous	123
+UT	UT-HM-EX-T	חומרים מסוכנים - תת-קרקעי - כיתובים	Hazardous Materials Main - (UG) UnderGround - Text	Continuous	123
+UT	UT-HM-C-EX	פרוזדור לחומרים מסוכנים	Hazardous Materials Corridor	Continuous	124
+UT	UT-HM-C-EX-H	פרוזדור לחומרים מסוכנים- מילוי	Hazardous Materials Corridor - Hatch (Solid)	Continuous	61
+UT	UT-HM-C-EX-T	פרוזדור לחומרים מסוכנים - כיתובים	Hazardous Materials Corridor - Text	Continuous	124
+UT	UT-HM-EQ-EX	ציוד לחומרים מסוכנים	Hazardous Materials Equipment	Continuous	124
+UT	UT-SL-EX	שרוולים רזרביים	Spare Sleeve	Continuous	227
+UT	UT-SL-EX-T	שרוולים רזרביים - כיתובים	Spare Sleeve - Text	Continuous	227
+UT	UT-EL-OH	קווי חשמל - עילי	Electric Main - (OH) OverHead	UT-EL-OH	240
+UT	UT-EL-OH-T	קווי חשמל - עילי - כיתובים	Electric Main - (OH) OverHead - Text	Continuous	240
+UT	UT-EL-UG	קווי חשמל - תת-קרקעי	Electric Main - (UG) UnderGround	UT-EL	240
+UT	UT-EL-UG-T	קווי חשמל - תת-קרקעי - כיתובים	Electric Main - UnderGround (UG) - Text	Continuous	240
+UT	UT-EL-HHV	קו מתח על (400KV) - עילי	HHV - Hyper High Voltage (400KV) - (OH) OverHead	UT-EL-HHV	240
+UT	UT-EL-HHV-T	קו מתח על (400KV) - עילי - כיתובים	HHV - Hyper High Voltage (400KV) - (OH) OverHead - Text	Continuous	240
+UT	UT-EL-HHV-UG	קו מתח על (400KV) - תת-קרקעי	HHV - Hyper High Voltage (400KV) - (UG) UnderGround	UT-EL	240
+UT	UT-EL-HHV-UG-T	קו מתח על (400KV) - תת-קרקעי - כיתובים	HHV - Hyper High Voltage (400KV) - (UG) UnderGround - Text	Continuous	240
+UT	UT-EL-SHV	קו מתח עליון (110/161KV) - עילי	SHV - Super High Voltage (110/161KV) - (OH) OverHead	UT-EL-SHV	240
+UT	UT-EL-SHV-T	קו מתח עליון (110/161KV) - עילי - כיתובים	SHV - Super High Voltage (110/161KV) - (OH) OverHead - Text	Continuous	240
+UT	UT-EL-SHV-UG	קו מתח עליון (110/161KV) - תת-קרקעי	SHV - Super High Voltage (110/161KV) - (UG) UnderGround	UT-EL	240
+UT	UT-EL-SHV-UG-T	קו מתח עליון (110/161KV) - תת-קרקעי- כיתובים	SHV - Super High Voltage (110/161KV) - (UG) UnderGround- Text	Continuous	240
+UT	UT-EL-HV	קו מתח גבוה (12.6-33KV) - עילי	HV - High Voltage (12.6-33KV) - (OH) OverHead	UT-EL-HV	240
+UT	UT-EL-HV-T	קו מתח גבוה (12.6-33KV) - עילי - כיתובים	HV - High Voltage (12.6-33KV) - (OH) OverHead - Text	Continuous	240
+UT	UT-EL-HV-UG	קו מתח גבוה (12.6-33KV) - תת-קרקעי	HV - High Voltage (12.6-33KV) - (UG) UnderGround	UT-EL	240
+UT	UT-EL-HV-UG-T	קו מתח גבוה (12.6-33KV) - תת-קרקעי - כיתובים	HV - High Voltage (12.6-33KV) - (UG) UnderGround - Text	Continuous	240
+UT	UT-EL-LV	קו מתח נמוך (230/400V) - עילי	LV - Low Voltage (230/400V) - (OH) OverHead	UT-EL-LV	240
+UT	UT-EL-LV-T	קו מתח נמוך (230/400V) - עילי - כיתובים	LV - Low Voltage (230/400V) - (OH) OverHead - Text	Continuous	240
+UT	UT-EL-LV-UG	קו מתח נמוך (230/400V) - תת-קרקעי	LV - Low Voltage (230/400V) - (UG) UnderGround	UT-EL	240
+UT	UT-EL-LV-UG-T	קו מתח נמוך (230/400V) - תת-קרקעי-כיתובים	LV - Low Voltage (230/400V) - (UG) UnderGround-Text	Continuous	240
+UT	UT-EL-TMP	קו חשמל זמני	Electric Main - Temporary	UT-EL-TMP	240
+UT	UT-EL-TMP-T	קו חשמל זמני - כיתובים	Electric Main - Temporary - Text	Continuous	240
+UT	UT-EL-SL	שרוולי חשמל	Electric Sleeve	Dashed	240
+UT	UT-EL-SL-T	שרוולי חשמל-כיתובים	Electric Sleeve-Text	Continuous	240
+UT	UT-EL-C	פרוזדור לקווי חשמל	Electric Main Corridor	Dashed	240
+UT	UT-EL-C-H	פרוזדור לקווי חשמל - מילוי	Electric Main Corridor - Hatch (Solid)	Continuous	21
+UT	UT-EL-C-T	פרוזדור לקווי חשמל - כיתובים	Electric Main Corridor - Text	Continuous	240
+UT	UT-EL-EQ	ציוד חשמל (עמודים,מרכזיות חשמל וכו')	Electric Equipment (Poles, Electric Distribution Cabinets(EDC) etc.,)	Continuous	240
+UT	UT-EL-EQ-T	ציוד חשמל (עמודים,מרכזיות חשמל וכו') - כיתובים	Electric Equipment (Poles, Electric Distribution Cabinets(EDC) etc.,)- Text	Continuous	240
+UT	UT-EL-IF	תשתית חשמל (תעלות,שוחות,יסודות,מבנים)	Electric Infrastructure (Ducts,Manholes,Foundations,Structures)	Continuous	240
+UT	UT-LT-CABEL	כבל תאורה	Lighting Cable	Dashed	30
+UT	UT-LT-CABEL-T	כבל תאורה - כיתובים	Lighting Cable - Text	Continuous	30
+UT	UT-TM-OH	קו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - עילי	Traffic Management / Electronic Tolling / Commercial Line - (OH) OverHead	UT-TM-OH	232
+UT	UT-TM-OH-T	קו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - עיל - כיתובים	Traffic Management / Electronic Tolling / Commercial Line - (OH) OverHead - Text	Continuous	232
+UT	UT-TM	קו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - תת-קרקעי	Traffic Management / Electronic Tolling / Commercial Line - (UG) UnderGround	UT-TM	232
+UT	UT-TM-T	קו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - תת-קרקעי - כיתובים	Traffic Management / Electronic Tolling / Commercial Line - (UG) UnderGround - Text	Continuous	232
+UT	UT-TM-COM	קו מסחרי - תת-קרקעי	CO - Commercial Line - (UG) UnderGround	UT-TM	232
+UT	UT-TM-COM-T	קו מסחרי - תת-קרקעי - כיתובים	CO - Commercial Line - (UG) UnderGround - Text	Continuous	232
+UT	UT-TM-ET	קו אגרה - תת-קרקעי	ET - Electronic Tolling - (UG) UnderGround	UT-TM	232
+UT	UT-TM-ET-T	קו אגרה - תת-קרקעי - כיתובים	ET - Electronic Tolling - (UG) UnderGround	Continuous	232
+UT	UT-TM-SL	שרוול לקו ניהול ובקרת התנועה / קו אגרה / קו מסחרי	TM / ET / Commercial Line - Sleeve	Dashed	232
+UT	UT-TM-SL-T	שרוול לקו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - כיתובים	TM / ET / Commercial Line - Sleeve -Text	Continuous	232
+UT	UT-TM-EQ	ציוד לקו ניהול ובקרת התנועה / קו אגרה / קו מסחרי	TM / ET / Commercial Line Equipment	Continuous	232
+UT	UT-TM-EQ-T	ציוד לקו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - כיתובים	TM / ET / Commercial Line Equipment - Text	Continuous	232
+UT	UT-TM-IF	תשתית לקו ניהול ובקרת התנועה / קו אגרה / קו מסחרי	TM / ET / Commercial Line Infrastructure	Continuous	232
+UT	UT-TM-ET-EQ	ציוד לקו אגרה	ET - Electronic Tolling Equipment	Continuous	232
+UT	UT-TM-CO-EQ	ציוד לקו מסחרי	Commercial Line Equipment	Continuous	232
+UT	UT-TC-OH	קו תקשורת - עילי	TeleCommunication - (OH) OverHead	UT-TC-OH	214
+UT	UT-TC-OH-T	קו תקשורת - עילי - כיתובים	TeleCommunication - (OH) OverHead - Text	Continuous	214
+UT	UT-TC	קו תקשורת - תת-קרקעי	TeleCommunication - (UG) UnderGround	UT-TC	214
+UT	UT-TC-T	קו תקשורת - תת-קרקעי - כיתובים	TeleCommunication - (UG) UnderGround - Text	Continuous	214
+UT	UT-TC-01	קו תקשורת - תת-קרקעי - נוסף	TeleCommunication - (UG) UnderGround - Additional	UT-TC	214
+UT	UT-TC-01-T	קו תקשורת - תת-קרקעי - נוסף - כיתובים	TeleCommunication - (UG) - Additional - Text	Continuous	214
+UT	UT-TC-BZ	קו תקשורת - תת-קרקעי - בזק	TeleCommunication - Bezeg	UT-TC-BZQ	202
+UT	UT-TC-BZ-T	קו תקשורת - תת-קרקעי - בזק - כיתובים	TeleCommunication - Bezeg- Text	Continuous	202
+UT	UT-TC-CL	קו תקשורת - תת-קרקעי - סלקום	TeleCommunication - Cellcom	UT-CELLKOM	190
+UT	UT-TC-CL-T	קו תקשורת - תת-קרקעי - סלקום - כיתובים	TeleCommunication - Cellcom - Text	Continuous	190
+UT	UT-TC-HOT	קו תקשורת - תת-קרקעי - הוט	TeleCommunication - HOT	UT-TC-HOT	202
+UT	UT-TC-HOT-T	קו תקשורת - תת-קרקעי - הוט - כיתובים	TeleCommunication - HOT - Text	Continuous	202
+UT	UT-TC-PR	קו תקשורת - תת-קרקעי - פרטנר	TeleCommunication - Prtner	UT-TC-PR	202
+UT	UT-TC-PR-T	קו תקשורת - תת-קרקעי - פרטנר -כיתובים	TeleCommunication - Prtner - Text	Continuous	202
+UT	UT-TC-EQ	ציוד תקשורת (עמודים,מרכזיות וכו')	TeleCommunication Equipment (Poles,Distribution Cabinets etc.,)	Continuous	214
+UT	UT-TC-IF	תשתית תקשורת (תעלות,שוחות,יסודות,מבנים)	TeleCommunication Infrastructure (Ducts,Manholes,Foundations,Structures)	Continuous	214
+UT	UT-S-OH	קו ביוב - עילי	Sewage Main - (OH) OverHead	UT-S-OH	36
+UT	UT-S-OH-T	קו ביוב - עילי - כיתובים	Sewage Main - (OH) OverHead - Text	Continuous	36
+UT	UT-S	קו ביוב - תת-קרקעי	Sewage Main - (UG) UnderGround	UT-S	36
+UT	UT-S-T	קו ביוב - תת-קרקעי - כיתובים	Sewage Main - (UG) UnderGround - Text	Continuous	36
+UT	UT-S-EQ	ציוד ביוב	Sewage Main Equipment	Continuous	32
+UT	UT-S-EQ-T	ציוד ביוב - כיתובים	Sewage Main Equipment Text	Continuous	36
+UT	UT-S-SL	שרוול לקו ביוב	Sewage Main - Sleeve	Dashed	32
+UT	UT-SF-OH	קו סניקה - עילי	Sewage Force Main - (OH) OverHead	UT-SF-OH	36
+UT	UT-SF-OH-T	קו סניקה - עילי - כיתובים	Sewage Force Main - (OH) OverHead - Text	Continuous	36
+UT	UT-SF	קו סניקה - תת-קרקעי	Sewage Force Main - (UG) UnderGround	UT-SF	36
+UT	UT-SF-T	קו סניקה - תת-קרקעי - כיתובים	Sewage Force Main - (UG) UnderGround - Text	Continuous	36
+UT	UT-SF-EQ	ציוד סניקה	Sewage Force Main Equipment	Continuous	36
+UT	UT-W-OH	קו מים - עילי	Water Main - (OH) OverHead	UT-W-OH	144
+UT	UT-W-OH-T	קו מים - עילי - כיתובים	Water Main - (OH) OverHead - Text	Continuous	144
+UT	UT-W	קו מים - תת-קרקעי	Water Main - (UG) UnderGround	UT-W	144
+UT	UT-W-T	קו מים - תת-קרקעי - כיתובים	Water Main - (UG) UnderGround - Text	Continuous	144
+UT	UT-W-01	קו מים - תת-קרקעי - נוסף	Water Main - (UG) UnderGround - Additional	UT-W	144
+UT	UT-W-01-T	קו מים - תת-קרקעי - נוסף - כיתובים	Water Main - (UG) UnderGround - Additional - Text	Continuous	144
+UT	UT-W-MAIN	קו מים - מגיסטרלי	Water Main	MEKOROT	144
+UT	UT-W-MAIN-T	קו מים - מגיסטרלי - כיתובים	Water Main - Text	Continuous	144
+UT	UT-W-SL	שרווילי מים	Water sleeve	Dashed	144
+UT	UT-W-SL-T	שרווילי מים - כיתובים	Water sleeve - Text	Continuous	144
+UT	UT-W-EQ	ציוד מים	Water Main Equipment	Continuous	144
+UT	UT-IR-OH	קו השקייה - עילי	Irrigation - (OH) OverHead	UT-IR-OH	144
+UT	UT-IR-OH-T	קו השקייה - עילי - כיתובים	Irrigation - (OH) OverHead - Text	Continuous	144
+UT	UT-IR	קו השקייה - תת-קרקעי	Irrigation - (UG) UnderGround	UT-IR	144
+UT	UT-IR-T	קו השקייה - תת-קרקעי - כיתובים	Irrigation - (UG) UnderGround - Text	Continuous	144
+UT	UT-IR-SL	שרוולי השקייה	Irrigation Sleeve	Dashed	144
+UT	UT-IR-SL-T	שרוולי השקייה כיתובים	Irrigation Sleeve - Text	Continuous	144
+UT	UT-IR-EQ	ציוד השקייה	Irrigation Equipment	Continuous	144
+UT	UT-DR-OH	קו ניקוז - עילי	Drainage - (OH) OverHead	UT-DR-OH	150
+UT	UT-DR-OH-T	קו ניקוז - עילי - כיתובים	Drainage - (OH) OverHead - Text	Continuous	150
+UT	UT-DR	קו ניקוז - תת-קרקעי	Drainage - (UG) UnderGround	UT-DR	150
+UT	UT-DR-T	קו ניקוז - תת-קרקעי - כיתובים	Drainage - (UG) UnderGround - Text	Continuous	150
+UT	UT-DR-PIPE	קו ניקוז - כולל שוחות	Drainage - (UG) UnderGround - Including Pipe	Dashed	150
+UT	UT-DR-PIPE-T	קו ניקוז - כולל שוחות - כיתובים	Drainage - (UG) UnderGround - Including Pipe-Text	Continuous	150
+UT	UT-DR-EQ	ציוד ניקוז	Drainage Equipment	Continuous	150
+UT	UT-G-OH	קו גז - עילי	Gas Main - (OH) OverHead	UT-G-OH	90
+UT	UT-G-OH-T	קו גז - עילי - כיתובים	Gas Main - (OH) OverHead - Text	Continuous	90
+UT	UT-G	קו גז - תת-קרקעי	Gas Main - (UG) UnderGround	UT-G	90
+UT	UT-G-T	קו גז - תת-קרקעי - כיתובים	Gas Main - (UG) UnderGround - Text	Continuous	90
+UT	UT-G-EQ	ציוד גז	Gas Main Equipment	Continuous	90
+UT	UT-F-OH	קו דלק - עילי	Fuel - (OH) OverHead	UT-F-OH	210
+UT	UT-F-OH-T	קו דלק - עילי - כיתובים	Fuel - (OH) OverHead - Text	Continuous	210
+UT	UT-F	קו דלק - תת-קרקעי	Fuel - (UG) UnderGround	UT-F	210
+UT	UT-F-T	קו דלק - תת-קרקעי - כיתובים	Fuel - (UG) UnderGround - Text	Continuous	210
+UT	UT-F-EQ	ציוד דלק	Fuel Equipment	Continuous	210
+UT	UT-HM-OH	חומרים מסוכנים - עילי	Hazardous Materials Main - (OH) OverHead	UT-HM-OH	123
+UT	UT-HM-OH-T	חומרים מסוכנים - עילי כיתובים	Hazardous Materials Main - (OH) OverHead - Text	Continuous	123
+UT	UT-HM	חומרים מסוכנים - תת-קרקעי	Hazardous Materials Main - (UG) UnderGround	UT-HM	123
+UT	UT-HM-T	חומרים מסוכנים - תת-קרקעי - כיתובים	Hazardous Materials Main - (UG) UnderGround - Text	Continuous	123
+UT	UT-HM-C	פרוזדור לחומרים מסוכנים	Hazardous Materials Corridor	Dashed	124
+UT	UT-HM-C-H	פרוזדור לחומרים מסוכנים- מילוי	Hazardous Materials Corridor - Hatch (Solid)	Continuous	61
+UT	UT-HM-C-T	פרוזדור לחומרים מסוכנים - כיתובים	Hazardous Materials Corridor - Text	Continuous	124
+UT	UT-HM-EQ	ציוד לחומרים מסוכנים	Hazardous Materials Equipment	Continuous	124
+UT	UT-SL	שרוולים רזרביים	Spare Sleeve	Dashed	227
+UT	UT-SL-T	שרוולים רזרביים- כיתובים	Spare Sleeve Text	Continuous	227
+UT	UT-CNCL	ביטול (פנוי , פירוק , העתקה ..) של קו תשתית קיים	Cancel (Demolition, Removal) of Existing Utilities	Cancel	7
+WS	WS-W	קו מים - תת-קרקעי	Water Main - (UG) UnderGround	UT-W	
+WS	WS-W-01	קו מים - תת-קרקעי (סוגים שונים)	Water Main - (UG) UnderGround (Different types)	UT-W	
+WS	WS-W-02	קו מים - תת-קרקעי (סוגים שונים)	Water Main - (UG) UnderGround (Different types)	UT-W	
+WS	WS-W-03	קו מים - תת-קרקעי (סוגים שונים)	Water Main - (UG) UnderGround (Different types)	UT-W	
+WS	WS-W-04	קו מים - תת-קרקעי (סוגים שונים)	Water Main - (UG) UnderGround (Different types)	UT-W	
+WS	WS-W-05	קו מים - תת-קרקעי (סוגים שונים)	Water Main - (UG) UnderGround (Different types)	UT-W	
+WS	WS-W-AVLV	שסתום אוויר מים	Water Air Valve	Continuous	
+WS	WS-W-AVLV-BL	שכבת להכנסת סמל-שסתום אוויר מים	Water Air Valve Block Insert Layer	Continuous	
+WS	WS-W-AVLV-T-BL	שכבת להכנסת סמל-טקסט שסתום אוויר מים	Water Air Valve Text Block Insert Layer	Continuous	
+WS	WS-W-CLTR	מובל מים	Water Main Collector	Continuous	
+WS	WS-W-DIM	קו מים - מידות	Water Main Dimensioning	Continuous	
+WS	WS-W-DT	פירטי מערכת מים	Water Main Details	Continuous	
+WS	WS-W-DT-N	פירטי מערכת מים - הערות	Water Main Details Notes	Continuous	
+WS	WS-W-DT-T	פירטי מערכת מים - כיתובים	Water Main Details Text	Continuous	
+WS	WS-W-EQ	ציוד מים	Water Main Equipment	Continuous	
+WS	WS-W-HTCH	מערכת מים - מילויים	Water Main Hatches	Continuous	
+WS	WS-W-HTCH-1	מערכת מים - מילויים	Water Main Hatches	Continuous	
+WS	WS-W-HTCH-2	מערכת מים - מילויים	Water Main Hatches	Continuous	
+WS	WS-W-HTCH-3	מערכת מים - מילויים	Water Main Hatches	Continuous	
+WS	WS-W-PIPE	צינור מים	Water Main Pipe	Continuous	
+WS	WS-W-PIPE-T	צינור - כיתובים	Water Main Pipe Text	Continuous	
+WS	WS-W-PIPE-T-BL	שכבת להכנסת סמל- צינור - כיתובים	Water Main Pipe Text Block Insert Layer	Continuous	
+WS	WS-W-PIPE-IL	IL צינור	Water Main Pipe Invert Level	Continuous	
+WS	WS-W-PIPE-TL	TL צינור	Water Main Pipe Top Level	Continuous	
+WS	WS-W-MNHL	שוחת מים	Water Manhole	Continuous	
+WS	WS-W-MNHL-T	שוחת מים - כיתובים	Manhole Text	Continuous	
+WS	WS-W-MNHL-IL	IL שוחת מים	Manhole Invert Level	Continuous	
+WS	WS-W-MNHL-TL	TL שוחת מים	Manhole Top Level	Continuous	
+WS	WS-W-SL	שרווילי מים	Water Sleeve	Continuous	
+WS	WS-W-STRC	מבני מערכת מים	Water Main Structures & Components	Continuous	
+WS	WS-W-T	קו מים - תת-קרקעי - כיתובים	Water Main - Text	Continuous	
+WS	WS-W-T-BL	שכבה להכנסת סמל -כיתובים	Water Main - Text Block Insert Block	Continuous	
+WS	WS-W-VLV	מגוף מים	Water Valve	Continuous	
+WS	WS-W-VLV-BL	שכבה להכנסת סמל - מגוף מים	Water Valve Block Insert Layer	Continuous	
+WS	WS-W-VLV-T-BL	שכבה להכנסת סמל -טקסט מגוף מים	Water Valve Text Block Insert Layer	Continuous	
+WS	WS-W-VLV-OH	מגוף מים מעל הקרקע	Water Valve Overhead	Continuous	
+WS	WS-W-VLV-OH-BL	שכבה להכנסה סמל - מגוף מים מעל הקרקע	Water Valve Overhead Block Insert Layer	Continuous	
+WS	WS-W-VLV-OH-T-BL	שכבה להכנסה סמל - טקסט מגוף מים מעל הקרקע	Water Valve Overhead Text Block Insert Layer	Continuous	
+WS	WS-S	קו ביוב - תת-קרקעי	Sewage Main - (UG) UnderGround	UT-S	
+WS	WS-S-CLTR	מובל ביוב	Sewage Main Collector	Continuous	
+WS	WS-S-DIM	קו ביוב - מידות	Sewage Main Dimensioning	Continuous	
+WS	WS-S-DT	פירטי מערכת ביוב	Sewage Main Details	Continuous	
+WS	WS-S-DT-N	פירטי מערכת ביוב - הערות	Sewage Main Details Notes	Continuous	
+WS	WS-S-DT-T	פירטי מערכת ביוב - כיתובים	Sewage Main Details Text	Continuous	
+WS	WS-S-EQ	ציוד ביוב	Sewage Main Equipment	Continuous	
+WS	WS-S-HTCH	מערכת ביוב - מילויים	Sewage Main Hatches	Continuous	
+WS	WS-S-HTCH-1	מערכת ביוב - מילויים	Sewage Main Hatches	Continuous	
+WS	WS-S-HTCH-2	מערכת ביוב - מילויים	Sewage Main Hatches	Continuous	
+WS	WS-S-HTCH-3	מערכת ביוב - מילויים	Sewage Main Hatches	Continuous	
+WS	WS-S-FLOW-DRCT	קו ביוב - חץ כיוון זרימה	Sewage Main Flow Directions Arrow	Continuous	
+WS	WS-S-PIPE	צינור ביוב	Sewage Main Pipe	Continuous	
+WS	WS-S-PIPE-T	צינור - כיתובים	Sewage Main Pipe Text	Continuous	
+WS	WS-S-PIPE-IL	IL צינור	Sewage Main Pipe Invert Level	Continuous	
+WS	WS-S-PIPE-TL	TL צינור	Sewage Main Pipe Top Level	Continuous	
+WS	WS-S-MNHL	שוחת ביוב	Sewage Manhole	Continuous	
+WS	WS-S-MNHL-EX-BL	שכבה להכנסת סמל שוחת ביוב קיימת	Existing Sewage Manhole Insert Block Layer	Continuous	
+WS	WS-S-MNHL-T	שוחת ביוב - כיתובים	Manhole Text	Continuous	
+WS	WS-S-MNHL-IL	IL שוחת ביוב	Manhole Invert Level	Continuous	
+WS	WS-S-MNHL-TL	TL שוחת ביוב	Manhole Top Level	Continuous	
+WS	WS-S-MNHL-BL	שכבה להכנסה סמל-שוחת ביוב	Manhole Insert Block Layer	Continuous	
+WS	WS-S-SL	שרווילי ביוב	Sewage Main Sleeve	Continuous	
+WS	WS-S-STRC	מבני מערכת ביוב	Sewage Main Structures & Components	Continuous	
+WS	WS-S-T	קו ביוב - תת-קרקעי - כיתובים	Sewage Main - (UG) UnderGround - Text	Continuous	
+WS	WS-S-MISC-DT-BL	שכבת להכנסת בלוקים - שונות פרטים	Miscellaneous Details Not Mentioned Insert Layer	Continuous	
+WS	WS-SF	קו סניקה - תת-קרקעי	Sewage Force Main - (UG) UnderGround	UT-SF	
+WS	WS-SF-EQ	ציוד סניקה	Sewage Force Main Equipment	Continuous	
+WS	WS-SF-DIM	קו סניקה - מידות	Sewage Force Main Dimensioning	Continuous	
+WS	WS-SF-DT	פירטי מערכת סניקה	Sewage Force Main Details	Continuous	
+WS	WS-SF-HTCH	מערכת סניקה - מילויים	Sewage Force Main Hatches	Continuous	
+WS	WS-SF-HTCH-1	מערכת סניקה - מילויים	Sewage Force Main Hatches	Continuous	
+WS	WS-SF-HTCH-2	מערכת סניקה - מילויים	Sewage Force Main Hatches	Continuous	
+WS	WS-SF-HTCH-3	מערכת סניקה - מילויים	Sewage Force Main Hatches	Continuous	
+WS	WS-SF-PIPE	צינור סניקה	Sewage Force Main Pipe	Continuous	
+WS	WS-SF-PIPE-T	צינור - כיתובים	Sewage Force Main Pipe Text	Continuous	
+WS	WS-SF-PIPE-IL	IL צינור	Sewage Force Main Pipe Invert Level	Continuous	
+WS	WS-SF-PIPE-TL	TL צינור	Sewage Force Main Pipe Top Level	Continuous	
+WS	WS-SF-MNHL	שוחת סניקה	Sewage Force Manhole	Continuous	
+WS	WS-SF-MNHL-T	שוחת סניקה - כיתובים	Manhole Text	Continuous	
+WS	WS-SF-MNHL-IL	IL שוחת סניקה	Manhole Invert Level	Continuous	
+WS	WS-SF-MNHL-TL	TL שוחת סניקה	Manhole Top Level	Continuous	
+WS	WS-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+WS	BL-WS-W-PIPE-DMTR	שכבה עבור אטריבוט "קוטר מוצע" -צינור מים	Layer for Attribute "Diameter" for Water Main Pipe	Continuous	
+WS	BL-WS-W-PIPE-T-7	שכבת לבניית בלוק -טקסט לצינור מים (7-מס' צבע על הנייר)	Layer for Water Main Pipe Text-Block Creation (7-Plot Pen Number)	Continuous	
+WS	BL-WS-W-T-DMTR	שכבה עבור אטריבוט "קוטר" -כללי	Layer for Attribute "Diameter"	Continuous	
+WS	BL-WS-W-VLV-OH-T-7	שכבה לבניית בלוק -טקסט למגוף מים מעל קרקע (7-מס' צבע על הנייר)	Layer for Water Valve Overhead Text Block Creation (7-Plot Pen Number)	Continuous	
+WS	BL-WS-W-VLV-OH-DMTR	שכבה עבור אטריבוט "קוטר" -מגוף מים מעל קרקע	Layer for Attribute "Diameter" for Water Valve Overhead	Continuous	
+WS	BL-WS-W-VLV-T-7	שכבה לבניית בלוק -טקסט למגוף מים (7-מס' צבע על הנייר)	Layer for Water Valve Text Block Creation (7-Plot Pen Number)	Continuous	
+WS	BL-WS-W-VLV-DMTR	שכבה עבור אטריבוט "קוטר" -מגוף מים	Layer for Attribute "Diameter" for Water Valve	Continuous	
+WS	BL-WS-W-AVLV-T-7	שכבה לבניית בלוק -טקסט לשסתום אוויר מים (7-מס' צבע על הנייר)	Layer for Water Air Valve Text Block Creation (7-Plot Pen Number)	Continuous	
+WS	BL-WS-W-AVLV-DMTR	שכבה עבור אטריבוט "קוטר" -שסתום אוויר	Layer for Attribute "Diameter" for Air Water Valve	Continuous	
+WS	BL-WS-S-MNHL-EX-NUMB	שכבה עבור אטריבוט "מספר שוחה" -שוחת ביוב קיימת	Layer for Attribute "Number" for Existing Sewage Manhole	Continuous	
+WS	BL-WS-S-MNHL-NUMB	שכבה עבור אטריבוט "מספר שוחה" -שוחת ביוב	Layer for Attribute "Number" for Sewage Manhole	Continuous	
