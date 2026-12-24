@@ -1549,6 +1549,66 @@
    },
    "verified": "image"
   },
+  "bus_lane_setback": {
+   "value": {
+    "cycle_s": 150,
+    "saturation_degree": 0.8,
+    "headway_m": 7,
+    "min_length_m": 50
+   },
+   "unit": "s, -, m, m",
+   "note": "Setback of a bus lane before a critical junction, formula 4.1: L = (s·g·X − Ve·C)·h / 3600, with Ve = Vb + VH + Vr (formula 4.2: buses, taxis and high-occupancy vehicles, right turners; pcu/h). Always designed for a cycle of 150 s, the saturation flow of bus_lane_setback_sat_flow and X = 0.80 (X = 0.90 and shorter cycles only under geometric constraints – not used). A setback shorter than 50 m is not given (p. 77, part B p. 4.8). Table 4.1 on p. 77 is this formula, rounded to 5 m.",
+   "source": {
+    "doc": "c94205ba36db",
+    "page": 76,
+    "where": "הנחיות לתכנון נת\"צ 1998, חלק ב', סעיף 4.5 ג', נוסחאות 4.1 ו-4.2, עמ' 4.7",
+    "quote": "מרווח בין ראשים של"
+   },
+   "verified": "image"
+  },
+  "bus_lane_free_right_distance": {
+   "value": {
+    "100": {
+     "30": 35,
+     "40": 30,
+     "50": 30,
+     "60": 20
+    },
+    "150": {
+     "30": 50,
+     "40": 45,
+     "50": 35,
+     "60": 30
+    },
+    "200": {
+     "30": 65,
+     "40": 60,
+     "50": 50,
+     "60": 45
+    },
+    "250": {
+     "30": 80,
+     "40": 65,
+     "50": 60,
+     "60": 50
+    },
+    "300": {
+     "30": 85,
+     "40": 80,
+     "50": 65,
+     "60": 60
+    }
+   },
+   "unit": "m",
+   "note": "Table 4.3: distance D from the start of a free right-turn lane to the start of the bus-lane setback, so that the queue before the signal does not block the entry to the turn lane in 90% of the cases. By the bus-lane volume Ve = Vb + VH (formula 4.3: without the right turners; pcu/h) and the effective green share g/C (%).",
+   "source": {
+    "doc": "c94205ba36db",
+    "page": 79,
+    "where": "הנחיות לתכנון נת\"צ 1998, חלק ב', סעיף 4.6, טבלה 4.3, עמ' 4.10",
+    "quote": "המרחק מתחילת הנתיב לפניה ימינה חופשית ועד לתחילת ההסגה"
+   },
+   "verified": "image"
+  },
   "bus_lane_sat_flow_through": {
    "value": 1800,
    "unit": "pcu/h per lane",
