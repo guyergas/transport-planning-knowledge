@@ -1,4 +1,4 @@
-# Layer-List_DRAFT_210609.xlsx: 2207 rows
+# Layer-List_DRAFT_210609.xlsx: 2196 rows
 sheet	layer	he	en	linetype	color
 General	0-XREF	הצמדת Xref	Xref's Attachment	Continuous	7
 General	0-IMAGE	הצמדה Image	image Attachment	Continuous	7
@@ -34,33 +34,7 @@ General	0-LOGO-BL	שכבת הכנסת לוגו	Logo Insert Layer	Continuous	7
 General	0-SHET-BL	שכבת הכנסת בלוקים לגיליון	Sheet Blocks Insert Layer	Continuous	7
 General	0-TTL-BL	שכבת הכנסת בלוק שדה הכותרת לגיליון	Title Block Insert Layer	Continuous	7
 General	0-VIEW	Viewports	Viewports	Continuous	7
-General	0-UPDT-?	סימון עדכונים בתכנית (עננים ומשולש עם מספר מהדורה)	Marking updates in the program (clouds and triangle with edition number)	Continuous	7
 General	0-HELP	שכבת עזר לא להדפסה לשימוש הכנת מפרט בלבד	Non-printed auxiliary layer for use only in Manual CAD	Continuous	6
-General	??-????-BL	שכבת הכנסת סמל	Block Insert Layer	Continuous	
-General	??-????-BND	גבול	Boundary	Continuous	
-General	??-????-CNCL	ביטול (פנוי , פירוק , העתקה ..) של אלמנט	Cancel	Continuous	
-General	??-????-CT	מרכז	Center	Continuous	
-General	??-????-D	מידות	Dimensioning	Continuous	
-General	??-????-DT	פרטים	Details	Continuous	
-General	??-????-ELEV	גבהים	Elevations	Continuous	
-General	??-????-EQ	ציוד	Equipment	Continuous	
-General	??-????-EX	קיים	Existing	Continuous	
-General	??-????-F	רהיט	Furniture	Continuous	
-General	??-????-GB	על הקרקע	Ground-based	Continuous	
-General	??-????-H	מילויים	Hatch	Continuous	
-General	??-????-HD	קו נסתר	Hidden Line	Hidden	
-General	??-????-IC	בתקרה	In Ceiling	Continuous	
-General	??-????-IF	תשתית	Infrastructure	Continuous	
-General	??-????-LF	שמאל	Left	Continuous	
-General	??-????-N	הערות	Notes	Continuous	
-General	??-????-OH	מעל הקרקע	Overhead	Continuous	
-General	??-????-OW	על הקיר	On Wall	Continuous	
-General	??-????-RM	פינוי , פירוק	Removal , Demolition	Continuous	
-General	??-????-RT	ימן	Right	Continuous	
-General	??-????-SL	שרוול	Sleeve	Continuous	
-General	??-????-T	כיתובים	Text	Continuous	
-General	??-????-UF	מתחת לריצפה	Under Floor	Continuous	
-General	??-????-UG	מתחת לקרקע	Under Ground	Continuous	
 AR	AR-CAVE	מערה	Сave	Continuous	
 AR	AR-DIM	מידות וקואורדינאטות	Archeological Dimensioning and Coordinate Locations	Continuous	
 AR	AR-GRAV	קבר	Grave	Continuous	
@@ -874,11 +848,19 @@ IR	IR-TEXT	כיתובים להשקיה	Irrigation Text	Continuous
 IR	IR-PART	שטח השקיה חלקית	Area of Partial Irrigation	Continuous	
 IR	IR-PART-H	שטח השקיה חלקית - מילוי	Area of Partial Irrigation	Continuous	
 IR	IR-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
+IR	IR-1-SVLV		Supply Valve for Irrigation	Continuous	
+IR	IR-5-DVLV		Dripline Valve	Continuous	
+IR	IR-5-SPLY		Supply Line for Irrigation	Continuous	
+IR	IR-8		Supplementary Irrigation System	Continuous	
+IR	IR-8-T		Text for pipes and valves for supplementary irrigation	Continuous	
+IR	IR-8-SMNT		Area of Supplemental Irrigation	Continuous	
 IR	IR-WS2	צינורות PVC	PVC Pipe	Continuous	
 IR	IR-WS2-T	צינורות PVC הערות וכיתובים	Text for PVC Pipe	Continuous	
 IR	IR-WS3	שרוול פלדה בעובי דופן 3/16	3/16" Thick Metal Pipe	Hidden	
+IR	IR-WS3-T		Text for 3/16" Thick Metal Pipe	Continuous	
 IR	IR-WS5	מגופי בקרה	Control Valve	Continuous	
 IR	IR-WS5-T	מגופי בקרה - הערות וכיתובים	Text for Control Valve	Continuous	
+IR	IR-WS6		5/32" Thick Metal Pipe	Continuous	
 IR	BL-IR-MNHL	שכבה לבניית בלוק-שוחת ביקורת	Layer for Irrigation Control Manhole Block Creation	Continuous	7
 LA	LA-ACCS	ניקודת גישה - שער של גדר	Access Point for Fence (Gate)	Continuous	
 LA	LA-AGRC-ROAD	דרכים חקלאיות	Agricultural Roads	Continuous	
@@ -1075,6 +1057,12 @@ LA	LA-SLOP	עבודות עפר - מדרון משופע	Earth Works -Slope	Contin
 LA	LA-SLOP-CUT	קו מדרון בחפירה	Cut Slope Grading Line	Continuous	
 LA	LA-SLOP-FILL	קו מדרון במילוי	Fill Slope Grading Line	Continuous	
 LA	LA-SLOP-DRCT	כוון דיקור	Slope Direction	Continuous	
+LA	LA-SRUB-075		Shrubs Spaced 0.75x0.75m Apart - Perimeter Line	Continuous	
+LA	LA-SRUB-075-H		Area Planted with Shrubs at 0.75 x 0.75 Interval-Hatch	Continuous	
+LA	LA-SRUB-100		Shrubs Spaced 1.0x1.0m Apart - Perimeter Line	Continuous	
+LA	LA-SRUB-100-H		Area Planted with Shrubs at 1.0x1.0 Interval-Hatch	Continuous	
+LA	LA-SRUB-150		Shrubs Spaced 1.5x1.5m Apart - Perimeter Line	Continuous	
+LA	LA-SRUB-150-H		Area Planted with Shrubs at 1.5 x 1.5 Interval-Hatch	Continuous	
 LA	LA-SRUB-200	שיחים 2X2 מ'	Shrub Spacing at 2 meters x 2 meters	Continuous	
 LA	LA-SRUB-200-H	שיחים 2X2 מ' - מילוי	Shrub Spacing at 2 meters x 2 meters - Hatch	Continuous	
 LA	LA-SRUB-3	שיחים	Area - Groupings of Shrubs at Class 3	Continuous	
@@ -1098,7 +1086,6 @@ LA	LA-STKP	עירום עפר	Earth Stockpile Site	Continuous
 LA	LA-STRC	מבנים ורכיבים הקשורים לשיקום נופי	Landscaping Structures & Components	Continuous	
 LA	LA-STRM	ערוץ	Stream	Continuous	
 LA	LA-STRS	מדרגות	Stairs	Continuous	
-LA	LA-TERС	טרסה	Terrace	Continuous	
 LA	LA-TEXT	כיתובים	Text	Continuous	
 LA	LA-TILL-AREA	שטח מעובד	Tilled Area Perimeter Line	Continuous	
 LA	LA-TILL-AREA-H	שטח מעובד - מילוי	Tilled Area Perimeter Line - Hatch	Continuous	
@@ -1797,12 +1784,15 @@ TR	BL-TR-SIGN-30	שכבה לבניית בלוק-תמרור (30-מס' עט בפל
 TR	BL-TR-SIGN-36	שכבה לבניית בלוק-תמרור (34-מס' עט בפלוט) - חום	Layer for Sign-Block Creation (34-Plot Pen Number)	Continuous	36
 TR	BL-TR-SIGN-255	שכבה לבניית בלוק-תמרור (255-מס' עט בפלוט) - לבן	Layer for Sign-Block Creation (255-Plot Pen Number)	Continuous	255
 TR	BL-TR-SIGN-22	שכבה לבניית בלוק-תמרור 251-מס' עט בפלוט) - עפור	Layer for Sign-Block Creation (251-Plot Pen Number)	Continuous	252
+TR	BL-TR-SIGN-Num	שכבה עבור אטריבוט "מספר תמרור".	Layer for Attribute "Sign Number"	Continuous	7
 TR	BL-TR-SIGN-T	אטריבוט בתוך תמרור,לדוגמה מהירות (7-מס' עט בפלוט) - שחור	Attribute in Sign,for example:Speed (7-Plot Pen Number)	Continuous	7
 TR	BL-TR-LIGT-SG	שכבה עבור אטריבוט רמזור עם הולכי רגל	Layer for Traffic Lights-Attribute "Adjacent SG"	Continuous	7
+TR	BL-TR-LIGT-Num	שכבה עבור אטריבוט "מספר תמרור".	Layer for Attribute "Sign Number" for Traffic Lights	Continuous	7
 TR	BL-TR-LIGT-POLE-HIGT	שכבה עבור אטריבוט "גבוה"	Layer for Attribute "High" for Traffic Lighting Pole	Continuous	7
 TR	BL-TR-LIGT-POLE-DIST	שכבה עבור אטריבוט "מרחק"	Layer for Attribute "Dist" for Traffic Lighting Pole	Continuous	7
 TR	BL-TR-LIGT-POLE-7	שכבה לבניית בלוק -עמוד רמזור (7 -מס' צבע על הנייר)	Layer for Traffic Light Pole -Block Creation (7-Plot Pen Number)	Continuous	
 TR	BL-TR-LIGT-POLE-BUTN	שכבת עבור אטריבוט "לחצן"-עמוד רמזור	Layer for Attribute "Button"for Traffic Lighting Pole	Continuous	
+TR	BL-TR-LIGT-POLE-Num	שכבת עבור אטריבוט "מספר עמוד"-עמוד רמזור	Layer for Attribute "Pole Num"for Traffic Lighting Pole	Continuous	
 TR	BL-TR-LIGT-POLE-ROAD	שכבת עבור אטריבוט "מספר כביש"-עמוד רמזור	Layer for Attribute "Road_Num"for Traffic Lighting Pole	Continuous	
 TR	BL-TR-LIGT-HGHT	אטריבוט "גובה" -רמזור	Layer for Attribute "Height" for Traffic Lights	Continuous	
 TR	BL-TR-LIGT-HIGT	אטריבוט "גובה" -רמזור	Layer for Attribute "Height" for Traffic Lights	Continuous	
@@ -1815,6 +1805,7 @@ TR	BL-TR-LIGT-TYPE	שכבת עבור אטריבוט "סוג פנס" -רמזור	
 TR	BL-TR-LIGT-BNDB	שכבת עבור אטריבוט "זמזם לעיוורים" -רמזור	Layer for Attribute "Blind_Buzz" for Traffic Lights	Continuous	
 TR	BL-TR-LIGT-BUTN	שכבת עבור אטריבוט "לחצן" -רמזור	Layer for Attribute "BUTTON" for Traffic Lights	Continuous	
 TR	BL-TR-SIGN-POLE-7	שכבת לבניית בלוק -עמוד תמרור (7-מס' צבע על הנייר)	Layer for Sign Pole-Block Creation (7-Plot Pen Number)	Continuous	
+TR	BL-TR-SIGN-POLE-Num	שכבה עבור אטריבוט "מספר עמוד" - עמוד תמרור	Layer for Attribute "Pole_Num" for Sign Pole	Continuous	
 TR	BL-TR-SIGN-POLE-ROAD	שכבה עבור אטריבוט "מספר כביש" - עמוד תמרור	Layer for Attribute "Road_Num" for Sign Pole	Continuous	
 TR	BL-TR-SIGN-POLE	שכבת עבור אטריבוט "מספר עמוד" - תמרור	Layer for Attribute "Pole_Num" for Sign	Continuous	
 TR	BL-TR-SIGN-RFLM	שכבת עבור אטריבוט "חומר מחזיר אור" - תמרור	Layer for Attribute "Reflect_Mater" for Sign	Continuous	
@@ -1875,7 +1866,6 @@ TM	TM-ET-NOTE	תשתית אגרה - הערות וכיתובים כלליים	Tol
 TM	TM-ET-STRC	מבנים למערכת אגרה ואלמנטים אחרים	Tolling Structures & Components	Continuous	
 TM	TM-CNCL	ביטול (פנוי , פירוק , העתקה ..) של כל אלמנט	Cancel	Cancel	
 UT	UT-EL-OH-EX	קווי חשמל - עילי	Electric Main - OverHead (OH)	UT-OH-EX	240
-UT	UT-EL-OH-EX -T	קווי חשמל - עילי - כיתובים	Electric Main - OverHead (OH) - Text	Continuous	240
 UT	UT-EL-UG-EX	קווי חשמל - תת-קרקעי	Electric Main - UnderGround (UG)	Continuous	240
 UT	UT-EL-UG-EX-T	קווי חשמל - תת-קרקעי - כיתובים	Electric Main - UnderGround (UG) - Text	Continuous	240
 UT	UT-EL-HHV-EX	קו מתח על (400KV) - עילי	HHV - Hyper High Voltage (400KV) - (OH) OverHead	UT-EL-HHV-EX	240
@@ -1907,7 +1897,6 @@ UT	UT-LT-EQ-EX	תאורה - ציוד	Lighting Equipment	Continuous	30
 UT	UT-LT-EQ-EX-T	תאורה - ציוד - כיתובים	Lighting Equipment -Text	Continuous	30
 UT	UT-LT-CABL-EX-T	כבל תאורה - כיתובים	Lighting Cable - Text	Continuous	30
 UT	UT-TM-EX	קו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - תת-קרקעי	Traffic Management / Electronic Tolling / Commercial Line - (UG) UnderGround	Continuous	232
-UT	UT-TM-EX- T	קו ניהול ובקרת התנועה / קו אגרה / קו מסחרי - תת-קרקעי - כיתובים	Traffic Management / Electronic Tolling / Commercial Line - (UG) UnderGround	Continuous	232
 UT	UT-TM-COM-EX	קו מסחרי - תת-קרקעי	CO - Commercial Line - (UG) UnderGround -	Continuous	232
 UT	UT-TM-COM-EX-T	קו מסחרי - תת-קרקעי - כיתובים	CO - Commercial Line - (UG) UnderGround - Text	Continuous	232
 UT	UT-TM-ET-EX	קו אגרה - תת-קרקעי	ET - Electronic Tolling - (UG) UnderGround	Continuous	232
