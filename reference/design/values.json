@@ -1737,6 +1737,23 @@
     "decision": "המערכת, 24.12.2026 (הערכה, לאישור גיא)",
     "reason": "הערכה: שול ימני מלא הוא עד כ-3 מ'; מטר אחד מרווח. לא נקרא מדף של הנחיה."
    }
+  },
+  "count_pcu_by_vehicle": {
+   "value": {
+    "פרטי": 1,
+    "מסחרי": 1,
+    "דו גלגלי": 1,
+    "אוטובוס": 2,
+    "משאית קלה": 2,
+    "משאית כבדה": 2
+   },
+   "unit": "pcu per vehicle",
+   "method_parameter": true,
+   "note": "A section count gives vehicles by type; a junction count is adjusted to it in pcu. Vehicle types as the count firms write them (a motorcycle is 'דו גלגלי'). A type that is not here stops the reading.",
+   "source": {
+    "decision": "המערכת, 24.12.2026 (לאישור גיא)",
+    "reason": "מקדמי חברת הספירות בקובצי הספירה שנקלטו (גיליון 'מקדמים', הזמנה 405, 16.1.2024): רכב קל (פרטי, מונית, מסחרי) = 1, אוטובוס = 2, משאית = 2. דו גלגלי = 1 לפי לוחות היר\"מ של אותה חברה (2022, 2023). בקבצים ישנים יותר של החברה: אוטובוס 1.8, ומשאית כבדה 2.0 (2022) או 2.4 (2023). לא נקרא מדף של הנחיה."
+   }
   }
  }
 }
