@@ -1707,6 +1707,36 @@
     "decision": "תוכנית העבודה, שלב 6 (הקבלה)",
     "reason": "The acceptance criterion of stage 6; the number of final versions follows from it."
    }
+  },
+  "plan_read_lane_min_m": {
+   "value": 2.5,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Reading a designer's plan (DWG): a strip between two lines of a carriageway that is narrower than this is not counted as a lane; the section is written 'not read'.",
+   "source": {
+    "decision": "המערכת, 24.12.2026 (הערכה, לאישור גיא)",
+    "reason": "הערכה: נתיב תנועה אינו צר מ-2.75 מ' בערך; רצועה צרה מ-2.5 מ' היא מפרדה, תעלה או קו כפול, ולא נתיב. לא נקרא מדף של הנחיה."
+   }
+  },
+  "plan_read_lane_max_m": {
+   "value": 5.0,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Reading a designer's plan (DWG): a strip between two lines of a carriageway that is wider than this is not counted as one lane (a missing lane line, or a section inside a taper); the section is written 'not read'. The lines of one carriageway follow each other within twice this value.",
+   "source": {
+    "decision": "המערכת, 24.12.2026 (הערכה, לאישור גיא)",
+    "reason": "הערכה: שני נתיבים צרים יחד רחבים מ-5 מ' (2 × 2.75 = 5.5), ולכן קו נתיב חסר תמיד נתפס; רמפה חד-נתיבית של 4–4.5 מ' עוברת. רמפה רחבה מ-5 מ' בלי קו נתיב תיכתב 'לא נקרא'. לא נקרא מדף של הנחיה."
+   }
+  },
+  "plan_read_shoulder_max_m": {
+   "value": 4.0,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Reading a designer's plan (DWG): a shoulder edge farther than this from the carriageway's edge is not that carriageway's shoulder (another road's line met by the section).",
+   "source": {
+    "decision": "המערכת, 24.12.2026 (הערכה, לאישור גיא)",
+    "reason": "הערכה: שול ימני מלא הוא עד כ-3 מ'; מטר אחד מרווח. לא נקרא מדף של הנחיה."
+   }
   }
  }
 }
