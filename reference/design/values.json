@@ -1014,6 +1014,16 @@
     "reason": "הערך שהיה כתוב בנוסח הדוח; הערכה, לא מהנחיה."
    }
   },
+  "heavy_route_homes_max_m": {
+   "value": 50,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "The route of the heavy vehicles is told as passing homes where a residential area of the map lies within this distance of the axis of the road, on either side.",
+   "source": {
+    "decision": "אושר כהערכה – גיא (23.12.2026)",
+    "reason": "הערכה, לא מהנחיה: רוחב המסדרון שבו הקוד משייך תאונה לקטע דרך (geo_data.BAND_M)."
+   }
+  },
   "junction_approach_grade_by_speed": {
    "value": {
     "100": {
