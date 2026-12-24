@@ -1770,11 +1770,14 @@
      "HW-ALGN-NAME(-\\d+)?",
      "HW-SRVC-NAME",
      "HW-AGRC-NAME"
+    ],
+    "לא בשימוש": [
+     "(AB-|BL-)?(HW|TR)-.+"
     ]
    },
    "unit": "regular expressions on a layer's whole name",
    "method_parameter": true,
-   "note": "Reading a designer's plan (DWG): the role the reader proposes for a layer that carries a name of the MOT CAD spec's standard layer list. A proposal only: a person approves the layer map. Not proposed on purpose: HW-EOP (edge of pavement: beside HW-TRWY it would be a second edge on each side), HW-CURB (a kerb is the carriageway's edge only where no traveled-way line is drawn), TR-MARK-WHT-815 (the painted lines of a channelizing island, not its outline), the orange 9xx markings and TR-MARK-ORG-815 (temporary arrangements, drawn over the permanent ones), TR-MARK-503 (yellow), TR-MARK-WHT / TR-MARK-YLW with no pattern (any continuous line), 804 (cycle), 811 (crossing), AB- layers (as built).",
+   "note": "Reading a designer's plan (DWG): the role the reader proposes for a layer that carries a name of the MOT CAD spec's standard layer list. A proposal only: a person approves the layer map. Not proposed on purpose: HW-EOP (edge of pavement: beside HW-TRWY it would be a second edge on each side), HW-CURB (a kerb is the carriageway's edge only where no traveled-way line is drawn), TR-MARK-WHT-815 (the painted lines of a channelizing island, not its outline), the orange 9xx markings and TR-MARK-ORG-815 (temporary arrangements, drawn over the permanent ones), TR-MARK-503 (yellow), TR-MARK-WHT / TR-MARK-YLW with no pattern (any continuous line), 804 (cycle), 811 (crossing), AB- layers (as built). The last entry, 'לא בשימוש', is read after the others: every other layer of the HW and TR sheets, which the standard gives no role in a section – the reader then does not guess one from words in its name.",
    "source": {
     "decision": "המערכת, 24.12.2026 (הערכה, לאישור גיא)",
     "reason": "לפי התיאורים ברשימת השכבות של מפרט תיב\"מ (CAD), טיוטה 2021 (שורה 169; reference/cad/Layer-List_DRAFT_210609.xlsx, הטקסט ב-reference/cad/layers.tsv): HW-ALGN 'קו מרכזי לכביש (ציר כביש)', HW-TRWY 'קו חיצוני של מיסעה (קצה מיסעה)', HW-SHLD 'שוליים', TR-MARK-801-1-2 'סימוני צבע 801 - דרך עירונית נתיב המשכי בקטע', TR-MARK-808-1-1 'מלבנים קצרים בנתיבים המשנים את יעודם', TR-MARK-WHT-810 'סימוני צבע - קו עצירה', HW-CURB-ILND 'אבן אי תנועה', TR-MARK-ARW-BL 'שכבה להכנסת בלוקים - חיצי תנועה', HW-ALGN-NAME 'שם או מספר כביש'. משמעות מספרי הסימון (801, 802, 803, 806, 809) נלקחה מתיאורי הרשימה בלבד, ולא נבדקה מול לוח התמרורים. הרשימה מסומנת DRAFT."
