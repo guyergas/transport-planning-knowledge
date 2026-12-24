@@ -1,0 +1,273 @@
+# mifratML24_תיעוד_שכבות_ובלוקים.xlsx: 271 layers
+category	layer	he	mandatory	geometry	blocks	linetype	note
+מידות והטוויה	M1000	תווית תיאור		POINT	E	Continuous	
+מידות והטוויה	M1010	נתיב מתוכנן		POINT, POLYLINE	A, P	DASHEDX2	
+מידות והטוויה	M1012	נתיב מסומן		POINT, POLYLINE	A, P	Continuous	
+מידות והטוויה	M1015	נקודה מסומנת		POINT	P	Continuous	
+מידות והטוויה	M1020	קו מדידה וסימון מרחק		POINT, POLYLINE,DIMENSION	A	DASHEDX2	
+מפות היתר	M1200	תחום המיפוי	V	CLOSE POLYGON		Continuous	
+מפות היתר	M1280	רקע גרפי		ALL	FRMARROW, SCL250	Continuous	
+מפות היתר	M1300	תחום הדפסה	V	CLOSE POLYGON		Continuous	
+תבליט ופרטי גובה	M1500	תווית תיאור		POINT	E	Continuous	
+תבליט ופרטי גובה	M1501	(DTM) נקודה בשריג גבהים		POINT	P	Continuous	
+תבליט ופרטי גובה	M1502	נקודת גובה כללית		POINT	P	Continuous	
+תבליט ופרטי גובה	M1506	קו גובה משני		POINT, POLYLINE	A	DASHEDX2	
+תבליט ופרטי גובה	M1507	קו גובה ראשי		POINT, POLYLINE	A	Continuous	
+תבליט ופרטי גובה	M1509	מדרון תחתון		POINT, POLYLINE	P	Continuous	
+תבליט ופרטי גובה	M1510	מדרון עליון		POINT, POLYLINE	G, P	Continuous	
+תבליט ופרטי גובה	M1511	ראש מצוק		POINT, POLYLINE	G, P	Continuous	
+תבליט ופרטי גובה	M1512	קו סוללה תחתון		POINT, POLYLINE	P	Continuous	
+תבליט ופרטי גובה	M1513	קו סוללה עליון		POINT, POLYLINE	G, P	Continuous	
+נתוני תכנון(מבא"ת)	M1802	גבול מגרש		CLOSE POLYGON, POLYLINE		Continuous	
+נתוני תכנון(מבא"ת)	M1803	מספר מגרש		POINT	M1803	Continuous	
+גבולות	M2000	גבול מרחב תכנון		POLYLINE		Continuous	
+גבולות	M2001	גבול תחום שיפוט		POLYLINE		Continuous	
+גבולות	M2005	גבול בינלאומי		POLYLINE		Continuous	
+גבולות	M2015	קו החוף		POLYLINE		Continuous	
+גבולות	M2050	תוית תיאור		POINT	E	Continuous	
+מבנים	M2350	תוית תיאור		POINT	E	Continuous	
+מבנים	M2200	מבנה כללי		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+מבנים	M2203	כתובת		POINT	E	Continuous	
+מבנים	M2204	מבנה בבניה		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+מבנים	M2205	משטחי גגות/קונזולה		POINT, CLOSE POLYGON, POLYLINE	A	HIDDENX2	
+מבנים	M2207	מבנה ארעי/ קל/ יביל/ צריף		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+מבנים	M2208	גגון, סככה		POINT, CLOSE POLYGON, POLYLINE	A, P	HIDDENX2	
+מבנים	M2211	תחנת אוטובוס/רכבת		POINT, CLOSE POLYGON, POLYLINE	A, E, P, S	Continuous	
+מבנים	M2212	חצר פנימית		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+מבנים	M2213	מבנה הרוס		POINT, CLOSE POLYGON, POLYLINE	A, P	HIDDENX2	
+מבנים	M2214	מבנה תת"ק		POINT, CLOSE POLYGON, POLYLINE	A, P	HIDDENX2	
+מבנים	M2215	מקלט תת"ק		POINT, CLOSE POLYGON, POLYLINE	A, P	HIDDENX2	
+מבנים	M2216	מרפסת תלויה		POINT, CLOSE POLYGON, POLYLINE	A	HIDDENX2	
+מבנים	M2217	מבנה טכני		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+מבנים	M2218	קו המגע של מבנה עם הקרקע		POINT, CLOSE POLYGON, POLYLINE	A, P	HIDDENX2	
+מבנים	M2220	גובה מפלס כניסה		POINT	E	Continuous	
+מבנים	M2221	גובה גג		POINT	E	Continuous	
+מבנים	M2222	גובה נקודה תלויה		POINT	E	Continuous	
+מבנים	M2225	פרגולה		POINT, CLOSE POLYGON, POLYLINE	A, P	HIDDENX2	
+מבנים	M2226	משטח כללי		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+מבנים	M2227	משטח עץ		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+מבנים	M2228	משטח בטון		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+מבנים	M2229	משטח אזהרה		POINT, CLOSE POLYGON, POLYLINE	A, P	HIDDENX2	
+מבנים	M2302	יסוד		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+מבנים	M2303	עמוד		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2400	תוית תיאור		POINT	E	Continuous	
+דרכים ותעבורה	M2401	שפת כביש אספלט		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2402	שם רחוב		POINT	E	Continuous	
+דרכים ותעבורה	M2403	שוליים		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2404	אבן שפה		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2405	דרך עפר		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2406	שביל כללי		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2407	שביל מרוצף		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2408	שפת מדרכה		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2409	דרך בסלילה		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2410	שפת כביש		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2412	מדרגות		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2413	מסילת ברזל		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2414	כנף גשר להולכי רגל		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2415	מנהרה / מעבר מקורה		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2416	כנף גשר		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2417	אבן גן		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2418	שביל אופניים במדרכה		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2419	שביל אופניים בכביש		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2420	ציר דרך		POINT, POLYLINE	A, P	DASHDOTX2	
+דרכים ותעבורה	M2424	אבן שפה עליונה		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2425	אבן עליה לרכב		POINT, POLYLINE	A, P	DASHEDX2	
+דרכים ותעבורה	M2426	אבן שפה משופעת		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2427	אבן בלימה לרכב בחניה		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2428	אבן מעבר/אבן שפה נמוכה		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2429	גבול מכפילי חניה		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2431	מעקה בטון (ניוג'רסי)		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2432	פסי האטה		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2433	מסלול תעופה		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2435	רמפה לנכים		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2438	מעקה בטיחות		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2442	תמרור דרך		POINT	E	Continuous	
+דרכים ותעבורה	M2450	נתוני גובה בציר הדרך		POINT	E	Continuous	
+דרכים ותעבורה	M2519	סימוני צבע		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2520	סימון צבע לחניה		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2521	סימון חנית נכים		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2522	מעבר חציה		POINT, POLYLINE	A, P	Continuous	
+דרכים ותעבורה	M2523	סימון חניה לטעינת רכב חשמלי		POINT, POLYLINE	A, P	Continuous	
+קירות וגדרות	M2600	תווית תיאור		POINT	E	Continuous	
+קירות וגדרות	M2601	גדר כללית		POINT, POLYLINE	A, P	Continuous	
+קירות וגדרות	M2602	גדר אבן		POINT, POLYLINE	A, P	Continuous	
+קירות וגדרות	M2603	גדר תיל/ רשת		POINT, POLYLINE	A, P	Continuous	
+קירות וגדרות	M2604	גדר חיה		POINT, POLYLINE	A, P	Continuous	
+קירות וגדרות	M2605	קיר בטון/ תומך		POINT, POLYLINE	A, P	Continuous	
+קירות וגדרות	M2606	טרסה		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+קירות וגדרות	M2607	גדר פח ארעית (איסכורית)		POINT, POLYLINE	A, P	Continuous	
+קירות וגדרות	M2608	גדר עץ		POINT, POLYLINE	A, P	Continuous	
+קירות וגדרות	M2609	גדר ברזל/פלדה		POINT, POLYLINE	A, P	Continuous	
+קירות וגדרות	M2611	מחסום לחציית מסילת רכבת		POINT, POLYLINE	E	Continuous	
+קירות וגדרות	M2612	שער		POINT, POLYLINE	A, E, P	Continuous	
+קירות וגדרות	M2651	נתוני גובה גדר		POINT	E	Continuous	
+כיסויי קרקע וצמחיה	M2800	תווית תיאור		POINT	E	Continuous	
+כיסויי קרקע וצמחיה	M2801	עץ בודד		POINT, CLOSE POLYGON, POLYLINE	A, E, P	DASHDOTX2	
+כיסויי קרקע וצמחיה	M2802	צמחיה נמוכה		POINT, CLOSE POLYGON, POLYLINE	A, P	DASHDOTX2	
+כיסויי קרקע וצמחיה	M2803	שטח חקלאי מעובד		POINT, CLOSE POLYGON, POLYLINE	A, P	DASHDOTX2	
+כיסויי קרקע וצמחיה	M2804	קבוצת עצים / חורש		POINT, CLOSE POLYGON, POLYLINE	A, P	DASHDOTX2	
+כיסויי קרקע וצמחיה	M2805	מטע		POINT, CLOSE POLYGON, POLYLINE	A, P	DASHDOTX2	
+כיסויי קרקע וצמחיה	M2809	דשא		POINT, CLOSE POLYGON, POLYLINE	A, P	DASHDOTX2	
+כיסויי קרקע וצמחיה	M2810	תחסית חול		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+כיסויי קרקע וצמחיה	M2811	תחסית חצץ		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+כיסויי קרקע וצמחיה	M2812	תכסית סלעית		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+כיסויי קרקע וצמחיה	M2817	גדם		POINT	E	Continuous	
+כיסויי קרקע וצמחיה	M2820	עץ לשימור		POINT, CLOSE POLYGON, POLYLINE	A, E, P	DASHDOTX2	
+כיסויי קרקע וצמחיה	M2830	עץ להעתקה		POINT, CLOSE POLYGON, POLYLINE	A, E, P	DASHDOTX2	
+כיסויי קרקע וצמחיה	M2840	עץ לכריתה		POINT, CLOSE POLYGON, POLYLINE	A, E, P	DASHDOTX2	
+כיסויי קרקע וצמחיה	M2850	עץ לסקר		POINT, CLOSE POLYGON, POLYLINE	A, E, P	DASHDOTX2	
+הידרולוגיה	M3000	תווית תיאור		POINT	E	Continuous	
+הידרולוגיה	M3001	שפת ואדי		POINT, POLYLINE	A, P	DASHEDX2	
+הידרולוגיה	M3002	שפת נחל		POINT, POLYLINE	A, P	Continuous	
+הידרולוגיה	M3003	קו מים - מדוד		POINT, CLOSE POLYGON, POLYLINE	A, P	Continuous	
+תקשורת	M4000	תוית תיאור		POINT	E	Continuous	
+תקשורת	M4001	גוב תקשורת ריבוע		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תקשורת	M4002	גוב תקשורת עיגול		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תקשורת	M4007	עמוד תמך		POINT	E	Continuous	
+תקשורת	M4008	עוגן קרקעי		POINT	E	Continuous	
+תקשורת	M4009	כבל עוגן		POINT, POLYLINE	A, P	Continuous	
+תקשורת	M4011	תווי תקשורת עילי		POINT, POLYLINE	A, P	Continuous	
+תקשורת	M4015	קו תקשורת תת"ק		POINT, POLYLINE	A, P	DASHEDX2	
+תקשורת	M4017	ארון תקשורת		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תקשורת	M4023	תא טלפון ציבורי		POINT	E	Continuous	
+תקשורת	M4035	פילר תקשורת (גומחה)		POINT, POLYLINE	A, P	Continuous	
+תקשורת	M4036	תורן		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תקשורת	M4037	אנטנה		POINT	E	Continuous	
+תקשורת	M4040	שרוול תקשורת		POINT, CLOSE POLYGON	A, P	DASHEDX2	
+תקשורת	M4045	מצלמה		POINT	E	Continuous	
+תקשורת	M4050	אביזר תקשורת כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תקשורת	M4051	נתוני גובה חוט		POINT	E	Continuous	
+תקשורת	M4052	עמוד תקשורת		POINT	E	Continuous	
+תאורה ורמזורים	M4400	תוית תיאור		POINT	E	Continuous	
+תאורה ורמזורים	M4402	עמוד תאורה		POINT	E	Continuous	
+תאורה ורמזורים	M4404	כבל תאורה תת"ק		POINT, POLYLINE	A, P	HIDDENX2	
+תאורה ורמזורים	M4405	כבל תאורה עילי		POINT, POLYLINE	A, P	Continuous	
+תאורה ורמזורים	M4406	מרכזית תאורת		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תאורה ורמזורים	M4409	רמזור		POINT	E	Continuous	
+תאורה ורמזורים	M4429	שוחת תאורה		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תאורה ורמזורים	M4440	שרוול תת"ק		POINT, CLOSE POLYGON	A, P	DASHEDX2	
+תאורה ורמזורים	M4451	נתוני גובה חוט		POINT	E	Continuous	
+תאורה ורמזורים	M4452	מרכזית רמזורים		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תאורה ורמזורים	M4453	שוחות רמזורים		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תאורה ורמזורים	M4455	צינור וכבלים לרמזור		POINT, POLYLINE	A, P	Continuous	
+מים	M4600	תווית תיאור		POINT	E	Continuous	
+מים	M4601	קו מים עילי		POINT, POLYLINE	A, P	Continuous	
+מים	M4602	קו מים תת"ק		POINT, POLYLINE	A, P	HIDDENX2	
+מים	M4609	מגוף עילי		POINT	E	Continuous	
+מים	M4610	מד מים		POINT	E	Continuous	
+מים	M4611	הידרנט		POINT	E	Continuous	
+מים	M4613	באר מים		POINT, CLOSE POLYGON	E, P, S	Continuous	
+מים	M4614	חיבור מקורות		POINT	E	Continuous	
+מים	M4615	שוחת / גוב מים		POINT, CLOSE POLYGON	E, P, S	Continuous	
+מים	M4616	זקף מים		POINT	E	Continuous	
+מים	M4617	קו ראשי מקורות		POINT, POLYLINE	A, P	Continuous	
+מים	M4618	ארון כיבוי אש		POINT, CLOSE POLYGON	E, P, S	Continuous	
+מים	M4620	מש"ל - מים שאינם לשתיה		POINT, POLYLINE	A, P	Continuous	
+מים	M4630	תא מגופים		POINT, CLOSE POLYGON	E, P, S	Continuous	
+מים	M4631	ארון אביזרים		POINT, CLOSE POLYGON	E, P, S	Continuous	
+מים	M4635	גמל מים		POINT, POLYLINE	A, P	Continuous	
+מים	M4640	חיבור צרכן		POINT	E	Continuous	
+מים	M4650	אביזר כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+מים	M4651	נתוני גובה במהלך קו המים		POINT	E	Continuous	
+ביוב	M4800	תווית תיאור		POINT	E	Continuous	
+ביוב	M4801	קו ביוב תת קרקעי		POINT, POLYLINE	A, P	HIDDENX2	
+ביוב	M4802	קו סניקה		POINT, POLYLINE	A, P	Continuous	
+ביוב	M4804	שוחת ביוב		POINT, CLOSE POLYGON	E, P, S	Continuous	
+ביוב	M4805	משאבה		POINT, CLOSE POLYGON	E, P, S	Continuous	
+ביוב	M4807	שסתום אויר / נשם		POINT	E	Continuous	
+ביוב	M4819	כיוון זרימה		POINT	G	Continuous	
+ביוב	M4820	אגן חמצן		POINT, CLOSE POLYGON	A, P	Continuous	
+ביוב	M4850	אביזר ביוב כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+ביוב	M4851	נתוני גובה במהלך קו ביוב		POINT	E	Continuous	
+ניקוז	M4900	תווית תיאור		POINT	E	Continuous	
+ניקוז	M4901	קו ניקוז תת"ק		POINT, POLYLINE	A, P	DASHEDX2	
+ניקוז	M4902	שוחת ניקוז		POINT, CLOSE POLYGON	E, P, S	Continuous	
+ניקוז	M4903	קולטן ניקוז		POINT, CLOSE POLYGON	E, P, S	Continuous	
+ניקוז	M4904	תעלת ניקוז		POINT, POLYLINE	A, P	Continuous	
+ניקוז	M4905	מוצא ניקוז		POINT	E	Continuous	
+ניקוז	M4906	שוחה עם קולטן		POINT	E	Continuous	
+ניקוז	M4907	כיוון זרימה		POINT	G	Continuous	
+ניקוז	M4909	מובל ניקוז		POINT, POLYLINE	A, P	DASHEDX2	
+ניקוז	M4910	מעביר מים		POINT, POLYLINE	A, P	DASHEDX2	
+ניקוז	M4940	דופן תעלה		POINT, POLYLINE	A, P	Continuous	
+ניקוז	M4941	דופן מובל ניקוז		POINT, POLYLINE	A, P	DASHEDX2	
+ניקוז	M4950	אביזר ניקוז כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+ניקוז	M4951	נתוני גובה במהלך קו ניקוז		POINT	E	Continuous	
+תשתיות גז	M5100	תווית תיאור		POINT	E	Continuous	
+תשתיות גז	M5104	קו גז תת"ק		POINT, POLYLINE	A, P	DASHEDX2	
+תשתיות גז	M5105	קו גז עילי		POINT, POLYLINE	A, P	Continuous	
+תשתיות גז	M5111	צובר גז תת"ק		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות גז	M5131	מונה גז		POINT	E	Continuous	
+תשתיות גז	M5140	שרוול גז		POINT, CLOSE POLYGON	A, P	DASHEDX2	
+תשתיות גז	M5145	שוחת גז		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות גז	M5146	עמוד סימון תת"ק		POINT	E	Continuous	
+תשתיות גז	M5147	מיכל גז		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות גז	M5148	עמדת תדלוק גז		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות גז	M5150	אביזר גז כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות גז	M5151	נתוני גובה צנרת גז		POINT	E	Continuous	
+תשתיות עירוניות	M5200	תווית תיאור		POINT	E	Continuous	
+תשתיות עירוניות	M5202	ריהוט רחוב		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5207	מתקן לפח אשפה		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5211	פסל/אנדרטה		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5212	מזרקה / ברכת נוי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5213	ברזיה		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5220	שוחה כללית		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5221	ארון תשתיות כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5236	שלט כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5237	עמוד כללי מרובע		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5238	עמוד כללי עגול		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5249	ציליה		POINT, CLOSE POLYGON, POLYLINE	A	Continuous	
+תשתיות עירוניות	M5250	אדניות רחוב \ גומה לעץ		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5251	מתקני משחק		POINT, CLOSE POLYGON, POLYLINE	A, E, P	Continuous	
+תשתיות עירוניות	M5257	מתקן אופניים		POINT, CLOSE POLYGON, POLYLINE	A, E, P, S	Continuous	
+תשתיות עירוניות	M5258	תאורת רצפה		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5270	תא חלוקת דואר		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות עירוניות	M5280	אביזר עירוני כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות דלק	M5300	תוית תיאור		POINT	E	Continuous	
+תשתיות דלק	M5301	קו דלק תת"ק		POINT, POLYLINE	A, P	DASHEDX2	
+תשתיות דלק	M5302	קו דלק עילי		POINT, POLYLINE	A, P	Continuous	
+תשתיות דלק	M5303	מיכל דלק תת"ק		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות דלק	M5304	מונה דלק		POINT	E	Continuous	
+תשתיות דלק	M5305	שוחת דלק		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות דלק	M5310	שרוול דלק		POINT, CLOSE POLYGON, POLYLINE	A, P	DASHEDX2	
+תשתיות דלק	M5311	עמוד סימון תת"ק		POINT	E	Continuous	
+תשתיות דלק	M5315	מיכל דלק		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות דלק	M5350	אביזר דלק כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות דלק	M5351	נתוני גובה צנרת דלק		POINT	E	Continuous	
+תשתיות חומ"ס	M5400	תווית תיאור		POINT	E	Continuous	
+תשתיות חומ"ס	M5401	קו חומ"ס תת"ק		POINT, POLYLINE	A, P	DASHEDX2	
+תשתיות חומ"ס	M5402	קו חומ"ס עילי		POINT, POLYLINE	A, P	Continuous	
+תשתיות חומ"ס	M5403	מיכל חומ"ס תת"ק		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות חומ"ס	M5404	מונה חומ"ס		POINT	E	Continuous	
+תשתיות חומ"ס	M5405	שוחת חומ"ס		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות חומ"ס	M5410	שרוול חומ"ס		POINT, CLOSE POLYGON, POLYLINE	A, P	DASHEDX2	
+תשתיות חומ"ס	M5411	עמוד סימון תת"ק		POINT	E	Continuous	
+תשתיות חומ"ס	M5412	מיכל חומ"ס		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות חומ"ס	M5450	אביזר חומ"ס כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+תשתיות חומ"ס	M5451	נתוני גובה במהלך קו חומ"ס		POINT	E	Continuous	
+חשמל	M6000	תווית תיאור		POINT	E	Continuous	
+חשמל	M6221	שנאי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל	M6241	ארון חשמל		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל	M6250	עמוד חשמל כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל	M6252	עמוד חשמל כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל	M6253	קן חשמל כללי		POINT, POLYLINE	A	Continuous	
+חשמל	M6254	קן חשמל כללי תת קרקעי		POINT, POLYLINE	A	DASHEDX2	
+חשמל	M6255	שרוול חשמל		POINT, CLOSE POLYGON	A, P	DASHEDX2	
+חשמל	M6702	שוחה חשמל ריבוע		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל	M6703	שוחה חשמל עיגול		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל	M6850	אביזר חשמל כללי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל	M6851	נקודת גובה		POINT	E	Continuous	
+חשמל מורחב	M6001	קו מתח עליון		POINT, POLYLINE	A	Continuous	
+חשמל מורחב	M6011	קו מתח גבוה		POINT, POLYLINE	A	Continuous	
+חשמל מורחב	M6021	קו מתח נמוך		POINT, POLYLINE	A	Continuous	
+חשמל מורחב	M6071	קו מתח עליון תת"ק		POINT, POLYLINE	A	DASHEDX2	
+חשמל מורחב	M6081	קו מתח גבוה תת"ק		POINT, POLYLINE	A	DASHEDX2	
+חשמל מורחב	M6091	קו מתח נמוך תת"ק		POINT, POLYLINE	A	DASHEDX2	
+חשמל מורחב	M6331	עמוד מתח נמוך		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל מורחב	M6332	עמוד מתח נמוך		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל מורחב	M6351	עמוד מתח גבוה		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל מורחב	M6352	עמוד מתח גבוה		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל מורחב	M6391	עמוד מתח עליון		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל מורחב	M6392	עמוד מתח עליון		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל מורחב	M6393	עמדת טעינה לרכב חשמלי		POINT, CLOSE POLYGON	E, P, S	Continuous	
+חשמל מורחב	M6395	תחום לוחות סולריים על מבנים		POINT, CLOSE POLYGON	E, P, S	Continuous	

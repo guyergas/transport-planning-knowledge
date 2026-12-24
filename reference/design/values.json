@@ -1814,6 +1814,41 @@
     "decision": "המערכת, 24.12.2026 (לאישור גיא)",
     "reason": "מקדמי חברת הספירות בקובצי הספירה שנקלטו (גיליון 'מקדמים', הזמנה 405, 16.1.2024): רכב קל (פרטי, מונית, מסחרי) = 1, אוטובוס = 2, משאית = 2. דו גלגלי = 1 לפי לוחות היר\"מ של אותה חברה (2022, 2023). בקבצים ישנים יותר של החברה: אוטובוס 1.8, ומשאית כבדה 2.0 (2022) או 2.4 (2023). לא נקרא מדף של הנחיה."
    }
+  },
+  "survey_layer_roles": {
+   "value": {
+    "שפת מיסעה": [
+     "M24(01|10)"
+    ],
+    "שפת שול": [
+     "M2403"
+    ],
+    "קו נתיב": [
+     "M1012"
+    ],
+    "אבן שפה": [
+     "M2404"
+    ],
+    "מעקה": [
+     "M243[18]"
+    ],
+    "תמרור": [
+     "M2442"
+    ],
+    "רמזור": [
+     "M4409"
+    ],
+    "לא בשימוש": [
+     "[A-Z]\\d{4}"
+    ]
+   },
+   "unit": "regular expressions on a layer's whole name",
+   "method_parameter": true,
+   "note": "Reading a surveyor's drawing (DWG): the role the reader proposes for a layer named by the survey spec's layer key – a letter and a four-digit code (M2410). A proposal only: a person approves the layer map. The first three roles are roles of the plan reader (a section's lines); 'אבן שפה', 'מעקה', 'תמרור', 'רמזור' name what the layer holds, and the reader does not read them yet – they are kept in the map for the existing-state description. The last entry, 'לא בשימוש', is every other layer of the key's form, also a code the key does not hold. In a drawing that also holds a designer's layers with a role (a sheet with the survey as its background), the survey's layers are proposed 'לא בשימוש': the design is what is read there. Not proposed on purpose: 2408 (pavement edge: sidewalk), 2405 (dirt road), 2407 (paved path), 1010 (a planned path – 'נתיב' in the key's first group is a route of the map, not a traffic lane; 1012 is kept as Guy listed it, to be checked on a survey that holds it).",
+   "source": {
+    "decision": "גיא, 24.12.2026 (הערכה; ההתאמה לקוד – המערכת, לאישור גיא)",
+    "reason": "לפי התיאורים במפתח השכבות של מפרט המדידה (reference/cad/mifratML24_תיעוד_שכבות_ובלוקים.xlsx, גיליון \"רשימת שכבות ובלוקים\"; הטקסט ב-reference/cad/survey_layers.tsv): 2401 \"שפת כביש אספלט\", 2410 \"שפת כביש\", 2403 \"שוליים\", 2404 \"אבן שפה\", 1012 \"נתיב מסומן\", 2431 \"מעקה בטון (ניוג'רסי)\", 2438 \"מעקה בטיחות\", 2442 \"תמרור דרך\", 4409 \"רמזור\". נבדק על קובץ מדידה אמיתי אחד (24.12.2026): 2401, 2403, 2404 ו-4409 נמצאו בו; 2410, 1012, 2431, 2438 ו-2442 לא. בקובץ היו גם קודים שאינם במפתח (2411, 4410, 2430 ועוד): לא ניתן להם תפקיד."
+   }
   }
  }
 }
