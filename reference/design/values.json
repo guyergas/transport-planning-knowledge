@@ -1647,6 +1647,20 @@
     "decision": "תוכנית העבודה, שלב 6 (הקבלה)",
     "reason": "The acceptance criterion of stage 6; the number of final versions follows from it."
    }
+  },
+  "junction_center_check": {
+   "value": {
+    "off_axis_m": 12,
+    "bearing_deg": 20,
+    "fit_m": 15
+   },
+   "unit": "m, deg, m",
+   "method_parameter": true,
+   "note": "Check of a junction centre against its arms' roads, right after the arm bearings are read (gen/center_check.py): the centre may lie this far from the axis of an arm's road, the road may run this far from the arm's bearing, and the point where the axes meet may lie this far from the centre. More is a data error that stops the run.",
+   "source": {
+    "decision": "שיחת התכנון, בהאצלת גיא 23.12.2026 (answers_8_7c_23_12_b, שלב 8 שאלה 10)",
+    "reason": "ספי בדיקה, לא ערכי תכן: המחמירים מבין שתי האפשרויות. נבדקו על צומת אחד אמיתי (מרכז שגוי ב-40 מ' נכשל, מרכז מתוקן עובר) ועל 13 מקרי בדיקה."
+   }
   }
  }
 }
