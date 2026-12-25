@@ -1504,7 +1504,7 @@
    "value": 0.02,
    "unit": "v/c",
    "method_parameter": true,
-   "note": "Rule (17) ranking: two alternatives with equal failures whose depth of failure (worst v/c of the failing elements) differs by less than this are equal in depth, and the cost decides. A difference of exactly this value or more decides by depth.",
+   "note": "RETIRED with MukoseyEng stage-8b (25.12.2026): one score replaced \"failures, then their depth\"; kept for older copies of the code. Rule (17) ranking: two alternatives with equal failures whose depth of failure (worst v/c of the failing elements) differs by less than this are equal in depth, and the cost decides. A difference of exactly this value or more decides by depth.",
    "source": {
     "decision": "הכרעת גיא 19.12.2026",
     "reason": "הערכה, לא מהנחיה: הפרש של 0.01 בעומק הכשל הפך את ההמלצה בין שתי ריצות ב-505, ברעש של המודל"
@@ -1514,10 +1514,31 @@
    "value": 0.5,
    "unit": "v/c",
    "method_parameter": true,
-   "note": "PROPOSED, NOT DECIDED, read by no code yet. One ranking score in place of \"failures, then their depth\": the sum of the depths of the failures (how far the v/c of each is over the target) + this weight × their number. A failure counts as much as this excess of v/c.",
+   "note": "Rule (17) ranking, one score, the lower the better: the sum of the depths of the failures (how far the v/c of each failing junction and section is over the target; a blocking queue has no v/c and no depth) + this weight × the number of failures. A failure counts as much as this excess of v/c.",
    "source": {
-    "decision": "ממתין להכרעת גיא (הצעתו מ-24.12.2026)",
-    "reason": "הערכה, לא מהנחיה. נבדק על תוצאות שמורות: ב-505 ההמלצה אינה מתחלפת לכל ערך מ-0.15 ומעלה (מתחת ל-0.13 מובילה גרסה עם 7 כשלים במקום 5); ב-90/1 אינה מתחלפת בכלל (תוצאות חלופה 8 לא נשמרו)."
+    "decision": "הכרעת גיא 25.12.2026",
+    "reason": "הערכה, לא מהנחיה. נבדק על תוצאות שמורות של 505 לפני הצעות 18 ו-20: ההמלצה אינה מתחלפת לכל ערך מ-0.15 ומעלה. לבדוק שוב אחרי ריצה מלאה.",
+    "open": "לאישור דני: האם משקל של 0.5 לכשל בדירוג החלופות מקובל? היום: כשל אחד שווה לחריגה של 0.5 בנפח/קיבולת מעל היעד. תלוי: סדר החלופות וההמלצה, כשלחלופה אחת פחות כשלים ולאחרת כשלים קלים יותר."
+   }
+  },
+  "rule17_score_tie": {
+   "value": 0.05,
+   "unit": "v/c",
+   "method_parameter": true,
+   "note": "Rule (17): alternatives whose scores differ by less than this are in relative equality; the traffic they add outside the project decides, then the cost. A tenth of the weight of one failure.",
+   "source": {
+    "decision": "הכרעת גיא 25.12.2026",
+    "reason": "הערכה, לא מהנחיה: רעש של 0.01 בעומק של כשל אחד (הכרעת גיא 19.12.2026), וסכום של כחמישה כשלים. מחליף את rule17_depth_tie."
+   }
+  },
+  "rule17_outer_tie": {
+   "value": 0.005,
+   "unit": "ratio",
+   "method_parameter": true,
+   "note": "Rule (17), in relative equality of the score and with costs closer than works_price_close_ratio: the alternative that adds less traffic outside the project comes first. A difference smaller than this share of alternative 0's vehicle-kilometres in that area (both peak hours) is no difference, and the cost decides.",
+   "source": {
+    "decision": "הכרעת גיא 25.12.2026",
+    "reason": "הגבול הוא הערכה, לא מהנחיה: ב-505 גרסאות על אותן דרכים נבדלות עד 0.3% בגלל הרחבות בלבד, וזו הערכה של המודל בלי ספירה."
    }
   },
   "bus_pcu_factor": {
