@@ -1885,6 +1885,78 @@
     "decision": "גיא, 24.12.2026 (הערכה; ההתאמה לקוד – המערכת, לאישור גיא)",
     "reason": "לפי התיאורים במפתח השכבות של מפרט המדידה (reference/cad/mifratML24_תיעוד_שכבות_ובלוקים.xlsx, גיליון \"רשימת שכבות ובלוקים\"; הטקסט ב-reference/cad/survey_layers.tsv): 2401 \"שפת כביש אספלט\", 2410 \"שפת כביש\", 2403 \"שוליים\", 2404 \"אבן שפה\", 1012 \"נתיב מסומן\", 2431 \"מעקה בטון (ניוג'רסי)\", 2438 \"מעקה בטיחות\", 2442 \"תמרור דרך\", 4409 \"רמזור\". נבדק על קובץ מדידה אמיתי אחד (24.12.2026): 2401, 2403, 2404 ו-4409 נמצאו בו; 2410, 1012, 2431, 2438 ו-2442 לא. בקובץ היו גם קודים שאינם במפתח (2411, 4410, 2430 ועוד): לא ניתן להם תפקיד."
    }
+  },
+  "earthworks_prices": {
+   "value": {
+    "cut_per_m3": 45,
+    "fill_per_m3": 85
+   },
+   "unit": "NIS per m3",
+   "method_parameter": true,
+   "note": "PROVISIONAL. Extreme cut and fill of a new road: the volume beyond earthworks_included, on top of new_road_per_km, which holds the ordinary earthworks. cut: general excavation; fill: imported selected fill, spread and compacted. Cut that is used again as fill is not credited; rock, haulage of surplus and retaining walls are not in it.",
+   "source": {
+    "decision": "גיא, 26.12.2026: מחיר זמני, ולשאול את דני",
+    "reason": "מקור זמני וחלש: כתב כמויות באתר המועצה האזורית מגידו (https://www.megiddo.org.il/uploads/n/1671450724.7792.pdf): חפירה כללית 45 ש\"ח למ\"ק (200 מ\"ק), מילוי מובא 85 ש\"ח למ\"ק (150 מ\"ק). עבודה קטנה, ולא סלילת דרך בין-עירונית.",
+    "open": "לאישור דני: מה המחיר למ\"ק של חפירה ושל מילוי חריגים בדרך חדשה? היום: חפירה 45 ש\"ח, מילוי מובא 85 ש\"ח, זמני. תלוי: העלות והדירוג של חלופה עם דרך חדשה בשטח הררי."
+   }
+  },
+  "earthworks_included": {
+   "value": {
+    "cut_m": 4,
+    "fill_m": 5
+   },
+   "unit": "m",
+   "method_parameter": true,
+   "note": "PROVISIONAL. Depth of cut and height of fill that the price of a new road (new_road_per_km) already holds. Only the volume beyond them is priced, and only a road beyond them is told in the report and the draft. The two depths are those above which the source asks for a geological engineering report; it does not speak of prices.",
+   "source": {
+    "doc": "2310301b24e8",
+    "page": 134,
+    "where": "הנחיות לתכנון דרכים במחנות צה\"ל, עמ' 11-4",
+    "quote": "עומק החפירה עולה על 4 מטר",
+    "decision2": "גיא, 26.12.2026: מחיר דרך חדשה כולל עבודות עפר רגילות; העלות הנוספת היא למקרים קיצוניים",
+    "open": "לאישור דני: איזה עומק חפירה וגובה מילוי כלולים כבר במחיר דרך חדשה (15 מיליון ש\"ח לק\"מ)? היום: חפירה עד 4 מ', מילוי עד 5 מ', זמני. תלוי: מאיזה עומק חלופה משלמת על עבודות עפר, ואיזו דרך נאמרת בדוח כחריגה."
+   },
+   "verified": "image"
+  },
+  "earthworks_side_slope": {
+   "value": 2,
+   "unit": "horizontal m per 1 m of height",
+   "method_parameter": true,
+   "note": "Side slope of a cut and of a fill, for the volume of the earthworks of a new road at sketch level only. The guideline (doc e935584cad44, p. 12, section 3.6) recommends for safety no steeper than 1:4 in fill and 1:3 in cut; a steeper slope needs a barrier.",
+   "source": {
+    "doc": "2310301b24e8",
+    "page": 141,
+    "where": "הנחיות לתכנון דרכים במחנות צה\"ל, עמ' 11-11",
+    "quote": "בתחום שבין 1:1.5 לבין 1:4",
+    "open": "לאישור דני: האם שיפוע 1:2 מתאים למדרונות חפירה ומילוי בהערכת הנפח? היום: 1:2, בתוך התחום 1:1.5–1:4. תלוי: נפח עבודות העפר."
+   },
+   "verified": "image"
+  },
+  "road_cross_section": {
+   "value": {
+    "right_shoulder": {
+     "motorway": 3.5,
+     "suburban_motorway_or_interchange_main": 3.0,
+     "dual_main_regional": 3.0,
+     "single_main_regional": 3.0,
+     "local_access": 2.0
+    },
+    "left_shoulder": 1.2,
+    "median": {
+     "2": 3.2,
+     "3": 3.2,
+     "4": 6.8
+    }
+   },
+   "unit": "m",
+   "note": "Widths beside the lanes, for the volume of the earthworks of a new road at sketch level. right_shoulder: both sides of a single carriageway, the right side of a divided road (table 3.2; dual main 3.5, or 3.0 with emergency bays; single regional at 60-70 km/h 2.0/2.5 - 3.0 is used). left_shoulder: 2-3 lanes. median (by lanes per direction; the left shoulders are in it): 2.4 (4 lanes: 6.0) plus 0.8 for the barrier (section 3.4.2, p. 10). A working width of a barrier, a ditch and a verge are not in it.",
+   "source": {
+    "doc": "e935584cad44",
+    "page": 8,
+    "where": "כרך 1 פרק 3, טבלה 3.2; המפרדה – סעיף 3.4.2",
+    "quote": "רוחב השוליים לפי סיווג הדרך"
+   },
+   "verified": "image"
   }
  }
 }
