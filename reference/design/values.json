@@ -1957,6 +1957,16 @@
     "quote": "רוחב השוליים לפי סיווג הדרך"
    },
    "verified": "image"
+  },
+  "ground_average_m": {
+   "value": 90,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "The ground along a new road is averaged over this length (three cells of the 30 m terrain model), so that a tree, a building or the noise of the model makes no cut or fill. The two ends of the road keep their own height. Sketch level: accuracy is not critical here.",
+   "source": {
+    "decision": "גיא, 26.12.2026: למצע את הגבהים לאורך הדרך, הדיוק אינו קריטי. האורך – המערכת",
+    "reason": "שלושה תאים של מודל הגבהים: הממוצע הקצר ביותר שיש בו שכן מכל צד."
+   }
   }
  }
 }
