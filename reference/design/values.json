@@ -756,7 +756,7 @@
    "value": 0.1,
    "unit": "ratio",
    "method_parameter": true,
-   "note": "Two alternatives whose costs differ by less than this share are close: the report says that the cost alone does not decide between them (the prices leave out expropriation and third-party infrastructure).",
+   "note": "Two alternatives whose costs differ by less than this share are close (the share is of the dearer one): the cost alone does not decide between them – in rule (17) the traffic added outside the project comes before it (the prices leave out expropriation and third-party infrastructure).",
    "source": {
     "decision": "המערכת, 16.12.2026",
     "reason": "Sketch-level prices; a smaller difference is within their accuracy."
