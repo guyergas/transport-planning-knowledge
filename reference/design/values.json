@@ -1510,6 +1510,16 @@
     "reason": "הערכה, לא מהנחיה: הפרש של 0.01 בעומק הכשל הפך את ההמלצה בין שתי ריצות ב-505, ברעש של המודל"
    }
   },
+  "rule17_failure_weight": {
+   "value": 0.5,
+   "unit": "v/c",
+   "method_parameter": true,
+   "note": "PROPOSED, NOT DECIDED, read by no code yet. One ranking score in place of \"failures, then their depth\": the sum of the depths of the failures (how far the v/c of each is over the target) + this weight × their number. A failure counts as much as this excess of v/c.",
+   "source": {
+    "decision": "ממתין להכרעת גיא (הצעתו מ-24.12.2026)",
+    "reason": "הערכה, לא מהנחיה. נבדק על תוצאות שמורות: ב-505 ההמלצה אינה מתחלפת לכל ערך מ-0.15 ומעלה (מתחת ל-0.13 מובילה גרסה עם 7 כשלים במקום 5); ב-90/1 אינה מתחלפת בכלל (תוצאות חלופה 8 לא נשמרו)."
+   }
+  },
   "bus_pcu_factor": {
    "value": {
     "bus": 2,
@@ -1773,6 +1783,9 @@
      "TR-MARK-WHT-(1H|11|12|21|22|24|31H|312|33)",
      "HW-LANE"
     ],
+    "קו נת\"צ": [
+     "TR-MARK-503-[0-9.]+-[0-9.]+"
+    ],
     "קו עצירה": [
      "TR-MARK-WHT-810"
     ],
@@ -1796,7 +1809,7 @@
    "note": "Reading a designer's plan (DWG): the role the reader proposes for a layer that carries a name of the MOT CAD spec's standard layer list. A proposal only: a person approves the layer map. The last entry, 'לא בשימוש', is read after the others: every other name that opens with a discipline code of the list (also one the list does not hold) – the reader then does not guess a role for it from words in its name. Not proposed on purpose: HW-EOP and TR-EOP (edge of pavement) and TR-MARK-807 / TR-MARK-YLW (the yellow edge line, 807): beside HW-TRWY each would be a second edge on a side; HW-CURB and the kerbs of other sheets (a kerb is the carriageway's edge only where no traveled-way line is drawn); TR-MARK-809 (the guide line of a turn inside a junction); TR-MARK-WHT-HH (812, a cycle crossing), 811 (a crossing), 804 (cycle); TR-MARK-503 and the dashed yellow lines (a public-transport lane: without it that lane and its neighbour read as one strip wider than plan_read_lane_max_m, and the section is 'not read' – the first thing to check on a road with a bus lane); TR-MARK-WHT-815 (the painted lines of a channelizing island, not its outline), the orange 9xx markings and TR-MARK-ORG-815 (temporary arrangements, drawn over the permanent ones), TR-MARK-WHT with no pattern (any continuous white line), AB- layers (as built). The TR sheet has no traveled-way layer: in a drawing made of TR- layers only, no layer is proposed as the carriageway's edge, and the person chooses it (TR-EOP, a kerb, or the 807 line).",
    "source": {
     "decision": "המערכת, 24.12.2026 (הערכה, לאישור גיא)",
-    "reason": "לפי התיאורים ברשימת השכבות של מפרט תיב\"מ (CAD), טיוטה 2021 (שורה 169; reference/cad/Layer-List_DRAFT_210609.xlsx, הטקסט ב-reference/cad/layers.tsv): HW-ALGN 'קו מרכזי לכביש (ציר כביש)', HW-TRWY 'קו חיצוני של מיסעה (קצה מיסעה)', HW-SHLD 'שוליים', TR-SHLD 'קצה שוליים', HW-LANE 'ניתוב', TR-MARK-801-1-2 'סימוני צבע 801 - דרך עירונית נתיב המשכי בקטע', TR-MARK-808-1-1 'מלבנים קצרים בנתיבים המשנים את יעודם', TR-MARK-WHT-810 'סימוני צבע - קו עצירה', HW-CURB-ILND 'אבן אי תנועה', TR-MARK-ARW-BL 'שכבה להכנסת בלוקים - חיצי תנועה', HW-ALGN-NAME 'שם או מספר כביש'. משמעות מספרי הסימון נבדקה בקריאה שנייה מול לוח התמרורים (מסמך a41d299d141a, עמ' PDF 66–67) בשכבת הטקסט בלבד, לא מול תמונת העמוד: 801 קו נתיב או קו ציר, 802 קו קטעים כפול, 803 קו הפרדה רצוף כפול, 806 קו קטעים ליד קו רצוף, 808 קו מלבנים, 810 קו עצירה; 807 קו שפת הכביש, 809 קו לפנייה בצומת, 812 מעבר חציה לאופניים. הרשימה מסומנת DRAFT."
+    "reason": "לפי התיאורים ברשימת השכבות של מפרט תיב\"מ (CAD), טיוטה 2021 (שורה 169; reference/cad/Layer-List_DRAFT_210609.xlsx, הטקסט ב-reference/cad/layers.tsv): HW-ALGN 'קו מרכזי לכביש (ציר כביש)', HW-TRWY 'קו חיצוני של מיסעה (קצה מיסעה)', HW-SHLD 'שוליים', TR-SHLD 'קצה שוליים', HW-LANE 'ניתוב', TR-MARK-801-1-2 'סימוני צבע 801 - דרך עירונית נתיב המשכי בקטע', TR-MARK-808-1-1 'מלבנים קצרים בנתיבים המשנים את יעודם', TR-MARK-WHT-810 'סימוני צבע - קו עצירה', HW-CURB-ILND 'אבן אי תנועה', TR-MARK-ARW-BL 'שכבה להכנסת בלוקים - חיצי תנועה', HW-ALGN-NAME 'שם או מספר כביש'. משמעות מספרי הסימון נבדקה בקריאה שנייה מול לוח התמרורים (מסמך a41d299d141a, עמ' PDF 66–67) בשכבת הטקסט בלבד, לא מול תמונת העמוד: 801 קו נתיב או קו ציר, 802 קו קטעים כפול, 803 קו הפרדה רצוף כפול, 806 קו קטעים ליד קו רצוף, 808 קו מלבנים, 810 קו עצירה; 807 קו שפת הכביש, 809 קו לפנייה בצומת, 812 מעבר חציה לאופניים. הרשימה מסומנת DRAFT. 503 (25.12.2026): נתיב לתחבורה ציבורית – לוח התמרורים (a41d299d141a, עמ' PDF 38, שכבת הטקסט, לא נבדק בתמונת העמוד); ברשימת השכבות: TR-MARK-503-1-2 ואחריו, \"סימוני צבע 503 – נתיב המשכי\". נקרא רק בקוד שמכיר את התפקיד (MukoseyEng, ענף stage-8b), ולכן לא נכנס ל-main של המאגר לפניו."
    }
   },
   "count_pcu_by_vehicle": {
