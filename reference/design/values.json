@@ -1388,13 +1388,13 @@
     "large": 6
    },
    "unit": "s, for every change of stages",
-   "note": "Intergreen time between conflicting stages in a preliminary examination, until the final calculation. small: single lanes in the main directions; large: many lanes at the entry in the main directions, long clearance distances. Table 4.5 gives 4-5 and 6-7. The line between them follows the worked example of 4.9.1: main approaches with a left lane and one through lane are small, 5 s (page 136); with a left lane and two through lanes – large, 6 s (page 138). A value in the project form wins.",
+   "note": "Intergreen time between conflicting stages in a preliminary examination, until the final calculation. Table 4.5 gives 4-5 for a small junction (single lanes in the main directions) and 6-7 for a large one (many lanes at the entry in the main directions, long clearance distances). The line between them is Guy's and is stricter: large – more than one entry lane in any approach, main or minor, a turning lane included; small – a single entry lane in every approach. (The worked example of 4.9.1 still calls a left lane beside one through lane small, page 136.) A value in the project form wins.",
    "source": {
     "doc": "4bb9c8289270",
     "page": 108,
     "where": "הנחיות לתכנון רמזורים, יוני 2025, פרק 4, טבלה 4.5 (עמ' 4-15); הדוגמה בעמ' 4-43 ו-4-45",
     "quote": "מספר רב של נתיבים בכניסה לצומת",
-    "decision": "גיא, 26.12.2026: 6 שניות בצומת גדול (היה 5 לכל צומת)"
+    "decision": "גיא, 26.12.2026: 6 שניות בצומת גדול, 5 בצומת קטן (היה 5 לכל צומת); צומת גדול – יותר מנתיב כניסה אחד בזרוע כלשהי, כולל נתיב פנייה"
    },
    "verified": "image"
   },
