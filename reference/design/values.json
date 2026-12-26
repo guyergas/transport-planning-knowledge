@@ -1118,7 +1118,7 @@
    "method_parameter": true,
    "note": "From the centre of a signalised junction to the point where the lane added past it begins; receiving_lane_after_signal is measured from there. The end of the added lane from the centre = this + the full-width length + the taper.",
    "source": {
-    "decision": "קבוע שהיה כתוב בקוד (junction_search.joint_past, planner.corridor_widen); ממתין לאישור גיא (26.12.2026)",
+    "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "The size of the junction from its centre to the stop lines; no guideline value was found in the repo."
    }
   },
@@ -1722,7 +1722,7 @@
    "method_parameter": true,
    "note": "Alternatives planner, screening only: the iterations of the short assignment of a network whose roads changed. It starts from the link costs of the nearest fully assigned network. Never a reported result.",
    "source": {
-    "decision": "הערכה, שלב 6ב, 23.12.2026 – ממתין לאישור גיא",
+    "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "Measured on one real project (a new road, a banned turn, both peaks): mean deviation 1-2% and at most 21% on the arms of the junctions against the converged assignment; a fourth iteration did not improve it."
    }
   },
@@ -1732,7 +1732,7 @@
    "method_parameter": true,
    "note": "Alternatives planner: when the full result of a final version differs from its screening by more than this in the v/c of any junction or section, the version climbs the ladder again on its own full flows.",
    "source": {
-    "decision": "הערכה, שלב 6ב, 23.12.2026 – ממתין לאישור גיא",
+    "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "Half the distance between the target v/c (0.95) and a failing element at 1.05; above the noise of the assignment."
    }
   },
@@ -1742,7 +1742,7 @@
    "method_parameter": true,
    "note": "Alternatives planner, screening: the hybrids of the versions found that are tried in one round (by the gain expected at the junction they take over). Another round runs only after one that found a better version.",
    "source": {
-    "decision": "הערכה, שלב 6ב, 23.12.2026 – ממתין לאישור גיא",
+    "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "On one real project 12 hybrids gave no version better than the ones they were made of, at a third of the time of the search."
    }
   },
@@ -2008,7 +2008,7 @@
    "method_parameter": true,
    "note": "A road that is followed link by link goes on straight when it turns by less than this at a node. A sharper bend is the same road only where one road that carries traffic goes on and no other joins.",
    "source": {
-    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "הזווית שהייתה כתובה בקוד מעקב הקטע; עכשיו קוראות אותה גם בדיקות הרשומה."
    }
   },
@@ -2018,7 +2018,7 @@
    "method_parameter": true,
    "note": "A road that an alternative takes out is listed on the arm of today that it leaves the junction by, when the two bearings differ by no more than this; otherwise on the junction alone.",
    "source": {
-    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "חצי מהזווית בין זרועות של צומת ישר: מעבר לה הדרך קרובה יותר לזרוע אחרת. ב-505 הדרך והזרוע שלה נבדלות בפחות, והזרוע השגויה הייתה רחוקה ביותר."
    }
   },
@@ -2028,7 +2028,7 @@
    "method_parameter": true,
    "note": "A second road that leaves a junction along an arm is counted in the volume of the exit only when it lies on that side of the junction: the bearing from the centre to the end of its first link is within this of the arm.",
    "source": {
-    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "הערכה. דרך של זרוע אחרת, שמתעקלת לאותו כיוון רחוק מהצומת, נספרה ביציאה (ב-505: 51 מתוך 432)."
    }
   },
@@ -2038,7 +2038,7 @@
    "method_parameter": true,
    "note": "The first links of a road at a junction start within this distance of its centre: where an exit is read, and where its traffic is counted against the turns.",
    "source": {
-    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "המרחק שהיה כתוב בקוד הקטעים; עכשיו קוראת אותו גם בדיקת הרשומה."
    }
   },
@@ -2048,7 +2048,7 @@
    "method_parameter": true,
    "note": "The check of an exit volume counts the traffic of the model that crosses circles around the junction within this angle of the arm, on either side.",
    "source": {
-    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "הערכה: פחות מחצי הזווית בין זרועות של צומת ישר, כדי שלא תיספר זרוע שכנה."
    }
   },
@@ -2058,7 +2058,7 @@
    "method_parameter": true,
    "note": "The design volume of an exit may be below the volume of the turns that lead to it (by the part of the traffic on the link that decides) by up to this share; more stops the record gate. The greater of the two peaks.",
    "source": {
-    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "נפח התכן הוא לפי רבע השעה העמוס של הגישה, ופנייה אחת יכולה להיות בו נמוכה מהשעה: ב-505 עד 0.89 בזרוע קטנה. הליקוי שהבדיקה מחפשת הוא 0.36–0.55."
    }
   },
@@ -2068,7 +2068,7 @@
    "method_parameter": true,
    "note": "The share of heavy vehicles (of buses) that leaves one junction and the share counted where it enters the next one, after the factor that closes the balance of the junction, may differ by up to this.",
    "source": {
-    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "0.2 נקודות אחוז: הדוח מציג את האחוז בספרה אחת אחרי הנקודה."
    }
   }
