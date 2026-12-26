@@ -1904,16 +1904,15 @@
   },
   "earthworks_prices": {
    "value": {
-    "cut_per_m3": 45,
-    "fill_per_m3": 85
+    "cut_per_m3": 90,
+    "fill_per_m3": 170
    },
    "unit": "NIS per m3",
    "method_parameter": true,
-   "note": "PROVISIONAL. Extreme cut and fill of a new road: the volume beyond earthworks_included, on top of new_road_per_km, which holds the ordinary earthworks. cut: general excavation; fill: imported selected fill, spread and compacted. Cut that is used again as fill is not credited; rock, haulage of surplus and retaining walls are not in it.",
+   "note": "Extreme cut and fill of a new road: the volume beyond earthworks_included, on top of new_road_per_km, which holds the ordinary earthworks. cut: general excavation; fill: imported selected fill, spread and compacted. Cut that is used again as fill is not credited; rock, haulage of surplus and retaining walls are not in it.",
    "source": {
-    "decision": "גיא, 26.12.2026: מחיר זמני, ולשאול את דני",
-    "reason": "מקור זמני וחלש: כתב כמויות באתר המועצה האזורית מגידו (https://www.megiddo.org.il/uploads/n/1671450724.7792.pdf): חפירה כללית 45 ש\"ח למ\"ק (200 מ\"ק), מילוי מובא 85 ש\"ח למ\"ק (150 מ\"ק). עבודה קטנה, ולא סלילת דרך בין-עירונית.",
-    "open": "השאלה לדני כתובה ב-MukoseyEng:docs/spec/planner.md, עבודות עפר חריגות בדרך חדשה"
+    "decision": "דני, 26.12.2026: להכפיל את מחירי החפירה והמילוי",
+    "reason": "כפול מהמחיר הזמני הקודם (חפירה 45, מילוי 85), שמקורו כתב כמויות באתר המועצה האזורית מגידו (https://www.megiddo.org.il/uploads/n/1671450724.7792.pdf): חפירה כללית 45 ש\"ח למ\"ק (200 מ\"ק), מילוי מובא 85 ש\"ח למ\"ק (150 מ\"ק). עבודה קטנה, ולא סלילת דרך בין-עירונית."
    }
   },
   "earthworks_included": {
