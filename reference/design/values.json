@@ -1931,14 +1931,14 @@
    },
    "unit": "m",
    "method_parameter": true,
-   "note": "PROVISIONAL. Depth of cut and height of fill that the price of a new road (new_road_per_km) already holds. Only the volume beyond them is priced, and only a road beyond them is told in the report and the draft. The two depths are those above which the source asks for a geological engineering report; it does not speak of prices.",
+   "note": "Depth of cut and height of fill that the price of a new road (new_road_per_km) already holds. Only the volume beyond them is priced, and only a road beyond them is told in the report and the draft. The two depths are those above which the source asks for a geological engineering report; it does not speak of prices.",
    "source": {
     "doc": "2310301b24e8",
     "page": 134,
     "where": "הנחיות לתכנון דרכים במחנות צה\"ל, עמ' 11-4",
     "quote": "עומק החפירה עולה על 4 מטר",
     "decision2": "גיא, 26.12.2026: מחיר דרך חדשה כולל עבודות עפר רגילות; העלות הנוספת היא למקרים קיצוניים",
-    "open": "השאלה לדני כתובה ב-MukoseyEng:docs/spec/planner.md, עבודות עפר חריגות בדרך חדשה"
+    "decision": "החלטת מערכת. גיא, 26.12.2026: דני השאיר את ההכרעה"
    },
    "verified": "image"
   },
@@ -1952,7 +1952,7 @@
     "page": 141,
     "where": "הנחיות לתכנון דרכים במחנות צה\"ל, עמ' 11-11",
     "quote": "בתחום שבין 1:1.5 לבין 1:4",
-    "open": "השאלה לדני כתובה ב-MukoseyEng:docs/spec/planner.md, עבודות עפר חריגות בדרך חדשה"
+    "decision": "החלטת מערכת. גיא, 26.12.2026: דני השאיר את ההכרעה"
    },
    "verified": "image"
   },
