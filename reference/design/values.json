@@ -1915,6 +1915,15 @@
     "reason": "כפול מהמחיר הזמני הקודם (חפירה 45, מילוי 85), שמקורו כתב כמויות באתר המועצה האזורית מגידו (https://www.megiddo.org.il/uploads/n/1671450724.7792.pdf): חפירה כללית 45 ש\"ח למ\"ק (200 מ\"ק), מילוי מובא 85 ש\"ח למ\"ק (150 מ\"ק). עבודה קטנה, ולא סלילת דרך בין-עירונית."
    }
   },
+  "earthworks_complex_min_volume": {
+   "value": 10000,
+   "unit": "m3",
+   "method_parameter": true,
+   "note": "Complex earthworks of an alternative: the volume of cut and fill beyond earthworks_included, on all its new roads together, that alternative 0 does not have, of this value or more. For the ranking only: at a relative tie, a version without complex earthworks goes before one that has them, after the traffic outside the project area and before the cost. It rejects nothing.",
+   "source": {
+    "decision": "החלטת מערכת. גיא, 26.12.2026: דני השאיר את ההכרעה"
+   }
+  },
   "earthworks_included": {
    "value": {
     "cut_m": 4,
