@@ -1388,7 +1388,7 @@
     "large": 6
    },
    "unit": "s, for every change of stages",
-   "note": "Intergreen time between conflicting stages in a preliminary examination, until the final calculation. Table 4.5 gives 4-5 for a small junction (single lanes in the main directions) and 6-7 for a large one (many lanes at the entry in the main directions, long clearance distances). The line between them is Guy's and is stricter: large – more than one entry lane in any approach, main or minor, a turning lane included; small – a single entry lane in every approach. (The worked example of 4.9.1 still calls a left lane beside one through lane small, page 136.) A value in the project form wins.",
+   "note": "Intergreen time between conflicting stages in a preliminary examination, until the final calculation. Table 4.5 gives 4-5 for a small junction (single lanes in the main directions) and 6-7 for a large one (many lanes at the entry in the main directions, long clearance distances). The line between them is Guy's and is stricter: large – more than one entry lane in any approach, main or minor, a turning lane included; small – a single entry lane in every approach. (The worked example of 4.9.1 still calls a left lane beside one through lane small, page 136.) A value in the project form wins; for a new design of the same junction it is the minimum.",
    "source": {
     "doc": "4bb9c8289270",
     "page": 108,
