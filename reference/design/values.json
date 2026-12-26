@@ -1983,6 +1983,76 @@
     "decision": "גיא, 26.12.2026: למצע את הגבהים לאורך הדרך, הדיוק אינו קריטי. האורך – המערכת",
     "reason": "שלושה תאים של מודל הגבהים: הממוצע הקצר ביותר שיש בו שכן מכל צד."
    }
+  },
+  "road_straight_on_max_angle": {
+   "value": 45,
+   "unit": "deg",
+   "method_parameter": true,
+   "note": "A road that is followed link by link goes on straight when it turns by less than this at a node. A sharper bend is the same road only where one road that carries traffic goes on and no other joins.",
+   "source": {
+    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "reason": "הזווית שהייתה כתובה בקוד מעקב הקטע; עכשיו קוראות אותה גם בדיקות הרשומה."
+   }
+  },
+  "removed_road_arm_max_angle": {
+   "value": 45,
+   "unit": "deg",
+   "method_parameter": true,
+   "note": "A road that an alternative takes out is listed on the arm of today that it leaves the junction by, when the two bearings differ by no more than this; otherwise on the junction alone.",
+   "source": {
+    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "reason": "חצי מהזווית בין זרועות של צומת ישר: מעבר לה הדרך קרובה יותר לזרוע אחרת. ב-505 הדרך והזרוע שלה נבדלות בפחות, והזרוע השגויה הייתה רחוקה ביותר."
+   }
+  },
+  "exit_road_side_max_angle": {
+   "value": 60,
+   "unit": "deg",
+   "method_parameter": true,
+   "note": "A second road that leaves a junction along an arm is counted in the volume of the exit only when it lies on that side of the junction: the bearing from the centre to the end of its first link is within this of the arm.",
+   "source": {
+    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "reason": "הערכה. דרך של זרוע אחרת, שמתעקלת לאותו כיוון רחוק מהצומת, נספרה ביציאה (ב-505: 51 מתוך 432)."
+   }
+  },
+  "junction_first_links_reach": {
+   "value": 60,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "The first links of a road at a junction start within this distance of its centre: where an exit is read, and where its traffic is counted against the turns.",
+   "source": {
+    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "reason": "המרחק שהיה כתוב בקוד הקטעים; עכשיו קוראת אותו גם בדיקת הרשומה."
+   }
+  },
+  "record_exit_sector_half_angle": {
+   "value": 40,
+   "unit": "deg",
+   "method_parameter": true,
+   "note": "The check of an exit volume counts the traffic of the model that crosses circles around the junction within this angle of the arm, on either side.",
+   "source": {
+    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "reason": "הערכה: פחות מחצי הזווית בין זרועות של צומת ישר, כדי שלא תיספר זרוע שכנה."
+   }
+  },
+  "record_exit_volume_tolerance": {
+   "value": 0.15,
+   "unit": "share",
+   "method_parameter": true,
+   "note": "The design volume of an exit may be below the volume of the turns that lead to it (by the part of the traffic on the link that decides) by up to this share; more stops the record gate. The greater of the two peaks.",
+   "source": {
+    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "reason": "נפח התכן הוא לפי רבע השעה העמוס של הגישה, ופנייה אחת יכולה להיות בו נמוכה מהשעה: ב-505 עד 0.89 בזרוע קטנה. הליקוי שהבדיקה מחפשת הוא 0.36–0.55."
+   }
+  },
+  "record_two_ends_tolerance": {
+   "value": 0.002,
+   "unit": "share",
+   "method_parameter": true,
+   "note": "The share of heavy vehicles (of buses) that leaves one junction and the share counted where it enters the next one, after the factor that closes the balance of the junction, may differ by up to this.",
+   "source": {
+    "decision": "המערכת, 26.12.2026 (שלב \"רשומה ומנוע\"); ממתין לאישור גיא",
+    "reason": "0.2 נקודות אחוז: הדוח מציג את האחוז בספרה אחת אחרי הנקודה."
+   }
   }
  }
 }
