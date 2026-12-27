@@ -1,6 +1,7 @@
 """National datasets (not documents): data/sources.jsonl -> GitHub Release 'data-<name>' + data/<name>/meta.json.
 Line fields: name, title, page, and either url (one file) or ckan (data.gov.il package name; every resource whose
-name/url matches 'match' regex is downloaded). Optional: refresh_days (re-download when older), force (true = now).
+name/url matches 'match' regex is downloaded). Optional: refresh_days (re-download when older), force (true = now),
+keep_versions (one file only: every version stays in the Release under a name of its own, and in meta 'versions' – projects are locked to one).
 No OCR, no index. Projects download the assets and clip them locally."""
 import hashlib, json, os, re, subprocess, time, zipfile, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -68,6 +69,24 @@ def due(meta, s):
     return age > days * 86400
 
 
+def kept(meta, tag):
+    """meta 'versions' with the version it describes in it: its file, still in the Release under its usual name, is put there under a name of its own too. Before a refresh writes over it"""
+    vs, sha, fn = meta.get('versions') or [], meta.get('sha256'), meta.get('file')
+    if meta.get('status') != 200 or not sha or any(v['sha256'] == sha for v in vs):
+        return vs
+    stem, ext = fn.split('.', 1)
+    named = f'{re.sub("-latest$", "", stem)}-{sha[:8]}.{ext}'
+    dest = os.path.join('/tmp', named)
+    code, err = download(f'https://github.com/{REPO}/releases/download/{tag}/{fn}', dest)
+    if code != 200 or err or hashlib.sha256(open(dest, 'rb').read()).hexdigest() != sha:
+        raise RuntimeError(f'{tag}: the version {sha[:8]} could not be kept ({code} {err}) – not refreshed')
+    up = sh(['gh', 'release', 'upload', tag, dest, '--clobber', '-R', REPO])
+    os.remove(dest)
+    if up.returncode:
+        raise RuntimeError(f'{tag}: the version {sha[:8]} could not be kept: {up.stderr.strip()[-300:]}')
+    return vs + [{'sha256': sha, 'file': named, 'bytes': meta['bytes'], 'checked': meta['checked']}]
+
+
 def one_file(url, tag, name_hint=None, rid=None, mirrors=()):
     fn = re.sub(r'[^\w.\-]+', '_', name_hint or os.path.basename(url.split('?')[0])) or 'file'
     dest = os.path.join('/tmp', fn)
@@ -106,16 +125,32 @@ def main():
         d = os.path.join(ROOT, 'data', s['name'])
         mf = os.path.join(d, 'meta.json')
         old = json.load(open(mf)) if os.path.exists(mf) else None
+        tag = 'data-' + s['name']
+        try:
+            vs = kept(old, tag) if s.get('keep_versions') and old else []
+        except RuntimeError as e:  # the other sources go on
+            print(e)
+            continue
+        if vs and vs != old.get('versions'):
+            old['versions'] = vs
+            json.dump(old, open(mf, 'w'), ensure_ascii=False, indent=1)
         if not due(old, s):
             continue
         os.makedirs(d, exist_ok=True)
-        tag = 'data-' + s['name']
-        if s.get('force'):  # start clean: drop old assets
+        if s.get('force') and not s.get('keep_versions'):  # start clean: drop old assets
             sh(['gh', 'release', 'delete', tag, '-y', '-R', REPO])
         sh(['gh', 'release', 'create', tag, '-R', REPO, '-t', tag, '-n', s.get('title', s['name'])])
         meta = {**s, 'checked': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}
         if 'url' in s:
             meta.update(one_file(s['url'], tag, mirrors=s.get('mirrors', ())))
+            if s.get('keep_versions'):
+                meta['versions'] = vs
+                if meta['status'] != 200 or meta.get('release_error'):  # the download or the upload failed: the version before stays the one to use
+                    print('not refreshed', s['name'], meta.get('release_error') or meta.get('errors')); continue
+                try:
+                    meta['versions'] = kept(meta, tag)
+                except RuntimeError as e:  # tried again before the next refresh
+                    print(e)
         else:
             p = ckan('package_show', id=s['ckan'])
             if not p.get('success'):
