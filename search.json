@@ -1,9 +1,9 @@
 {
- "built": "2026-12-20T08:44:37Z",
+ "built": "2026-12-27T07:34:33Z",
  "docs": 800,
- "pages": 23148,
- "source_commit": "d5d7f0934a8c4bbea8b1b23d4ab51974b61d00eb",
- "docs_hash": "d7ba3d77a731094832c87e15f6c027eefa75e548b6167eb225d5f1f499c19df0",
- "bytes": 219381760,
- "sha256": "ef59b68ba14c84483605164155b71c06b526e08214c325c749d81afff6232e8c"
+ "pages": 23135,
+ "source_commit": "3d2c27dba7a40b6b17f72c6c35bb030d18437cab",
+ "docs_hash": "63cf6318fde3d3cce04ea4b41fb079d0a188760a49ed67de5e53b44edf1390fa",
+ "bytes": 219209728,
+ "sha256": "4b628d30c2625e3b37304ee45b98a291bfd3882a1905275ef72a358a7281b7dd"
 }
