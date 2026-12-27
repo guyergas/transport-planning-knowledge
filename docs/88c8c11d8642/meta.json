@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/guide-public-transport-dec2018/he/road_engineering_guide.pdf",
- "checked": "2026-12-20T06:34:53Z",
+ "checked": "2026-12-27T07:23:14Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/guide-public-transport-dec2018/he/road_engineering_guide.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 34268963,
- "secs": 102.920301,
- "server": "cloudflare",
+ "secs": 18.962568,
+ "server": "",
  "tries": [
   200
  ],

@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/selecting-highlight-shade2/he/001.pdf",
- "checked": "2026-12-20T06:32:52Z",
+ "checked": "2026-12-27T07:22:40Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/selecting-highlight-shade2/he/001.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 213556,
- "secs": 0.338789,
- "server": "cloudflare",
+ "secs": 2.498883,
+ "server": "",
  "tries": [
   200
  ],

@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/TRAFFIC_PLANNING_MaterialRoadMarkingTest-2007.pdf",
- "checked": "2026-12-20T06:35:13Z",
+ "checked": "2026-12-27T07:23:26Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/TRAFFIC_PLANNING_MaterialRoadMarkingTest-2007.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 5574903,
- "secs": 14.50566,
- "server": "cloudflare",
+ "secs": 5.984146,
+ "server": "",
  "tries": [
   200
  ],

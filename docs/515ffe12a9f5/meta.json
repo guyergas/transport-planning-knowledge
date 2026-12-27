@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_integrated_street_planning/he/RehovotMesulavim.pdf",
- "checked": "2026-12-20T06:31:44Z",
+ "checked": "2026-12-27T07:22:14Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_integrated_street_planning/he/RehovotMesulavim.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3444284,
- "secs": 3.154703,
- "server": "cloudflare",
+ "secs": 6.929867,
+ "server": "",
  "tries": [
   200
  ],
