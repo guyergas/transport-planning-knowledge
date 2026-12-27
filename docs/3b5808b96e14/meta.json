@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/determination_traffic_arrangements_local_permission_authority/he/18-09.pdf",
- "checked": "2026-12-20T06:32:27Z",
+ "checked": "2026-12-27T07:22:17Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/determination_traffic_arrangements_local_permission_authority/he/18-09.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 834423,
- "secs": 0.640708,
- "server": "cloudflare",
+ "secs": 1.708954,
+ "server": "",
  "tries": [
   200
  ],

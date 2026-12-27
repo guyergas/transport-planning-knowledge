@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/202409_drachim_masbirot/he/publications_202409_drachim_masbirot.pdf",
- "checked": "2026-12-20T06:34:22Z",
+ "checked": "2026-12-27T07:23:11Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/202409_drachim_masbirot/he/publications_202409_drachim_masbirot.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 1058391,
- "secs": 0.85325,
- "server": "cloudflare",
+ "secs": 1.719389,
+ "server": "",
  "tries": [
   200
  ],

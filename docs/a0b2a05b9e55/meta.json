@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/procedure_approval_plans_preferential_arrangements_public_transportation/he/nohal-hesderey-haadafa.pdf",
- "checked": "2026-12-20T06:32:39Z",
+ "checked": "2026-12-27T07:22:29Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/procedure_approval_plans_preferential_arrangements_public_transportation/he/nohal-hesderey-haadafa.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 362731,
- "secs": 0.484237,
- "server": "cloudflare",
+ "secs": 1.353729,
+ "server": "",
  "tries": [
   200
  ],

@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/detectors_identification_preferred_vehicles/he/FavoriteVehicleSensors.pdf",
- "checked": "2026-12-20T06:34:02Z",
+ "checked": "2026-12-27T07:22:59Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/detectors_identification_preferred_vehicles/he/FavoriteVehicleSensors.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 667206,
- "secs": 0.580752,
- "server": "cloudflare",
+ "secs": 1.582941,
+ "server": "",
  "tries": [
   200
  ],
