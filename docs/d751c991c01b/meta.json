@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/tihnun_tahanot_school/he/TRAFFIC_PLANNING_TihnunTahanotSchool.pdf",
- "checked": "2026-12-20T06:31:32Z",
+ "checked": "2026-12-27T07:21:28Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/tihnun_tahanot_school/he/TRAFFIC_PLANNING_TihnunTahanotSchool.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 5275943,
- "secs": 3.907557,
- "server": "cloudflare",
+ "secs": 2.324702,
+ "server": "",
  "tries": [
   200
  ],

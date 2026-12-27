@@ -1,36 +1,22 @@
 {
  "url": "https://www.gov.il/he/Departments/General/public_transportation_development_ashkelon_sub-district",
- "checked": "2026-12-20T06:37:10Z",
+ "checked": "2026-12-27T07:21:01Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/public_transportation_development_ashkelon_sub-district",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5213,
- "secs": 0.094607,
- "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
- "server": "cloudflare",
+ "bytes": 3226,
+ "secs": 0.869494,
+ "server": "",
  "tries": [
-  403,
-  403,
-  403
+  200
  ],
  "id": "e035bf85fc46",
  "kind": "html",
  "result": "redirect",
- "via": "browser",
- "first_try": {
-  "status": 403,
-  "result": "error 403",
-  "server": "cloudflare"
- },
- "title": "תוכנית אסטרטגית 2040 להסעת המונים ולתחבורה ציבורית בנפת אשקלון משרד התחבורה והבטיחות בדרכים",
- "file_links": [
-  {
-   "url": "https://www.gov.il/BlobFolder/generalpage/public_transportation_development_ashkelon_sub-district/he/hovert_sketch_doch_mesakem_Ashkelon.pdf",
-   "text": "תוכנית אסטרטגית 2040 להסעת המונים ולתחבורה ציבורית בנפת אשקלון"
-  }
- ],
- "all_links": 45,
+ "title": "",
+ "file_links": [],
+ "all_links": 0,
  "new_file_links": [],
  "unknown_file_links": []
 }
