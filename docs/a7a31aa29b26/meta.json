@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/detectors_specifications.pdf",
- "checked": "2026-12-20T06:35:36Z",
+ "checked": "2026-12-27T07:22:40Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/detectors_specifications.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 533763,
- "secs": 1.503237,
- "server": "cloudflare",
+ "secs": 0.972127,
+ "server": "",
  "tries": [
   200
  ],

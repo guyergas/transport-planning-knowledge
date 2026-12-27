@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/cycling-infrastructure/ar/MOT_BPH_FORMAT_KAYAN_1.52-1.pdf",
- "checked": "2026-12-20T06:31:26Z",
+ "checked": "2026-12-27T07:21:10Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/cycling-infrastructure/ar/MOT_BPH_FORMAT_KAYAN_1.52-1.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2154002,
- "secs": 7.356226,
- "server": "cloudflare",
+ "secs": 1.428413,
+ "server": "",
  "tries": [
   200
  ],
