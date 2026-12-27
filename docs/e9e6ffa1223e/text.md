@@ -26,7 +26,7 @@
                     שיתוף מקוון
                     קריאה לא מקוונת
 
-                      Flipbook to Video
+                      ספר דפים מתהפכים לסרטון
 
                     צ'אטבוט PDF
                     הטמעה
@@ -50,7 +50,7 @@
 
                     צור וידאו ותמונה עם AI
                     יוצר גלריות אמנות מקוונות
-                    Convert PPT to Video
+                    המרת PPT לסרטון
                     PDF לסרטון
 
                       כלי משרד
@@ -180,6 +180,10 @@
 
 הדרכה חינמית על יצירת ספרים אלקטרוניים AI , עיצוב ספר דפים מתהפכים ופרסום דיגיטלי.
 
+                      עלינו
+
+גלו את הסיפור שלנו וכיצד אנו מעצבים את עתיד ההוצאה לאור הדיגיטלית.
+
               תמחור
 
             HE
@@ -301,7 +305,7 @@
 
 יוצר גלריות אמנות מקוונות
 
-Convert PPT to Video
+המרת PPT לסרטון
 
 PDF לסרטון
 
@@ -485,6 +489,10 @@ Pitch Deck
 
 הדרכה חינמית על יצירת ספרים אלקטרוניים AI , עיצוב ספר דפים מתהפכים ופרסום דיגיטלי.
 
+                  עלינו
+
+גלו את הסיפור שלנו וכיצד אנו מעצבים את עתיד ההוצאה לאור הדיגיטלית.
+
             תמחור
 
 תמחור ספר דפים מתהפכים
@@ -629,8 +637,6 @@ Baumit Facadepuds Systemer │ Profile A/S
 
 Pure Media the Magazine, February 2026
 
-Revista Tapiri Nº 1 - 11/2025
-
 lamplighter_2025_sep-oct_digital
 
 Scotts of Southend Garden Centre Magazine
@@ -643,8 +649,6 @@ EMOZIONI Travel Magazine numero 1_2025
 
 屋外に上質な寛ぎを – OHMMコレクション
 
-BIBLE LESSONS  Student - 1st Quarter of 2027
-
 College Catalogue
 
 D&J Profile Collection AW26 
@@ -653,47 +657,51 @@ K2M Design - Large Brands FlipBook
 
 Programa de temporada. OSUG
 
+ASSOULINE Collection 2026/27
+
 2026 Catálogo de exportaciones
 
 2026 PSG VG
 
 GOLDENSHIP_2026-web
 
-PHOTO 570
+Hanname 2026
 
-Stance Auto Magazine: The SEMA Show 2026 — Volume 1
+Yoga Magazine - September 2026
 
-FlexOffice Product Catalogue and Company Profile
+Huggins 65th Anniversary Magazine
 
-SI333_boneco_digital
+The 2027 Energy Equation
 
-Platinum Society Magazine ISSUE 20
+January 2027 eMagazine
 
-FxNEWS_03_26_ONLINE
+Diseño Editorial - Examen Final
 
-2026녹색국제금융포럼 자료집
+boneco europa2027
 
-2026_DECEMBER_Pullout
+المجلة
 
-KMA Insight December 2026
+Stanic Group- Bilten 2026_digital
 
-PetNet Mag Gennaio/Febbraio 2027
+Guitar Practice Warmup Routines + Guitar Pro - Chris Brooks
 
-DM 新 完整版
+Fhrai Dec 26
 
-Hồ sơ Năng lực 2026 - Công ty Cổ phần Dịch vụ và Kỹ thuật SMC (Vận chuyển siêu trọng, Cẩu 25-1.250T & Điện gió)
+E-catalogue of PASHA Energy Ltd
 
-Revista Radar Noticias
+Louvre Hotels Group Newsletter - 5th Edition 2026
 
-Enterprise Africa December 2026
+2027 2028 Wettie Product Guide Digital
 
-Clarus syksy 2026
+Economy & Mining 01
 
-På Gränsen nr 4 december 2026
+CruiingHeights Dec 2026
 
-18.12.2026
+NOCO Style_Jan27
 
-alcyber news hisyam
+ENCUENTROS 1112026
+
+BI 1223 E-magazine-Welcome 2027 Goodbye BRICS
 
 																	הכל
 																1234567891011121314151617181920212223242526272829303132333435363738394041424344							

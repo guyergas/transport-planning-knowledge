@@ -1,12 +1,12 @@
 {
  "url": "https://xn--5db8awa.com/plan/81755",
- "checked": "2026-12-20T06:37:39Z",
+ "checked": "2026-12-27T07:27:21Z",
  "status": 200,
  "final_url": "https://xn--5db8awa.com/",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5185,
- "secs": 0.088541,
+ "bytes": 5172,
+ "secs": 0.10333,
  "body_head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39",
  "server": "cloudflare",
  "tries": [
@@ -23,9 +23,9 @@
   "result": "error 403",
   "server": "cloudflare"
  },
- "title": "תוכניות בניין עיר (תב\"ע) - תבע.קום",
+ "title": "חיפוש תוכניות בניין עיר (תב״ע) לפי יישוב, מספר תוכנית או גוש וחלקה | תבע.קום",
  "file_links": [],
- "all_links": 1563,
+ "all_links": 32,
  "new_file_links": [],
  "unknown_file_links": []
 }

@@ -1,12 +1,12 @@
 {
  "url": "https://next.obudget.org/i/gov_decisions/661bfc6d-2b0d-469f-aaf0-d949ef66bf3f",
- "checked": "2026-12-20T06:31:00Z",
+ "checked": "2026-12-27T07:21:05Z",
  "status": 200,
  "final_url": "https://next.obudget.org/i/gov_decisions/661bfc6d-2b0d-469f-aaf0-d949ef66bf3f",
  "content_type": "text/html; charset=utf-8",
  "redirects": 0,
  "bytes": 87394,
- "secs": 4.332102,
+ "secs": 0.809778,
  "server": "cloudflare",
  "tries": [
   200

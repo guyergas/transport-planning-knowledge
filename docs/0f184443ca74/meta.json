@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_street_planning_cities/he/tnuat_ofnaim.pdf",
- "checked": "2026-12-20T06:31:28Z",
+ "checked": "2026-12-27T07:21:11Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_street_planning_cities/he/tnuat_ofnaim.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 20892568,
- "secs": 27.990365,
- "server": "cloudflare",
+ "secs": 2.707031,
+ "server": "",
  "tries": [
   200
  ],

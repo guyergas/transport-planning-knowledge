@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_roads_alternating_traffic_messages/he/3-12-en.pdf",
- "checked": "2026-12-20T06:32:05Z",
+ "checked": "2026-12-27T07:21:45Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_roads_alternating_traffic_messages/he/3-12-en.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 409527,
- "secs": 0.934024,
- "server": "cloudflare",
+ "secs": 1.40407,
+ "server": "",
  "tries": [
   200
  ],

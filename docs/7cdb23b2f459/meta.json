@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/PaseyHeata5.pdf",
- "checked": "2026-12-20T06:31:39Z",
+ "checked": "2026-12-27T07:21:21Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/PaseyHeata5.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 322029,
- "secs": 0.835892,
- "server": "cloudflare",
+ "secs": 1.235171,
+ "server": "",
  "tries": [
   200
  ],
