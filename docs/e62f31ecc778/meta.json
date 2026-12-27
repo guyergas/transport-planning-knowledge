@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_traffic_recessions/he/HandasaMitunTnuah2.pdf",
- "checked": "2026-12-20T06:31:21Z",
+ "checked": "2026-12-27T07:21:17Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_traffic_recessions/he/HandasaMitunTnuah2.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 5409807,
- "secs": 4.166734,
- "server": "cloudflare",
+ "secs": 1.568317,
+ "server": "",
  "tries": [
   200
  ],

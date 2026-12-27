@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/Samanim.pdf",
- "checked": "2026-12-20T06:33:14Z",
+ "checked": "2026-12-27T07:22:46Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/Samanim.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 753382,
- "secs": 1.3665,
- "server": "cloudflare",
+ "secs": 1.099531,
+ "server": "",
  "tries": [
   200
  ],

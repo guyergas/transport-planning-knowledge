@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/seder_gov050114/he/n177_0.pdf",
- "checked": "2026-12-20T06:31:04Z",
+ "checked": "2026-12-27T07:21:05Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/seder_gov050114/he/n177_0.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 4438652,
- "secs": 4.868974,
- "server": "cloudflare",
+ "secs": 1.789244,
+ "server": "",
  "tries": [
   200
  ],

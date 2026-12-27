@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_street_planning_cities/he/merchav_harchov_2020.pdf",
- "checked": "2026-12-20T06:31:17Z",
+ "checked": "2026-12-27T07:21:11Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_street_planning_cities/he/merchav_harchov_2020.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 11636449,
- "secs": 11.555813,
- "server": "cloudflare",
+ "secs": 1.607585,
+ "server": "",
  "tries": [
   200
  ],

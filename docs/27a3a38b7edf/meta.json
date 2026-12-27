@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_roads_alternating_traffic_messages/he/road-signs.pdf",
- "checked": "2026-12-20T06:31:42Z",
+ "checked": "2026-12-27T07:21:40Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_roads_alternating_traffic_messages/he/road-signs.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 297852,
- "secs": 0.995262,
- "server": "cloudflare",
+ "secs": 0.942851,
+ "server": "",
  "tries": [
   200
  ],
