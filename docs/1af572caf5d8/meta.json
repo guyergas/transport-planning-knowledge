@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/essential_ways/he/DerechHiyunitTzav.pdf",
- "checked": "2026-12-20T06:31:59Z",
+ "checked": "2026-12-27T07:22:07Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/essential_ways/he/DerechHiyunitTzav.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 11984,
- "secs": 0.215043,
- "server": "cloudflare",
+ "secs": 0.707268,
+ "server": "",
  "tries": [
   200
  ],

@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/NISPAH.pdf",
- "checked": "2026-12-20T06:31:10Z",
+ "checked": "2026-12-27T07:21:26Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/NISPAH.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 179362,
- "secs": 0.327661,
- "server": "cloudflare",
+ "secs": 1.21651,
+ "server": "",
  "tries": [
   200
  ],

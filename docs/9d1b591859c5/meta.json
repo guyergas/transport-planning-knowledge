@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/crosroad_warnning.pdf",
- "checked": "2026-12-20T06:32:11Z",
+ "checked": "2026-12-27T07:22:20Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/crosroad_warnning.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 170581,
- "secs": 0.186404,
- "server": "cloudflare",
+ "secs": 1.240808,
+ "server": "",
  "tries": [
   200
  ],
