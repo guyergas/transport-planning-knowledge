@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/932_09-2011.pdf",
- "checked": "2026-12-20T06:46:53Z",
+ "checked": "2026-12-27T07:22:59Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/932_09-2011.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 336291,
- "secs": 0.62386,
- "server": "cloudflare",
+ "secs": 1.038039,
+ "server": "",
  "tries": [
   200
  ],

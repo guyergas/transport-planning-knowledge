@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/6bbeafb8-1bca-4a07-ab51-d5ffdbafdf4b.pdf",
- "checked": "2026-12-20T06:46:32Z",
+ "checked": "2026-12-27T07:21:59Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_planning_signs_interurban_roads/he/6bbeafb8-1bca-4a07-ab51-d5ffdbafdf4b.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2675421,
- "secs": 3.784551,
- "server": "cloudflare",
+ "secs": 1.657719,
+ "server": "",
  "tries": [
   200
  ],
