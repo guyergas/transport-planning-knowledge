@@ -16,5 +16,13 @@
  "via": "https://download.openstreetmap.fr/extracts/asia/israel_and_palestine-latest.osm.pbf",
  "bytes": 154584603,
  "sha256": "80a80f10ab82bdfe8abf0946490d99e6911075806f08a806fc462f0257db3f6d",
- "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-osm_israel/israel-and-palestine-latest.osm.pbf"
+ "asset": "https://github.com/guyergas/transport-planning-knowledge/releases/download/data-osm_israel/israel-and-palestine-latest.osm.pbf",
+ "versions": [
+  {
+   "sha256": "80a80f10ab82bdfe8abf0946490d99e6911075806f08a806fc462f0257db3f6d",
+   "file": "israel-and-palestine-80a80f10.osm.pbf",
+   "bytes": 154584603,
+   "checked": "2026-12-21T09:43:08Z"
+  }
+ ]
 }
