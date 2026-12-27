@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_lights_electricity_communication.pdf",
- "checked": "2026-12-20T06:33:39Z",
+ "checked": "2026-12-27T07:22:57Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/road_tunnel_guidelines/he/roads_tunnels_planning_insturactions_lights_electricity_communication.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2218646,
- "secs": 1.466694,
- "server": "cloudflare",
+ "secs": 1.599094,
+ "server": "",
  "tries": [
   200
  ],

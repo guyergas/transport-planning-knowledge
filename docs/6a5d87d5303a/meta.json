@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/parking_planning_guidelines/he/TihnunParkingA01_07.pdf",
- "checked": "2026-12-20T06:31:28Z",
+ "checked": "2026-12-27T07:21:27Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/parking_planning_guidelines/he/TihnunParkingA01_07.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3568263,
- "secs": 3.11812,
- "server": "cloudflare",
+ "secs": 1.904239,
+ "server": "",
  "tries": [
   200
  ],
