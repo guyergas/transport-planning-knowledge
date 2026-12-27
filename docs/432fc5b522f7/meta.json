@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/BetihutSofgeyEnergia.pdf",
- "checked": "2026-12-20T06:33:43Z",
+ "checked": "2026-12-27T07:22:07Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/BetihutSofgeyEnergia.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3142367,
- "secs": 6.600332,
- "server": "cloudflare",
+ "secs": 1.527804,
+ "server": "",
  "tries": [
   200
  ],
