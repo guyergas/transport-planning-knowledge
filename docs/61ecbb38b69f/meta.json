@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_integrating_train_stations/he/tahanot-rachevet.pdf",
- "checked": "2026-12-20T06:32:23Z",
+ "checked": "2026-12-27T07:22:19Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_integrating_train_stations/he/tahanot-rachevet.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 906605,
- "secs": 4.400144,
- "server": "cloudflare",
+ "secs": 1.837683,
+ "server": "",
  "tries": [
   200
  ],

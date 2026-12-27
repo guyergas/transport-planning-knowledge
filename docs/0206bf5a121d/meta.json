@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/strategic_plan_december_2012/he/development_of_public_transport-strategic_plan_december_2012.pdf",
- "checked": "2026-12-20T06:31:06Z",
+ "checked": "2026-12-27T07:21:10Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/strategic_plan_december_2012/he/development_of_public_transport-strategic_plan_december_2012.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 10372142,
- "secs": 16.711849,
- "server": "cloudflare",
+ "secs": 2.460697,
+ "server": "",
  "tries": [
   200
  ],

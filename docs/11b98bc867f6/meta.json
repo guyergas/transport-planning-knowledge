@@ -1,49 +1,22 @@
 {
  "url": "https://www.gov.il/he/Departments/policies/guidelines_for_public_transport_planning",
- "checked": "2026-12-20T06:38:45Z",
+ "checked": "2026-12-27T07:22:12Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/guidelines_for_public_transport_planning",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5211,
- "secs": 0.043045,
- "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
- "server": "cloudflare",
+ "bytes": 3226,
+ "secs": 0.803542,
+ "server": "",
  "tries": [
-  403,
-  403,
-  403
+  200
  ],
  "id": "11b98bc867f6",
  "kind": "html",
  "result": "redirect",
- "via": "browser",
- "first_try": {
-  "status": 403,
-  "result": "error 403",
-  "server": "cloudflare"
- },
- "title": "הנחיות לתכנון ותפעול שירות תחבורה ציבורית הרשות הארצית לתחבורה ציבורית",
- "file_links": [
-  {
-   "url": "http://media.mot.gov.il/TAHAZ/MerhavimIronim.zip",
-   "text": "שכבות מידע - מרחבים עירוניים"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/guidelines_for_public_transport_planning/he/הנחיות לתכנון תחבורה ציבורית.pdf",
-   "text": "הנחיות לתכנון ותפעול שירות תחבורה ציבורית"
-  }
- ],
- "all_links": 46,
+ "title": "",
+ "file_links": [],
+ "all_links": 0,
  "new_file_links": [],
- "unknown_file_links": [
-  {
-   "url": "http://media.mot.gov.il/TAHAZ/MerhavimIronim.zip",
-   "text": "שכבות מידע - מרחבים עירוניים"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/guidelines_for_public_transport_planning/he/הנחיות לתכנון תחבורה ציבורית.pdf",
-   "text": "הנחיות לתכנון ותפעול שירות תחבורה ציבורית"
-  }
- ]
+ "unknown_file_links": []
 }
