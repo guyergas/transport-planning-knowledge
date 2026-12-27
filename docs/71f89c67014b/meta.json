@@ -1,79 +1,22 @@
 {
  "url": "https://www.gov.il/he/pages/planning_speed_bumps",
- "checked": "2026-12-20T06:37:08Z",
+ "checked": "2026-12-27T07:21:25Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/planning_speed_bumps",
  "content_type": "text/html",
  "redirects": 0,
- "bytes": 5213,
- "secs": 0.070839,
- "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
- "server": "cloudflare",
+ "bytes": 3226,
+ "secs": 0.442126,
+ "server": "",
  "tries": [
-  403,
-  403,
-  403
+  200
  ],
  "id": "71f89c67014b",
  "kind": "html",
  "result": "ok",
- "via": "browser",
- "first_try": {
-  "status": 403,
-  "result": "error 403",
-  "server": "cloudflare"
- },
- "title": "הנחיות לתכנון וביצוע פסי האטה משרד התחבורה והבטיחות בדרכים",
- "file_links": [
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/COVER.pdf",
-   "text": "דפי שער"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/PaseyHeata1.pdf",
-   "text": "מבוא"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/PaseyHeata2.pdf",
-   "text": "יתרונות וחסרונות של פסי האטה"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/PaseyHeata3.pdf",
-   "text": "בחינת תנאים לשימוש בפסי האטה"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/PaseyHeata4.pdf",
-   "text": "תכן פסי האטה"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/PaseyHeata5.pdf",
-   "text": "מתקנים בדרך"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/PaseyHeata6.pdf",
-   "text": "ביצוע פסי האטה"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/PaseyHeata7.pdf",
-   "text": "מעקב אחרי התקנה"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/NISPAH.pdf",
-   "text": "נספח א' - הצדק כמותי"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/MAREI.pdf",
-   "text": "מראי מקום"
-  }
- ],
- "all_links": 55,
+ "title": "",
+ "file_links": [],
+ "all_links": 0,
  "new_file_links": [],
- "unknown_file_links": [
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/planning_speed_bumps/he/MAREI.pdf",
-   "text": "מראי מקום"
-  }
- ],
- "duplicate_of": "6513261ca101",
- "asset": null
+ "unknown_file_links": []
 }

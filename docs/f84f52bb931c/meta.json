@@ -1,12 +1,12 @@
 {
  "url": "https://www.tabainfo.co.il/meeting/5000039129",
- "checked": "2026-12-20T06:30:56Z",
+ "checked": "2026-12-27T07:21:08Z",
  "status": 200,
  "final_url": "https://www.tabainfo.co.il/meeting/5000039129",
  "content_type": "text/html; charset=utf-8",
  "redirects": 0,
- "bytes": 16816,
- "secs": 0.188927,
+ "bytes": 19253,
+ "secs": 0.201143,
  "server": "cloudflare",
  "tries": [
   200
@@ -16,7 +16,7 @@
  "result": "ok",
  "title": "ועדה מחוזית לתכנון ולבניה מחוז תל אביב - הועדה המחוזית לתכנון ולבניה מחוז תל אביב - מס' 789",
  "file_links": [],
- "all_links": 24,
+ "all_links": 25,
  "new_file_links": [],
  "unknown_file_links": []
 }

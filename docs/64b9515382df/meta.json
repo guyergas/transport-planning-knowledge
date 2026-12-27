@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/migun-ofnoim.pdf",
- "checked": "2026-12-20T06:32:26Z",
+ "checked": "2026-12-27T07:22:20Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/migun-ofnoim.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2020629,
- "secs": 1.878211,
- "server": "cloudflare",
+ "secs": 1.472701,
+ "server": "",
  "tries": [
   200
  ],
