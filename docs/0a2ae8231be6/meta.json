@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/MifratRamzorimKlali.pdf",
- "checked": "2026-12-20T06:34:20Z",
+ "checked": "2026-12-27T07:22:42Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/planning_traffic_lights/he/MifratRamzorimKlali.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2983887,
- "secs": 2.572416,
- "server": "cloudflare",
+ "secs": 2.197588,
+ "server": "",
  "tries": [
   200
  ],

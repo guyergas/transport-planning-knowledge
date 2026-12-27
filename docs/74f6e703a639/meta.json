@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_bus_sheds/he/Shed%20Design%20Procedure10.06.20.pdf",
- "checked": "2026-12-20T06:34:28Z",
+ "checked": "2026-12-27T07:22:48Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_bus_sheds/he/Shed%20Design%20Procedure10.06.20.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 2325815,
- "secs": 4.152964,
- "server": "cloudflare",
+ "secs": 1.960131,
+ "server": "",
  "tries": [
   200
  ],

@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/hanhayot-samanim.pdf",
- "checked": "2026-12-20T06:34:11Z",
+ "checked": "2026-12-27T07:22:30Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/guide/design_traffic_devices/he/hanhayot-samanim.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 4954739,
- "secs": 5.275145,
- "server": "cloudflare",
+ "secs": 2.569119,
+ "server": "",
  "tries": [
   200
  ],

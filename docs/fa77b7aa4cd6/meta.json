@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/guide-public-transport-dec2018/he/Concentration_and_organization.xlsx",
- "checked": "2026-12-20T06:33:01Z",
+ "checked": "2026-12-27T07:22:11Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/guide-public-transport-dec2018/he/Concentration_and_organization.xlsx",
  "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
  "redirects": 0,
  "bytes": 25699,
- "secs": 0.216003,
- "server": "cloudflare",
+ "secs": 0.766898,
+ "server": "",
  "tries": [
   200
  ],

@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/generalpage/geometry_guidelines/he/planning_development_geometry_guidelines_Intercity%20roads_%20intersections%20_%20interchanges_table_of_contents_3.pdf",
- "checked": "2026-12-20T06:31:45Z",
+ "checked": "2026-12-27T07:21:41Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/generalpage/geometry_guidelines/he/planning_development_geometry_guidelines_Intercity%20roads_%20intersections%20_%20interchanges_table_of_contents_3.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 222879,
- "secs": 0.776116,
- "server": "cloudflare",
+ "secs": 1.427487,
+ "server": "",
  "tries": [
   200
  ],

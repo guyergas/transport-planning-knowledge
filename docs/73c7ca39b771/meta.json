@@ -1,44 +1,22 @@
 {
  "url": "https://www.gov.il/he/departments/general/railroad_crossing",
- "checked": "2026-12-20T06:40:00Z",
+ "checked": "2026-12-27T07:22:17Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/railroad_crossing",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5212,
- "secs": 0.080504,
- "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
- "server": "cloudflare",
+ "bytes": 3226,
+ "secs": 1.229043,
+ "server": "",
  "tries": [
-  403,
-  403,
-  403
+  200
  ],
  "id": "73c7ca39b771",
  "kind": "html",
  "result": "redirect",
- "via": "browser",
- "first_try": {
-  "status": 403,
-  "result": "error 403",
-  "server": "cloudflare"
- },
- "title": "תכנון מפגשי מסילות ברזל משרד התחבורה והבטיחות בדרכים",
- "file_links": [
-  {
-   "url": "https://www.gov.il/BlobFolder/generalpage/railroad_crossing/he/RailroadCrossing_planning_instructions.pdf",
-   "text": "הנחיות לתכנון מפגשי מסילת ברזל"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/generalpage/railroad_crossing/he/RailroadCrossing_padestrians_2010.pdf",
-   "text": "הנחיות לתכנון חציית הולכי רגל במפגשי מסילת ברזל"
-  },
-  {
-   "url": "https://www.gov.il/BlobFolder/generalpage/railroad_crossing/he/RailroadCrossing_Second_Update.pdf",
-   "text": "הנחיות לתכנון מפגשי מסילת ברזל"
-  }
- ],
- "all_links": 49,
+ "title": "",
+ "file_links": [],
+ "all_links": 0,
  "new_file_links": [],
  "unknown_file_links": []
 }
