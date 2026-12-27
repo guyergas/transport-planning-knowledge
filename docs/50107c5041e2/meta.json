@@ -1,12 +1,12 @@
 {
  "url": "https://eshed-mtl.co.il/documents/340/request",
- "checked": "2026-12-20T06:31:30Z",
+ "checked": "2026-12-27T07:21:52Z",
  "status": 200,
  "final_url": "https://eshed-mtl.co.il/documents/340/request",
  "content_type": "text/html; charset=utf-8",
  "redirects": 0,
  "bytes": 43035,
- "secs": 0.848278,
+ "secs": 0.67713,
  "server": "microsoft-iis/10.0",
  "tries": [
   200
