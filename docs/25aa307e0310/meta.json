@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/separator_planning_guidelines/he/SeparatorPlanningContent.pdf",
- "checked": "2026-12-20T06:32:20Z",
+ "checked": "2026-12-27T07:23:33Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/separator_planning_guidelines/he/SeparatorPlanningContent.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 110859,
- "secs": 0.400076,
- "server": "cloudflare",
+ "secs": 0.951173,
+ "server": "",
  "tries": [
   200
  ],
