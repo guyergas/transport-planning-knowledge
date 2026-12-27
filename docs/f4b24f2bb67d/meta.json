@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/reports/24_national_program/he/Walking_wLetter.pdf",
- "checked": "2026-12-20T06:45:12Z",
+ "checked": "2026-12-27T07:33:05Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/reports/24_national_program/he/Walking_wLetter.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3137389,
- "secs": 3.862881,
- "server": "cloudflare",
+ "secs": 3.145425,
+ "server": "",
  "tries": [
   200
  ],

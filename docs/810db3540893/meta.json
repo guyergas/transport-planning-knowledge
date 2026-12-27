@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/legalinfo/israeli_accessibility_standards/he/sitedocs_tekenyisraeli5990helek1.pdf",
- "checked": "2026-12-20T06:45:04Z",
+ "checked": "2026-12-27T07:32:57Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/legalinfo/israeli_accessibility_standards/he/sitedocs_tekenyisraeli5990helek1.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 89315,
- "secs": 1.720425,
- "server": "cloudflare",
+ "secs": 0.922646,
+ "server": "",
  "tries": [
   200
  ],
