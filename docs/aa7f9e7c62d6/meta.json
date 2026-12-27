@@ -1,39 +1,22 @@
 {
  "url": "https://www.gov.il/he/departments/policies/cad",
- "checked": "2026-12-20T06:38:41Z",
+ "checked": "2026-12-27T07:22:24Z",
  "status": 200,
  "final_url": "https://www.gov.il/he/pages/cad",
  "content_type": "text/html",
  "redirects": 1,
- "bytes": 5211,
- "secs": 0.110876,
- "body_head": "<!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 8]> <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]--> <!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]--> <head> <title>Attention Required! | Cloudflare</title> <meta charset=\"UTF-8\" /> <meta http-",
- "server": "cloudflare",
+ "bytes": 3226,
+ "secs": 0.634688,
+ "server": "",
  "tries": [
-  403,
-  403,
-  403
+  200
  ],
  "id": "aa7f9e7c62d6",
  "kind": "html",
  "result": "redirect",
- "via": "browser",
- "first_try": {
-  "status": 403,
-  "result": "error 403",
-  "server": "cloudflare"
- },
- "title": "מפרט תיב\"מ (CAD) להכנת תוכניות תחבורתיות משרד התחבורה והבטיחות בדרכים",
- "file_links": [
-  {
-   "url": "https://www.gov.il/BlobFolder/policy/cad/he/CAD.zip",
-   "text": "zip מפרט cad"
-  }
- ],
- "all_links": 45,
+ "title": "",
+ "file_links": [],
+ "all_links": 0,
  "new_file_links": [],
- "unknown_file_links": [],
- "aliases": [
-  "https://www.gov.il/he/pages/cad"
- ]
+ "unknown_file_links": []
 }

@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/parking-plan/he/2412-23.pdf",
- "checked": "2026-12-20T06:33:06Z",
+ "checked": "2026-12-27T07:22:37Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/parking-plan/he/2412-23.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3319853,
- "secs": 7.882223,
- "server": "cloudflare",
+ "secs": 1.823528,
+ "server": "",
  "tries": [
   200
  ],

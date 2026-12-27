@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/guidelines_design_road_control_systems_israel/he/bakarat-netivim5.pdf",
- "checked": "2026-12-20T06:32:58Z",
+ "checked": "2026-12-27T07:22:31Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/guidelines_design_road_control_systems_israel/he/bakarat-netivim5.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3914066,
- "secs": 7.143445,
- "server": "cloudflare",
+ "secs": 2.049634,
+ "server": "",
  "tries": [
   200
  ],

@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/planning_dimensions_parking_spaces_streets_residential_areas/he/Rechovot_lomuza_1977.pdf",
- "checked": "2026-12-20T06:31:39Z",
+ "checked": "2026-12-27T07:21:31Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/planning_dimensions_parking_spaces_streets_residential_areas/he/Rechovot_lomuza_1977.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 3908738,
- "secs": 9.553825,
- "server": "cloudflare",
+ "secs": 1.941976,
+ "server": "",
  "tries": [
   200
  ],
