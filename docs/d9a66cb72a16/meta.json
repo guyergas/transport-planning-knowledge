@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/planning_open_public_transit_routes/he/nohal-mankal.pdf",
- "checked": "2026-12-20T06:33:51Z",
+ "checked": "2026-12-27T07:22:26Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/planning_open_public_transit_routes/he/nohal-mankal.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 221562,
- "secs": 1.944396,
- "server": "cloudflare",
+ "secs": 0.897311,
+ "server": "",
  "tries": [
   200
  ],

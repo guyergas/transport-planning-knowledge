@@ -1,13 +1,13 @@
 {
  "url": "https://www.gov.il/BlobFolder/policy/temporary_traffic_arrangements/he/Tashtiyot_Temporary%20traffic%20arrangements.pdf",
- "checked": "2026-12-20T06:32:48Z",
+ "checked": "2026-12-27T07:21:19Z",
  "status": 200,
  "final_url": "https://www.gov.il/BlobFolder/policy/temporary_traffic_arrangements/he/Tashtiyot_Temporary%20traffic%20arrangements.pdf",
  "content_type": "application/pdf",
  "redirects": 0,
  "bytes": 9663677,
- "secs": 32.635296,
- "server": "cloudflare",
+ "secs": 1.678315,
+ "server": "",
  "tries": [
   200
  ],
