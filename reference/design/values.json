@@ -808,6 +808,18 @@
    },
    "verified": "image"
   },
+  "free_flow_over_limit": {
+   "value": 10,
+   "unit": "km/h",
+   "note": "Free-flow speed of a multilane road in base conditions = the permitted speed + this (the design speed).",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 29,
+    "where": "HCM 7 – יישום בישראל 2026, סעיף 2.3.4",
+    "quote": "ניתנת להערכה לפי מהירות התכן"
+   },
+   "verified": "text"
+  },
   "segment_away_from_signal_m": {
    "value": {
     "to_signal": 1500,
