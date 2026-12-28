@@ -1169,6 +1169,21 @@
    },
    "verified": "image"
   },
+  "turn_lane_taper": {
+   "value": {
+    "upto_70": 10,
+    "80plus": 15
+   },
+   "unit": "1:N lateral shift (length = N × lane width)",
+   "note": "Least taper of a turn lane that opens before a junction, by design speed. On the minor road of a single carriageway 1:10 at any speed.",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 210,
+    "where": "כרך 2 – צמתים, נובמבר 2023, פרק 7, סעיף 7.3.2 א (עמ' 7-11); לפנייה ימינה: סעיף 6.4, אותם שיעורים",
+    "quote": "השיעור המזערי להיסט לוכסן הנתיב הייעודי לפנייה שמאלה"
+   },
+   "verified": "image"
+  },
   "ped_walk_speed": {
    "value": 1.2,
    "unit": "m/s",
