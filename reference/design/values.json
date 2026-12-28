@@ -727,6 +727,123 @@
     "reason": "Upper bound of the signal lane search."
    }
   },
+  "signal_approach_max_lanes": {
+   "value": {
+    "single": {
+     "L": 1,
+     "T": 2,
+     "R": 1
+    },
+    "dual": {
+     "L": 3,
+     "T": 3,
+     "R": 2
+    }
+   },
+   "unit": "lanes per approach",
+   "note": "The most lanes a signalised approach may have, by the basic cross-section of its road (one lane a direction: single; two or more: dual), not by a local widening. A right turn of two lanes only into a road of as many lanes (signal_right_turn). In place of junction_max_lanes for what the planner proposes.",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 160,
+    "where": "כרך 2 – צמתים, נובמבר 2023, פרק 5 (עמ' 5-4)",
+    "quote": "אין להרחיב את הגישה לצומת מרומזר"
+   },
+   "verified": "image"
+  },
+  "signal_right_turn": {
+   "value": {
+    "island": true,
+    "free_lanes": 1,
+    "no_acceleration_speed": 70,
+    "receiving_not_fewer": true
+   },
+   "unit": "rules; km/h",
+   "note": "A right turn at a signal has a triangular island. In one lane it is free of the signal; it is signalised where it has two lanes or more, where the road it enters is of this permitted speed or above and has no acceleration lane, before a near junction that makes the traffic weave, or with many pedestrians or cyclists. Several lanes: a phase of their own, into a dual carriageway with no fewer lanes than turn.",
+   "source": {
+    "doc": "4bb9c8289270",
+    "page": 64,
+    "where": "הנחיות לתכנון רמזורים 2025, סעיף 3.3.5 (עמ' 3-9); כרך 2 – צמתים, נובמבר 2023, עמ' 3-13 ו-5-9, טבלה 5.3",
+    "quote": "פנייה ימינה מרומזרת עם אי תנועה משולש תוסדר במקרים הבאים"
+   },
+   "verified": "image"
+  },
+  "opposing_double_lefts_together": {
+   "value": false,
+   "unit": "rule",
+   "note": "Left turns of two lanes from two opposite approaches never run in one stage; two lanes against one may.",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 203,
+    "where": "כרך 2 – צמתים, נובמבר 2023, פרק 7 (עמ' 7-4)",
+    "quote": "לא יתוכננו פניות שמאלה מקבילות (דו-נתיביות) משני כיוונים מנוגדים"
+   },
+   "verified": "image"
+  },
+  "signal_method_max_turn_lanes": {
+   "value": 2,
+   "unit": "lanes",
+   "note": "The signal method does not cover more turning lanes of one movement: a note beside the junction, a simulation is needed.",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 84,
+    "where": "HCM 7 – יישום בישראל 2026, סעיף 6.3.2",
+    "quote": "יותר משני נתיבים לתנועה פונה"
+   },
+   "verified": "text"
+  },
+  "multilane_capacity_by_ffs": {
+   "value": {
+    "45": 1900,
+    "50": 2000,
+    "55": 2100,
+    "60": 2200
+   },
+   "unit": "pc/h/ln by free-flow speed, mi/h",
+   "note": "Capacity of a lane of a multilane road (two lanes a direction or more), linear between the speeds. Below 45 and above 60 mi/h: the end value.",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 23,
+    "where": "HCM 7 – יישום בישראל 2026, טבלה 2.1",
+    "quote": "קיבולת דרך ממוחלפת ודרך רב-נתיבית בתנאי בסיס"
+   },
+   "verified": "image"
+  },
+  "segment_away_from_signal_m": {
+   "value": {
+    "to_signal": 1500,
+    "between_signals": 3000
+   },
+   "unit": "m",
+   "note": "A section nearer to a signal, or between two signals nearer to one another, is outside the method of the uninterrupted section: the same capacity, with a note.",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 22,
+    "where": "HCM 7 – יישום בישראל 2026, פרק 2",
+    "quote": "ומרוחק לפחות"
+   },
+   "verified": "text"
+  },
+  "free_right_delay_counts": {
+   "value": false,
+   "unit": "rule",
+   "note": "The delay of a free right turn is negligible: it does not fail by its delay or its level of service, only by its volume against its capacity.",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 90,
+    "where": "HCM 7 – יישום בישראל 2026, סעיף 6.3.4",
+    "quote": "ניתן להניח כי"
+   },
+   "verified": "text"
+  },
+  "roundabout_max_design_speed": {
+   "value": 80,
+   "unit": "km/h",
+   "note": "The planner proposes no roundabout on a road of a higher design speed (of a range, its top), though the guideline allows it with speed reduction (11.7). One that stands today, or that a planner defined, stays with a note.",
+   "source": {
+    "decision": "דני מוקוסאי, 28.12.2026 (הכרעה 74 ב)",
+    "reason": "מחמיר מההנחיה: כיכר בדרך מהירה דורשת ריסון מהירות."
+   }
+  },
   "works_prices": {
    "value": {
     "roundabout_1lane": 5,
