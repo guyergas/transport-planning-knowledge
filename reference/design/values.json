@@ -1325,17 +1325,80 @@
    },
    "verified": "image"
   },
-  "ped_startup_time": {
-   "value": 3.2,
-   "unit": "s",
-   "note": "Pedestrian start-up time in the minimum green Gp = 3.2 + L/Sp + 0.27·Nped (We ≤ 3.0 m), HCM eq. 16-2; Nped taken as 0 (no pedestrian counts) – Guy 12.12.2026: pedestrians cross every leg.",
+  "ped_min_green": {
+   "value": {
+    "crossing_share": [
+     2,
+     3
+    ],
+    "min_s": 6
+   },
+   "unit": "share of the crossing; s",
+   "note": "Pedestrian minimum green: the time to walk two thirds of the crossing at ped_walk_speed, or 6 s, the larger, rounded up. High-demand crossings (15 s, 1.0 m/s) – not applied (no pedestrian counts).",
    "source": {
-    "doc": "e8ffd46e8738",
-    "page": 329,
-    "where": "HCM – מדריך הקיבולת, פרק 16 צמתים מרומזרים, משוואה 16-2",
-    "quote": "זמן זינוק הולכי רגל (שניות)"
+    "doc": "4bb9c8289270",
+    "page": 102,
+    "where": "הנחיות לתכנון רמזורים, יוני 2025, סעיף 4.3.2 (עמ' 4-9) וטבלה 4.1",
+    "quote": "הזמן המתאים לחציית שני שליש מאורך מעבר"
    },
    "verified": "image"
+  },
+  "signal_min_green_s": {
+   "value": {
+    "main": 10,
+    "minor": 6,
+    "street": 6
+   },
+   "unit": "s",
+   "note": "Vehicle minimum green: the main axis of an interurban junction and of a junction on an urban arterial road 10, the minor road 6, a junction on an urban street 6.",
+   "source": {
+    "doc": "4bb9c8289270",
+    "page": 103,
+    "where": "הנחיות לתכנון רמזורים, יוני 2025, טבלה 4.1 (עמ' 4-10)",
+    "quote": "מופע רכב מנועי: צומת בין-עירוני"
+   },
+   "verified": "image"
+  },
+  "signal_left_turn_lane": {
+   "value": {
+    "main": true,
+    "minor_dual": true,
+    "minor_single": false
+   },
+   "unit": "rule",
+   "note": "A left turn lane of its own at a signal: always on the main axis; on the minor arm of a dual carriageway at least one is recommended; on the minor arm of a single carriageway by operation (queue and delay).",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 168,
+    "where": "כרך 2 – צמתים, נובמבר 2023, פרק 5, טבלה 5.5 (עמ' 5-12)",
+    "quote": "מומלץ לתכנן לפחות נתיב ייעודי אחד לפנייה שמאלה"
+   },
+   "verified": "image"
+  },
+  "signal_lane_max_volume": {
+   "value": {
+    "target": 800,
+    "never": 950
+   },
+   "unit": "pcu/h in one lane at a signal",
+   "note": "הערכה. A signal lane carries up to 800 pcu/h (design volume of the movement over its lanes); above it a lane is added even where the green share carries the volume: a shorter queue, a faster discharge, more efficient stages. The project form may be stricter; 950 in one lane never passes. Not for a free right turn or a ramp.",
+   "source": {
+    "decision": "דני מוקוסאי, הכרעה 73 (28.12.2026)",
+    "reason": "כלל אצבע של יועץ התנועה, לא מהנחיה; זמני עד בדיקת התור."
+   }
+  },
+  "signal_delay_max_vc": {
+   "value": 0.85,
+   "unit": "v/c, share of the target",
+   "note": "הערכה. A lane group of a designed signal below the target level of service with a v/c up to this share of the target waits because of the signal plan and is not short of capacity: green is moved to it, no lane is added for it, and what is left is a remark and no failure.",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 102,
+    "where": "HCM 7 – יישום בישראל 2026, סעיף 6.3.19 (עמ' 101–102): עיכוב גדול לצד נפח/קיבולת קטן – תוכנית הרמזור; הטווח 0.85–0.95 בעמ' 101",
+    "quote": "מקרים בהם מתקבלים זמני עיכוב גדולים לצד יחס נפח/קיבולת קטן",
+    "decision": "גיא 28.12.2026"
+   },
+   "verified": "text"
   },
   "weave_max_length": {
    "value": {
