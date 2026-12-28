@@ -12,12 +12,26 @@
    }
   },
   "target_vc_max": {
-   "value": 0.95,
+   "value": 1.0,
    "unit": "v/c",
    "default_of_system": true,
-   "note": "Default target degree of saturation; the project form may override it.",
+   "note": "Target degree of saturation in every case: signal, roundabout, junction with no signal, free right turn, ramp and section (Guy 28.12.2026, in place of 0.95). Up to and including 1.00 passes; above it the level of service is F. The level-of-service target (target_los_max) stays obligatory. The project form may override it.",
    "source": {
-    "decision": "גיא 09.12.2026"
+    "doc": "4bb9c8289270",
+    "page": 104,
+    "where": "הנחיות לתכנון רמזורים 2025, פרק 4, טבלה 4.2 (עמ' 4-11): נפח/קיבולת מעל 1.0 – רמת שירות F; וכן HCM 7 ליישום בישראל 2026, עמ' 101",
+    "quote": "רמת-השירות לרכב מנועי כפונקציה של זמן העיכוב ושל יחס נפח-"
+   },
+   "verified": "image"
+  },
+  "near_capacity_vc": {
+   "value": 0.95,
+   "unit": "v/c",
+   "method_parameter": true,
+   "note": "Above this and up to target_vc_max a junction, a lane or a section bears the remark 'close to capacity'. It is no failure and is not in the score.",
+   "source": {
+    "decision": "גיא 28.12.2026",
+    "reason": "היעד הקודם, 0.95, נשאר כסף להערה בלבד."
    }
   },
   "rmin_by_design_speed": {
@@ -1735,7 +1749,7 @@
    "note": "Alternatives planner: when the full result of a final version differs from its screening by more than this in the v/c of any junction or section, the version climbs the ladder again on its own full flows.",
    "source": {
     "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
-    "reason": "Half the distance between the target v/c (0.95) and a failing element at 1.05; above the noise of the assignment."
+    "reason": "The width of the band that is close to capacity (0.95 to the target of 1.00); above the noise of the assignment."
    }
   },
   "screen_hybrids_max": {
@@ -1877,6 +1891,29 @@
     "decision": "המערכת, 24.12.2026 (לאישור גיא)",
     "reason": "מקדמי חברת הספירות בקובצי הספירה שנקלטו (גיליון 'מקדמים', הזמנה 405, 16.1.2024): רכב קל (פרטי, מונית, מסחרי) = 1, אוטובוס = 2, משאית = 2. דו גלגלי = 1 לפי לוחות היר\"מ של אותה חברה (2022, 2023). בקבצים ישנים יותר של החברה: אוטובוס 1.8, ומשאית כבדה 2.0 (2022) או 2.4 (2023). לא נקרא מדף של הנחיה.",
     "open": "לאישור דני: האם מקדמי היר\"מ לפי סוג רכב מקובלים? היום: הערכים כאן, הערכה ממקדמי חברת הספירות. תלוי: התאמת ספירת צומת לספירת חתך."
+   }
+  },
+  "peak_hour_factor_scope": {
+   "value": "junction",
+   "unit": "scope",
+   "method_parameter": true,
+   "note": "One peak hour factor for all the movements of a junction, never one of a movement or an approach. A counted junction as counted: the volumes of the one busiest quarter hour of the whole junction × 4, no factor. A forecast, and any volume that is not a count: the hourly volume / the factor of the junction (V / (4 × V15)) from its own count, as counted also outside 0.80–0.95. A junction that was not counted: the factor of the nearest counted junction. Scheduled buses: no factor. Same rule on pages 128 (junctions with no signal) and 159 (roundabouts) of the document.",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 86,
+    "where": "HCM 7, הנחיות ודגשים ליישום בישראל 2026, פרק 6 – Intersection Peak Hour Factor (עמ' 86; כך גם עמ' 128 ו-159)",
+    "quote": "במקדם שעת שיא אחד לכל הצומת כולו"
+   },
+   "verified": "image"
+  },
+  "count_shared_peak_hour_max_m": {
+   "value": 400,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Counted signalised junctions closer than this to one another are analysed in one shared peak hour: the four quarters with the highest volume of all of them together. Any other junction has its own peak hour.",
+   "source": {
+    "decision": "דני, דרך גיא 28.12.2026",
+    "reason": "אותו סף שלפיו רמזורים קרובים מתוכננים יחד."
    }
   },
   "survey_layer_roles": {
