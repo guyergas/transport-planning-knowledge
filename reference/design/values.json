@@ -1785,6 +1785,28 @@
     "open": "לאישור דני: האם משקל של 0.5 לכשל בדירוג החלופות מקובל? היום: כשל אחד שווה לחריגה של 0.5 בנפח/קיבולת מעל היעד. תלוי: סדר החלופות וההמלצה, כשלחלופה אחת פחות כשלים ולאחרת כשלים קלים יותר."
    }
   },
+  "edge_queue_weight": {
+   "value": 2.5,
+   "unit": "v/c",
+   "method_parameter": true,
+   "note": "Rule (17) ranking: a 95% queue that leaves the project by an approach from its boundary, in some of the alternatives and not in all of them, counts by this weight and not by rule17_failure_weight – as five ordinary failures – and beside it its depth: how much longer the queue is than the way to the boundary, as a share of that way (edge_queue_depth_max at the most). The same queue in every alternative is a failure of the project and is not in the score.",
+   "source": {
+    "decision": "הכרעת גיא 29.12.2026",
+    "reason": "הערכה, לא מהנחיה: ערך פתיחה, כמו חמישה כשלים רגילים של 0.5.",
+    "open": "לאישור דני (שאלה 24): האם תור שחוסם בגבול הפרויקט בחלק מהחלופות נספר כחמישה כשלים רגילים?"
+   }
+  },
+  "edge_queue_depth_max": {
+   "value": 1,
+   "unit": "share",
+   "method_parameter": true,
+   "note": "The most that the depth of a queue at the boundary adds to the score: a queue of twice the way to the boundary or longer. A lane over its capacity has a queue of hundreds of vehicles in the calculation, and without a limit one such queue would outweigh the whole network.",
+   "source": {
+    "decision": "המערכת, 30.12.2026",
+    "reason": "הערכה: המשקל אינו פוסל חלופה (הכרעת גיא 29.12.2026), ובלי גבול עומק אחד היה גדול מכל שאר הכשלים יחד.",
+    "open": "לאישור גיא ודני, עם edge_queue_weight."
+   }
+  },
   "rule17_score_tie": {
    "value": 0.05,
    "unit": "v/c",
