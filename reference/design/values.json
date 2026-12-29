@@ -2048,6 +2048,21 @@
     "reason": "ספי בדיקה, לא ערכי תכן: המחמירים מבין שתי האפשרויות. נבדקו על צומת אחד אמיתי (מרכז שגוי ב-40 מ' נכשל, מרכז מתוקן עובר) ועל 13 מקרי בדיקה."
    }
   },
+  "arm_direction": {
+   "value": {
+    "measure_m": 20,
+    "same_deg": 30,
+    "gap_deg": 60,
+    "clear_deg": 20
+   },
+   "unit": "m, deg, deg, deg",
+   "method_parameter": true,
+   "note": "The direction of a junction arm is the angle at which its road enters the junction, at the stop line, and not where the road leads to; left, through and right follow from it. measure_m: from the centre of the junction, or from the edge of the ring, where the project data give no measured angle. Two arms nearer than same_deg, an angle farther than gap_deg from the arm's name, or names that fit the angles no better than others by clear_deg: asked for as a missing input, not guessed. הערכה.",
+   "source": {
+    "decision": "גיא 29.12.2026 (צעד 46); הערכים: הערכה, לאישור דני",
+    "reason": "קו עצירה נמצא כ-10 עד 25 מ' ממרכז הצומת. הספים הם ספי בדיקה, לא ערכי תכן."
+   }
+  },
   "plan_layer_roles": {
    "value": {
     "ציר": [
