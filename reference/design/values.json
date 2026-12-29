@@ -750,6 +750,21 @@
    },
    "verified": "image"
   },
+  "signal_ramp_max_lanes": {
+   "value": {
+    "L": 2,
+    "R": 2
+   },
+   "unit": "lanes per approach",
+   "note": "The most turning lanes of an exit ramp of an interchange at a signal: two for the left turn, as a busy interchange generally asks for, and two for a right turn that is in the signal. In place of the one lane of signal_approach_max_lanes for a road of one lane in a direction: a ramp has no traffic against it. הערכה: the text speaks of the tight diamond, and is taken for every exit ramp.",
+   "source": {
+    "doc": "3e306ddd1502",
+    "page": 151,
+    "where": "כרך 3 – מחלפים, אוקטובר 2018, פרק 4 (עמ' 4-55)",
+    "quote": "במחלף עמוס, יידרשו בדרך כלל שני נתיבים לפנייה שמאלה מהרמפות"
+   },
+   "verified": "image"
+  },
   "signal_right_turn": {
    "value": {
     "island": true,
