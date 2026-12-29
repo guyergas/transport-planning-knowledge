@@ -2332,6 +2332,46 @@
     "decision": "החלטת מערכת, גיא אישר (26.12.2026)",
     "reason": "0.2 נקודות אחוז: הדוח מציג את האחוז בספרה אחת אחרי הנקודה."
    }
+  },
+  "count_gap_max_veh": {
+   "value": 5,
+   "unit": "veh/h",
+   "method_parameter": true,
+   "note": "Two adjacent junctions with no way in or out between them: a larger gap between the volume that leaves one and the volume that enters the other, in the same clock hour, is shown for a decision (count and forecast).",
+   "source": {
+    "decision": "דני, דרך גיא 28.12.2026",
+    "reason": "פער של יותר מ-5 כלי רכב בין צמתים סמוכים בלי כניסה ויציאה ביניהם הוא טעות בספירה או בתחזית."
+   }
+  },
+  "count_as_is_years": {
+   "value": 2,
+   "unit": "years",
+   "method_parameter": true,
+   "note": "A junction count up to this age is used as counted; an older one is grown to the year of the work by the average growth of the localities around the junction.",
+   "source": {
+    "decision": "דני, דרך גיא 28.12.2026",
+    "reason": "ספירה בת יותר משנתיים: התאמת גידול לפי הממוצע במרחב."
+   }
+  },
+  "count_road_same_years": {
+   "value": 3,
+   "unit": "years",
+   "method_parameter": true,
+   "note": "From this age a count is accepted only when the road infrastructure has not changed since.",
+   "source": {
+    "decision": "דני, דרך גיא 28.12.2026",
+    "reason": "ספירה בת 3–4 שנים מתקבלת כשתשתית הדרך לא השתנתה."
+   }
+  },
+  "count_max_years": {
+   "value": 4,
+   "unit": "years",
+   "method_parameter": true,
+   "note": "An older count: a new one is asked for in the missing inputs, and the run goes on. Stricter only at the detailed design: detailed_counts_refresh_years.",
+   "source": {
+    "decision": "דני, דרך גיא 28.12.2026",
+    "reason": "מעבר ל-4 שנים נדרשת ספירה חדשה."
+   }
   }
  }
 }
