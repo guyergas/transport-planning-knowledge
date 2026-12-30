@@ -1661,6 +1661,16 @@
    },
    "verified": "image"
   },
+  "signal_array_max_distance": {
+   "value": 400,
+   "unit": "m",
+   "method_parameter": true,
+   "note": "Signals nearer than this to one another, in a chain too, are one array: one cycle for all of them (or half of it at one of them), offsets between them, and their queues kept off one another. From here to signal_coordination_max_distance a common cycle is a choice, taken where every junction still meets the target.",
+   "source": {
+    "decision": "דני, דרך גיא, 27.12.2026 (הכרעה 24)",
+    "reason": "Within table 7.1 of the signal guidelines 2025 (300 m on an urban street, 500 m on a road); chapter 7.4 asks nearby junctions to be coordinated, for safety and against a blocked section."
+   }
+  },
   "version_volume_drop_share": {
    "value": 0.2,
    "unit": "share",
