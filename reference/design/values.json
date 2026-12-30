@@ -909,7 +909,7 @@
    "source": {
     "decision": "מחירון של ראש הפרויקט, 16.12.2026",
     "reason": "Contractor prices in millions of shekels, agreed with the project's lead for comparing alternatives at sketch level. Items marked (system) in the note were proposed by the system and approved together with the list.",
-    "decision2": "ped_crossing: הערכה, המערכת, 27.12.2026 – ממתין לאישור דני"
+    "decision2": "ped_crossing: אושר – הכרעה 72 (ה), 30.12.2026"
    }
   },
   "works_price_close_ratio": {
@@ -1182,6 +1182,16 @@
    "source": {
     "decision": "אושר כהערכה – גיא (23.12.2026)",
     "reason": "הערכה, לא מהנחיה: רוחב המסדרון שבו הקוד משייך תאונה לקטע דרך (geo_data.BAND_M)."
+   }
+  },
+  "heavy_route_round_max_ratio": {
+   "value": 1.5,
+   "unit": "x",
+   "method_parameter": true,
+   "note": "A diversion of the heavy vehicles from a residential area is proposed only when its length is at most this many times the length of the route they take today; no such route: the report proposes a restriction to be examined with the traffic authority.",
+   "source": {
+    "decision": "אושר כהערכה – הכרעה 72 (ד), 30.12.2026",
+    "reason": "הערכה, לא מהנחיה."
    }
   },
   "junction_approach_grade_by_speed": {
