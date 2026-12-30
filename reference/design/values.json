@@ -1402,18 +1402,6 @@
    },
    "verified": "image"
   },
-  "signal_lane_max_volume": {
-   "value": {
-    "target": 800,
-    "never": 950
-   },
-   "unit": "pcu/h in one lane at a signal",
-   "note": "הערכה. A lane at a designed signal carries up to target (800 pcu/h) whatever its queue. Between target and never it stands only where its 95% queue has room: up to the junction, or the boundary of the project, behind it; otherwise a lane is added. never (950) and more in one lane never passes. The project form may be stricter. Not for a free right turn or a ramp.",
-   "source": {
-    "decision": "דני מוקוסאי, הכרעה 73 (28.12.2026); חלקה השני: גיא, 28.12.2026",
-    "reason": "כלל אצבע של יועץ התנועה, לא מהנחיה. התור נבדק לפי HCM 7, פרק 31, סעיף 4."
-   }
-  },
   "signal_delay_max_vc": {
    "value": 0.85,
    "unit": "v/c, share of the target",
