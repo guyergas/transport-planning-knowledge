@@ -1661,6 +1661,21 @@
    },
    "verified": "image"
   },
+  "short_through_lane_use": {
+   "value": {
+    "one": [20.226, 81.791, 1.65],
+    "two": [29.24, -90.291, 17.3],
+    "right_sat": 0.85,
+    "lane_use": {"2": 0.952, "3": 0.908},
+    "max_m": 800
+   },
+   "unit": "veh/h in the short lane; one: V = a + b·XT² + c·VT²/10,000; two: V = a + b·XR + c·VT/100; max_m: m past the junction",
+   "note": "The through volume in a through lane that ends past a signalised junction (an auxiliary through lane), beside one or two lanes that go on. VT – the through volume of the approach, XT – over the capacity of the one lane that goes on, XR – v/c of the right turn in the short lane (0 with none), busiest quarter hour, vehicles. Never above equal v/s of all the lanes: a lane for the through alone by the lane utilization factor (lane_use, by the number of lanes), a lane shared with a right turn by the saturation flow of the right turn (right_sat, of the through one's). A lane that runs farther than max_m is a lane that goes on.",
+   "source": {
+    "decision": "גיא, 30.12.2026: לפי HCM 7, שמפנה לדוח הזה (פרק 19, מקדם ניצול הנתיב)",
+    "reason": "NCHRP Report 707 (2011), chapter 3: equations 3-2 and 3-3 (one lane that goes on), 3-4 and 3-5 (two), 3-6 to 3-8 (the upper bound); chapter 5: the longest a short lane is, a quarter to half a mile. Lane utilization: HCM 7, exhibit 19-15. Read on the page images."
+   }
+  },
   "signal_array_max_distance": {
    "value": 400,
    "unit": "m",
