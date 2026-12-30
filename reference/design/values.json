@@ -1084,10 +1084,10 @@
    "value": 300,
    "unit": "s",
    "method_parameter": true,
-   "note": "HCM delays above this are shown as \">300\" (oversaturation: the value is not meaningful).",
+   "note": "HCM delays above this are shown as \">300\". The value is defined at any oversaturation (HCM 7, equation 19-26), but it depends on the length of the analysis period: with a queue that is left at its end it is the delay of one period alone, and not a delay that a driver meets. The delay period after period is computed apart (vehicle-hours).",
    "source": {
     "decision": "המערכת, בהסמכת גיא 10.12.2026",
-    "reason": "HCM delays above this are shown as \">300\" (oversaturation: the value is not meaningful)."
+    "reason": "HCM 7, משוואה 19-26: העיכוב מוגדר גם מעל הקיבולת, ותלוי באורך תקופת הניתוח. התצוגה בלבד נקטעת."
    }
   },
   "section_cons_count_weight": {
