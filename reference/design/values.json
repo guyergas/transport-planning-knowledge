@@ -266,6 +266,18 @@
    },
    "verified": "image"
   },
+  "turn_lane_storage_min_m": {
+   "value": 20,
+   "unit": "m",
+   "note": "The least storage of a lane for turns alone at a junction, whatever its queue: one bus and one car, or one articulated vehicle.",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 190,
+    "where": "כרך 2 – צמתים, נובמבר 2023, פרק 6 (עמ' 6-14)",
+    "quote": "מומלץ לספק אורך אחסנה מזערי של 20 מטר"
+   },
+   "verified": "text"
+  },
   "right_turn_decel_length": {
    "value": {
     "50": [
@@ -756,7 +768,7 @@
     "R": 2
    },
    "unit": "lanes per approach",
-   "note": "The most turning lanes of an exit ramp of an interchange at a signal: two for the left turn, as a busy interchange generally asks for, and two for a right turn that is in the signal. In place of the one lane of signal_approach_max_lanes for a road of one lane in a direction: a ramp has no traffic against it. הערכה: the text speaks of the tight diamond, and is taken for every exit ramp.",
+   "note": "The most turning lanes of an exit ramp of an interchange at a signal: two for the left turn, as a busy interchange generally asks for, and two for a right turn that is in the signal. In place of the one lane of signal_approach_max_lanes for a road of one lane in a direction: a ramp has no traffic against it. The text speaks of the tight diamond, and is taken for every exit ramp: approved, decision 77 (טו).",
    "source": {
     "doc": "3e306ddd1502",
     "page": 151,
@@ -1396,10 +1408,10 @@
     "never": 950
    },
    "unit": "pcu/h in one lane at a signal",
-   "note": "הערכה. A signal lane carries up to 800 pcu/h (design volume of the movement over its lanes); above it a lane is added even where the green share carries the volume: a shorter queue, a faster discharge, more efficient stages. The project form may be stricter; 950 in one lane never passes. Not for a free right turn or a ramp.",
+   "note": "הערכה. A lane at a designed signal carries up to target (800 pcu/h) whatever its queue. Between target and never it stands only where its 95% queue has room: up to the junction, or the boundary of the project, behind it; otherwise a lane is added. never (950) and more in one lane never passes. The project form may be stricter. Not for a free right turn or a ramp.",
    "source": {
-    "decision": "דני מוקוסאי, הכרעה 73 (28.12.2026)",
-    "reason": "כלל אצבע של יועץ התנועה, לא מהנחיה; זמני עד בדיקת התור."
+    "decision": "דני מוקוסאי, הכרעה 73 (28.12.2026); חלקה השני: גיא, 28.12.2026",
+    "reason": "כלל אצבע של יועץ התנועה, לא מהנחיה. התור נבדק לפי הנחיות הרמזורים 2025, סעיף 4.4.4."
    }
   },
   "signal_delay_max_vc": {
@@ -2090,9 +2102,9 @@
    },
    "unit": "m, deg, deg, deg",
    "method_parameter": true,
-   "note": "The direction of a junction arm is the angle at which its road enters the junction, at the stop line, and not where the road leads to; left, through and right follow from it. measure_m: from the centre of the junction, or from the edge of the ring, where the project data give no measured angle. Two arms nearer than same_deg, an angle farther than gap_deg from the arm's name, or names that fit the angles no better than others by clear_deg: asked for as a missing input, not guessed. הערכה.",
+   "note": "The direction of a junction arm is the angle at which its road enters the junction, at the stop line, and not where the road leads to; left, through and right follow from it. measure_m: from the centre of the junction, or from the edge of the ring, where the project data give no measured angle. Two arms nearer than same_deg, an angle farther than gap_deg from the arm's name, or names that fit the angles no better than others by clear_deg: asked for as a missing input, not guessed.",
    "source": {
-    "decision": "גיא 29.12.2026 (צעד 46); הערכים: הערכה, לאישור דני",
+    "decision": "גיא 29.12.2026 (צעד 46); הערכים: הכרעה 77 (טז)",
     "reason": "קו עצירה נמצא כ-10 עד 25 מ' ממרכז הצומת. הספים הם ספי בדיקה, לא ערכי תכן."
    }
   },
