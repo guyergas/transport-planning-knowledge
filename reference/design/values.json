@@ -210,16 +210,16 @@
   },
   "storage_length_per_vehicle": {
    "value": {
-    "car": 6,
-    "heavy": 13
+    "car": 7.62,
+    "heavy": 13.72
    },
    "unit": "m",
-   "note": "Design vehicle length plus 1 m gap; storage tables assume 15% heavy vehicles.",
+   "note": "The length that a vehicle takes in a standing queue, with the gap before it: 25 ft for a car, 45 ft for a heavy vehicle (HCM 7, equation 31-155). The heavy share is that of the approach; 15% where it was not counted. Until 30.12.2026: 6 and 13 m, of the junction guidelines (vol. 2, 'storage length').",
    "source": {
-    "doc": "dc53d94f7028",
-    "page": 215,
-    "where": "כרך 2 – צמתים, אורך אחסנה",
-    "quote": "6 מטר לרכב פרטי"
+    "doc": "1053c04a7445",
+    "page": 101,
+    "where": "HCM 7 – יישום בישראל 2026, סעיף 6.3.18 (עמ' 101), שמפנה ל-HCM 7, פרק 31: משוואה 31-155, 25 ו-45 רגל לרכב",
+    "quote": "בפרק 31 של מדריך HCM 7 מתוארת שיטה לחישוב היחס בין אורך התור"
    },
    "verified": "text"
   },
@@ -1411,7 +1411,7 @@
    "note": "הערכה. A lane at a designed signal carries up to target (800 pcu/h) whatever its queue. Between target and never it stands only where its 95% queue has room: up to the junction, or the boundary of the project, behind it; otherwise a lane is added. never (950) and more in one lane never passes. The project form may be stricter. Not for a free right turn or a ramp.",
    "source": {
     "decision": "דני מוקוסאי, הכרעה 73 (28.12.2026); חלקה השני: גיא, 28.12.2026",
-    "reason": "כלל אצבע של יועץ התנועה, לא מהנחיה. התור נבדק לפי הנחיות הרמזורים 2025, סעיף 4.4.4."
+    "reason": "כלל אצבע של יועץ התנועה, לא מהנחיה. התור נבדק לפי HCM 7, פרק 31, סעיף 4."
    }
   },
   "signal_delay_max_vc": {
@@ -1735,17 +1735,6 @@
     "quote": "ערכי פערים קריטיים בסיסיים לצמתים לא מרומזרים, ישראל"
    },
    "verified": "text"
-  },
-  "yield_signal_clear_s": {
-   "value": 2,
-   "unit": "s",
-   "method_parameter": true,
-   "note": "A movement that gives way beside a signal (HCM 7 ch. 23, step 6): the time from the stop line to the point of merging of the last vehicle of the conflicting queue (t_clear, eq. 23-56) – about 25-30 m at 50 km/h. The movement stays blocked for it after the queue has cleared.",
-   "source": {
-    "decision": "הערכה של המערכת 30.12.2026 (צעד 3.2)",
-    "reason": "המשוואה מבקשת את המרחק מקו העצירה לנקודת המיזוג ואת המהירות. המרחק אינו בקלט: הערכה של 25-30 מ' ב-50 קמ\"ש.",
-    "open": "לאישור דני: האם שתי שניות סבירות לזמן שהרכב האחרון בתור עובר מקו העצירה עד נקודת המיזוג של ימינה בתן זכות קדימה?"
-   }
   },
   "boundary_volume_loss_share": {
    "value": 0.03,
