@@ -1724,6 +1724,17 @@
    },
    "verified": "text"
   },
+  "yield_signal_clear_s": {
+   "value": 2,
+   "unit": "s",
+   "method_parameter": true,
+   "note": "A movement that gives way beside a signal (HCM 7 ch. 23, step 6): the time from the stop line to the point of merging of the last vehicle of the conflicting queue (t_clear, eq. 23-56) – about 25-30 m at 50 km/h. The movement stays blocked for it after the queue has cleared.",
+   "source": {
+    "decision": "הערכה של המערכת 30.12.2026 (צעד 3.2)",
+    "reason": "המשוואה מבקשת את המרחק מקו העצירה לנקודת המיזוג ואת המהירות. המרחק אינו בקלט: הערכה של 25-30 מ' ב-50 קמ\"ש.",
+    "open": "לאישור דני: האם שתי שניות סבירות לזמן שהרכב האחרון בתור עובר מקו העצירה עד נקודת המיזוג של ימינה בתן זכות קדימה?"
+   }
+  },
   "boundary_volume_loss_share": {
    "value": 0.03,
    "unit": "share",
