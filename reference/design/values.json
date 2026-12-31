@@ -910,17 +910,51 @@
   "roundabout_max_design_speed": {
    "value": 80,
    "unit": "km/h",
-   "note": "The planner proposes no roundabout on a road of a higher design speed (of a range, its top), though the guideline allows it with speed reduction (11.7). One that stands today, or that a planner defined, stays with a note.",
+   "note": "The planner proposes no roundabout on a road of a higher design speed (of a range, its top), though the guideline allows it with speed reduction (11.7). In a version of the system one that stands today, or that a planner defined, is replaced, or gets speed reduction on every approach that is faster (roundabout_approach_calming). Alternative 0 and an alternative as it was defined keep it, with a note.",
    "source": {
     "decision": "דני מוקוסאי, 28.12.2026 (הכרעה 74 ב)",
     "reason": "מחמיר מההנחיה: כיכר בדרך מהירה דורשת ריסון מהירות."
    }
+  },
+  "roundabout_max_entering": {
+   "value": {
+    "roundabout_1lane": 2000,
+    "roundabout_2lane": 3200
+   },
+   "unit": "pcu/h (ית\"ן)",
+   "note": "All that enters the junction in the peak hour, with no peak-hour factor and with the free right turns. Over it the planner proposes no roundabout of that kind; one of today that keeps its kind is judged by its calculation alone. The value of two lanes holds where few pedestrians cross.",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 306,
+    "where": "כרך 2 – צמתים, פרק 11, סעיף 11.3 ותרשים 11.1",
+    "quote": "נפח ≤ ( 3,200 ית\"ן)"
+   },
+   "verified": "image"
+  },
+  "roundabout_approach_calming": {
+   "value": {
+    "max_design_speed": 100,
+    "length_m": {
+     "single": 133,
+     "dual": 129
+    }
+   },
+   "unit": "km/h; m",
+   "note": "Speed reduction before a roundabout on a road faster than roundabout_max_design_speed: reversed curves along the approach. length_m: the transition and the two curves of the examples for a narrow right of way – 58 + 28.5 + 46.5 on a road of one carriageway, 77 + 5.5 + 46.5 on a dual one. The guideline and its examples are for a speed limit of up to 90 km/h, which is the limit of a road designed for 100 (vol. 1, tables 2.3 and 2.4); over 100 there is no solution, and no roundabout. The design speed is the reading of the system, and waits for the consultant.",
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 321,
+    "where": "כרך 2 – צמתים, פרק 11, סעיף 11.7 ותרשימים 11.10–11.13",
+    "quote": "דוגמא לריסון מהירות בגישה למעגל תנועה חד-נתיבי"
+   },
+   "verified": "image"
   },
   "works_prices": {
    "value": {
     "roundabout_1lane": 5,
     "roundabout_2lane": 7,
     "roundabout_widen": 2,
+    "roundabout_leg_lane": 0.125,
     "new_roundabout": 5,
     "signal": 1.5,
     "roundabout_rebuild": 5,
@@ -951,7 +985,7 @@
    },
    "unit": "million NIS",
    "method_parameter": true,
-   "note": "Contractor prices only: without expropriation, third-party infrastructure, overheads, capitalisation, planning, quality assurance and VAT. A lane = one lane in EACH direction; a lane in one direction costs one_direction (half). Everything is measured from the existing state, which costs nothing. roundabout_1lane / _2lane: an existing junction turned into a roundabout; roundabout_widen: an existing roundabout widened; new_roundabout: added to the conversion price where no junction exists. signal: added to an existing junction; roundabout_rebuild (system): on top of it when the junction is a roundabout today (5 + 1.5 = 6.5). new_signal_3arm / _4arm: a signalised junction paved anew, including new_signal_lanes_per_arm approach lanes on every arm. new_stop_3arm (הערכה, the system, waits for the consultant's approval): a T junction with a yield sign paved anew, with the same new_signal_lanes_per_arm approach lanes on every arm – a new signalised junction of three arms without the signal (10 − 1.5). signal_lane: every approach lane beyond those (new junction) or beyond the existing ones (existing junction), per arm. free_movement: a free right or a free through, per lane. island: closing the left turns of a junction, and (system) a banned turn, a closed arm, a cancelled free movement; also the splitter island beside a free through of a roundabout. ped_crossing (הערכה, the system, waits for the consultant's approval): a marked and signed pedestrian crossing over one lane that does not stop – a free through of a roundabout has two, one on the arm it leaves and one on the arm it enters. new_road_per_km: one lane each way, new_road_lane_per_km for every further lane. one_way_per_km (system): an existing road made one-way. merge (system): a new road that joins a road with no junction. grade: a one-lane grade separation, per structure (system: also a bridge of a new road over a road), grade_lane for every further lane. Signal coordination costs nothing; a removed junction costs the demolition of its sections (system). Interchanges, tunnel, rail and terminal are list prices: the planner does not build them by itself.",
+   "note": "Contractor prices only: without expropriation, third-party infrastructure, overheads, capitalisation, planning, quality assurance and VAT. A lane = one lane in EACH direction; a lane in one direction costs one_direction (half). Everything is measured from the existing state, which costs nothing. roundabout_1lane / _2lane: an existing junction turned into a roundabout; roundabout_widen: an existing roundabout widened, from one lane to two; both this one and roundabout_2lane are for two lanes in the ring and in every entry and exit. roundabout_leg_lane (הערכה, the system, waits for the consultant's approval): one lane of one entry or one exit – 25 m at the price of a widened road in one direction. It is taken off for every entry and exit of a wide ring that keeps one lane, and is the price of a lane that is added to an entry or an exit of a ring that has two lanes today. The curves that slow the traffic before a roundabout (הערכה): their length (roundabout_approach_calming) at the price of a new road in one direction; new_roundabout: added to the conversion price where no junction exists. signal: added to an existing junction; roundabout_rebuild (system): on top of it when the junction is a roundabout today (5 + 1.5 = 6.5). new_signal_3arm / _4arm: a signalised junction paved anew, including new_signal_lanes_per_arm approach lanes on every arm. new_stop_3arm (הערכה, the system, waits for the consultant's approval): a T junction with a yield sign paved anew, with the same new_signal_lanes_per_arm approach lanes on every arm – a new signalised junction of three arms without the signal (10 − 1.5). signal_lane: every approach lane beyond those (new junction) or beyond the existing ones (existing junction), per arm. free_movement: a free right or a free through, per lane. island: closing the left turns of a junction, and (system) a banned turn, a closed arm, a cancelled free movement; also the splitter island beside a free through of a roundabout. ped_crossing (הערכה, the system, waits for the consultant's approval): a marked and signed pedestrian crossing over one lane that does not stop – a free through of a roundabout has two, one on the arm it leaves and one on the arm it enters. new_road_per_km: one lane each way, new_road_lane_per_km for every further lane. one_way_per_km (system): an existing road made one-way. merge (system): a new road that joins a road with no junction. grade: a one-lane grade separation, per structure (system: also a bridge of a new road over a road), grade_lane for every further lane. Signal coordination costs nothing; a removed junction costs the demolition of its sections (system). Interchanges, tunnel, rail and terminal are list prices: the planner does not build them by itself.",
    "source": {
     "decision": "מחירון של ראש הפרויקט, 16.12.2026",
     "reason": "Contractor prices in millions of shekels, agreed with the project's lead for comparing alternatives at sketch level. Items marked (system) in the note were proposed by the system and approved together with the list.",

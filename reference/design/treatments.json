@@ -745,6 +745,25 @@
    "source": null
   },
   {
+   "id": "approach_calming",
+   "he": "ריסון מהירות בגישות לכיכר",
+   "what": [
+    {
+     "layout": "approach_calming"
+    }
+   ],
+   "mark": {
+    "signal": "forbidden",
+    "roundabout": "pending",
+    "yield": "forbidden"
+   },
+   "why": "ריסון בעקומות הפוכות הוא של כיכר בלבד (כרך 2, סעיף 11.7)",
+   "source": {
+    "by": "Guy",
+    "date": "2026-12-30"
+   }
+  },
+  {
    "id": "yield_channel",
    "he": "פנייה מתועלת בתן זכות קדימה, ליד הבקרה",
    "what": [
