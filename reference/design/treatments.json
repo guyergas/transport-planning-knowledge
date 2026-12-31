@@ -262,5 +262,543 @@
    "room": "the ramp up and down is computed from the clearance and the maximum grade of the road type (no fixed distance)",
    "impl": "junction_search (grade pass, approvals.new_grade_separation)"
   }
+ ],
+ "_solutions": "The solutions the system may propose, by the control they are used with (docs/spec/planner.md). mark: common – proposed; exceptional – never in an alternative, told as a remark beside the junction it would help (fixes: the causes it answers); forbidden – not proposed; pending – waits for Danny's mark, and is used meanwhile as it was. what: the kinds of control, the movements [turn, how], the actions of the planner and the layouts it stands for; one that has no row is not proposed. when: the condition, by the names of the design values. What stands on the ground, or was defined by the client or by an approved plan, stays, with a remark.",
+ "solutions": [
+  {
+   "id": "signal",
+   "he": "רמזור",
+   "what": [
+    {
+     "kind": "signal"
+    },
+    {
+     "action": "form"
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "common",
+    "yield": "common"
+   },
+   "source": {
+    "doc": "4bb9c8289270",
+    "page": 53,
+    "where": "הנחיות לתכנון רמזורים 2025, טבלה 2.3"
+   }
+  },
+  {
+   "id": "roundabout",
+   "he": "כיכר",
+   "what": [
+    {
+     "kind": "roundabout_1lane"
+    },
+    {
+     "kind": "roundabout_2lane"
+    },
+    {
+     "action": "form"
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "common",
+    "yield": "common"
+   },
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 306,
+    "where": "כרך 2, פרק 11, תרשים 11.1"
+   }
+  },
+  {
+   "id": "yield_t",
+   "he": "הסתעפות בלי רמזור, הדרך המשנית בתן זכות קדימה",
+   "what": [
+    {
+     "kind": "twsc_shared"
+    }
+   ],
+   "mark": {
+    "signal": "pending",
+    "roundabout": "pending",
+    "yield": "pending"
+   },
+   "source": null
+  },
+  {
+   "id": "free_right",
+   "he": "ימינה חופשית",
+   "what": [
+    {
+     "move": [
+      "ימינה",
+      "free"
+     ]
+    },
+    {
+     "action": "bypass"
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "common",
+    "yield": "common"
+   },
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 135,
+    "where": "HCM 7 – יישום בישראל 2026, 7.3.10"
+   }
+  },
+  {
+   "id": "free_through",
+   "he": "ישר חופשי, בצד של כיכר שאין בו זרוע",
+   "what": [
+    {
+     "move": [
+      "ישר",
+      "free"
+     ]
+    },
+    {
+     "action": "bypass"
+    }
+   ],
+   "mark": {
+    "signal": "forbidden",
+    "roundabout": "common",
+    "yield": "forbidden"
+   },
+   "when": {
+    "max_volume": "major_max_flow_right",
+    "lanes": 1,
+    "merge_lane": true
+   },
+   "why": "ישר חופשי ברמזור אינו מוצע: הוא חריג מאוד בארץ, ודורש מערכת רמזור מורכבת וסלילת דרך. ישר חופשי שקיים היום נשאר רק כשסוג הבקרה אינו משתנה",
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "separator",
+   "he": "מפרד: גשר לתנועה אחת",
+   "what": [
+    {
+     "move": [
+      "שמאלה",
+      "grade"
+     ]
+    },
+    {
+     "move": [
+      "ישר",
+      "grade"
+     ]
+    },
+    {
+     "move": [
+      "ימינה",
+      "grade"
+     ]
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "common",
+    "yield": "pending"
+   },
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "turn_lanes",
+   "he": "נתיבי פנייה ונתיבים נוספים בגישה",
+   "what": [
+    {
+     "action": "widen"
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "common",
+    "yield": "common"
+   },
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 212,
+    "where": "כרך 2, טבלה 7.2"
+   }
+  },
+  {
+   "id": "five_lane_approach",
+   "he": "גישה של חמישה נתיבים לרמזור בין-עירוני",
+   "what": [
+    {
+     "layout": "approach_5"
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "forbidden",
+    "yield": "forbidden"
+   },
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "joint_signals",
+   "he": "רמזורים במרחק של פחות מ-400 מ' כמערכת אחת",
+   "what": [
+    {
+     "layout": "signal_array"
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "pending",
+    "yield": "pending"
+   },
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "uturn_own_stage",
+   "he": "פרסה ברמזור בשלב משלה",
+   "what": [
+    {
+     "layout": "uturn_own_stage"
+    }
+   ],
+   "mark": {
+    "signal": "forbidden",
+    "roundabout": "common",
+    "yield": "pending"
+   },
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "uturn_with_left",
+   "he": "פרסה ברמזור יחד עם השמאלה",
+   "what": [
+    {
+     "layout": "uturn_with_left"
+    }
+   ],
+   "mark": {
+    "signal": "exceptional",
+    "roundabout": "common",
+    "yield": "pending"
+   },
+   "fixes": [
+    "left_heavy",
+    "phases_full"
+   ],
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "turn_ban",
+   "he": "איסור פנייה, כשיש דרך אחרת בלי פרסה",
+   "what": [
+    {
+     "action": "ban_turn"
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "common",
+    "yield": "common"
+   },
+   "when": {
+    "other_way": true
+   },
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "ban_uturn_signal",
+   "he": "איסור פנייה, ופרסה ברמזור במקומה",
+   "what": [
+    {
+     "layout": "ban_uturn_signal"
+    }
+   ],
+   "mark": {
+    "signal": "forbidden",
+    "roundabout": "forbidden",
+    "yield": "forbidden"
+   },
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "ban_uturn_roundabout",
+   "he": "איסור פנייה, ופרסה בכיכר סמוכה במקומה",
+   "what": [
+    {
+     "layout": "ban_uturn_roundabout"
+    }
+   ],
+   "mark": {
+    "signal": "exceptional",
+    "roundabout": "exceptional",
+    "yield": "exceptional"
+   },
+   "fixes": [
+    "left_heavy",
+    "phases_full"
+   ],
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "close_arm",
+   "he": "סגירת זרוע, כשיש דרך אחרת לתנועה שמתבטלת",
+   "what": [
+    {
+     "action": "close_arm"
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "common",
+    "yield": "common"
+   },
+   "when": {
+    "other_way": true
+   },
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "riro",
+   "he": "ימינה בלבד בכניסה וביציאה",
+   "what": [
+    {
+     "action": "riro"
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "common",
+    "yield": "common"
+   },
+   "when": {
+    "spacing_below": "junction_spacing_min"
+   },
+   "why": "ימינה בלבד בכניסה וביציאה מותרת רק כשהמרחק לצומת הסמוך קצר מהמזערי",
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "one_way_pair",
+   "he": "זוג דרכים חד-סטריות",
+   "what": [
+    {
+     "action": "one_way_pair"
+    }
+   ],
+   "mark": {
+    "signal": "forbidden",
+    "roundabout": "forbidden",
+    "yield": "forbidden"
+   },
+   "when": {
+    "unless": "ramps"
+   },
+   "why": "זוג דרכים חד-סטריות אסור בדרך בין-עירונית. הוא מותר ברמפות של מערכת ממוחלפת",
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "junction_beside",
+   "he": "צומת חדש ליד הקיים, בלי שינוי משמעותי במפלסים",
+   "what": [
+    {
+     "action": "move_existing_junction"
+    }
+   ],
+   "mark": {
+    "signal": "exceptional",
+    "roundabout": "exceptional",
+    "yield": "exceptional"
+   },
+   "fixes": [
+    "junction_capacity",
+    "queue_spill"
+   ],
+   "why": "צומת חדש ליד הקיים נהוג רק כשיש שינוי משמעותי במפלסים. בלי שינוי כזה הוא חריג, ואינו נכנס לחלופה",
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "five_arms",
+   "he": "צומת עם חמש זרועות",
+   "what": [
+    {
+     "layout": "five_arms"
+    }
+   ],
+   "mark": {
+    "signal": "forbidden",
+    "roundabout": "exceptional",
+    "yield": "forbidden"
+   },
+   "source": {
+    "by": "Danny",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "merge_junctions",
+   "he": "איחוד של שני צמתים קרובים לצומת אחד",
+   "what": [
+    {
+     "layout": "merge_junctions"
+    }
+   ],
+   "mark": {
+    "signal": "pending",
+    "roundabout": "pending",
+    "yield": "pending"
+   },
+   "source": null
+  },
+  {
+   "id": "straight_heavy",
+   "he": "סידור צומת חדש כך שהתנועה הכבדה עוברת בו ישר",
+   "what": [
+    {
+     "layout": "straight_heavy"
+    },
+    {
+     "action": "move_junction"
+    }
+   ],
+   "mark": {
+    "signal": "pending",
+    "roundabout": "pending",
+    "yield": "pending"
+   },
+   "source": null
+  },
+  {
+   "id": "new_road",
+   "he": "דרך חדשה",
+   "what": [
+    {
+     "action": "new_road"
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "common",
+    "yield": "common"
+   },
+   "source": {
+    "doc": "dc53d94f7028",
+    "page": 48,
+    "where": "כרך 2, טבלה 2.2 – מרווח בין צמתים"
+   }
+  },
+  {
+   "id": "bus_lane",
+   "he": "נתיב לתחבורה ציבורית",
+   "what": [
+    {
+     "action": "bus_lane"
+    }
+   ],
+   "mark": {
+    "signal": "pending",
+    "roundabout": "pending",
+    "yield": "pending"
+   },
+   "source": null
+  },
+  {
+   "id": "yield_channel",
+   "he": "פנייה מתועלת בתן זכות קדימה, ליד הבקרה",
+   "what": [
+    {
+     "move": [
+      "ימינה",
+      "yield"
+     ]
+    },
+    {
+     "move": [
+      "שמאלה",
+      "yield"
+     ]
+    },
+    {
+     "move": [
+      "ישר",
+      "yield"
+     ]
+    }
+   ],
+   "mark": {
+    "signal": "pending",
+    "roundabout": "pending",
+    "yield": "pending"
+   },
+   "source": null
+  },
+  {
+   "id": "edit",
+   "he": "תיקון של הצעה קודמת: קיצור הרחבה, ביטול דרך, צומת בקצה דרך, כמה צעדים יחד",
+   "what": [
+    {
+     "action": "trim_widen"
+    },
+    {
+     "action": "remove_new_road"
+    },
+    {
+     "action": "analyse_new_junctions"
+    },
+    {
+     "action": "combo"
+    }
+   ],
+   "mark": {
+    "signal": "common",
+    "roundabout": "common",
+    "yield": "common"
+   },
+   "source": {
+    "rule": "no solution of its own: every step is judged by its own row"
+   }
+  }
  ]
 }

@@ -1377,25 +1377,25 @@
    "verified": "text"
   },
   "ramp_capacity_single_lane": {
-   "value": 1900,
+   "value": 2000,
    "unit": "pc/h",
-   "note": "Ramp roadway capacity, single-lane ramp, ramp FFS ≥20–30 mi/h (≈32–48 km/h, a junction directional ramp). Capacity of a grade-separated turn's ramp; the merge / downstream section is checked separately (table note).",
+   "note": "Ramp roadway capacity, single-lane ramp, ramp FFS above 30 and up to 40 mi/h: the row of ramp_free_flow_default (56 km/h), as in the merge and the diverge of the same ramp. Capacity of a grade-separated turn's ramp; the merge / downstream section is checked separately (table note).",
    "source": {
     "doc": "1053c04a7445",
     "page": 56,
-    "where": "HCM 7 – יישום בישראל 2026, 4.3.7 טבלה 4.6 קיבולת רמפות (שורה ≥20–30 mi/h)",
+    "where": "HCM 7 – יישום בישראל 2026, 4.3.7 טבלה 4.6 קיבולת רמפות (שורה >30–40 mi/h)",
     "quote": "קיבולת רמפות"
    },
    "verified": "image"
   },
   "ramp_capacity_two_lane": {
-   "value": 3800,
+   "value": 4000,
    "unit": "pc/h",
-   "note": "Ramp roadway capacity, two-lane ramp, ramp FFS ≥20–30 mi/h (≈32–48 km/h). Based on limited data – local calibration advised (4.3.7).",
+   "note": "Ramp roadway capacity, two-lane ramp, ramp FFS above 30 and up to 40 mi/h: the row of ramp_free_flow_default (56 km/h). Based on limited data – local calibration advised (4.3.7).",
    "source": {
     "doc": "1053c04a7445",
     "page": 56,
-    "where": "HCM 7 – יישום בישראל 2026, 4.3.7 טבלה 4.6 קיבולת רמפות (שורה ≥20–30 mi/h)",
+    "where": "HCM 7 – יישום בישראל 2026, 4.3.7 טבלה 4.6 קיבולת רמפות (שורה >30–40 mi/h)",
     "quote": "קיבולת רמפות"
    },
    "verified": "image"
