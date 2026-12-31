@@ -1968,6 +1968,17 @@
     "open": "לאישור דני: האם משקל של 0.5 לכשל בדירוג החלופות מקובל? היום: כשל אחד שווה לחריגה של 0.5 בנפח/קיבולת מעל היעד. תלוי: סדר החלופות וההמלצה, כשלחלופה אחת פחות כשלים ולאחרת כשלים קלים יותר."
    }
   },
+  "spacing_failure_weight": {
+   "value": 0.333,
+   "unit": "v/c",
+   "method_parameter": true,
+   "note": "Rule (17) ranking: a junction whose only failure is that it stands nearer to another one than the least distance between two junctions counts by this weight and not by rule17_failure_weight – two thirds of another failure. One that fails for any other reason too, in any year, counts in full.",
+   "source": {
+    "decision": "הכרעת גיא 31.12.2026",
+    "reason": "הערכה, לא מהנחיה: מרווח קצר הוא חסרון של התוואי, ואינו מונע מהצומת להעביר את הנפח.",
+    "open": "לאישור דני (שאלה 1): האם כשל של מרווח קצר בין צמתים שוקל שני שלישים מכשל אחר?"
+   }
+  },
   "edge_queue_weight": {
    "value": 2.5,
    "unit": "v/c",
