@@ -757,6 +757,11 @@
      "T": 2,
      "R": 1
     },
+    "single_no_through": {
+     "L": 2,
+     "T": 0,
+     "R": 1
+    },
     "dual": {
      "L": 3,
      "T": 3,
@@ -764,12 +769,34 @@
     }
    },
    "unit": "lanes per approach",
-   "note": "The most lanes a signalised approach may have, by the basic cross-section of its road (one lane a direction: single; two or more: dual), not by a local widening. A right turn of two lanes only into a road of as many lanes (signal_right_turn). In place of junction_max_lanes for what the planner proposes.",
+   "note": "The most lanes a signalised approach may have, by the basic cross-section of its road (one lane a direction: single; two or more: dual), not by a local widening. single_no_through: an approach of a road of one lane a direction from which nobody goes through (the leg of a T): the basic lane turns left and one more is added to it, two in all (page 5-4, PDF 160), which the junction guidelines allow at a signal from every arm, into as many lanes as turn (page 7-6, PDF 205; 7.2.4, page 7-3, PDF 202; signal_double_left_receiving). A right turn of two lanes only into a road of as many lanes (signal_right_turn). In place of junction_max_lanes for what the planner proposes.",
    "source": {
     "doc": "dc53d94f7028",
     "page": 160,
     "where": "כרך 2 – צמתים, נובמבר 2023, פרק 5 (עמ' 5-4)",
-    "quote": "אין להרחיב את הגישה לצומת מרומזר"
+    "quote": "אין להרחיב את הגישה לצומת מרומזר",
+    "doc2": "dc53d94f7028",
+    "page2": 205,
+    "where2": "כרך 2 – צמתים, נובמבר 2023, פרק 7 (עמ' 7-6)",
+    "quote2": "ניתן להקצות מספר נתיבים הגדול מאחד",
+    "decision3": "single_no_through: דני, דרך גיא, 1.1.2027 (הכרעה 90)"
+   },
+   "verified": "image"
+  },
+  "signal_double_left_receiving": {
+   "value": {
+    "lanes": 2,
+    "taper": 10,
+    "width_m": 4.5
+   },
+   "unit": "lanes; taper 1:N; m",
+   "note": "Two left turn lanes of one approach at a signal enter no fewer lanes than they are. The second of them may be closed right after the junction, by a taper of 1:10 at least: of the lane that receives a double left turn alone – an added through lane keeps receiving_lane_after_signal (table 5.1). width_m: every lane at the end of the turn, at least.",
+   "source": {
+    "decision": "דני, דרך גיא, 1.1.2027 (הכרעה 90)",
+    "doc": "dc53d94f7028",
+    "page": 202,
+    "where": "כרך 2 – צמתים, נובמבר 2023, סעיף 7.2.4 (עמ' 7-3): the lanes and the width; the taper is the decision",
+    "quote": "יהיה לפחות 4.5 מטר בכל נתיב"
    },
    "verified": "image"
   },
