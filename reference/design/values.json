@@ -1781,6 +1781,23 @@
    },
    "verified": "image"
   },
+  "weave_hcm7": {
+   "value": {
+    "lc_ramp_to_road": 1,
+    "lc_road_to_ramp": 1,
+    "weaving_lanes": 2,
+    "interchanges_per_mile": 0.8
+   },
+   "unit": "lane changes; lanes; interchanges per mile",
+   "note": "What the weaving method of HCM 7 (chapter 13) takes where the geometry of a segment is not measured: a one-lane entry followed by a one-lane exit, with a lane between them. interchanges_per_mile: the default of an urban area; the one of a rural area is 0.4, and the higher of the two asks for more lane changes. The Israeli guideline (section 3.5, page 44) takes the method with no calibration; it does not cover a segment that platoons of a signal reach, nor one that is oversaturated.",
+   "source": {
+    "doc": "1053c04a7445",
+    "page": 44,
+    "where": "HCM 7, chapter 13, exhibit 13-7 (the defaults); HCM 7 – יישום בישראל 2026, סעיף 3.5 (עמ' 44)",
+    "quote": "ללא צורך בכיול או התאמות מיוחדות"
+   },
+   "verified": "image"
+  },
   "weave_heavy_pce": {
    "value": {
     "flat": 1.5,
