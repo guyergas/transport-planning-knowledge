@@ -211,10 +211,11 @@
   "storage_length_per_vehicle": {
    "value": {
     "car": 7.62,
-    "heavy": 13.72
+    "heavy": 13.72,
+    "gap": 2.44
    },
    "unit": "m",
-   "note": "The length that a vehicle takes in a standing queue, with the gap before it: 25 ft for a car, 45 ft for a heavy vehicle (HCM 7, equation 31-155). The heavy share is that of the approach; 15% where it was not counted. Until 30.12.2026: 6 and 13 m, of the junction guidelines (vol. 2, 'storage length').",
+   "note": "The length that a vehicle takes in a standing queue, with the gap before it: 25 ft for a car, 45 ft for a heavy vehicle (HCM 7, equation 31-155). gap: 8 ft of it is the space to the vehicle before it (HCM 7, equation 31-11), which the first vehicle at the stop line does not have. The heavy share is that of the approach; 15% where it was not counted. Until 30.12.2026: 6 and 13 m, of the junction guidelines (vol. 2, 'storage length').",
    "source": {
     "doc": "1053c04a7445",
     "page": 101,
