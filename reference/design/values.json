@@ -1887,7 +1887,15 @@
       "single": 4.8,
       "dual_4": 5.5,
       "dual_6": 5.5
+     },
+     "u_major": {
+      "dual_4": 6.9,
+      "dual_6": 5.6
      }
+    },
+    "follow_up_u_major": {
+     "dual_4": 3.1,
+     "dual_6": 2.3
     },
     "follow_up": {
      "left_major": 2.7,
@@ -1909,7 +1917,7 @@
     "two_stage_reduction": 1.0
    },
    "unit": "s",
-   "note": "Base critical headway (table 7.10) and follow-up headway (table 7.12) of unsignalised junctions, calibrated for Israel: by the movement that gives way and by the major road (single carriageway, dual with 4 lanes, dual with 6). Israeli values come before the US ones (tables 7.9, 7.11). critical_heavy / follow_up_heavy: times the share of heavy vehicles; critical_t_junction_left_minor: taken off for a left turn from the minor road of a three-arm junction; two_stage_reduction: through and left from the minor road crossing in two stages.",
+   "note": "Base critical headway (table 7.10) and follow-up headway (table 7.12) of unsignalised junctions, calibrated for Israel: by the movement that gives way and by the major road (single carriageway, dual with 4 lanes, dual with 6). Israeli values come before the US ones (tables 7.9, 7.11). critical_heavy / follow_up_heavy: times the share of heavy vehicles; critical_t_junction_left_minor: taken off for a left turn from the minor road of a three-arm junction; two_stage_reduction: through and left from the minor road crossing in two stages. u_major: a U-turn from the main road – the Israeli tables have no row for it, so of the US ones (table 7.9, PDF 133; table 7.11, PDF 134; HCM 7 exhibits 20-17, 20-18): on a road of four lanes with a median nose narrower than 21 ft (6.4 m), the longer headways; a road of one lane in a direction has no value.",
    "source": {
     "doc": "1053c04a7445",
     "page": 133,
@@ -1919,13 +1927,13 @@
    "verified": "text"
   },
   "unsignalized_unserved_max_volume": {
-   "value": 10,
+   "value": 100,
    "unit": "veh/h",
    "method_parameter": true,
-   "note": "הערכה. A movement of a stop / yield junction that its control has no rule for, with less than this in the busiest quarter hour (as an hourly rate), is a remark; with this or more the calculation stops. At the critical headway of the left turn of the minor road, 10 vehicles more in the opposing flow take 1.3% off a capacity.",
+   "note": "A movement of a stop / yield junction that the HCM has no method for – a U-turn on a road of one lane in a direction, or from the minor road – with up to this volume in the busiest quarter hour (as an hourly rate) is negligible: it is told with its volume, and the junction is calculated without it. Above it the calculation stops. A movement that the HCM has a method for is calculated whatever its volume.",
    "source": {
-    "decision": "המערכת, 31.12.2026",
-    "reason": "10 × 4.8 s / 3,600 = 1.3% of the capacity (HCM 7 eq. 20-18, the derivative by the conflicting flow): at a volume/capacity ratio of 0.8, 0.01 – the last digit that is told."
+    "decision": "דני, דרך גיא, 1.1.2027 (הכרעה 90)",
+    "reason": "נפח של 0 עד 100 רכב לשעה זניח ואינו משפיע על התוצאה."
    }
   },
   "boundary_volume_loss_share": {
